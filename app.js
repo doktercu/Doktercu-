@@ -52,9 +52,12 @@ OBAT.forEach(o => {o._fn = fornasFor(o); o._s = norm(o.n + ' ' + (o.al || '') + 
 /* ---------- Kartu obat ---------- */
 const fr = x => {if (!isFinite(x)) return '–'; const q = Math.round(x * 4) / 4; const w = Math.floor(q), r = q - w;
   const fx = r === 0.25 ? '¼' : r === 0.5 ? '½' : r === 0.75 ? '¾' : ''; return (w ? w : (fx ? '' : '0')) + fx};
-function regHTML(o, r) {
+const VERI = (window.VER || {});
+function isVer(o, j) {const v = VERI[o.n]; return !!(v && (v.r === 'all' || (Array.isArray(v.r) && v.r.includes(j))))}
+function vb(o, j) {return isVer(o, j) ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}
+function regHTML(o, r, j) {
   const w = kg(), u = r.u || o.u || 'mg';
-  let h = `<div class="reg"><div class="ind">${esc(r.i)}</div>`;
+  let h = `<div class="reg${isVer(o, j) ? '' : ' uv'}"><div class="ind">${esc(r.i)} ${vb(o, j)}</div>`;
   if (r.f) return h + `<div class="freq">${esc(r.f)}</div></div>`;
   if (r.b) {
     if (!w) return h + `<div class="meta">${r.b.map(b => esc(b[1]) + (b[0] < 999 ? ` (BB ≤${b[0]} kg)` : '')).join(' · ')}</div><div class="meta">Isi BB untuk memilih otomatis.</div></div>`;
@@ -74,6 +77,14 @@ function regHTML(o, r) {
     <div class="freq">${esc(r.x || '')}</div>${sed ? `<div class="sed">${sed}</div>` : ''}
     <div class="meta">${per} ${u}/kg${r.max ? ` · maks ${f(r.max, 3)} ${u}/kali` : ''}${r.h ? ` · ${esc(r.h)}` : ''}</div></div>`;
 }
+function verHTML(o) {
+  const v = VERI[o.n], n = o.r.length, k = o.r.filter((r, j) => isVer(o, j)).length;
+  let t = k === n ? `<b>Semua dosis anak di kartu ini sudah dicocokkan</b> ke: ${esc(v.s)}.`
+    : k ? `<b>${k} dari ${n} regimen dicocokkan</b> ke: ${esc(v.s)}. Regimen bertanda oranye belum dicocokkan.`
+    : `<b>Belum terverifikasi.</b> Dosis ditulis dari referensi asal di bawah tetapi belum dicocokkan langsung ke dokumennya. Cek ulang sebelum dipakai.`;
+  if (v && v.n) t += ` <i>${esc(v.n)}</i>`;
+  return `<div class="ver${k === n ? ' ok' : ''}">${t} <span class="meta">(cek ${esc(window.VER_DATE || '')}; dosis dewasa belum dicocokkan)</span></div>`;
+}
 function fnHTML(o) {
   const x = o._fn;
   if (!x) return `<div class="fn"><span class="tag t-nf">bukan Fornas 2026</span> Tidak tercantum di Formularium Nasional 2026.</div>`;
@@ -82,9 +93,9 @@ function fnHTML(o) {
 }
 function drugCard(o) {
   return `<div class="card"><div class="cat">${esc(o.k)}</div><h3>${esc(o.n)}</h3>
-    ${o.r.map(r => regHTML(o, r)).join('')}
+    ${o.r.map((r, j) => regHTML(o, r, j)).join('')}
     ${o.dw ? `<div class="reg"><div class="ind">Dewasa</div><div class="freq">${esc(o.dw)}</div></div>` : ''}
-    ${o.c ? `<div class="note">${esc(o.c)}</div>` : ''}${fnHTML(o)}<div class="src">Referensi dosis: ${esc(o.src || '-')}</div></div>`;
+    ${o.c ? `<div class="note">${esc(o.c)}</div>` : ''}${fnHTML(o)}${verHTML(o)}<div class="src">Referensi asal: ${esc(o.src || '-')}</div></div>`;
 }
 function fornasOnlyCard(x) {
   return `<div class="card"><div class="cat">${esc(x[0])}${x[1] ? ' · ' + esc(x[1]) : ''}</div><h3>${esc(x[2])} <span class="tag t-fn">Fornas 2026</span></h3>
@@ -135,7 +146,7 @@ function rPuyer() {
     <li>Jangan gabungkan antihistamin sedatif (CTM) pada batuk berdahak, dan jangan gabungkan mukolitik dengan antitusif.</li>
     <li>Steroid & salbutamol hanya bila ada indikasi (wheezing/asma/alergi berat), bukan untuk batuk-pilek biasa.</li>
     <li>Ambroksol, bromheksin, dan GG tidak tercantum di Formularium Nasional 2026.</li></ul></div>
-    ${PUY.map(p => `<div class="meta" style="margin-top:6px"><b>${esc(p.n)}:</b> ${esc(p.x)} <i>(${esc(p.src)})</i></div>`).join('')}</div>`;
+    ${PUY.map(p => `<div class="meta" style="margin-top:6px"><b>${esc(p.n)}:</b> ${esc(p.x)} <i>(${esc(p.src)})</i> ${(window.VER_PUY || {})[p.id] ? '<span class="tag t-ok">✓ dicocokkan: ' + esc(window.VER_PUY[p.id]) + '</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div>`).join('')}</div>`;
   puyer();
 }
 function puyer() {
@@ -155,7 +166,7 @@ function puyer() {
   if (!rows.length) {o.innerHTML = '<div class="out">Pilih minimal satu obat.</div>'; return}
   o.innerHTML = `<div class="out">BB <b>${f(w, 1)} kg</b> · ${N} bungkus · ${F}x sehari = cukup <b>${f(days, 1)} hari</b></div>
    <table class="pt"><thead><tr><th>Obat</th><th>Per bungkus</th><th>Untuk ${N} bks</th></tr></thead><tbody>
-   ${rows.map(r => `<tr><td><b>${esc(r.p.n)}</b>${r.cap ? '<span class="tag t-max">maks</span>' : ''}<br><span class="meta">tab ${f(r.t, 2)} mg</span></td>
+   ${rows.map(r => `<tr><td><b>${esc(r.p.n)}</b>${r.cap ? '<span class="tag t-max">maks</span>' : ''}${(window.VER_PUY || {})[r.p.id] ? '' : '<span class="tag t-uv">belum terverifikasi</span>'}<br><span class="meta">tab ${f(r.t, 2)} mg</span></td>
      <td>${f(r.per, 2)} mg<br><span class="meta">nyata ${f(r.real, 2)} mg</span></td><td><b style="font-size:18px;color:var(--teal)">${fr(r.tabs)} tab</b></td></tr>`).join('')}</tbody></table>
    <div class="rx" id="rx">R/ ${rows.map(r => `${r.p.n} ${f(r.t, 2)} mg  ${fr(r.tabs)} tab`).join('\n    ')}\n    m.f. pulv. dtd no. ${N}\n    S ${F} dd pulv I</div>
    <button class="btn" id="cpy" style="margin-top:8px">Salin resep</button>`;
@@ -261,7 +272,8 @@ function rPenyakit() {
       ${p.pj ? `<div class="sec"><h4>Penunjang</h4><p>${esc(p.pj)}</p></div>` : ''}
       <div class="sec"><h4>Pertolongan pertama & tatalaksana awal</h4><ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
       <div class="sec"><h4>Kapan rujuk</h4><p>${esc(p.rj)}</p></div>
-      <div class="src">Referensi: ${esc(p.ref)}</div></details>`}).join('') || '<div class="empty">Tidak ditemukan.</div>';
+      <div class="ver"><b>Kelompok kompetensi</b> dicocokkan langsung ke dokumen SKD 2026. <b>Isi (patomekanisme, PF, tatalaksana, dosis) belum terverifikasi</b> satu per satu ke referensi di bawah. Cek dosis di tab Obat.</div>
+      <div class="src">Referensi asal: ${esc(p.ref)}</div></details>`}).join('') || '<div class="empty">Tidak ditemukan.</div>';
 }
 
 /* ---------- Skor & kalkulator ---------- */
