@@ -1,0 +1,16 @@
+{
+  "name": "Doktercu Saku IGD",
+  "short_name": "Doktercu IGD",
+  "description": "Dosis obat per berat badan, puyer, tetesan infus, dan penyakit gawat darurat untuk dokter jaga IGD.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3a53",
+  "lang": "id",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
