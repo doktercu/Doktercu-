@@ -2,8 +2,8 @@
    Prinsip: SELALU ambil versi terbaru dari internet bila ada sinyal (network-first),
    dan hanya memakai salinan tersimpan saat offline. Ini supaya dosis yang sudah
    diperbaiki tidak tersangkut di cache iPhone. */
-const VERSI = 'doktercu-20261228-0613-e9fd8082';
-const FILES = ["./", "index.html", "manifest.webmanifest", "app.js", "data-alur.js", "data-ddx.js", "data-dewasa.js", "data-edukasi.js", "data-fornas.js", "data-gambar.js", "data-konsul-2.js", "data-konsul.js", "data-langkah.js", "data-obat.js", "data-penyakit-1.js", "data-penyakit-2.js", "data-penyakit-3.js", "data-penyakit-4.js", "data-puyer.js", "data-verifikasi-2.js", "data-verifikasi-isi.js", "data-verifikasi.js", "edukasi.js", "komorbid.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/logo-96.png"];
+const VERSI = 'doktercu-20261228-0853-b71db04e';
+const FILES = ["./", "index.html", "manifest.webmanifest", "app.js", "catatan.js", "data-alur.js", "data-ddx.js", "data-dewasa.js", "data-edukasi.js", "data-fornas.js", "data-gambar.js", "data-konsul-2.js", "data-konsul.js", "data-langkah.js", "data-obat.js", "data-penyakit-1.js", "data-penyakit-2.js", "data-penyakit-3.js", "data-penyakit-4.js", "data-puyer.js", "data-racik-nyeri.js", "data-verifikasi-2.js", "data-verifikasi-isi.js", "data-verifikasi.js", "edukasi.js", "hitung.js", "komorbid.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/logo-96.png"];
 const TUNGGU_MS = 5000; // sinyal IGD sering lemah: setelah 5 detik pakai salinan offline
 
 self.addEventListener('install', e => {
