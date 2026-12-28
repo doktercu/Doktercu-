@@ -142,6 +142,9 @@ cet: 'Label cetirizine (rev. 08/2025)', ctm: 'NHS; FDA OTC', brm: 'HealthHub Sin
 })();
 /* Penyakit: bagian yang sudah dicocokkan ke sumber (patomekanisme & PF belum dicek per butir) */
 window.VER_PEN = {
+'Perdarahan saluran cerna (SCBA & SCBB)': ['ambang transfusi Hb & waktu endoskopi', 'StatPearls UGIB (Agu 2024) mengutip ACG/ESGE/AASLD'],
+'Cedera kepala': ['target SpO2, TD, PaCO2, Hb/trombosit', 'StatPearls TBI (Feb 2025) mengutip WSES'],
+'Kolesistitis akut & pankreatitis akut': ['cairan pankreatitis (moderat, RL; bukan agresif)', 'StatPearls Acute Pancreatitis (Agu 2025) mengutip uji WATERFALL 2022'],
 'Krisis hipertensi emergensi & ensefalopati hipertensi': ['target penurunan TD bertahap & pengecualian (diseksi, eklampsia, stroke)', 'StatPearls Hypertensive Crisis (Jun 2026)'],
 'Reaksi anafilaktik': ['epinefrin IM, infus epinefrin, peran antihistamin/steroid, lama observasi', 'RCH Anaphylaxis (Des 2026); SOP anafilaksis anak 2017 (WHO platform)'],
 'Kejang demam': ['dosis diazepam rektal/IV & profilaksis intermiten', 'Rekomendasi IDAI 2016 (via Alomedika); CDK-232 2015; AES 2016'],

@@ -111,5 +111,41 @@ window.VER_ISI = {
 "Tetanus": [
 "pato",
 "CDC Pink Book bab 21 (Apr 2024), sebagian; mekanisme molekuler (sinaptobrevin) dari buku teks, belum dicek ke sumber primer"
+],
+"Emboli paru": [
+"pato+px",
+"StatPearls Acute Pulmonary Embolism (Des 2024)"
+],
+"Perdarahan saluran cerna (SCBA & SCBB)": [
+"pato+px+rj",
+"StatPearls Upper GI Bleeding (Agu 2024); ACG/ESGE/AASLD via StatPearls"
+],
+"Cedera kepala": [
+"pato+px",
+"StatPearls Traumatic Brain Injury (Feb 2025)"
+],
+"Perdarahan pascapersalinan (atonia/hipotonia uteri, retensio plasenta)": [
+"pato+px",
+"StatPearls Postpartum Hemorrhage (Jul 2024); definisi WHO 2025"
+],
+"Preeklampsia berat, eklampsia & sindrom HELLP": [
+"pato",
+"Int J Mol Sci 2024 (Narrative review pathophysiology of preeclampsia), sebagian: mekanisme plasenta & endotel; manifestasi organ belum dicocokkan"
+],
+"Ileus obstruksi & hernia inkarserata/strangulata": [
+"pato+px",
+"StatPearls Small Bowel Obstruction (Jan 2025)"
+],
+"Peritonitis & perforasi usus": [
+"px",
+"StatPearls Bowel Perforation (sebagian; third space & pekak hati dari buku teks)"
+],
+"Kolesistitis akut & pankreatitis akut": [
+"pato",
+"StatPearls Acute Pancreatitis (Agu 2025), bagian pankreatitis saja"
+],
+"Koma & penurunan kesadaran": [
+"pato",
+"StatPearls Unconscious Patient (Okt 2023); PX tambahan (pupil pin-point, asteriksis) dari buku teks, belum dicocokkan"
 ]
 };
