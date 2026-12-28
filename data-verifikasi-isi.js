@@ -335,5 +335,53 @@ window.VER_ISI = {
 "Aspirasi benda asing (tersedak)": [
 "pato+px",
 "MSD Choking (Sep 2026); efek katup & bronkus kanan dari literatur lain (sekunder)"
+],
+"Kejang pada neonatus": [
+"pato+px",
+"MSD Neonatal Seizure Disorders (Jul 2026)"
+],
+"Gagal napas akut & ARDS": [
+"pato+px",
+"MSD AHRF & ARDS (Jun 2026)"
+],
+"Otitis media akut": [
+"pato+px+rj",
+"MSD Otitis Media Acute (Jun 2026)"
+],
+"Faringitis & tonsilitis akut (termasuk abses peritonsil)": [
+"pato+px",
+"MSD Sore Throat (Mei 2025)"
+],
+"Selulitis & erisipelas": [
+"pato+px+rj",
+"MSD Cellulitis (Mei 2026)"
+],
+"Abses perianal/anorektal": [
+"pato+px",
+"MSD Anorectal Abscess (Jan 2025)"
+],
+"Ketuban pecah dini (KPD/PPROM)": [
+"pato+px",
+"MSD PROM (2026)"
+],
+"Persalinan preterm (partus prematurus iminens)": [
+"pato+px",
+"MSD Preterm Labor (Jul 2024)"
+],
+"Distosia bahu": [
+"pato+px",
+"MSD Shoulder Dystocia (Nov 2026)"
+],
+"Heat stroke (sengatan panas)": [
+"pato+px+rj",
+"MSD Heatstroke (Des 2025)"
+],
+"Hipotermia": [
+"pato+px",
+"MSD Hypothermia (Agu 2026)"
+],
+"Artritis septik": [
+"pato+px",
+"MSD Acute Infectious Arthritis (Okt 2026)"
 ]
 };

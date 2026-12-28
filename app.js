@@ -257,12 +257,12 @@ function rPenyakit() {
   $('q').placeholder = 'Cari penyakit, gejala, atau obat…';
   const lv = [['Semua','Semua'],['T','Tuntas'],['R','Awal & konsul'],['-','Tidak eksplisit']];
   if (!lv.some(x => x[0] === st.lvl)) st.lvl = 'Semua';
-  $('chips').innerHTML = lv.map(([c, l]) => `<button class="chip${c === st.lvl ? ' on' : ''}" data-l="${c}">${l}</button>`).join('');
+  $('chips').innerHTML = lv.map(([c, l]) => `<button class="chip${c === st.lvl ? ' on' : ''}" data-l="${c}">${l} (${c === 'Semua' ? PEN.length : PEN.filter(p => p.k26 === c).length})</button>`).join('');
   const q = norm(st.q.trim());
   const L = PEN.filter(p => (st.lvl === 'Semua' || p.k26 === st.lvl) && (!q || norm([p.n, p.s, p.pato, ...(p.px || []), ...(p.pp || [])].join(' ')).includes(q)))
     .sort((a, b) => (ORD[a.k26] ?? 9) - (ORD[b.k26] ?? 9) || a.s.localeCompare(b.s) || a.n.localeCompare(b.n));
   let last = '';
-  $('view').innerHTML = `<div class="meta" style="margin-bottom:8px">${L.length} penyakit · dikelompokkan menurut Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Tingkat SKDI 2012 ditampilkan sebagai pembanding.</div>` +
+  $('view').innerHTML = `<div class="meta" style="margin-bottom:8px"><b>Tampil ${L.length} dari total ${PEN.length} penyakit</b> · dikelompokkan menurut Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Tingkat SKDI 2012 ditampilkan sebagai pembanding.</div>` +
     L.map(p => {const head = p.k26 !== last ? `<h3 style="margin:14px 2px 8px;font-size:15px">${esc(LV[p.k26])}</h3>` : ''; last = p.k26;
       const KS = (window.KONSUL || {})[p.n];
       const tg = p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? `<span class="tag t-3B">Konsul ${esc(KS ? KS.sp.split(/[;(\/]/)[0].trim() : 'spesialis')}</span>` : '<span class="tag t-nf">—</span>';
