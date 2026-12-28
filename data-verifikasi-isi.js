@@ -1131,5 +1131,21 @@ window.VER_ISI = {
 "Hipertensi gestasional & preeklampsia tanpa gejala berat": [
 "px+pj+rj",
 "PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026) hal. 9–10"
+],
+"Hiperkalemia": [
+"pato+px (definisi, penyebab, urutan EKG)",
+"MSD Manual Professional: Hyperkalemia"
+],
+"Hipokalemia": [
+"pato+px (definisi, penyebab, derajat, EKG, defisit 200–400)",
+"MSD Manual Professional: Hypokalemia"
+],
+"Hiponatremia": [
+"pato+px (definisi, klasifikasi volume, Na urin)",
+"MSD Manual Professional: Hyponatremia"
+],
+"Hipernatremia": [
+"pato+px (definisi, gejala, kelompok penyebab)",
+"MSD Manual Professional: Hypernatremia"
 ]
 };

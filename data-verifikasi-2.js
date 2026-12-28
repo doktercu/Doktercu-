@@ -795,5 +795,21 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Hipertensi gestasional & preeklampsia tanpa gejala berat": [
 "antihipertensi oral, MgSO4 hanya gejala berat, steroid <34 minggu, lahir ≥37 minggu",
 "PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026) hal. 31–48"
+],
+"Hiperkalemia": [
+"derajat, kalsium, insulin-glukosa, salbutamol, bikarbonat, pengikat K, pemantauan, dialisis; dosis anak",
+"UKKA (Juli 2026); MSD Hyperkalemia; RCH CPG Hyperkalaemia"
+],
+"Hipokalemia": [
+"indikasi oral vs IV, dosis oral (mmol & tablet KSR), laju & kadar infus, larangan bolus, anak, Mg, pemantauan",
+"MSD Hypokalemia; NHS Highland; NSW CEC; PCH; Fornas 2026"
+],
+"Hiponatremia": [
+"NaCl 3% dewasa & anak, batas koreksi, terapi per status volume, pemantauan, koreksi berlebih",
+"SfE 2022; ESE 2014 (via Beck 2025); MSD; QCH; RCH"
+],
+"Hipernatremia": [
+"air tubuh total, kecepatan koreksi, pilihan cairan; anak 48 jam NaCl 0,9%",
+"MSD Hypernatremia; NICE NG29"
 ]
 });

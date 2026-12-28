@@ -4646,5 +4646,124 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.OG untuk semua hipertensi dalam kehamilan (rawat atau kontrol ketat); segera bila ada gejala berat.",
 "ref": "PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026)"
+},
+{
+"n": "Hiperkalemia",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026 hanya mencantumkan \"Gangguan elektrolit karena metabolik\" (Tatalaksana awal dan rujuk); kartu ini memecahnya per elektrolit.",
+"pato": "Kalium serum >5,5 mmol/L. Penyebab utama: (1) ekskresi ginjal turun — AKI/CKD, obat (ACEi/ARB, spironolakton, OAINS, trimetoprim); (2) kalium keluar dari sel — asidosis, defisiensi insulin (KAD), rabdomiolisis/trauma remuk, lisis tumor, hemolisis; (3) asupan berlebih biasanya bersama gangguan ekskresi. Pseudohiperkalemia: sampel hemolisis (tersering), trombositosis, leukositosis ekstrem. Kalium tinggi membuat membran sel jantung lebih terdepolarisasi sehingga konduksi melambat: PR memanjang, T tinggi runcing, lalu QRS melebar (biasanya >6,5), P hilang, gelombang sinus, dan akhirnya VF/asistol.",
+"px": [
+"Sering tanpa gejala; bisa lemah otot sampai paralisis flaksid, parestesi",
+"Bradikardia, nadi tidak teratur, hipotensi",
+"EKG: T tinggi runcing, PR panjang, QRS lebar, P hilang, sine wave, bradikardia/blok, VF/asistol",
+"Tanda penyebab: oliguria/anuria, edema (gagal ginjal), tanda KAD, trauma remuk/rabdomiolisis (urin gelap)",
+"Riwayat obat: ACEi/ARB, spironolakton, OAINS, trimetoprim, digoksin, suplemen K; dialisis terlewat"
+],
+"pj": "Segera: EKG 12 sadapan & monitor, ulang K (sampel tanpa hemolisis; K dari AGD bisa dipakai), GDS, ureum-kreatinin, AGD/HCO3. Menyusul: Ca, Mg, CK (rabdomiolisis), asam urat-fosfat-LDH (lisis tumor), kadar digoksin bila memakai, urinalisis.",
+"pp": [
+"Nilai rujukan: K serum dewasa 3,5–5,0 mmol/L (nilai lab RS bisa sedikit berbeda). Hiperkalemia bila K >5,5 mmol/L (MSD); anak >5,5, neonatus >6,0 (RCH)",
+"Derajat dewasa (UKKA): ringan 5,5–5,9; sedang 6,0–6,4; berat ≥6,5 mmol/L. Anak (RCH): ringan 5,5–6,0; sedang 6,1–7,0; berat >7,0. Ada perubahan EKG = gawat darurat, berapa pun kadarnya",
+"Pasang monitor jantung, akses IV, EKG 12 sadapan. Bila curiga sampel hemolisis, ulang K, tetapi JANGAN menunda terapi bila EKG abnormal",
+"Langkah 1, lindungi jantung (bila ada perubahan EKG): kalsium glukonas 10% 30 mL IV dalam 10 menit (UKKA) atau 10–20 mL dalam 5–10 menit (MSD); EKG ulang, ulangi bila belum membaik. Anak: 0,68 mL/kg, maks 30 mL, IV pelan (RCH)",
+"Langkah 2, geser K ke dalam sel: insulin reguler 10 U + glukosa 25 g IV (= D40 62,5 mL atau D10 250 mL); bila GD sebelum terapi <126 mg/dL (7 mmol/L) lanjut D10 50 mL/jam selama 5 jam. Anak: insulin 0,1 U/kg (maks 10 U) + glukosa 10% 5 mL/kg",
+"Salbutamol nebul 10–20 mg (dewasa) sebagai TAMBAHAN, bukan terapi tunggal hiperkalemia berat. Anak: <25 kg 2,5 mg, ≥25 kg 5 mg, tiap 1–2 jam",
+"Langkah 3, keluarkan K: hentikan suplemen K & obat penahan K; diuretik loop bila tidak hipovolemik; pengikat K (Na zirkonium siklosilikat/patiromer bila tersedia; Na polistiren sulfonat 15–30 g oral tiap 4–6 jam menurut MSD). Kalsium resonium tidak lagi rutin untuk kasus akut (UKKA)",
+"Na bikarbonat TIDAK rutin (UKKA); pertimbangkan hanya bila ada asidosis metabolik. Anak dengan asidosis: Na bikarbonat 8,4% 1–3 mL/kg IV 5 menit, jangan bersama kalsium (RCH)",
+"Pantau K jam ke-1, 2, 4, 6, dan 24 (UKKA) karena efek insulin & salbutamol sementara; GD menit 0, 30, 60, 90, 120, 180, 240, 300, 360 setelah insulin",
+"Hemodialisis bila terapi darurat gagal, terutama pada AKI/CKD berat (MSD): konsul Sp.PD (KGH)"
+],
+"rj": "Hiperkalemia sedang–berat atau dengan perubahan EKG: rawat dengan monitor jantung. Refrakter, AKI/CKD berat, pasien dialisis: konsul Sp.PD (KGH) untuk hemodialisis. Anak: Sp.A.",
+"ref": "UK Kidney Association, Management of Hyperkalaemia in Adults (2020, diperbarui Okt 2023 & Juli 2026); MSD Manual Professional: Hyperkalemia; RCH Melbourne CPG Hyperkalaemia"
+},
+{
+"n": "Hipokalemia",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026 hanya mencantumkan \"Gangguan elektrolit karena metabolik\" (Tatalaksana awal dan rujuk); kartu ini memecahnya per elektrolit.",
+"pato": "Kalium serum <3,5 mmol/L akibat kekurangan kalium total atau perpindahan kalium ke dalam sel. Tersering karena kehilangan lewat ginjal atau saluran cerna: diare kronik, muntah/aspirasi NGT, diuretik, penyalahgunaan laksatif. Perpindahan ke dalam sel: insulin, agonis beta-2 (salbutamol), paralisis periodik familial. Hipomagnesemia membuat ginjal terus membuang kalium. Penurunan 1 mmol/L kalium serum ≈ defisit kalium total 200–400 mmol (dewasa). Kalium rendah mengganggu repolarisasi otot & jantung: lemah otot, ileus, aritmia.",
+"px": [
+"Ringan sering tanpa gejala; sedang: lemah otot, kram, konstipasi/ileus",
+"Berat: paralisis, gangguan napas, rabdomiolisis",
+"Aritmia: ekstrasistol, VT/VF, torsades (terutama dengan digoksin atau QT panjang)",
+"EKG: ST depresi, T mendatar/terbalik, gelombang U menonjol",
+"Cari penyebab: diare, muntah, diuretik, insulin/salbutamol, asupan buruk, alkohol"
+],
+"pj": "Segera: EKG & monitor, K, Mg, GDS, ureum-kreatinin. Menyusul: AGD/HCO3 (alkalosis/asidosis), Ca, kadar digoksin bila memakai; K & Cl urin bila penyebab tidak jelas.",
+"pp": [
+"Nilai rujukan: K serum 3,5–5,0 mmol/L. Hipokalemia bila K <3,5 mmol/L (MSD)",
+"Derajat (MSD): ringan 3,0–3,4 (jarang bergejala); sedang 2,5–2,9 (lemah otot, bisa paralisis); berat <2,5 atau ada perubahan EKG/gejala berat",
+"Kapan ORAL cukup: K 3,0–3,4 (atau 2,5–2,9 tanpa gejala berat), pasien bisa minum, saluran cerna baik, EKG normal",
+"Kapan harus INFUS: K <2,5; ada perubahan EKG/aritmia; gejala berat (paralisis, ileus, gangguan napas); tidak bisa minum/muntah; tidak membaik dengan oral; pasien digoksin atau penyakit jantung bermakna; KAD/HHS dengan K <3,5",
+"Oral dewasa: 20–80 mmol/hari terbagi (MSD). NHS: K 3,0–3,5 ±72 mmol/hari; K 2,5–2,9 ±108 mmol/hari. KSR 600 mg = 8 mmol (tablet lepas lambat, Fornas 2026): 72 mmol ≈ 3×3 tablet; 108 mmol ≈ 3×4–5 tablet. Telan utuh, sesudah makan, dengan air banyak, posisi tegak",
+"Infus dewasa standar: KCl 40 mmol (40 mL KCl 7,46%) dalam 1.000 mL NaCl 0,9% selama ≥4 jam = 10 mmol/jam (250 mL/jam). Hindari pelarut berglukosa di awal karena glukosa menurunkan K",
+"Batas aman infus dewasa: perifer kadar ≤40 mmol/L dan laju ≤10 mmol/jam. Laju >10 mmol/jam hanya atas instruksi senior dengan monitor EKG; >20 mmol/jam wajib EKG kontinu (ICU); kadar >40 mmol/L lewat vena sentral. Umumnya tidak perlu >100–120 mmol/24 jam kecuali kehilangan berlanjut (MSD)",
+"KCl pekat (7,46% = 1 mmol/mL) TIDAK BOLEH dibolus atau disuntik langsung IV: selalu diencerkan ke cairan infus, kantong dibolak-balik minimal 10 kali, diberi label, pakai pompa infus bila ada",
+"Anak: oral 2–5 mmol/kg/hari terbagi (maks 20 mmol/dosis; gangguan ginjal kurangi ≥50%). IV perifer maks 0,2 mmol/kg/jam (dan ≤10 mmol/jam) selama ≥2–3 jam, kadar ≤40 mmol/L; >0,2 mmol/kg/jam atau >10 mmol/jam wajib EKG kontinu; K <2,5 konsul ICU/Sp.A (PCH)",
+"Koreksi magnesium: defisit K dan Mg harus sama-sama dikoreksi agar ginjal berhenti membuang K (MSD)",
+"Pantau: dewasa K tiap 12–24 jam, lebih sering bila berat (NHS); anak tiap 1–4 jam saat koreksi akut, tiap 30 menit bila berat (PCH). Pantau EKG & lokasi infus. Hentikan kalium bila K >5 (dewasa) / >4,5 (anak)",
+"Gangguan ginjal atau obat penahan K (ACEi, ARB, spironolakton): dosis lebih kecil, cek K lebih sering"
+],
+"rj": "K <2,5, aritmia, paralisis atau gangguan napas: rawat dengan monitor; laju >10 mmol/jam hanya di HCU/ICU. Konsul Sp.PD (anak Sp.A) bila berat, refrakter, atau penyebab tidak jelas.",
+"ref": "MSD Manual Professional: Hypokalemia; NHS Highland TAM Hypokalaemia guidelines; NSW CEC High-Risk Medicines Standard Potassium (IV); Perth Children's Hospital monograph Potassium chloride; Fornas 2026 (KCl tab lepas lambat 600 mg)"
+},
+{
+"n": "Hiponatremia",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026 hanya mencantumkan \"Gangguan elektrolit karena metabolik\" (Tatalaksana awal dan rujuk); kartu ini memecahnya per elektrolit.",
+"pato": "Na serum <136 mmol/L (MSD) karena air relatif lebih banyak daripada natrium. Osmolalitas serum turun sehingga air masuk ke sel otak → edema serebri (sakit kepala, muntah, kejang, koma). Bila berlangsung >48 jam (kronik), otak beradaptasi, sehingga koreksi terlalu cepat dapat memicu demielinasi osmotik. Klasifikasi volume: hipovolemik (kehilangan GI, third space, diuretik/ginjal), euvolemik (SIADH, polidipsia primer, hipotiroid, insufisiensi adrenal, ADH non-osmotik: nyeri, mual, pascaoperasi), hipervolemik (gagal jantung, sirosis, sindrom nefrotik).",
+"px": [
+"Gejala neurologis: sakit kepala, mual, muntah, bingung, letargi, kejang, koma",
+"Status volume: mukosa, turgor, nadi/TD ortostatik, JVP, edema, asites, ronki",
+"Riwayat: muntah/diare, diuretik & obat lain, minum air sangat banyak, gagal jantung, sirosis, penyakit paru/otak (SIADH)",
+"Waspada risiko demielinasi: alkoholisme, malnutrisi, hipokalemia, Na sangat rendah"
+],
+"pj": "Segera: Na, K, GDS (Na terkoreksi bila GD tinggi), ureum-kreatinin, osmolalitas serum. Ambil sampel urin SEBELUM cairan bila memungkinkan: osmolalitas urin & Na urin (Na urin <10 mmol/L = hipovolemia ekstrarenal; >20 = kehilangan lewat ginjal; >30 = SIADH; MSD). Menyusul: TSH, kortisol, foto toraks/CT kepala sesuai klinis.",
+"pp": [
+"Nilai rujukan: Na serum 135–145 mmol/L (MSD: hiponatremia <136). Pada hiperglikemia hitung dulu Na terkoreksi (tab Skor) — Na rendah bisa semu",
+"Derajat kadar (ESE 2014): ringan 130–135; sedang 125–129; berat <125 mmol/L. Kegawatan ditentukan oleh GEJALA, bukan angka saja",
+"Gejala berat: muntah, kejang, GCS ≤8, henti napas/jantung. Gejala sedang: mual tanpa muntah, bingung, sakit kepala (SfE 2022)",
+"Gejala berat dewasa: NaCl 3% 150 mL IV dalam 20 menit (bolus); ulang sampai 2× lagi atau sampai Na naik 5 mmol/L (SfE 2022; ESE 2014). Alternatif MSD: 100 mL dalam 15 menit, boleh diulang 1×. Bila gejala belum membaik setelah naik 5, satu bolus lagi untuk tambahan ±1 mmol/L",
+"Gejala sedang dewasa: SfE 2022 tetap memberi NaCl 3% segera (regimen sama), sambil mencari penyebab",
+"Anak bergejala berat: NaCl 3% 3 mL/kg (1,5 mmol/kg) dalam 30 menit, sebaiknya vena sentral tetapi jangan menunda bila tidak ada; ulang bila masih bergejala & Na <125; target naik ±6 mmol/L (QCH)",
+"Batas koreksi dewasa: ≤10 mmol/L dalam 24 jam pertama, lalu ≤8 mmol/L per 24 jam sampai Na 130 (SfE); risiko tinggi demielinasi osmotik (alkoholisme, malnutrisi, hipokalemia) ≤8 dalam 24 jam pertama (ESE); MSD: ≤8 dalam 24 jam pertama. Anak: ≤10 dalam 24 jam & ≤18 dalam 48 jam (QCH); anak tidak kejang 6–8 per 24 jam (RCH)",
+"Tanpa gejala berat, terapi menurut status volume (MSD): hipovolemik (muntah, diare, diuretik) → NaCl 0,9%; euvolemik/SIADH → restriksi cairan ±250–500 mL/24 jam; hipervolemik (gagal jantung, sirosis, nefrotik) → restriksi cairan + atasi penyakit dasar, diuretik loop bila refrakter. Hentikan obat penyebab (mis. diuretik)",
+"Pantau Na: dewasa setelah tiap bolus, lalu jam ke-6 dan ke-12, lalu harian (SfE); hentikan NaCl 3% bila Na naik >10 atau mencapai 130. Urin tiba-tiba banyak = akuaresis → Na bisa naik terlalu cepat",
+"Koreksi berlebih: hentikan cairan hipertonik dan konsul; cairan hipotonik (D5) untuk menurunkan kembali ± desmopresin (MSD: 1–2 mcg tiap 8 jam)"
+],
+"rj": "Hiponatremia bergejala atau Na <125: rawat; gejala berat → HDU/ICU dengan pemantauan Na ketat. Konsul Sp.PD (anak Sp.A); penurunan kesadaran/kejang juga Sp.N.",
+"ref": "Society for Endocrinology Emergency Guidance hyponatraemia (2022); ESE/ESICM/ERBP 2014 (melalui Beck dkk. Eur J Endocrinol 2025); MSD Manual Professional: Hyponatremia; Queensland Children's Hospital gdl-04112; RCH CPG Hyponatraemia"
+},
+{
+"n": "Hipernatremia",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026 hanya mencantumkan \"Gangguan elektrolit karena metabolik\" (Tatalaksana awal dan rujuk); kartu ini memecahnya per elektrolit.",
+"pato": "Na serum >145 mmol/L karena kekurangan air relatif terhadap natrium (jarang karena kelebihan natrium). Hiperosmolalitas menarik air keluar dari sel otak → otak mengerut (bisa robek pembuluh darah). Pada kondisi kronik otak beradaptasi, sehingga koreksi terlalu cepat menyebabkan edema serebri. Penyebab: asupan air kurang (lansia, bayi, penurunan kesadaran, tidak bisa minum), kehilangan air (diare, muntah, demam, diuresis osmotik pada HHS, diabetes insipidus), atau natrium berlebih (NaCl hipertonik, bikarbonat).",
+"px": [
+"Haus (bisa tidak ada pada lansia/penurunan kesadaran)",
+"Bingung, letargi, iritabel, hiperrefleksia, kejang, koma",
+"Status volume: dehidrasi (mukosa kering, takikardia, hipotensi) atau euvolemik/kelebihan cairan",
+"Produksi urin: sedikit & pekat (kehilangan ekstrarenal) vs banyak & encer (diabetes insipidus/diuresis osmotik)"
+],
+"pj": "Segera: Na, K, GDS (hiperglikemia/HHS), ureum-kreatinin, osmolalitas serum. Menyusul: osmolalitas & volume urin (DI vs kehilangan ekstrarenal), Ca (hiperkalsemia → DI nefrogenik); uji vasopresin/desmopresin oleh Sp.PD bila curiga DI.",
+"pp": [
+"Nilai rujukan: Na serum 135–145 mmol/L. Hipernatremia bila Na >145 mmol/L (MSD)",
+"Gejala utama haus; berat: bingung, iritabilitas neuromuskular, hiperrefleksia, kejang, koma (MSD)",
+"Syok/hipovolemia berat: resusitasi dulu dengan kristaloid isotonik (bolus seperti biasa), baru koreksi air bebas",
+"Defisit air bebas (L) = air tubuh total × (Na/140 − 1); air tubuh total = BB × 0,6 (pria) / 0,5 (wanita) (MSD); anak 0,6",
+"Kecepatan: terjadi <24 jam → koreksi dalam 24 jam; kronik/tidak diketahui → dalam 48 jam, osmolalitas turun tidak lebih cepat dari 0,5 mOsm/L/jam (MSD). Anak: ganti defisit dalam 48 jam, awalnya dengan NaCl 0,9% (NICE NG29)",
+"Pilihan cairan (MSD): sadar & saluran cerna baik → air per oral/NGT; euvolemik → D5W atau NaCl 0,45%; hipovolemik → NaCl 0,45% (atau NaCl 0,9% + D5W); kelebihan cairan → D5W ± diuretik loop",
+"Tambahkan rumatan dan kehilangan yang sedang berlangsung (urin, diare, demam) ke defisit",
+"Pantau Na tiap 4–6 jam pada awal koreksi; Na turun terlalu cepat (risiko edema serebri, terutama anak) → perlambat/naikkan kadar Na cairan",
+"Cari penyebab: kurang minum (lansia, bayi, penurunan kesadaran), diare/muntah, demam, diuresis osmotik (hiperglikemia/HHS), diabetes insipidus (urin banyak & encer), pemberian Na berlebih"
+],
+"rj": "Na >160, bergejala neurologis, atau penurunan kesadaran: rawat (HCU bila berat). Konsul Sp.PD (anak Sp.A); curiga diabetes insipidus: Sp.PD-KEMD.",
+"ref": "MSD Manual Professional: Hypernatremia; NICE NG29 (anak, rek. 1.6.1)"
 }
 ]);

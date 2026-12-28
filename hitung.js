@@ -25,6 +25,7 @@ const SRC = {
   QCHNA: 'Queensland Children\'s Hospital: Treatment of severe hyponatraemia in children (gdl-04112)',
   RCHNA: 'RCH Melbourne Clinical Practice Guideline: Hyponatraemia',
   MSDHN: 'MSD Manual Professional: Hypernatremia',
+  MSDHO: 'MSD Manual Professional: Hyponatremia',
   NSWK: 'NSW Clinical Excellence Commission, High-Risk Medicines Standard: Potassium (IV)',
   PCHK: 'Perth Children\'s Hospital Medication Monograph: Potassium chloride',
   NHSHK: 'NHS Highland TAM: Hypokalaemia guidelines',
@@ -418,6 +419,9 @@ function secInsulin(P) {
 function secElektrolit(P) {
   const pil = val('eSub', 'k');
   let h = `<div class="chips">${[['k', 'Kalium rendah'], ['kh', 'Kalium tinggi'], ['na', 'Natrium rendah'], ['nah', 'Natrium tinggi'], ['ca', 'Kalsium'], ['mg', 'Magnesium']].map(([v, t]) => `<button class="chip${pil === v ? ' on' : ''}" data-esub="${v}">${t}</button>`).join('')}</div>`;
+  const NN = {k: 'Kalium 3,5–5,0 mmol/L (= mEq/L)', kh: 'Kalium 3,5–5,0 mmol/L (neonatus sampai ±6,0)', na: 'Natrium 135–145 mmol/L; osmolalitas serum 275–295 mOsm/kg', nah: 'Natrium 135–145 mmol/L; osmolalitas serum 275–295 mOsm/kg', ca: 'Kalsium total 8,5–10,5 mg/dL (2,1–2,6 mmol/L); Ca ion 1,1–1,3 mmol/L. Ca terkoreksi = Ca + 0,8 × (4 − albumin g/dL)', mg: 'Magnesium 0,7–1,0 mmol/L (±1,7–2,4 mg/dL)'}[pil];
+  h += info(`<b>Nilai normal:</b> ${NN}. Tiap laboratorium RS punya rentang sendiri; pakai rentang di hasil lab.`) + V(2, 'Rentang rujukan umum dewasa');
+  h += info(`<b>Langkah 0 (semua gangguan elektrolit):</b> 1) ABCDE + TTV, pasang monitor/EKG 12 sadapan. 2) Akses IV, ambil darah: elektrolit lengkap, GDS, ureum-kreatinin, AGD bila ada${pil === 'kh' ? ', ulang K bila curiga hemolisis (sampel lisis, trombositosis) tetapi JANGAN tunda terapi bila EKG berubah' : ''}${pil === 'na' || pil === 'nah' ? ', osmolalitas serum & urin, Na urin' : ''}. 3) Nilai gejala & berat ringan. 4) Hentikan obat/cairan penyebab. 5) Ikuti langkah di bawah. Kartu lengkap: tab Penyakit → Endokrin.`) + V(2, 'Urutan kerja IGD (penalaran klinis)');
   const bb = bbCek(P); if (bb) return h + bb;
   const w = P.w;
   if (pil === 'k') return h + secHipoK(P);
@@ -448,15 +452,23 @@ function secElektrolit(P) {
   }
   if (pil === 'na') {
     h += `<div class="f">${inp('naS', 'Natrium serum (mmol/L)', '', 'mis. 118')}${sel('naC', 'Cairan', [['513', 'NaCl 3% (Na 513)'], ['154', 'NaCl 0,9% (Na 154)'], ['130', 'Ringer laktat (Na 130, K 4)'], ['0', 'Dekstrosa 5% (Na 0)']], '513')}</div>
-      <div class="sc">${chk('naB', 'Gejala berat: kejang, GCS ≤8, muntah terus, henti napas/jantung')}${chk('naR', 'Risiko tinggi demielinasi osmotik: hipokalemia, malnutrisi, alkoholisme, Na ≤105')}</div>`;
+      <div class="f">${sel('naV', 'Status volume (bila gejala tidak berat)', [['hipo', 'Hipovolemia (muntah/diare, diuretik, turgor ↓, takikardia)'], ['eu', 'Euvolemia (SIADH, hipotiroid, insufisiensi adrenal, obat)'], ['hiper', 'Hipervolemia (gagal jantung, sirosis, sindrom nefrotik, gagal ginjal)']], 'hipo')}</div>
+      <div class="sc">${chk('naB', 'Gejala berat: kejang, GCS ≤8, muntah terus, henti napas/jantung')}${chk('naM', 'Gejala sedang: mual tanpa muntah, bingung, nyeri kepala')}${chk('naR', 'Risiko tinggi demielinasi osmotik: hipokalemia, malnutrisi, alkoholisme, Na ≤105')}</div>`;
     const na = n('naS');
     if (C.ok(na) && (na < 90 || na > 180)) h += warn('Natrium di luar 90–180: periksa isian.');
     const tbw = C.tbwFrac(P.anak, P.lp, C.ok(P.th) ? P.th : 40) * w;
-    if (P.anak) {
+    const naGej = on('naB') || on('naM');
+    if (!on('naB')) {
+      const v = val('naV', 'hipo');
+      h += out(`<b>${on('naM') ? 'Langkah setelah bolus 3% (gejala sedang)' : 'Tanpa gejala berat'} — sesuai status volume (MSD):</b><br>` + (v === 'hipo' ? `Hipovolemia: <b>NaCl 0,9%</b> (${P.anak ? `bolus 10 mL/kg = ${f0(10 * w)} mL bila syok, lalu sesuai defisit` : 'mulai 500–1.000 mL, nilai ulang'}). Begitu volume pulih, ADH turun dan Na bisa naik CEPAT: cek Na tiap 2–4 jam & catat urin.` : v === 'eu' ? `Euvolemia (umumnya SIADH): <b>restriksi cairan</b> (dewasa ±500–1.000 mL/hari), hentikan obat penyebab (tiazid, SSRI, karbamazepin), cari & obati penyebab (cek TSH, kortisol bila curiga). Jangan beri NaCl 0,9% pada SIADH (dapat menurunkan Na).` : `Hipervolemia: <b>restriksi cairan dan garam</b>, diuretik loop bila sesuai, obati penyakit dasar (gagal jantung/sirosis/ginjal). Konsul Sp.PD.`) + `<br>Batas koreksi tetap: ≤8–10 mmol/L dalam 24 jam pertama.`) + V(1, 'MSDHO') + (v === 'hipo' && P.anak ? V(1, 'NG29') : '');
+    }
+    if (on('naM') && !on('naB') && !P.anak) h += out(`<b>Gejala sedang (dewasa, ESE)</b>: NaCl 3% <b>150 mL dalam 20 menit, SATU kali</b>, lalu cari penyebab; target naik ±5 mmol/L dalam 24 jam, batas ≤10 dalam 24 jam pertama dan ≤8 per 24 jam berikutnya. Cek Na tiap 6 jam.`) + V(1, 'ESE14');
+    if (!naGej) h += info('Blok NaCl 3% tampil bila centang <b>gejala berat</b> atau <b>gejala sedang</b>. Hiponatremia tanpa gejala: jangan beri NaCl 3%.');
+    if (!naGej) {} else if (on('naM') && !on('naB') && !P.anak) {} else if (P.anak) {
       h += out(`<b>Hiponatremia bergejala berat (anak)</b>: NaCl 3% <b>3 mL/kg = ${f0(3 * w)} mL</b> (1,5 mmol/kg) dalam 30 menit, sebaiknya vena sentral tapi jangan ditunda bila tidak ada. Cek Na segera; ulang dosis yang sama bila masih bergejala dan Na &lt;125. Target naik ±6 mmol/L.<br>
         Batas: naik ≤10 mmol/L dalam 24 jam pertama dan ≤18 dalam 48 jam (QCH). Anak tidak kejang: 6–8 mmol/L per 24 jam, jangan &gt;8 (RCH).`) + V(1, 'QCHNA', 'RCHNA');
     } else {
-      h += out(`<b>Gejala berat/sedang-berat (dewasa)</b>: NaCl 3% <b>150 mL dalam 20 menit</b> (bolus). Ulang sampai 2× lagi atau sampai Na naik 5 mmol/L; bila gejala belum membaik setelah naik 5, satu bolus lagi untuk tambahan ±1 mmol/L.<br>
+      h += out(`<b>Gejala berat (dewasa)</b>: NaCl 3% <b>150 mL dalam 20 menit</b> (bolus). Ulang sampai 2× lagi atau sampai Na naik 5 mmol/L; bila gejala belum membaik setelah naik 5, satu bolus lagi untuk tambahan ±1 mmol/L.<br>
         Batas: ≤10 mmol/L dalam 24 jam pertama, lalu ≤8 mmol/L per 24 jam sampai Na 130. ${on('naR') ? '<b>Risiko tinggi: ≤8 mmol/L dalam 24 jam pertama.</b>' : 'Risiko tinggi (hipokalemia, malnutrisi, alkoholisme): ≤8 mmol/L dalam 24 jam pertama.'}<br>
         Hentikan NaCl 3% bila naik &gt;10 atau Na mencapai 130. Cek Na jam ke-6 dan ke-12, lalu harian; urin banyak = tanda akuaresis (risiko koreksi berlebih). Koreksi berlebih: hentikan cairan hipertonik, konsul; pilihan cairan hipotonik ± desmopresin.`) + V(1, 'SFENA', 'ESE14');
     }
@@ -466,12 +478,18 @@ function secElektrolit(P) {
       const tgt = on('naR') ? 8 : (P.anak ? 8 : 10);
       h += out(`Air tubuh total ≈ ${f(C.tbwFrac(P.anak, P.lp, C.ok(P.th) ? P.th : 40), 2)} × ${f(w, 1)} = <b>${f(tbw, 1)} L</b><br>
         1 L cairan ini mengubah Na ±<b>${f(d, 1)} mmol/L</b> (Adrogué-Madias).${d > 0 ? ` Untuk naik ${tgt} mmol/L dalam 24 jam ≈ <b>${f0(tgt / d * 1000)} mL/24 jam = ${f(tgt / d * 1000 / 24, 1)} mL/jam</b>.` : ' Cairan ini <b>tidak menaikkan</b> Na.'}`)
-        + warn('Rumus ini sering MEREMEHKAN kenaikan Na (akuaresis saat ADH turun, mis. setelah hipovolemia/obat dihentikan). Pakai hanya sebagai perkiraan awal; cek Na tiap 2–4 jam.') + V(0, 'Rumus Adrogué-Madias (NEJM 2000) belum dicocokkan ke naskah') + V(1, 'MSDHN');
+        + warn('Rumus ini sering MEREMEHKAN kenaikan Na (akuaresis saat ADH turun, mis. setelah hipovolemia/obat dihentikan). Pakai hanya sebagai perkiraan awal; cek Na tiap 2–4 jam.') + V(0, 'Rumus Adrogué-Madias (NEJM 2000) belum dicocokkan ke naskah') + V(1, 'MSDHO');
     }
     return h;
   }
   if (pil === 'nah') {
     h += `<div class="f">${inp('nhS', 'Natrium serum (mmol/L)', '', 'mis. 160')}${sel('nhA', 'Lama terjadi', [['k', 'kronik / tidak diketahui (>24 jam)'], ['a', 'akut (<24 jam)']], 'k')}</div>`;
+    h += out(`<b>Langkah awal hipernatremia (Na &gt;145):</b><br>
+      1. Nilai gejala: haus, lemah, letargi → bingung, kejang, koma (berat bila Na &gt;160 atau naik cepat). Bayi: iritabel, tangis melengking.<br>
+      2. Nilai volume: syok/hipovolemia → <b>resusitasi dulu dengan NaCl 0,9%</b> (${P.anak ? `bolus 10 mL/kg = ${f0(10 * w)} mL` : '500 mL, nilai ulang'}) sampai hemodinamik stabil.<br>
+      3. Cari penyebab: kurang minum (lansia, bayi, penurunan kesadaran), diare, diuresis osmotik (hiperglikemia/HHS), diabetes insipidus (urin banyak & encer), cairan/bikarbonat hipertonik.<br>
+      4. Setelah stabil: ganti defisit air bebas pelan (hitung di bawah); cek Na tiap 2–4 jam di awal.<br>
+      5. Konsul Sp.PD/Sp.A bila Na &gt;160, kejang/penurunan kesadaran, atau curiga diabetes insipidus.`) + V(1, 'MSDHN') + V(2, 'Urutan langkah (penalaran klinis)');
     const na = n('nhS');
     if (C.ok(na) && (na < 140 || na > 200)) h += warn('Natrium untuk hipernatremia harus >145 dan ≤200: periksa isian.');
     else if (C.ok(na) && na > 145) {

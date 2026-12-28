@@ -811,5 +811,21 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Hipertensi gestasional & preeklampsia tanpa gejala berat": {
 "sp": "Sp.OG",
 "ks": "Konsul Sp.OG; segera bila TD ≥160/110 atau ada gejala berat."
+},
+"Hiperkalemia": {
+"sp": "Sp.PD (KGH); anak Sp.A",
+"ks": "Konsul segera bila K ≥6,5, ada perubahan EKG, tidak turun dengan terapi darurat, atau ada gagal ginjal berat/pasien dialisis (kemungkinan perlu hemodialisis)."
+},
+"Hipokalemia": {
+"sp": "Sp.PD; anak Sp.A",
+"ks": "Konsul bila K <2,5, ada aritmia/perubahan EKG, paralisis/gangguan napas, butuh laju >10 mmol/jam, atau tidak naik setelah koreksi (cek Mg)."
+},
+"Hiponatremia": {
+"sp": "Sp.PD; anak Sp.A",
+"ks": "Konsul segera bila bergejala (sedang–berat), Na <125, butuh NaCl 3%, atau Na naik terlalu cepat."
+},
+"Hipernatremia": {
+"sp": "Sp.PD; anak Sp.A",
+"ks": "Konsul bila bergejala neurologis, Na >160, urin banyak dan encer (curiga diabetes insipidus), atau penyebab tidak jelas."
 }
 });
