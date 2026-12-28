@@ -3020,5 +3020,170 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.N bila kelemahan progresif cepat (curiga GBS: segera), asimetris, atau nyeri tak terkontrol; Sp.PD untuk penyebab sistemik.",
 "ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Partus lama / kala I memanjang & kala II macet",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Kemajuan pembukaan atau penurunan janin lambat/berhenti karena: kontraksi tidak adekuat (disfungsi uterus hipotonik, paling sering; jarang hipertonik), disproporsi feto-pelvik (panggul sempit, janin besar), atau malposisi/malpresentasi (oksiput posterior, defleksi). Persalinan lama → kelelahan & dehidrasi ibu, infeksi intrapartum, gawat janin, ruptur uteri (terutama bila ada parut/CPD), fistula, perdarahan pascapersalinan (atonia).",
+"px": [
+"Partograf: pembukaan, penurunan kepala (per 5-an), kontraksi (frekuensi, durasi), DJJ, molase, ketuban",
+"Fase laten memanjang: >20 jam nulipara, >14 jam multipara",
+"Fase aktif memanjang: <1 cm/2 jam setelah 6 cm; macet: ≥6 cm + ketuban pecah tanpa kemajuan ≥4 jam kontraksi adekuat (atau ≥6 jam dengan oksitosin)",
+"Kala II macet: ≥3 jam mengejan nulipara, ≥2 jam multipara (+1 jam bila epidural)",
+"Tanda bahaya: cincin Bandl, nyeri suprapubik hebat, DJJ abnormal, demam, kandung kemih penuh",
+"Kesan CPD: kepala belum masuk PAP, molase berat, kaput besar"
+],
+"pj": "DJJ/CTG, DL, urinalisis (keton), USG (taksiran berat, presentasi).",
+"pp": [
+"Hidrasi IV, kosongkan kandung kemih, ubah posisi, analgesia",
+"Kontraksi tidak adekuat tanpa CPD & janin <4500–5000 g: augmentasi oksitosin (sesuai protokol RS)",
+"Kala II memanjang dengan station ≥+2 dan syarat terpenuhi: vakum/forsep oleh operator kompeten",
+"Tidak ada kemajuan, CPD, gawat janin → seksio sesarea",
+"Disfungsi hipertonik: hentikan oksitosin, reposisi, tokolitik singkat (terbutalin 0,25 mg IV/SC 1x)",
+"Antisipasi perdarahan pascapersalinan (oksitosin kala III), antibiotik bila infeksi intrapartum"
+],
+"rj": "Konsul Sp.OG segera untuk setiap partus lama/macet, CPD, gawat janin, atau tanda ruptur uteri mengancam.",
+"ref": "MSD Manual Protracted or Arrested Labor (Nov 2026)"
+},
+{
+"n": "Malpresentasi (sungsang, letak lintang, muka, dahi)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Bagian terendah janin bukan verteks atau sumbu janin tidak sejajar sumbu rahim. Faktor risiko: prematur, kehamilan ganda, kelainan uterus (mioma, septum), plasenta previa, polihidramnion, multiparitas, kelainan janin. Sungsang: bokong/kaki bukan 'baji' pembuka serviks yang baik → kepala bisa tertahan, tali pusat tertekan/prolaps. Letak lintang tidak bisa lahir pervaginam (risiko ruptur uteri, prolaps tali pusat/tangan).",
+"px": [
+"Leopold: fundus teraba keras-bulat (kepala) → sungsang; fundus & PAP kosong → lintang",
+"DJJ di atas pusat (sungsang)",
+"VT: bokong/kaki/genitalia (sungsang); muka: mulut, dagu, hidung (tentukan posisi dagu: dagu posterior → SC); dahi: sutura frontalis, ubun-ubun besar",
+"Ketuban pecah → periksa segera prolaps tali pusat",
+"Usia kehamilan, taksiran berat janin"
+],
+"pj": "USG (presentasi, taksiran berat, plasenta, kelainan janin), CTG.",
+"pp": [
+"Antenatal ≥37 minggu: versi luar (ECV) oleh Sp.OG (± terbutalin 0,25 mg SC), berhasil 50–75%",
+"Letak lintang = seksio sesarea",
+"Sungsang: umumnya SC terencana (39 minggu atau saat inpartu); pervaginam hanya oleh penolong berpengalaman pada frank/complete terpilih",
+"Muka dengan dagu posterior → SC; dahi sering berubah spontan",
+"Inpartu: posisi ibu, oksigen, siapkan resusitasi neonatus; bila prolaps tali pusat → protokol prolaps"
+],
+"rj": "Konsul Sp.OG untuk semua malpresentasi (terutama inpartu/ketuban pecah); segera bila letak lintang inpartu, prolaps tali pusat, atau gawat janin.",
+"ref": "MSD Manual Fetal Presentation, Position, and Lie (Sept 2026)"
+},
+{
+"n": "Oksiuriasis (cacing kremi)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Enterobius vermicularis: telur tertelan (tangan-mulut, sprei, mainan) → cacing dewasa di sekum; betina keluar malam hari bertelur di kulit perianal → gatal → garukan → telur di kuku → autoinfeksi berulang. Sering pada anak sekolah dan seluruh keluarga.",
+"px": [
+"Gatal anus/vulva terutama malam, gelisah tidur",
+"Cacing putih kecil di perianal 1–2 jam setelah tidur",
+"Vulvovaginitis pada anak perempuan",
+"Ekskoriasis perianal"
+],
+"pj": "Tes selotip transparan pagi hari sebelum BAB/mandi (telur).",
+"pp": [
+"Pirantel pamoat, mebendazol, atau albendazol dosis tunggal, ULANG setelah 2 minggu (efektif >90%) (dosis lihat tab Obat; tidak tercantum di sumber)",
+"Obati seluruh anggota keluarga bila perlu",
+"Higiene: cuci tangan, potong kuku, mandi pagi, cuci sprei/pakaian/mainan",
+"Krim antigatal bila perlu"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.A bila berulang meski terapi keluarga.",
+"ref": "MSD Manual Pinworm Infestation (Jan 2025)"
+},
+{
+"n": "Taeniasis & neurosistiserkosis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Taeniasis: makan daging babi (T. solium) atau sapi (T. saginata) mentah/kurang matang berisi kista → cacing pita dewasa di usus (gejala ringan, keluar segmen/proglotid). Sistiserkosis: menelan TELUR T. solium (fekal-oral, termasuk autoinfeksi dari penderita taeniasis) → larva menyebar ke otot, mata, otak → neurosistiserkosis: penyebab utama epilepsi didapat di daerah endemis (Bali, Papua, NTT).",
+"px": [
+"Taeniasis: segmen cacing bergerak di tinja/celana, nyeri perut ringan",
+"Neurosistiserkosis: kejang (baru, onset dewasa), sakit kepala, tanda TIK meningkat, hidrosefalus",
+"Benjolan subkutan kecil (kista), gangguan penglihatan (kista okular)",
+"Riwayat makan babi/daerah endemis"
+],
+"pj": "Feses (telur/proglotid; ulang 3 bulan pasca-terapi); CT/MRI kepala + serologi untuk neurosistiserkosis; funduskopi sebelum antiparasit.",
+"pp": [
+"Taeniasis: prazikuantel dosis tunggal (atau niklosamid) (dosis belum dicocokkan: lihat tab Obat/pedoman)",
+"Neurosistiserkosis: atasi kejang (antikonvulsan) & TIK dulu; steroid (deksametason/prednison) + albendazol (lebih efektif dari prazikuantel) oleh Sp.N",
+"Jangan beri antiparasit sebelum menyingkirkan kista mata & hidrosefalus",
+"Edukasi: masak daging matang, higiene, jamban"
+],
+"rj": "Konsul Sp.N untuk neurosistiserkosis (kejang/lesi otak); Sp.BS bila hidrosefalus; taeniasis usus tidak perlu konsul.",
+"ref": "MSD Manual Taenia solium & Cysticercosis (Okt 2026)"
+},
+{
+"n": "Blefaritis",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Peradangan tepi kelopak. Akut ulseratif: infeksi stafilokokus (atau HSV/VZV). Akut nonulseratif: alergi. Kronik (tersering): disfungsi kelenjar meibom (sekret minyak kental), kolonisasi stafilokokus, dermatitis seboroik, rosasea, tungau Demodex. Lapisan minyak air mata terganggu → mata kering evaporatif; berkaitan hordeolum/kalazion berulang.",
+"px": [
+"Gatal, panas, berpasir di tepi kelopak, mata merah ringan, berair, lengket pagi",
+"Tepi kelopak merah-tebal, krusta/sisik di pangkal bulu mata (seboroik: berminyak; Demodex: 'sleeve' silindris)",
+"Muara meibom tersumbat, sekret kental kekuningan",
+"Visus normal (penurunan visus/nyeri hebat → pikirkan keratitis)"
+],
+"pj": "Klinis.",
+"pp": [
+"Kompres hangat + bersihkan kelopak 2x/hari (2–3 tetes sampo bayi dalam ½ cangkir air hangat) = dasar semua jenis",
+"Akut ulseratif/bakteri: salep antibiotik (eritromisin, basitrasin-polimiksin) di tepi kelopak",
+"Alergi: hindari pemicu; steroid topikal ringan hanya bila bengkak >24 jam (oleh/konsul Sp.M)",
+"Kronik tidak respons beberapa minggu higiene: antibiotik topikal; refrakter → doksisiklin/azitromisin oral (Sp.M)",
+"Air mata buatan bila mata kering"
+],
+"rj": "Konsul Sp.M bila visus turun, nyeri hebat, ulkus kornea, curiga HSV/VZV, atau tidak respons terapi.",
+"ref": "MSD Manual Blepharitis (Jan 2026)"
+},
+{
+"n": "Mata kering (keratokonjungtivitis sika)",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Lapisan air mata tidak memadai → permukaan kornea-konjungtiva kering dan meradang. Tipe evaporatif (tersering): lapisan minyak kurang (disfungsi meibom/blefaritis, rosasea, layar gawai). Tipe kurang produksi: pascamenopause, Sjögren, RA, SLE, obat (antikolinergik, antihistamin, antidepresan, diuretik, beta-bloker). Juga lagoftalmus (Bell's palsy) dan kedip berkurang (Parkinson).",
+"px": [
+"Panas, berpasir/mengganjal, silau, mata lelah, kabur hilang-timbul (membaik saat berkedip)",
+"Memburuk saat membaca/layar lama, ruangan AC/berangin",
+"Konjungtiva hiperemis, fluoresein: pewarnaan punctate kornea",
+"Schirmer <5,5 mm/5 menit (kurang produksi); TBUT <10 detik (evaporatif)",
+"Cari lagoftalmus, mulut kering/sendi (Sjögren)"
+],
+"pj": "Fluoresein, Schirmer, TBUT (poli mata).",
+"pp": [
+"Air mata buatan (encer untuk kurang produksi, kental/berlipid untuk evaporatif)",
+"Salep pelumas sebelum tidur bila lagoftalmus",
+"Evaporatif: kompres hangat 5–10 menit 1–2x/hari + bersihkan kelopak",
+"Kurangi pemicu: istirahat layar (kedip), hindari angin/AC langsung, tinjau obat",
+"Siklosporin tetes, punctal plug, doksisiklin oral 50–100 mg 1–2x/hari (bukan hamil/menyusui) oleh Sp.M",
+"Omega-3 umumnya tidak bermanfaat"
+],
+"rj": "Konsul Sp.M bila ulkus/defek kornea, nyeri hebat, visus turun, curiga Sjögren, atau gagal air mata buatan.",
+"ref": "MSD Manual Keratoconjunctivitis Sicca (Jun 2026)"
+},
+{
+"n": "Xeroftalmia (defisiensi vitamin A)",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"pato": "Vitamin A dibutuhkan untuk rodopsin (penglihatan senja) dan diferensiasi epitel. Defisiensi (gizi buruk, campak, diare kronik, malabsorpsi) → epitel konjungtiva & kornea mengalami keratinisasi → rabun senja → xerosis konjungtiva → bercak Bitot → xerosis kornea → ulkus/keratomalasia (kornea lisis, buta permanen). Imunitas juga turun (campak/diare lebih berat).",
+"px": [
+"Rabun senja (anak tersandung saat gelap)",
+"Konjungtiva kering, keriput; bercak Bitot (busa putih di konjungtiva bulbi temporal)",
+"Kornea kusam/keruh, ulkus, keratomalasia = DARURAT",
+"Gizi buruk, campak, diare kronik"
+],
+"pj": "Klinis; status gizi.",
+"pp": [
+"Vitamin A dosis terapi hari 1, hari 2, dan ≥2 minggu kemudian (hari ±14): <6 bulan 50.000 IU; 6–11 bulan 100.000 IU; ≥12 bulan 200.000 IU (dosis menurut usia dari regimen campak WHO; sama dengan program xeroftalmia Kemenkes, sekunder)",
+"Muntah/malabsorpsi: IM",
+"Wanita usia subur/hamil: JANGAN dosis besar (maks 10.000 IU/hari)",
+"Lesi kornea: salep antibiotik mata, tutup/lindungi mata, jangan ditekan",
+"Obati gizi buruk & penyakit penyerta"
+],
+"rj": "Konsul Sp.M SEGERA bila ada keterlibatan kornea (xerosis kornea, ulkus, keratomalasia); Sp.A untuk gizi buruk.",
+"ref": "MSD Manual Vitamin A Deficiency (Nov 2026)"
 }
 ]);

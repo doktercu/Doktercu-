@@ -827,5 +827,33 @@ window.VER_ISI = {
 "PTSD & reaksi stres akut": [
 "pato+px+rj",
 "MSD PTSD (2026)"
+],
+"Partus lama / kala I memanjang & kala II macet": [
+"pato+px+rj",
+"MSD Protracted Labor (2026)"
+],
+"Malpresentasi (sungsang, letak lintang, muka, dahi)": [
+"pato+px+rj",
+"MSD Fetal Presentation (2026)"
+],
+"Oksiuriasis (cacing kremi)": [
+"pato+px+rj",
+"MSD Pinworm (2025)"
+],
+"Taeniasis & neurosistiserkosis": [
+"pato+px+rj",
+"MSD Taenia solium (2026)"
+],
+"Blefaritis": [
+"pato+px+rj",
+"MSD Blepharitis (2026)"
+],
+"Mata kering (keratokonjungtivitis sika)": [
+"pato+px+rj",
+"MSD Keratoconjunctivitis Sicca (2026)"
+],
+"Xeroftalmia (defisiensi vitamin A)": [
+"pato+px",
+"MSD Vitamin A Deficiency (2026)"
 ]
 };

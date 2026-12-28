@@ -491,5 +491,33 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "PTSD & reaksi stres akut": [
 "psikoterapi trauma, SSRI, prazosin, hindari benzodiazepin",
 "MSD (2026)"
+],
+"Partus lama / kala I memanjang & kala II macet": [
+"kriteria laten/aktif/kala II, oksitosin bila janin <5000 g, vakum/forsep station +2, SC, terbutalin 0,25 mg",
+"MSD (2026)"
+],
+"Malpresentasi (sungsang, letak lintang, muka, dahi)": [
+"ECV 37–38 minggu + terbutalin 0,25 mg SC (50–75%), SC 39 minggu, letak lintang SC",
+"MSD (2026)"
+],
+"Oksiuriasis (cacing kremi)": [
+"obat dosis tunggal diulang 2 minggu, obati keluarga, higiene; dosis tidak tercantum",
+"MSD (2025)"
+],
+"Taeniasis & neurosistiserkosis": [
+"prazikuantel/niklosamid, steroid + antikonvulsan + albendazol; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Blefaritis": [
+"kompres hangat & scrub, salep antibiotik, steroid >24 jam, oral refrakter",
+"MSD (2026)"
+],
+"Mata kering (keratokonjungtivitis sika)": [
+"air mata buatan, salep malam, kompres hangat, siklosporin, doksisiklin 50–100 mg",
+"MSD (2026)"
+],
+"Xeroftalmia (defisiensi vitamin A)": [
+"dosis per usia hari 1, 2, 14 (dari regimen campak), batas 10.000 IU hamil",
+"MSD (2026)"
 ]
 });

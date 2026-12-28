@@ -527,5 +527,33 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Neuropati perifer & nyeri neuropatik": {
 "sp": "Sp.N",
 "ks": "Kontrol poli Sp.N; segera bila kelemahan progresif."
+},
+"Partus lama / kala I memanjang & kala II macet": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG segera (kamar bersalin/OK)."
+},
+"Malpresentasi (sungsang, letak lintang, muka, dahi)": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG; segera bila inpartu atau ketuban pecah."
+},
+"Oksiuriasis (cacing kremi)": {
+"sp": "Tidak perlu (Sp.A bila berulang)",
+"ks": "Tidak perlu konsul."
+},
+"Taeniasis & neurosistiserkosis": {
+"sp": "Sp.N (bila neurosistiserkosis)",
+"ks": "Taeniasis: tidak perlu; neurosistiserkosis: konsul Sp.N."
+},
+"Blefaritis": {
+"sp": "Tidak perlu (Sp.M bila gagal)",
+"ks": "Tidak perlu konsul; poli Sp.M bila gagal/komplikasi."
+},
+"Mata kering (keratokonjungtivitis sika)": {
+"sp": "Tidak perlu (Sp.M bila berat)",
+"ks": "Tidak perlu konsul; poli Sp.M bila berat."
+},
+"Xeroftalmia (defisiensi vitamin A)": {
+"sp": "Sp.M + Sp.A",
+"ks": "Konsul Sp.M segera bila kornea terlibat; Sp.A untuk gizi."
 }
 });
