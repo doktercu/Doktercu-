@@ -543,5 +543,45 @@ window.VER_ISI = {
 "Mola hidatidosa": [
 "px",
 "MSD Molar Pregnancy (2024, versi konsumen)"
+],
+"Tinea (korporis, kruris, pedis)": [
+"px",
+"MSD Tinea Corporis (2026)"
+],
+"Pitiriasis versikolor (panu)": [
+"pato+px",
+"MSD Tinea Versicolor (2025)"
+],
+"Furunkel & karbunkel (bisul)": [
+"pato+px",
+"MSD Furuncles and Carbuncles (2026)"
+],
+"Paronikia akut": [
+"pato+px",
+"MSD Acute Paronychia (2025)"
+],
+"Herpes simpleks (labialis & gingivostomatitis)": [
+"pato+px",
+"MSD HSV Infections (2026)"
+],
+"Dermatitis atopik (eksim)": [
+"pato+px",
+"MSD Atopic Dermatitis (2025)"
+],
+"Dermatitis seboroik": [
+"pato+px",
+"MSD Seborrheic Dermatitis (2025)"
+],
+"Pedikulosis (kapitis & pubis)": [
+"px",
+"MSD Lice"
+],
+"Cutaneous larva migrans (creeping eruption)": [
+"pato+px",
+"MSD CLM (2026)"
+],
+"Erupsi obat (eksantematosa & fixed drug eruption)": [
+"pato+px+rj",
+"MSD Drug Eruptions and Reactions"
 ]
 };

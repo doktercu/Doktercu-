@@ -211,5 +211,45 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Mola hidatidosa": [
 "kuretase isap, pantau hCG, kontrasepsi 12 bulan",
 "MSD (2024)"
+],
+"Tinea (korporis, kruris, pedis)": [
+"topikal 2x/hari + 7–10 hari setelah sembuh, oral 3–4 minggu (dosis belum dicocokkan)",
+"MSD (2026)"
+],
+"Pitiriasis versikolor (panu)": [
+"selenium sulfida & ketokonazol cara pakai, flukonazol oral, pencegahan",
+"MSD (2025)"
+],
+"Furunkel & karbunkel (bisul)": [
+"kompres, insisi-drainase, indikasi & pilihan antibiotik",
+"MSD (2026)"
+],
+"Paronikia akut": [
+"rendam hangat, antibiotik & dosis dewasa, teknik drainase",
+"MSD (2025)"
+],
+"Herpes simpleks (labialis & gingivostomatitis)": [
+"dosis labialis topikal & valasiklovir 2 g, ensefalitis IV 14–21 hari",
+"MSD (2026)"
+],
+"Dermatitis atopik (eksim)": [
+"emolien, steroid topikal 2x/hari, antihistamin sedatif, hindari steroid sistemik",
+"MSD (2025)"
+],
+"Dermatitis seboroik": [
+"sampo ketokonazol/selenium, krim, perawatan bayi",
+"MSD (2025)"
+],
+"Pedikulosis (kapitis & pubis)": [
+"permetrin, ivermektin, pubis & bulu mata",
+"MSD (tabel terapi kutu)"
+],
+"Cutaneous larva migrans (creeping eruption)": [
+"pilihan ivermektin/albendazol, tiabendazol topikal (dosis oral sekunder)",
+"MSD (2026)"
+],
+"Erupsi obat (eksantematosa & fixed drug eruption)": [
+"hentikan obat, antihistamin/steroid topikal, steroid sistemik pada DRESS",
+"MSD"
 ]
 });

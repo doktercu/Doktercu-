@@ -1212,5 +1212,222 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.OG segera (evakuasi & pemantauan hCG).",
 "ref": "MSD Manual (Consumer) Molar Pregnancy (update Apr 2024)"
+},
+{
+"n": "Tinea (korporis, kruris, pedis)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Dermatofita (Trichophyton rubrum, T. mentagrophytes, Microsporum canis) mencerna keratin stratum korneum. Respons inflamasi di tepi lesi tempat jamur aktif menyebar → tepi aktif meninggi, tengah menyembuh. Lembap, keringat, oklusi, DM, dan imunosupresi mempermudah. Steroid topikal menyamarkan lesi (tinea inkognito).",
+"px": [
+"Korporis: plak anular merah, tepi meninggi bersisik/papul-vesikel, tengah lebih tenang; gatal",
+"Kruris: lipat paha meluas ke paha dalam, skrotum biasanya tidak terkena (beda dengan kandida)",
+"Pedis: sela jari kaki maserasi/fisura, atau tipe mokasin bersisik",
+"Cari tinea di tempat lain (kaki, kuku) sebagai sumber"
+],
+"pj": "Kerokan kulit KOH 10–20%: hifa bersepta.",
+"pp": [
+"Topikal: imidazol (klotrimazol, mikonazol, ketokonazol) atau terbinafin krim 2x/hari, lanjut 7–10 hari setelah lesi hilang (total ±2–3 minggu)",
+"Oral bila luas/berat/resisten: terbinafin atau itrakonazol 3–4 minggu (flukonazol alternatif); dosis sesuai pedoman (belum dicocokkan); pantau fungsi hati bila >1 bulan",
+"JANGAN beri kombinasi steroid topikal kuat",
+"Jaga kulit kering, pakaian tidak ketat, obati anggota keluarga/hewan bila sumber"
+],
+"rj": "Konsul Sp.KK bila luas, kambuh berulang, imunokompromais, atau tidak respons terapi.",
+"ref": "MSD Manual Tinea Corporis (Okt 2025, update Sep 2026)"
+},
+{
+"n": "Pitiriasis versikolor (panu)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Malassezia (ragi flora normal kulit) berubah ke bentuk hifa pada kondisi panas, lembap, berkeringat, imunosupresi, hamil, DM. Asam azelaik dari jamur menghambat tirosinase melanosit → bercak hipopigmentasi; bisa juga hiperpigmentasi.",
+"px": [
+"Makula multipel putih/cokelat/merah muda dengan skuama halus, di dada, punggung, leher, lengan atas; sering tanpa gejala atau gatal ringan",
+"Skuama tampak saat kulit digores (evoked scale)",
+"Bedakan vitiligo (tanpa skuama, putih susu)"
+],
+"pj": "KOH: hifa pendek + spora ('spaghetti and meatballs'). Lampu Wood: fluoresensi kuning-oranye.",
+"pp": [
+"Selenium sulfida 2,5% sampo: oles di kulit 10 menit setiap hari selama 1 minggu",
+"ATAU ketokonazol 2% krim/sampo setiap hari selama 2 minggu",
+"Luas/sering kambuh: flukonazol oral 2–4 minggu (dosis belum dicocokkan)",
+"Edukasi: warna kulit pulih berbulan-bulan setelah jamur hilang; sering kambuh → antijamur topikal sebulan sekali sebagai pencegahan"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.KK bila luas, imunokompromais, atau sering kambuh.",
+"ref": "MSD Manual Tinea Versicolor (Okt–Nov 2025)"
+},
+{
+"n": "Furunkel & karbunkel (bisul)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi Staphylococcus aureus (termasuk MRSA) pada folikel rambut yang meluas ke jaringan sekitar membentuk abses (furunkel). Karbunkel = beberapa furunkel bersambung di subkutis, lebih dalam, sering dengan demam. Predisposisi: kolonisasi S. aureus di hidung, panas-lembap, gesekan, obesitas, DM, imunokompromais.",
+"px": [
+"Nodul merah nyeri dengan pustul/mata nanah di folikel: leher, wajah, ketiak, bokong, paha",
+"Karbunkel: plak meradang dengan banyak muara nanah, sering di tengkuk/punggung, ± demam",
+"Cari selulitis sekitar, limfangitis, tanda sepsis; furunkel di segitiga wajah tengah perlu diwaspadai",
+"Cek gula darah bila berulang/karbunkel"
+],
+"pj": "Klinis. Gram & kultur nanah (dianjurkan IDSA, terutama bila berulang). GDS.",
+"pp": [
+"Kecil: kompres hangat lembap beberapa kali sehari sampai pecah",
+"Besar/fluktuatif dan karbunkel: insisi & drainase (terapi utama)",
+"Antibiotik oral hanya bila demam/tanda sistemik, selulitis sekitar, atau imunokompromais: kotrimoksazol, klindamisin, atau doksisiklin (cakup MRSA); sepsis → IV",
+"Berulang: dekolonisasi (sabun klorheksidin), atasi DM/obesitas"
+],
+"rj": "Konsul Sp.B/Sp.KK bila karbunkel besar, abses dalam, sepsis, imunokompromais, atau di wajah tengah dengan tanda meluas.",
+"ref": "MSD Manual Furuncles and Carbuncles (Mei 2026)"
+},
+{
+"n": "Paronikia akut",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi lipat kuku oleh S. aureus/streptokokus (jarang Pseudomonas) yang masuk lewat celah kulit: hangnail, cabut kutikula, gigit kuku, kuku tumbuh ke dalam. Dapat meluas ke pulpa (felon) atau jarang ke tenosinovitis fleksor.",
+"px": [
+"Lipat kuku merah, bengkak, hangat, nyeri berdenyut, dalam jam–hari",
+"Nanah terlihat di tepi atau bawah kuku",
+"Bedakan herpetic whitlow (vesikel berkelompok, cairan jernih; JANGAN diinsisi)",
+"Waspada felon (pulpa tegang) dan tanda Kanavel (tenosinovitis fleksor)"
+],
+"pj": "Klinis. Kultur nanah bila didrainase.",
+"pp": [
+"Rendam/kompres air hangat beberapa kali sehari",
+"Antibiotik oral: sefaleksin atau dikloksasilin 250 mg 4x/hari, atau klindamisin 300 mg 4x/hari (dewasa); daerah MRSA tinggi: kotrimoksazol",
+"Ada nanah/fluktuasi: drainase dengan menyelipkan ujung scalpel #11/hemostat di antara kuku dan lipat kuku (tidak perlu insisi kulit), pasang kasa 24–48 jam",
+"Pasien DM/penyakit arteri perifer: pantau ketat selulitis"
+],
+"rj": "Konsul Sp.B/Sp.OT bila felon, tenosinovitis fleksor, atau infeksi meluas pada DM.",
+"ref": "MSD Manual Acute Paronychia (Okt 2025)"
+},
+{
+"n": "Herpes simpleks (labialis & gingivostomatitis)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "HSV-1 (kadang HSV-2) menginfeksi epitel mukokutan → vesikel; virus laten di ganglion trigeminal dan reaktivasi oleh demam, stres, sinar matahari, menstruasi. Infeksi primer anak sering berupa gingivostomatitis berat. Komplikasi: keratitis herpetik, eczema herpeticum (pada dermatitis atopik), ensefalitis.",
+"px": [
+"Labialis: prodromal gatal/terbakar lalu vesikel berkelompok di tepi bibir → krusta, sembuh 7–10 hari",
+"Gingivostomatitis primer (anak): demam, gusi bengkak berdarah, ulkus mulut nyeri, menolak minum → risiko dehidrasi",
+"Tanda bahaya: mata merah nyeri/fotofobia (keratitis), lesi menyebar di kulit eksim (eczema herpeticum), kejang/penurunan kesadaran (ensefalitis)"
+],
+"pj": "Klinis. PCR/Tzanck bila ragu. Ensefalitis: PCR CSF, MRI.",
+"pp": [
+"Labialis ringan: asiklovir krim 5x/hari 4 hari, mulai sedini mungkin",
+"Labialis berat/berulang (dewasa): valasiklovir 2 g tiap 12 jam selama 1 hari",
+"Gingivostomatitis: analgesik, hidrasi, makanan dingin-lunak; antivirus oral pada kasus berat (dosis anak belum dicocokkan); rawat bila dehidrasi",
+"Ensefalitis/infeksi serius/neonatus: asiklovir IV (ensefalitis 14–21 hari)"
+],
+"rj": "Konsul Sp.M segera bila curiga keratitis; Sp.KK/Sp.A bila eczema herpeticum; Sp.N/Sp.A bila ensefalitis.",
+"ref": "MSD Manual Herpes Simplex Virus Infections (Jan 2026)"
+},
+{
+"n": "Dermatitis atopik (eksim)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Sawar kulit lemah (mutasi filagrin) → kehilangan air dan iritan mudah masuk; inflamasi kulit dominan Th2 → gatal-garuk (itch-scratch cycle). Peptida antimikroba turun → rentan S. aureus dan HSV (eczema herpeticum). Sering bersama asma & rinitis alergi.",
+"px": [
+"Gatal kronik-kambuhan, kulit kering",
+"Bayi: wajah, kulit kepala, ekstensor; anak & dewasa: lipat siku, lutut, leher",
+"Akut: plak merah, papul-vesikel, eksudasi; kronik: likenifikasi",
+"Infeksi sekunder: krusta kuning (S. aureus); vesikel 'punched-out' menyebar + demam = eczema herpeticum (kegawatan)"
+],
+"pj": "Klinis.",
+"pp": [
+"Emolien (krim/salep, ceramide) seluruh tubuh minimal 2x/hari; mandi air suam-suam kuku maks 1x/hari, tepuk kering",
+"Kortikosteroid topikal 2x/hari saat kambuh: potensi rendah–sedang (wajah, lipatan, bayi pakai yang rendah); potensi tinggi untuk plak tebal kronik",
+"Antihistamin sedatif malam (hidroksizin/difenhidramin) untuk tidur",
+"Infeksi bakteri sekunder: antibiotik; eczema herpeticum: antivirus segera",
+"HINDARI steroid sistemik jangka panjang (rebound saat dihentikan)"
+],
+"rj": "Konsul Sp.KK bila berat/luas, eritroderma, gagal terapi topikal; segera bila eczema herpeticum (Sp.M bila mata terlibat).",
+"ref": "MSD Manual Atopic Dermatitis (Apr–Sep 2025)"
+},
+{
+"n": "Dermatitis seboroik",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Respons inflamasi terhadap ragi Malassezia di area kaya kelenjar sebasea (produksi sebum biasanya normal). Lebih sering dan berat pada HIV dan Parkinson.",
+"px": [
+"Dewasa: ketombe, skuama kuning berminyak di garis rambut, alis, belakang telinga, lipat nasolabial, dada tengah",
+"Bayi: cradle cap (krusta tebal kekuningan di kulit kepala), ruam popok membandel",
+"Seboroik berat/tiba-tiba luas pada dewasa → pertimbangkan HIV"
+],
+"pj": "Klinis.",
+"pp": [
+"Dewasa: sampo ketokonazol 1–2% minimal 2x/minggu; atau selenium sulfida tiap hari/selang sehari sampai terkontrol",
+"Wajah/tubuh: ketokonazol krim 2% 2x/hari; hidrokortison 1–2,5% bila meradang",
+"Bayi: sampo bayi tiap hari; krusta tebal: oles minyak mineral/zaitun malam, sikat lembut pagi; hidrokortison 1% bila perlu"
+],
+"rj": "Tidak perlu konsul. Sp.KK bila luas/berat atau curiga HIV.",
+"ref": "MSD Manual Seborrheic Dermatitis (Apr 2025)"
+},
+{
+"n": "Pedikulosis (kapitis & pubis)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Kutu Pediculus humanus capitis (kepala) atau Pthirus pubis (kemaluan; menular seksual) mengisap darah; air liur kutu memicu reaksi hipersensitivitas → gatal. Telur (nits) melekat erat di batang rambut dekat kulit kepala.",
+"px": [
+"Kapitis: gatal kulit kepala, terutama belakang telinga & tengkuk; kutu hidup/nits di rambut",
+"Pubis: gatal area kemaluan; kutu 'kepiting'; bisa di bulu mata (anak → pikirkan kekerasan seksual)",
+"Garukan → impetigo, limfadenopati oksipital"
+],
+"pj": "Klinis (menemukan kutu hidup).",
+"pp": [
+"Kapitis: permetrin 1% pada rambut basah, bilas setelah 10 menit, ulang 7 hari bila masih ada kutu hidup; atau ivermektin 0,5% losion (rambut kering, 10 menit, sekali; usia >6 bulan)",
+"Selalu tambah sisir serit logam pada rambut basah",
+"Pubis: permetrin 1% sama seperti kapitis, ulang setelah 10 hari; obati pasangan, skrining IMS",
+"Bulu mata: salep petrolatum 3–4x/hari 8–10 hari",
+"Cuci sprei, pakaian, sisir dengan air panas"
+],
+"rj": "Tidak perlu konsul. Sp.KK bila gagal terapi; Sp.M bila bulu mata dengan komplikasi.",
+"ref": "MSD Manual Lice; tabel Initial Treatment Options for Lice"
+},
+{
+"n": "Cutaneous larva migrans (creeping eruption)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Larva cacing tambang hewan (Ancylostoma braziliense/caninum dari anjing-kucing) menembus kulit yang kontak dengan tanah/pasir tercemar. Manusia hospes 'buntu': larva tidak bisa menembus membran basal, sehingga berkelana di epidermis membentuk terowongan berkelok yang bergerak beberapa cm/hari.",
+"px": [
+"Gatal hebat",
+"Garis merah meninggi serpiginosa di kaki, tungkai, bokong, punggung; ujungnya bergerak",
+"Dapat vesikel, folikulitis, infeksi sekunder; jarang sindrom Löffler"
+],
+"pj": "Klinis.",
+"pp": [
+"Oral (pilihan): ivermektin 200 mcg/kg dosis tunggal atau albendazol 400 mg/hari 3 hari (dosis sekunder; MSD tidak mencantumkan dosis)",
+"Topikal alternatif: tiabendazol 10–15% hingga 1 minggu",
+"Antihistamin untuk gatal, obati infeksi sekunder",
+"Edukasi pakai alas kaki di pasir/tanah"
+],
+"rj": "Tidak perlu konsul. Sp.KK bila luas atau gagal terapi.",
+"ref": "MSD Manual Cutaneous Larva Migrans (Nov 2025, update Sep 2026); dosis sekunder"
+},
+{
+"n": "Erupsi obat (eksantematosa & fixed drug eruption)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Reaksi hipersensitivitas terhadap obat. Eksantematosa/morbiliformis (tersering) diperantarai sel T, muncul 3–7 hari setelah obat. Fixed drug eruption: sel T memori residen di kulit → lesi kambuh di lokasi yang sama tiap terpapar obat yang sama. Reaksi berat: SJS/TEN, DRESS, AGEP.",
+"px": [
+"Eksantematosa: makulopapular simetris, mulai badan, gatal ringan, 3–7 hari setelah obat baru",
+"FDE: plak bulat ungu-kemerahan berbatas tegas (± bula), di bibir, genital, tangan, kambuh di tempat yang sama, sisa hiperpigmentasi",
+"TANDA BAHAYA: kulit nyeri, lepuh/epidermis terkelupas, erosi mukosa (≥2 mukosa) → SJS/TEN; demam + edema wajah + limfadenopati + eosinofilia + gangguan hati 2–6 minggu setelah obat → DRESS; pustul kecil menyeluruh mendadak → AGEP",
+"Tanyakan semua obat 8 minggu terakhir termasuk jamu & obat bebas"
+],
+"pj": "Klinis. Bila tanda bahaya: DL (eosinofil), fungsi hati-ginjal.",
+"pp": [
+"HENTIKAN obat yang dicurigai; ganti dengan golongan yang tidak berhubungan",
+"Gatal: antihistamin oral + kortikosteroid topikal",
+"Anafilaksis: epinefrin 0,01 mg/kg IM (dewasa 0,3–0,5 mg)",
+"Steroid sistemik dapat dipertimbangkan pada DRESS dan reaksi sel T tertentu (oleh spesialis)",
+"Catat di rekam medis & beri kartu alergi obat; uji tantang KONTRAINDIKASI setelah SJS/TEN/DRESS/AGEP"
+],
+"rj": "Konsul Sp.KK segera bila tanda SJS/TEN, DRESS, AGEP, atau eritroderma (lihat kartu SJS & TEN).",
+"ref": "MSD Manual Drug Eruptions and Reactions"
 }
 ]);

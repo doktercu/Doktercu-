@@ -211,5 +211,45 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Mola hidatidosa": {
 "sp": "Sp.OG",
 "ks": "Konsul Sp.OG segera untuk evakuasi dan pemantauan hCG."
+},
+"Tinea (korporis, kruris, pedis)": {
+"sp": "Sp.KK",
+"ks": "Konsul Sp.KK bila luas, berulang, imunokompromais, atau gagal terapi."
+},
+"Pitiriasis versikolor (panu)": {
+"sp": "Tidak perlu (Sp.KK bila berulang/luas)",
+"ks": "Tuntas; konsul Sp.KK bila luas, imunokompromais, atau sering kambuh."
+},
+"Furunkel & karbunkel (bisul)": {
+"sp": "Sp.B / Sp.KK",
+"ks": "Konsul bila karbunkel besar, abses dalam, sepsis, imunokompromais, atau lesi wajah meluas."
+},
+"Paronikia akut": {
+"sp": "Sp.B / Sp.OT",
+"ks": "Konsul bila felon, tenosinovitis fleksor, atau infeksi meluas pada DM/penyakit arteri."
+},
+"Herpes simpleks (labialis & gingivostomatitis)": {
+"sp": "Sp.KK (Sp.M bila mata)",
+"ks": "Konsul Sp.M bila keratitis; Sp.KK/Sp.A bila eczema herpeticum; Sp.N bila ensefalitis."
+},
+"Dermatitis atopik (eksim)": {
+"sp": "Sp.KK (Sp.A untuk bayi/anak)",
+"ks": "Konsul Sp.KK bila berat, eritroderma, gagal topikal; segera bila eczema herpeticum."
+},
+"Dermatitis seboroik": {
+"sp": "Tidak perlu (Sp.KK bila berat)",
+"ks": "Tuntas; konsul Sp.KK bila luas, berat, atau curiga imunodefisiensi."
+},
+"Pedikulosis (kapitis & pubis)": {
+"sp": "Tidak perlu (Sp.KK bila gagal)",
+"ks": "Tuntas; konsul Sp.KK bila gagal terapi."
+},
+"Cutaneous larva migrans (creeping eruption)": {
+"sp": "Tidak perlu (Sp.KK bila gagal)",
+"ks": "Tuntas; konsul Sp.KK bila luas atau gagal terapi."
+},
+"Erupsi obat (eksantematosa & fixed drug eruption)": {
+"sp": "Sp.KK",
+"ks": "Konsul Sp.KK segera bila tanda SJS/TEN, DRESS, AGEP, atau eritroderma."
 }
 });
