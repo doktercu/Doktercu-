@@ -875,6 +875,1153 @@ window.EDUKASI = Object.assign(window.EDUKASI || {}, {
  src: ['NHS: High blood pressure (diakses 28 Des 2026)', 'MSD Manual 2026 (hipertensi urgensi)', 'ESC 2024 Hypertension Guidelines'],
  vb: 'cegah,bahaya',
  cat: 'Gaya hidup (olahraga 150 menit/minggu, berhenti merokok) & gejala darurat nyeri dada dari NHS. Penurunan bertahap 24–48 jam & kontrol ≤1 minggu mengikuti kartu (MSD). Tanda stroke/preeklampsia mengikuti kriteria konsul kartu. Target garam Indonesia ≤5 g/hari (Permenkes 30/2013) belum dicantumkan.'
+},
+
+'Sindroma croup (laringotrakeobronkitis)': {
+ apa: [
+  'Croup adalah radang tenggorokan dan saluran napas atas karena virus, sering pada anak 6 bulan sampai 6 tahun. Ciri khasnya batuk menggonggong seperti anjing laut, suara serak, dan kadang bunyi "ngik" saat menarik napas.',
+  'Gejala biasanya lebih berat di malam hari dan umumnya membaik dalam 2 hari.',
+  'Obat steroid yang diberikan di IGD (biasanya 1 kali) membantu mengurangi bengkak di saluran napas.'
+ ],
+ obat: [
+  'Bila dokter memberi steroid untuk di rumah, minum sesuai jumlah hari yang ditulis.',
+  'Parasetamol atau ibuprofen boleh untuk demam atau rewel, sesuai takaran berat badan.',
+  'Obat batuk, antibiotik, atau uap tidak membantu croup.'
+ ],
+ rumah: [
+  'Tenangkan anak dan peluk di pangkuan. Menangis membuat sesak lebih berat.',
+  'Posisikan anak duduk tegak, jangan dipaksa berbaring.',
+  'Beri minum cukup, sedikit-sedikit tapi sering.',
+  'Jangan menguapi anak atau mengajak masuk ruang penuh uap panas.',
+  'Tengok anak berkala, termasuk malam hari.',
+  'Jauhkan dari asap rokok.'
+ ],
+ cegah: [
+  'Cuci tangan dan tutup mulut saat batuk untuk mengurangi penularan virus.',
+  'Lengkapi imunisasi anak, termasuk campak dan Hib.'
+ ],
+ bahaya: [
+  'Anak sulit bernapas: bunyi "ngik" terdengar walau anak tenang atau tidur, perut atau sela iga tertarik ke dalam, merintih.',
+  'Bibir, lidah, atau kulit kebiruan, keabuan, atau pucat.',
+  'Anak sangat mengantuk, sulit dibangunkan, lemas terkulai, atau sangat gelisah dan tidak bisa ditenangkan.',
+  'Ngiler lebih banyak dari biasanya, sulit menelan, atau anak hanya mau duduk dan tidak mau berbaring.'
+ ],
+ kontrol: 'Kontrol ke dokter bila tidak membaik dalam 2 hari atau memburuk setelah pulang.',
+ tb: [
+  'Apa yang dilakukan bila anak batuk menggonggong lagi malam ini?',
+  'Sebutkan 2 tanda sesak yang membuat anak harus segera dibawa kembali.'
+ ],
+ rawat: [
+  'Anak dirawat karena sesaknya cukup berat atau butuh obat uap adrenalin lebih dari sekali.',
+  'Perawat akan memantau napas dan kadar oksigen. Tetap dampingi anak supaya tenang.',
+  'Segera panggil perawat bila anak tampak kebiruan, sangat gelisah, atau justru sangat mengantuk.'
+ ],
+ src: ['NHS: Croup (diakses 28 Des 2026)', 'RCH Melbourne Croup 2021'],
+ vb: 'apa,rumah,bahaya',
+ cat: 'Perawatan di rumah (duduk tegak, tenang, TANPA uap) dan tanda darurat dari NHS. Waktu kontrol 2 hari belum dicocokkan (NHS: membaik dalam 48 jam).'
+},
+
+'Bronkiolitis akut': {
+ apa: [
+  'Bronkiolitis adalah infeksi virus pada saluran napas kecil di paru bayi, biasanya di bawah 1 tahun. Awalnya pilek, lalu batuk, napas cepat, dan kadang mengi.',
+  'Gejala biasanya paling berat di hari ke-3 sampai ke-5. Batuk bisa bertahan sampai sekitar 3 minggu.',
+  'Tidak ada obat yang menyembuhkan. Antibiotik dan obat uap biasanya tidak membantu. Yang terpenting adalah bayi cukup minum dan bernapas dengan baik.'
+ ],
+ obat: [
+  'Parasetamol (bayi di atas 2 bulan) atau ibuprofen (di atas 3 bulan) hanya bila demam atau rewel, sesuai takaran. Jangan diberikan bersamaan.',
+  'Tetes hidung garam (NaCl) boleh dipakai sebelum menyusu untuk melegakan hidung.'
+ ],
+ rumah: [
+  'Susui lebih sering, sedikit-sedikit. Bersihkan hidung sebelum menyusu.',
+  'Saat bangun, gendong bayi agak tegak.',
+  'Tengok bayi berkala, termasuk malam hari.',
+  'Jangan merokok di dekat bayi atau di dalam rumah.'
+ ],
+ cegah: [
+  'Cuci tangan sebelum memegang bayi. Jauhkan bayi dari orang yang sedang pilek atau batuk.',
+  'ASI dan lingkungan bebas asap rokok.'
+ ],
+ bahaya: [
+  'Sulit bernapas: merintih, perut atau sela iga tertarik ke dalam, napas sangat cepat.',
+  'Ada jeda napas (berhenti bernapas sebentar).',
+  'Bibir atau lidah kebiruan atau keabuan.',
+  'Lemas terkulai, tidak bisa bangun, atau tidak bisa tetap terjaga.',
+  'Minum atau menyusu jauh berkurang (kurang dari setengah biasanya).',
+  'Popok kering 12 jam atau lebih.',
+  'Bayi di bawah 3 bulan dengan suhu 38 °C atau lebih.'
+ ],
+ kontrol: 'Kontrol 1–2 hari lagi, atau lebih cepat bila pilek makin berat, minum berkurang, atau bayi tampak tidak seperti biasanya.',
+ tb: [
+  'Hari ke berapa biasanya paling berat?',
+  'Berapa lama popok kering yang membuat bayi harus segera dibawa kembali?',
+  'Sebutkan tanda sesak pada bayi.'
+ ],
+ rawat: [
+  'Bayi dirawat karena butuh oksigen, sesak cukup berat, ada jeda napas, atau minumnya kurang sehingga perlu bantuan cairan atau selang susu.',
+  'Perawat akan menyedot lendir hidung, memantau oksigen, dan menghitung minum dan popok basah.',
+  'Bayi bisa pulang bila sudah bisa menyusu cukup dan tidak butuh oksigen.'
+ ],
+ src: ['NHS: Bronchiolitis (diakses 28 Des 2026)', 'AAP Bronchiolitis Guideline 2014', 'NICE NG9'],
+ vb: 'apa,obat,rumah,bahaya',
+ cat: 'Perjalanan penyakit (puncak hari 3–5, batuk ±3 minggu), aturan antipiretik, dan tanda darurat dari NHS. "Asupan <50%" dari kriteria kartu (NHS: "jauh lebih sedikit"). Waktu kontrol 1–2 hari belum dicocokkan.'
+},
+
+'Influenza (flu musiman)': {
+ apa: [
+  'Flu adalah infeksi virus influenza. Gejalanya muncul mendadak: demam tinggi, badan pegal, sakit kepala, lemas, batuk, dan sakit tenggorokan.',
+  'Kebanyakan orang membaik sendiri dalam sekitar 1 minggu. Antibiotik tidak bekerja untuk flu.',
+  'Flu paling mudah menular pada 5 hari pertama.'
+ ],
+ obat: [
+  'Untuk demam dan pegal pakai parasetamol atau ibuprofen sesuai takaran. Anak dan remaja jangan diberi aspirin.',
+  'Bila dokter memberi obat antivirus (oseltamivir), minum 2 kali sehari selama 5 hari sampai habis.'
+ ],
+ rumah: [
+  'Istirahat dan tidur cukup. Minum air banyak.',
+  'Tetap di rumah dan hindari orang lain selama masih demam atau belum cukup sehat untuk beraktivitas.',
+  'Tutup mulut dan hidung saat batuk atau bersin, buang tisu, cuci tangan. Pakai masker bila harus keluar rumah.'
+ ],
+ cegah: [
+  'Vaksin influenza setiap tahun, terutama untuk lansia, ibu hamil, penderita penyakit kronis, dan tenaga kesehatan.',
+  'Rajin cuci tangan.'
+ ],
+ bahaya: [
+  'Sesak napas berat atau napas sangat cepat.',
+  'Nyeri dada mendadak.',
+  'Batuk darah.',
+  'Bingung, sangat mengantuk, atau kejang.',
+  'Bibir kebiruan, atau tidak kencing seharian.',
+  'Membaik lalu memburuk lagi dengan demam dan batuk yang lebih berat.'
+ ],
+ kontrol: 'Kontrol bila tidak membaik setelah 7 hari, atau segera bila termasuk kelompok berisiko (usia 65 tahun ke atas, hamil, baru melahirkan, penyakit kronis, daya tahan tubuh lemah) dan merasa sangat sakit atau sesak.',
+ tb: [
+  'Berapa lama Bapak/Ibu sebaiknya di rumah dan menjauhi orang lain?',
+  'Sebutkan 2 tanda yang membuat Bapak/Ibu harus segera ke IGD.'
+ ],
+ src: ['NHS: Flu (diakses 28 Des 2026)', 'CDC Influenza Antiviral Medications 2025'],
+ vb: 'apa,obat,rumah,bahaya,kontrol',
+ cat: 'Isi dari NHS (menular terbanyak 5 hari pertama, kontrol bila >7 hari). "Membaik lalu memburuk" = tanda pneumonia sekunder (CDC), tidak disebut NHS. Oseltamivir tidak ada di Fornas 2026.'
+},
+
+'Common cold (rinitis akut / ISPA atas)': {
+ apa: [
+  'Pilek biasa (selesma) disebabkan virus. Gejalanya hidung tersumbat atau meler, bersin, sakit tenggorokan, batuk, dan kadang demam ringan.',
+  'Biasanya membaik dalam 1–2 minggu. Selama masih bergejala, masih bisa menular.',
+  'Antibiotik TIDAK membantu pilek karena antibiotik hanya membunuh bakteri, bukan virus.'
+ ],
+ obat: [
+  'Parasetamol atau ibuprofen untuk demam dan pegal, sesuai takaran. Anak di bawah 16 tahun jangan diberi aspirin.',
+  'Semprot hidung pelega (dekongestan) paling lama 3–5 hari. Lebih lama justru membuat hidung makin tersumbat.',
+  'Obat flu, antihistamin, atau dekongestan minum tidak dianjurkan untuk anak di bawah 4 tahun.',
+  'Untuk batuk anak di atas 1 tahun boleh madu. JANGAN beri madu pada bayi di bawah 1 tahun.'
+ ],
+ rumah: [
+  'Istirahat, minum banyak, dan makan makanan bergizi.',
+  'Cuci hidung atau tetes hidung air garam (NaCl) membantu melegakan hidung.',
+  'Dewasa boleh berkumur air garam hangat. Anak kecil jangan berkumur air garam.',
+  'Jangan merokok dan jauhkan anak dari asap rokok.'
+ ],
+ cegah: [
+  'Cuci tangan dengan sabun. Tutup mulut saat batuk atau bersin, buang tisu bekas.',
+  'Jangan berbagi handuk atau alat makan dengan yang sedang pilek.'
+ ],
+ bahaya: [
+  'Sesak napas, napas cepat, atau nyeri dada.',
+  'Anak tidak mau minum, sangat lemas, atau sulit dibangunkan.',
+  'Demam sangat tinggi atau menggigil hebat.',
+  'Bayi di bawah 3 bulan yang demam.'
+ ],
+ kontrol: 'Kontrol ke dokter bila demam lebih dari 3 hari, keluhan memburuk, tidak membaik setelah 10 hari, atau batuk lebih dari 3 minggu.',
+ tb: [
+  'Mengapa antibiotik tidak diberikan untuk pilek?',
+  'Berapa hari paling lama boleh memakai semprot hidung pelega?',
+  'Kapan harus kontrol bila belum sembuh?'
+ ],
+ src: ['NHS: Common cold (diakses 28 Des 2026)', 'FDA/AAP: obat batuk-pilek anak <4 tahun'],
+ vb: 'apa,obat,rumah,kontrol',
+ cat: 'Lama penyakit, perawatan, dan alasan kontrol dari NHS. NHS: semprot dekongestan ≤1 minggu; kartu menulis 3–5 hari (dipakai yang lebih ketat). Tanda bahaya disusun dari alasan kontrol mendesak NHS + tanda bahaya umum anak (belum dicocokkan penuh).'
+},
+
+'Sprain pergelangan kaki (ankle sprain)': {
+ apa: [
+  'Keseleo (terkilir) adalah cedera pada ligamen, yaitu tali jaringan yang mengikat tulang di sendi pergelangan kaki. Ligamen tertarik atau robek sebagian.',
+  'Pemeriksaan hari ini tidak menunjukkan tanda patah tulang yang perlu ditangani segera.',
+  'Kebanyakan keseleo membaik dalam sekitar 2 minggu, tetapi olahraga berat seperti lari sebaiknya ditunda sampai 8 minggu. Keseleo berat bisa butuh berbulan-bulan.'
+ ],
+ obat: [
+  'Untuk nyeri pakai parasetamol, atau obat anti nyeri dan bengkak yang diresepkan dokter, sesuai takaran.',
+  'Gel atau semprot anti nyeri boleh dioleskan di bagian yang bengkak.'
+ ],
+ rumah: [
+  'Lindungi kaki: pakai bebat atau sepatu yang menopang.',
+  'Istirahatkan: kurangi menapak pada 2–3 hari pertama. Pakai tongkat bila dianjurkan.',
+  'Kompres es yang dibungkus kain paling lama 20 menit, setiap 2–3 jam. Jangan tempelkan es langsung ke kulit.',
+  'Balut dengan perban elastis di siang hari, jangan terlalu kencang. Lepas saat tidur.',
+  'Angkat kaki lebih tinggi dari jantung dengan bantal saat duduk atau berbaring.',
+  'Pada 2–3 hari pertama hindari kompres panas, pijat atau urut, dan alkohol.',
+  'Mulai gerakkan pergelangan kaki pelan-pelan begitu nyeri berkurang supaya tidak kaku.'
+ ],
+ cegah: [
+  'Pemanasan sebelum olahraga dan pakai sepatu yang pas.',
+  'Latihan keseimbangan setelah sembuh untuk mencegah keseleo berulang.'
+ ],
+ bahaya: [
+  'Kaki atau jari terasa baal, kesemutan terus, dingin, atau berwarna kebiruan atau pucat.',
+  'Bentuk kaki berubah atau bengkok.',
+  'Nyeri sangat hebat atau makin berat, bengkak makin besar.',
+  'Sama sekali tidak bisa menapak atau berjalan lebih dari beberapa langkah.',
+  'Betis bengkak, nyeri, dan merah setelah lama tidak berjalan.'
+ ],
+ kontrol: 'Kontrol ke dokter bila tidak membaik atau makin buruk setelah perawatan di rumah. Konsul dokter ortopedi bila nyeri masih ada setelah 6 minggu.',
+ tb: [
+  'Berapa lama kompres es, dan berapa kali sehari?',
+  'Apa yang harus dihindari pada 2–3 hari pertama?',
+  'Sebutkan tanda yang membuat Bapak/Ibu harus segera kembali.'
+ ],
+ src: ['NHS: Sprains and strains (diakses 28 Des 2026)'],
+ vb: 'apa,rumah,bahaya,kontrol',
+ cat: 'PRICE, durasi es (≤20 menit tiap 2–3 jam), larangan panas/pijat/alkohol, waktu pemulihan, dan tanda darurat dari NHS. Larangan "urut" ditambahkan sesuai konteks Indonesia (NHS: hindari massage). Nyeri >6 minggu → Sp.OT dari kartu. Nyeri betis = curiga DVT (saran umum, belum dicocokkan).'
+},
+
+'Kolik renal (batu saluran kemih)': {
+ apa: [
+  'Nyeri hebat yang hilang timbul di pinggang sampai ke perut bawah atau kemaluan ini disebabkan batu kecil di saluran kencing yang sedang turun.',
+  'Batu kecil (sekitar 5 mm atau kurang) sering keluar sendiri bersama kencing dalam beberapa hari sampai beberapa minggu.',
+  'Batu yang besar, atau batu yang disertai infeksi, perlu ditangani dokter urologi.'
+ ],
+ obat: [
+  'Minum obat anti nyeri sesuai takaran saat nyeri muncul.',
+  'Bila diberi obat pelancar keluarnya batu (tamsulosin), minum 1 kali sehari sesuai resep. Obat ini bisa membuat pusing saat berdiri; bangun pelan-pelan.',
+  'Obat antimual boleh diminum bila mual.'
+ ],
+ rumah: [
+  'Minum cukup air seperti biasa sampai kencing berwarna kuning muda. Minum berlebihan tidak mempercepat keluarnya batu.',
+  'Bila dokter meminta, saring kencing untuk menampung batu yang keluar, lalu bawa saat kontrol untuk diperiksa.'
+ ],
+ cegah: [
+  'Dewasa minum 2,5–3 liter air sehari (anak 1–2 liter), kecuali dokter membatasi.',
+  'Kurangi garam, minuman bersoda, kopi, dan alkohol.',
+  'Perhatikan warna kencing: kencing pekat berarti kurang minum.'
+ ],
+ bahaya: [
+  'Demam, menggigil, atau badan panas dingin bersama nyeri pinggang. Ini bisa berarti infeksi di belakang batu yang perlu ditangani segera.',
+  'Nyeri sangat hebat yang tidak membaik dengan obat.',
+  'Muntah terus sehingga tidak bisa minum atau minum obat.',
+  'Tidak bisa kencing sama sekali, atau kencing sangat sedikit.',
+  'Hanya punya satu ginjal.'
+ ],
+ kontrol: 'Kontrol ke dokter (sebaiknya ke dokter urologi) dalam 1–2 minggu, atau sesuai jadwal dari dokter, untuk memastikan batu sudah keluar.',
+ tb: [
+  'Sebutkan tanda yang membuat Bapak/Ibu harus segera kembali, terutama soal demam.',
+  'Berapa banyak air yang sebaiknya diminum setiap hari untuk mencegah batu?'
+ ],
+ rawat: [
+  'Pasien dirawat karena nyeri sulit diatasi, ada infeksi, gangguan ginjal, atau batunya besar.',
+  'Bila ada infeksi di belakang batu, dokter urologi perlu segera membuat jalan keluar kencing (misalnya memasang selang kecil/stent).'
+ ],
+ src: ['NHS: Kidney stones (diakses 28 Des 2026)', 'EAU Urolithiasis Guidelines 2025'],
+ vb: 'apa,cegah,bahaya',
+ cat: 'Pencegahan (air 2,5–3 L dewasa, 1–2 L anak) & tanda mendesak (nyeri hebat, demam/menggigil) dari NHS. "Hidrasi berlebihan tidak mempercepat" dari kartu (NHS menulis "drink lots of water"; disampaikan sebagai minum cukup). Waktu kontrol belum dicocokkan.'
+},
+
+'Konjungtivitis akut': {
+ apa: [
+  'Mata merah dengan belekan atau berair ini adalah radang selaput bening mata (konjungtivitis), bisa karena virus, bakteri, atau alergi.',
+  'Biasanya membaik dalam 1–2 minggu. Jenis virus dan bakteri mudah menular.'
+ ],
+ obat: [
+  'Bila diberi tetes mata, cuci tangan dulu, tarik kelopak bawah, teteskan tanpa ujung botol menyentuh mata. Pakai sesuai jadwal dan lama yang ditulis dokter.',
+  'Satu botol obat untuk satu orang. Jangan berbagi obat tetes mata.'
+ ],
+ rumah: [
+  'Bersihkan belekan dan bulu mata dengan kapas yang dibasahi air matang yang sudah dingin. Satu kapas untuk satu mata, lalu buang.',
+  'Kompres dingin beberapa menit untuk mengurangi rasa tidak nyaman.',
+  'Jangan memakai lensa kontak sampai mata sembuh.',
+  'Jangan mengucek mata.'
+ ],
+ cegah: [
+  'Sering cuci tangan dengan sabun, terutama setelah menyentuh mata.',
+  'Jangan berbagi handuk, sapu tangan, bantal, atau kosmetik mata. Cuci sarung bantal dan handuk dengan air panas.'
+ ],
+ bahaya: [
+  'Nyeri mata yang nyata (bukan sekadar gatal atau mengganjal).',
+  'Silau atau sakit bila melihat cahaya.',
+  'Penglihatan kabur atau berubah yang tidak hilang setelah berkedip.',
+  'Mata sangat merah, atau bengkak hebat pada kelopak.',
+  'Bayi di bawah 1 bulan dengan mata merah dan belekan.'
+ ],
+ kontrol: 'Kontrol bila tidak membaik dalam 2–3 hari dengan obat, atau belum sembuh setelah 7 hari.',
+ tb: [
+  'Bagaimana cara membersihkan belekan?',
+  'Sebutkan 2 tanda yang membuat Bapak/Ibu harus segera kembali.',
+  'Bagaimana cara supaya keluarga tidak tertular?'
+ ],
+ src: ['NHS: Conjunctivitis (diakses 28 Des 2026)', 'AAO Conjunctivitis PPP 2023'],
+ vb: 'apa,rumah,cegah,bahaya',
+ cat: 'Perawatan, pencegahan penularan, dan tanda mendesak dari NHS. NHS: kontrol bila tidak sembuh dalam 7 hari; kartu: konsul Sp.M bila tidak membaik 2–3 hari (keduanya dicantumkan). NHS: tidak wajib libur sekolah kecuali sangat sakit.'
+},
+
+'Varisela (cacar air)': {
+ apa: [
+  'Cacar air disebabkan virus varisela. Muncul bintik merah yang berubah menjadi lenting berisi cairan, sangat gatal, lalu mengering menjadi keropeng.',
+  'Sangat menular, mulai 2 hari sebelum bintik muncul sampai SEMUA lenting menjadi keropeng (biasanya sekitar 5 hari setelah bintik pertama).',
+  'Pada anak sehat biasanya ringan dan sembuh sendiri. Pada dewasa, ibu hamil, bayi baru lahir, dan orang dengan daya tahan tubuh lemah bisa berat.'
+ ],
+ obat: [
+  'Untuk demam dan nyeri pakai parasetamol sesuai takaran.',
+  'JANGAN beri ibuprofen kecuali disuruh dokter (bisa memicu infeksi kulit berat). JANGAN beri aspirin pada anak dan remaja.',
+  'Obat antigatal (antihistamin) sesuai resep, biasanya diminum malam hari.',
+  'Bila diberi obat antivirus (asiklovir), minum sesuai jadwal sampai habis.'
+ ],
+ rumah: [
+  'Jangan menggaruk. Potong kuku pendek; pada bayi bisa dipakaikan sarung tangan.',
+  'Pakai baju longgar dan berbahan katun. Mandi seperti biasa dengan air biasa, keringkan dengan menepuk lembut.',
+  'Minum cukup.',
+  'Tetap di rumah, tidak sekolah atau bekerja, sampai semua lenting menjadi keropeng.'
+ ],
+ cegah: [
+  'Jauhkan dari ibu hamil, bayi baru lahir, dan orang dengan daya tahan tubuh lemah selama masih menular.',
+  'Vaksin varisela tersedia untuk anak dan dewasa yang belum pernah cacar air.'
+ ],
+ bahaya: [
+  'Kulit di sekitar lenting menjadi merah, panas, bengkak, dan sangat nyeri, atau bernanah.',
+  'Sesak napas atau batuk berat.',
+  'Sakit kepala hebat, leher kaku, kejang, sangat mengantuk, bingung, atau jalan sempoyongan.',
+  'Anak tidak mau minum, jarang kencing, atau sangat lemas.',
+  'Lenting berdarah atau memar luas.',
+  'Ibu hamil, bayi baru lahir, atau orang dengan daya tahan tubuh lemah yang terkena atau kontak cacar air.'
+ ],
+ kontrol: 'Kontrol bila demam lebih dari 4–5 hari atau muncul tanda bahaya. Bila pasien termasuk kelompok berisiko, periksa dalam 24 jam pertama munculnya bintik karena obat antivirus paling bermanfaat bila dimulai dini.',
+ tb: [
+  'Sampai kapan pasien harus tinggal di rumah?',
+  'Obat penurun panas apa yang boleh, dan apa yang tidak boleh?',
+  'Siapa saja yang harus dijauhkan dari pasien?'
+ ],
+ src: ['NHS: Chickenpox (diakses 28 Des 2026)', 'AAP Red Book 2024'],
+ vb: 'apa,obat,rumah,cegah,bahaya',
+ cat: 'Masa menular, larangan ibuprofen/aspirin, dan tanda mendesak dari NHS. Tanda neurologis (ensefalitis/ataksia) & perdarahan ditambahkan dari kartu (konsul bila ensefalitis/pneumonia). "Demam >4–5 hari" belum dicocokkan.'
+},
+
+'Herpes zoster': {
+ apa: [
+  'Herpes zoster (cacar api atau dompo) muncul karena virus cacar air yang "tidur" di saraf aktif kembali. Biasanya muncul lenting berkelompok di satu sisi tubuh, mengikuti jalur saraf, dengan rasa nyeri atau panas.',
+  'Ruam bisa butuh sampai 4 minggu untuk sembuh. Nyeri kadang bertahan berminggu-minggu sampai berbulan-bulan setelah ruam hilang.',
+  'Herpes zoster tidak menular sebagai herpes zoster, tetapi cairan lentingnya bisa menularkan cacar air ke orang yang belum pernah cacar air.'
+ ],
+ obat: [
+  'Minum obat antivirus sesuai jadwal sampai habis. Obat ini paling bermanfaat bila dimulai dalam 3 hari sejak ruam muncul.',
+  'Minum obat nyeri sesuai takaran. Bila nyeri seperti terbakar atau tersetrum tetap berat, beri tahu dokter karena ada obat khusus nyeri saraf.'
+ ],
+ rumah: [
+  'Jaga ruam tetap bersih dan kering. Jangan dipecahkan atau digaruk.',
+  'Pakai baju longgar berbahan lembut.',
+  'Kompres dingin beberapa kali sehari untuk mengurangi nyeri.',
+  'Bila ditutup kasa, pilih yang tidak lengket ke luka.',
+  'Jangan bekerja atau sekolah selama lenting masih basah dan tidak bisa ditutup.'
+ ],
+ cegah: [
+  'Jauhkan dari ibu hamil, bayi di bawah 1 bulan, dan orang dengan daya tahan tubuh lemah yang belum pernah cacar air, sampai lenting mengering.',
+  'Vaksin herpes zoster tersedia untuk usia 50 tahun ke atas; tanyakan ke dokter.'
+ ],
+ bahaya: [
+  'Ruam di sekitar mata, dahi, atau ujung hidung.',
+  'Penglihatan kabur, mata merah, atau nyeri mata.',
+  'Wajah mencong, telinga nyeri dengan lenting, atau pendengaran berkurang.',
+  'Ruam menyebar luas ke banyak bagian tubuh.',
+  'Demam tinggi, sakit kepala hebat, leher kaku, atau bingung.'
+ ],
+ kontrol: 'Kontrol bila nyeri sangat berat atau masih ada setelah ruam sembuh, atau bila ruam tidak membaik dalam 1–2 minggu.',
+ tb: [
+  'Siapa saja yang harus dijauhkan selama lenting masih basah?',
+  'Sebutkan tanda yang membuat Bapak/Ibu harus segera kembali, terutama yang berhubungan dengan mata.'
+ ],
+ src: ['NHS: Shingles (diakses 28 Des 2026)', 'MSD Manual 2026'],
+ vb: 'apa,obat,rumah,cegah,bahaya',
+ cat: 'Lama ruam, penularan, perawatan, dan tanda mendesak (mata/hidung, penglihatan, hamil, imunokompromais) dari NHS. Wajah mencong/telinga (Ramsay Hunt), diseminata, & meningitis dari kriteria konsul kartu. Waktu kontrol belum dicocokkan.'
+},
+
+'Artritis gout (serangan akut)': {
+ apa: [
+  'Asam urat (gout) terjadi karena kristal asam urat menumpuk di sendi sehingga sendi tiba-tiba sangat nyeri, bengkak, merah, dan panas. Paling sering di jempol kaki.',
+  'Dengan obat, serangan biasanya mulai membaik dalam 2 hari.',
+  'Serangan bisa berulang. Bila sering kambuh, dokter akan memberi obat penurun asam urat untuk jangka panjang.'
+ ],
+ obat: [
+  'Minum obat anti nyeri dan radang sesegera mungkin sesuai resep.',
+  'Bila sudah rutin minum obat penurun asam urat (misalnya alopurinol), TERUSKAN, jangan dihentikan saat serangan.',
+  'Obat penurun asam urat jangka panjang diminum setiap hari walau tidak nyeri.'
+ ],
+ rumah: [
+  'Istirahatkan dan angkat sendi yang sakit.',
+  'Kompres es dibungkus kain paling lama 20 menit sekali kompres.',
+  'Jauhkan selimut dari sendi yang sakit saat tidur dan hindari tekanan atau benturan pada sendi.',
+  'Minum air cukup, kecuali dokter membatasi.'
+ ],
+ cegah: [
+  'Turunkan berat badan bila berlebih, tetapi jangan dengan diet ketat mendadak.',
+  'Kurangi alkohol, minuman manis, dan camilan manis. Kurangi jeroan, daging merah, dan makanan laut yang banyak.',
+  'Minum air cukup dan berhenti merokok.',
+  'Olahraga teratur, hindari olahraga terlalu berat.'
+ ],
+ bahaya: [
+  'Nyeri sendi makin berat disertai demam tinggi atau menggigil (bisa infeksi sendi).',
+  'Mual sampai tidak bisa makan.',
+  'Banyak sendi bengkak sekaligus.',
+  'Diare berat atau muntah setelah minum kolkisin.'
+ ],
+ kontrol: 'Kontrol ke dokter setelah serangan reda untuk memeriksa kadar asam urat dan fungsi ginjal, dan membicarakan obat pencegah bila sering kambuh.',
+ tb: [
+  'Bila sudah minum alopurinol, apa yang dilakukan saat serangan?',
+  'Sebutkan 2 makanan atau minuman yang perlu dikurangi.',
+  'Tanda apa yang membuat Bapak/Ibu harus segera ke IGD?'
+ ],
+ src: ['NHS: Gout (diakses 28 Des 2026)', 'ACR Gout Guideline 2020'],
+ vb: 'apa,rumah,cegah,bahaya',
+ cat: 'Perawatan & gaya hidup dari NHS; tanda mendesak NHS (nyeri makin berat + demam/menggigil atau mual tidak bisa makan = curiga artritis septik). "Lanjutkan alopurinol saat serangan" dari kartu/ACR (tidak disebut NHS). Diare karena kolkisin = efek samping umum (belum dicocokkan).'
+},
+
+'Skabies': {
+ apa: [
+  'Kudis (skabies) disebabkan tungau sangat kecil yang menggali terowongan di kulit. Akibatnya sangat gatal, terutama malam hari, di sela jari, pergelangan tangan, ketiak, pinggang, dan kemaluan.',
+  'Kudis menular lewat sentuhan kulit lama, misalnya tidur bersama. Karena itu SEMUA orang serumah harus diobati bersamaan, walau tidak gatal.',
+  'Gatal bisa tetap ada 2–4 minggu setelah pengobatan berhasil. Itu tidak berarti obatnya gagal.'
+ ],
+ obat: [
+  'Krim permetrin dioleskan malam hari ke SELURUH tubuh dari leher sampai ujung kaki, termasuk sela jari, bawah kuku, lipatan, dan kemaluan. Bayi dan anak kecil juga di kepala dan leher, hindari mata dan mulut.',
+  'Biarkan 8–14 jam (semalaman), lalu mandi dan bilas.',
+  'Oles ulang bila mencuci tangan sebelum waktunya habis.',
+  'ULANGI pengobatan 1 minggu kemudian.',
+  'Obat minum antigatal boleh dipakai bila sulit tidur.'
+ ],
+ rumah: [
+  'Di hari pertama pengobatan, cuci semua pakaian, handuk, dan seprai yang dipakai 3 hari terakhir dengan air panas, lalu jemur di bawah matahari.',
+  'Barang yang tidak bisa dicuci dimasukkan ke kantong plastik tertutup paling tidak 3 hari (lebih aman 1 minggu).',
+  'Potong kuku pendek dan jangan menggaruk sampai luka.'
+ ],
+ cegah: [
+  'Obati semua orang serumah dan pasangan pada hari yang sama.',
+  'Jangan berbagi handuk, pakaian, atau tempat tidur dengan penderita sampai pengobatan dimulai.',
+  'Hindari kontak kulit dekat selama 24 jam pertama pengobatan.'
+ ],
+ bahaya: [
+  'Kulit bernanah, sangat merah, bengkak, dan nyeri (infeksi bakteri).',
+  'Demam.',
+  'Kulit menebal berkerak luas (kudis berkrusta).'
+ ],
+ kontrol: 'Kontrol bila gatal masih ada 2–4 minggu setelah pengobatan kedua, atau muncul bintil baru.',
+ tb: [
+  'Coba jelaskan cara mengoles krimnya: dari mana sampai mana, berapa lama, dan kapan diulang?',
+  'Siapa saja yang harus ikut diobati?',
+  'Apa yang dilakukan dengan pakaian dan seprai?'
+ ],
+ src: ['NHS: Scabies (diakses 28 Des 2026)', 'CDC Scabies 2024', 'PPK FKTP KMK 1936/2022'],
+ vb: 'apa,obat,rumah,cegah,kontrol',
+ cat: 'Pengobatan serumah serentak, ulang 7 hari, laundry, gatal 2–4 minggu, dan kontrol dari NHS. NHS: oles termasuk kulit kepala & wajah (kecuali mata); kartu: dewasa dari leher ke bawah, anak kecil termasuk kepala (dipakai kartu). Suhu cuci: NHS ≥60 °C, kartu ≥50 °C. Plastik: NHS ≥3 hari, kartu 1 minggu.'
+},
+
+'Sinkop vasovagal': {
+ apa: [
+  'Pingsan jenis ini terjadi karena refleks tubuh: denyut jantung melambat dan pembuluh darah melebar sehingga darah ke otak berkurang sebentar. Biasanya pulih sendiri dalam kurang dari 1 menit.',
+  'Pemicunya antara lain berdiri lama, panas, kurang minum, lapar, nyeri, takut melihat darah atau jarum, dan ruangan pengap.',
+  'Pemeriksaan hari ini tidak menunjukkan tanda penyakit jantung yang berbahaya.'
+ ],
+ obat: [
+  'Biasanya tidak perlu obat khusus.',
+  'Bila minum obat darah tinggi atau obat lain, tanyakan ke dokter apakah perlu disesuaikan.'
+ ],
+ rumah: [
+  'Bila terasa akan pingsan (pandangan gelap, keringat dingin, mual): SEGERA berbaring dan angkat kaki. Bila tidak bisa, duduk dan tundukkan kepala di antara lutut.',
+  'Manuver penahan: silangkan kaki sambil mengencangkan otot paha, kepalkan dan tegangkan tangan.',
+  'Minum air yang cukup. Bila dokter mengizinkan, makanan jangan terlalu kurang garam.',
+  'Hindari berdiri lama, ruangan panas, dan bangun mendadak.'
+ ],
+ cegah: [
+  'Jangan melewatkan makan dan cukup minum, terutama saat cuaca panas.',
+  'Saat diambil darah atau disuntik, minta posisi berbaring.'
+ ],
+ bahaya: [
+  'Pingsan saat olahraga atau saat sedang berbaring.',
+  'Nyeri dada, berdebar kencang atau tidak teratur sebelum atau sesudah pingsan.',
+  'Tidak sadar lebih dari 1 menit atau tidak pulih penuh.',
+  'Sulit bicara, lemah sebelah, atau kejang.',
+  'Cedera serius akibat jatuh.',
+  'Ada anggota keluarga yang meninggal mendadak di usia muda.'
+ ],
+ kontrol: 'Kontrol ke dokter untuk evaluasi lanjutan, terutama bila pingsan berulang. Jangan menyetir bila sering pingsan sampai diperiksa dokter.',
+ tb: [
+  'Apa yang Bapak/Ibu lakukan saat terasa mau pingsan?',
+  'Sebutkan 2 tanda pingsan yang berbahaya.'
+ ],
+ src: ['NHS: Fainting (diakses 28 Des 2026)', 'ESC Syncope Guidelines 2018'],
+ vb: 'rumah,bahaya,kontrol',
+ cat: 'Langkah saat mau pingsan, manuver kontra-tekanan, dan kriteria 999 dari NHS; NHS: setiap orang yang pingsan sebaiknya ke dokter, dan sering pingsan memengaruhi izin mengemudi. Riwayat keluarga mati mendadak dari kriteria konsul kartu.'
+},
+
+'Keracunan makanan': {
+ apa: [
+  'Keracunan makanan terjadi setelah makan makanan atau minuman yang tercemar kuman atau racunnya. Gejalanya mual, muntah, diare, dan nyeri perut, kadang demam.',
+  'Biasanya tidak berbahaya dan membaik dalam 1 minggu. Yang penting adalah mengganti cairan yang hilang.'
+ ],
+ obat: [
+  'Minum oralit sedikit-sedikit tapi sering, terutama setiap habis muntah atau mencret.',
+  'Obat antimual boleh diminum bila diresepkan, supaya bisa minum.',
+  'Antibiotik umumnya tidak diperlukan.',
+  'Jangan beri obat penghenti diare pada anak.'
+ ],
+ rumah: [
+  'Istirahat di rumah. Minum banyak, sedikit-sedikit bila mual.',
+  'Makan bila sudah bisa, mulai dari makanan lunak. Hindari makanan berlemak dan pedas.',
+  'Hindari jus buah dan minuman bersoda karena bisa memperberat diare.',
+  'Jangan memasak untuk orang lain sampai sembuh.'
+ ],
+ cegah: [
+  'Cuci tangan sebelum memasak dan makan.',
+  'Masak makanan sampai matang. Simpan sisa makanan di kulkas, jangan dibiarkan lama di suhu ruang.',
+  'Jangan makan makanan yang sudah basi, berbau, atau lewat tanggal kedaluwarsa.'
+ ],
+ bahaya: [
+  'Muntah darah atau muntah seperti ampas kopi.',
+  'Sakit kepala atau sakit perut hebat mendadak.',
+  'Bibir atau kulit pucat atau kebiruan, sesak napas berat.',
+  'Bingung atau tidak merespons seperti biasa.',
+  'Penglihatan ganda, kelopak mata turun, sulit menelan atau bicara, atau lemas yang menjalar (curiga botulisme).',
+  'Tidak bisa minum sama sekali, diare berdarah, atau tanda kurang cairan (sangat jarang kencing, lemas).'
+ ],
+ kontrol: 'Kontrol bila diare lebih dari 7 hari atau muntah lebih dari 2 hari.',
+ tb: [
+  'Bagaimana cara minum oralit bila masih mual?',
+  'Sebutkan 2 tanda yang membuat Bapak/Ibu harus segera kembali.'
+ ],
+ rawat: [
+  'Pasien dirawat karena kekurangan cairan berat atau tidak bisa minum, sehingga perlu infus.',
+  'Bila banyak orang sakit setelah makan makanan yang sama, rumah sakit akan melapor ke Puskesmas atau Dinas Kesehatan.'
+ ],
+ src: ['NHS: Food poisoning (diakses 28 Des 2026)'],
+ vb: 'apa,obat,rumah,bahaya,kontrol',
+ cat: 'Isi dari NHS (sembuh ±1 minggu; kontrol bila diare >7 hari/muntah >2 hari; tanda 999). Tanda botulisme dari kriteria konsul kartu (Sp.N). Pelaporan KLB dari kartu.'
+},
+
+'Selulitis & erisipelas': {
+ apa: [
+  'Selulitis adalah infeksi bakteri pada lapisan kulit dan jaringan di bawahnya, membuat kulit merah, bengkak, panas, dan nyeri. Kuman biasanya masuk dari luka kecil, gigitan, atau kutu air di sela jari.',
+  'Batas kemerahan sudah ditandai dengan pena. Ini untuk melihat apakah infeksi menyebar atau mengecil.',
+  'Pada 2 hari pertama minum antibiotik, kemerahan bisa sedikit melebar. Setelah itu seharusnya membaik. Kebanyakan sembuh dalam 7–10 hari.'
+ ],
+ obat: [
+  'Minum antibiotik sesuai jadwal sampai HABIS, walau sudah membaik.',
+  'Untuk nyeri pakai parasetamol atau ibuprofen sesuai takaran.'
+ ],
+ rumah: [
+  'Angkat bagian yang sakit (misalnya kaki) lebih tinggi dengan bantal untuk mengurangi bengkak.',
+  'Gerakkan sendi di dekatnya secara teratur supaya tidak kaku.',
+  'Minum cukup.',
+  'Jangan memakai stoking ketat sampai sembuh.',
+  'Perhatikan batas tanda pena: apakah merahnya keluar dari garis?'
+ ],
+ cegah: [
+  'Jaga kulit tetap bersih dan lembap. Bersihkan setiap luka kecil.',
+  'Obati kutu air atau jamur di sela jari kaki.',
+  'Pakai alas kaki dan sarung tangan saat bekerja di luar.',
+  'Penderita diabetes: periksa kaki setiap hari.'
+ ],
+ bahaya: [
+  'Demam sangat tinggi, menggigil, jantung berdebar kencang, atau napas cepat.',
+  'Muncul bercak ungu atau kehitaman, lenting berisi darah, atau kulit terasa baal.',
+  'Nyeri sangat hebat, jauh lebih berat dari tampaknya.',
+  'Pusing, pingsan, bingung, atau kulit dingin dan pucat.',
+  'Merah menyebar cepat jauh keluar dari garis tanda pena.'
+ ],
+ kontrol: 'Kontrol 2–3 hari lagi. Kembali lebih cepat bila tidak membaik setelah 2–3 hari minum antibiotik.',
+ tb: [
+  'Apa arti garis pena di sekitar kemerahan?',
+  'Kapan Bapak/Ibu harus kembali bila belum membaik?',
+  'Sebutkan 2 tanda bahaya yang perlu segera ke IGD.'
+ ],
+ rawat: [
+  'Pasien dirawat karena infeksinya luas, ada demam tinggi atau penyakit lain (misalnya diabetes), atau tidak membaik dengan obat minum.',
+  'Antibiotik diberikan lewat infus dan batas kemerahan dipantau setiap hari.',
+  'Bila ada nanah, dokter bedah mungkin perlu membukanya.'
+ ],
+ src: ['NHS: Cellulitis (diakses 28 Des 2026)', 'IDSA SSTI Guideline 2014'],
+ vb: 'apa,obat,rumah,cegah,bahaya,kontrol',
+ cat: 'Isi dari NHS (bisa memburuk 48 jam pertama; hubungi dokter bila tidak membaik 2–3 hari; sembuh 7–10 hari; tanda 999). Tanda fasiitis nekrotikans (bula hemoragik, nyeri tidak sebanding, baal) dari kriteria konsul kartu.'
+},
+
+'Otitis eksterna akut': {
+ apa: [
+  'Otitis eksterna adalah radang kulit liang telinga, sering karena telinga lembap (berenang, mandi) atau sering dikorek. Telinga nyeri, terutama bila daun telinga ditarik, gatal, dan kadang keluar cairan.',
+  'Dengan obat tetes, biasanya membaik dalam beberapa hari dan sembuh dalam sekitar 1 minggu.'
+ ],
+ obat: [
+  'Cara meneteskan: berbaring miring dengan telinga yang sakit di atas, teteskan sesuai jumlah, tekan-tekan lembut tonjolan di depan liang telinga, lalu tetap berbaring 5 menit.',
+  'Pakai tetes telinga sesuai jadwal sampai hari terakhir yang ditulis dokter, walau nyeri sudah hilang.',
+  'Bila dipasang sumbu kapas (wick) di telinga, teteskan obat ke sumbunya. Sumbu dilepas dokter atau lepas sendiri dalam 1–3 hari.',
+  'Obat nyeri sesuai takaran, terutama 1–2 hari pertama.'
+ ],
+ rumah: [
+  'Jaga telinga tetap KERING. Saat mandi, sumbat telinga dengan kapas yang diolesi vaselin.',
+  'Jangan berenang sampai sembuh.',
+  'Jangan memasukkan cotton bud, jari, atau benda lain ke telinga.',
+  'Bersihkan cairan yang keluar hanya di bagian luar dengan kapas.'
+ ],
+ cegah: [
+  'Jangan mengorek telinga. Kotoran telinga keluar sendiri.',
+  'Setelah berenang, miringkan kepala supaya air keluar dan keringkan bagian luar telinga.'
+ ],
+ bahaya: [
+  'Bengkak dan merah menyebar ke daun telinga, pipi, atau leher.',
+  'Demam tinggi atau badan terasa sangat sakit.',
+  'Nyeri sangat hebat, terutama pada penderita diabetes atau lansia.',
+  'Wajah mencong, pusing berputar, atau pendengaran turun mendadak.'
+ ],
+ kontrol: 'Kontrol bila tidak membaik dalam 3 hari setelah memakai obat tetes, atau keluhan belum hilang dalam 1 minggu.',
+ tb: [
+  'Coba jelaskan cara meneteskan obat telinga yang benar.',
+  'Bagaimana cara menjaga telinga tetap kering saat mandi?'
+ ],
+ src: ['NHS: Otitis externa (diakses 28 Des 2026)', 'AAO-HNS Acute Otitis Externa Guideline 2014'],
+ vb: 'apa,obat,rumah,kontrol',
+ cat: 'Cara meneteskan, menjaga kering (kapas + vaselin), dan kontrol 3 hari dari NHS. Tanda bahaya mengikuti kriteria konsul kartu (otitis eksterna maligna pada DM, selulitis meluas, paresis saraf) + tanda mendesak NHS.'
+},
+
+'Sinusitis akut (rinosinusitis)': {
+ apa: [
+  'Sinusitis adalah radang rongga di tulang wajah sekitar hidung (sinus), biasanya setelah pilek. Gejalanya hidung tersumbat, ingus kental, nyeri atau rasa penuh di wajah, dan penciuman berkurang.',
+  'Kebanyakan karena virus dan membaik sendiri, biasanya dalam 2–3 minggu, paling lama sekitar 4 minggu.',
+  'Antibiotik hanya diperlukan bila ada tanda infeksi bakteri.'
+ ],
+ obat: [
+  'Obat nyeri (parasetamol atau ibuprofen) sesuai takaran. Anak di bawah 16 tahun jangan diberi aspirin.',
+  'Semprot hidung pelega (dekongestan) paling lama 3–5 hari.',
+  'Bila diberi antibiotik, minum sesuai jadwal sampai habis.'
+ ],
+ rumah: [
+  'Cuci hidung dengan air garam (NaCl) beberapa kali sehari.',
+  'Hirup uap air hangat dan kompres hangat di wajah bila nyaman.',
+  'Istirahat, minum cukup, dan jangan merokok.',
+  'Hindari pemicu alergi bila punya alergi.'
+ ],
+ cegah: [
+  'Obati alergi hidung dengan baik.',
+  'Cuci tangan untuk mencegah pilek.'
+ ],
+ bahaya: [
+  'Bengkak, merah, atau nyeri di sekitar mata, atau kelopak mata bengkak sampai sulit dibuka.',
+  'Penglihatan kabur atau ganda, atau mata sulit digerakkan.',
+  'Sakit kepala sangat hebat, leher kaku, bingung, atau sangat mengantuk.',
+  'Demam tinggi dan tampak sangat sakit.',
+  'Bengkak di dahi.'
+ ],
+ kontrol: 'Kontrol bila tidak membaik setelah 3–5 hari minum antibiotik, setelah 7 hari pengobatan, atau setelah 3 minggu bila tanpa antibiotik. Juga bila sering kambuh.',
+ tb: [
+  'Berapa hari paling lama memakai semprot hidung pelega?',
+  'Sebutkan 2 tanda bahaya di sekitar mata atau kepala.'
+ ],
+ src: ['NHS: Sinusitis (diakses 28 Des 2026)', 'IDSA Rhinosinusitis Guideline 2012', 'EPOS 2020'],
+ vb: 'apa,obat,rumah,kontrol',
+ cat: 'Lama penyakit, perawatan, dan kontrol dari NHS; evaluasi 3–5 hari dari kartu. NHS tidak menyebut tanda komplikasi orbita/intrakranial; tanda bahaya disusun dari kriteria konsul kartu (EPOS 2020, belum dicocokkan ke sumber pasien).'
+},
+
+'Tension-type headache': {
+ apa: [
+  'Sakit kepala tegang terasa seperti diikat atau ditekan di kedua sisi kepala, dahi, atau tengkuk. Biasanya tidak berdenyut dan tidak disertai muntah.',
+  'Sakit kepala ini tidak menandakan penyakit berbahaya di otak. Pemicunya antara lain stres, kurang tidur, posisi duduk yang salah, mata lelah, telat makan, dan kopi.'
+ ],
+ obat: [
+  'Parasetamol atau ibuprofen sesuai takaran saat sakit kepala.',
+  'JANGAN minum obat sakit kepala terlalu sering. Batasi kurang dari 10 hari dalam sebulan. Terlalu sering justru membuat sakit kepala makin sering.'
+ ],
+ rumah: [
+  'Istirahat, olahraga ringan, peregangan leher, atau pijat ringan.',
+  'Kompres hangat atau dingin di tengkuk.',
+  'Tidur cukup dan teratur. Pakai bantal yang rendah dan padat bila tengkuk pegal.',
+  'Kurangi kopi, teh kental, dan minuman bersoda berkafein.'
+ ],
+ cegah: [
+  'Kelola stres, tidur cukup, makan teratur, dan minum cukup.',
+  'Atur posisi duduk saat bekerja dan istirahatkan mata dari layar.',
+  'Catat sakit kepala dan pemicunya.'
+ ],
+ bahaya: [
+  'Sakit kepala sangat hebat yang muncul mendadak.',
+  'Sulit bicara, sulit mengingat, bingung, atau sangat mengantuk.',
+  'Pandangan hilang, mata merah dengan nyeri hebat.',
+  'Demam tinggi dengan leher kaku atau ruam.',
+  'Sakit kepala setelah jatuh atau benturan kepala.',
+  'Anak dengan sakit kepala disertai gangguan penglihatan, sulit menelan, berjalan sempoyongan, atau terus lemas.'
+ ],
+ kontrol: 'Kontrol ke dokter bila sakit kepala muncul beberapa kali seminggu, berat, tidak membaik dengan obat dan istirahat, atau berubah sifat (berdenyut, mual, silau).',
+ tb: [
+  'Paling banyak berapa hari dalam sebulan boleh minum obat sakit kepala?',
+  'Sebutkan 2 tanda sakit kepala yang berbahaya.'
+ ],
+ src: ['NHS: Tension headaches (diakses 28 Des 2026)', 'EFNS Tension-type Headache Guideline 2010'],
+ vb: 'apa,rumah,bahaya,kontrol',
+ cat: 'Pemicu, perawatan, tanda 999, dan alasan kontrol dari NHS. Batas analgesik <10 hari/bulan dari kartu (<10–15 hari, ICHD-3); NHS tidak memberi angka.'
+},
+
+'Dermatitis kontak (iritan & alergi)': {
+ apa: [
+  'Dermatitis kontak adalah radang kulit karena bersentuhan dengan bahan yang mengiritasi atau membuat alergi, misalnya sabun, deterjen, logam (perhiasan, kancing celana), karet, kosmetik, atau tanaman.',
+  'Kulit menjadi merah, gatal, kering, kadang melenting atau basah.',
+  'Kunci sembuh adalah menemukan dan menghindari pemicunya. Bila pemicu dihindari, kulit akan pulih.'
+ ],
+ obat: [
+  'Krim atau salep steroid dioleskan tipis 1–2 kali sehari hanya di kulit yang meradang, selama yang ditulis dokter. Jangan dipakai lebih lama tanpa kontrol, apalagi di wajah dan lipatan.',
+  'Obat antigatal diminum malam hari bila sulit tidur.',
+  'Bila diberi tablet steroid, minum sesuai jumlah hari yang ditulis.'
+ ],
+ rumah: [
+  'Segera bilas kulit dengan air setelah terkena bahan pemicu.',
+  'Oleskan pelembap sesering mungkin dan banyak. Pakai pengganti sabun yang lembut.',
+  'Kompres dingin pada bagian yang basah.',
+  'Jangan menggaruk.'
+ ],
+ cegah: [
+  'Hindari bahan pemicu. Periksa label sabun dan kosmetik.',
+  'Pakai sarung tangan katun di dalam sarung tangan karet saat mencuci, lepas sesekali agar tidak berkeringat.'
+ ],
+ bahaya: [
+  'Wajah, bibir, atau mata bengkak, atau sesak napas.',
+  'Lenting luas atau kulit mengelupas.',
+  'Kulit bernanah, sangat nyeri, atau demam (curiga infeksi).'
+ ],
+ kontrol: 'Kontrol bila tidak membaik dalam 1–2 minggu, sering kambuh, atau luas. Dokter kulit bisa melakukan uji tempel untuk mencari pemicunya.',
+ tb: [
+  'Menurut Bapak/Ibu, bahan apa yang memicu ruam ini, dan bagaimana menghindarinya?',
+  'Bagaimana cara memakai krim steroid yang benar?'
+ ],
+ src: ['NHS: Contact dermatitis (diakses 28 Des 2026)', 'AAD Contact dermatitis'],
+ vb: 'apa,rumah,cegah',
+ cat: 'Penghindaran pemicu, emolien, pengganti sabun, sarung tangan katun dari NHS. Lama steroid topikal & tanda bahaya mengikuti kartu (belum dicocokkan ke sumber pasien).'
+},
+
+'Impetigo & ektima': {
+ apa: [
+  'Impetigo adalah infeksi bakteri di kulit permukaan, sering pada anak. Muncul luka atau lenting yang pecah dan meninggalkan keropeng berwarna kuning seperti madu, biasanya di sekitar hidung, mulut, atau kaki.',
+  'Sangat mudah menular lewat sentuhan, handuk, dan mainan.',
+  'Dengan pengobatan, biasanya membaik dalam beberapa hari.'
+ ],
+ obat: [
+  'Sebelum mengoles salep, bersihkan keropeng dengan sabun dan air, lalu keringkan. Oles tipis sesuai jadwal.',
+  'Cuci tangan sebelum dan sesudah mengoles salep.',
+  'Bila diberi antibiotik minum, minum sampai habis walau luka sudah membaik.'
+ ],
+ rumah: [
+  'Jangan menggaruk atau menyentuh luka. Potong kuku pendek.',
+  'Pakai handuk, sarung bantal, dan alat makan sendiri. Cuci dengan air panas.',
+  'Cuci mainan anak dengan sabun dan air hangat.',
+  'Anak tidak sekolah sampai paling tidak 24 jam setelah mulai antibiotik (lebih aman 48 jam) atau sampai luka mengering.'
+ ],
+ cegah: [
+  'Jaga kebersihan kulit dan kuku. Obati luka kecil, gigitan serangga, dan kudis supaya tidak terinfeksi.'
+ ],
+ bahaya: [
+  'Demam, atau luka cepat meluas, bengkak, merah, dan nyeri.',
+  'Kencing berwarna merah atau seperti air teh, wajah atau kelopak mata bengkak, atau kencing sedikit (1–3 minggu setelah infeksi).',
+  'Luka dalam dan bernanah (ektima).'
+ ],
+ kontrol: 'Kontrol bila tidak membaik setelah 7 hari pengobatan atau sering kambuh.',
+ tb: [
+  'Kapan anak boleh kembali ke sekolah?',
+  'Bagaimana mencegah saudara di rumah tertular?'
+ ],
+ src: ['NHS: Impetigo (diakses 28 Des 2026)', 'CDC Impetigo 2024'],
+ vb: 'apa,obat,rumah',
+ cat: 'Kebersihan & masa menular dari NHS. NHS: tidak menular 48 jam setelah mulai antibiotik; kartu: sekolah setelah 24 jam (AAP/CDC) — keduanya dicantumkan. Tanda GNAPS dari kriteria konsul kartu. Waktu kontrol belum dicocokkan.'
+},
+
+'Hand, foot and mouth disease (HFMD/flu Singapura)': {
+ apa: [
+  'Flu Singapura disebabkan virus. Muncul sariawan di mulut, bintik atau lenting di telapak tangan, telapak kaki, dan kadang bokong, disertai demam.',
+  'Biasanya sembuh sendiri dalam 7–10 hari. Tidak ada antibiotik atau obat yang menyembuhkannya.',
+  'Beberapa minggu kemudian kuku bisa terlepas. Itu tidak berbahaya dan kuku akan tumbuh kembali.'
+ ],
+ obat: [
+  'Parasetamol atau ibuprofen sesuai takaran untuk demam dan nyeri mulut, supaya anak mau makan dan minum.'
+ ],
+ rumah: [
+  'Beri minuman dingin. Hindari minuman asam seperti jus jeruk.',
+  'Beri makanan lunak dan dingin (misalnya bubur, puding, yogurt). Hindari makanan panas, asin, dan pedas.',
+  'Anak di rumah selama masih demam dan terlalu sakit untuk sekolah.'
+ ],
+ cegah: [
+  'Cuci tangan sesering mungkin, terutama setelah mengganti popok.',
+  'Jangan berbagi handuk, gelas, dan alat makan. Buang tisu bekas segera.',
+  'Penularan paling mudah pada 5 hari pertama sakit.'
+ ],
+ bahaya: [
+  'Anak tidak mau minum dan jarang kencing.',
+  'Demam sangat tinggi atau menggigil.',
+  'Sangat mengantuk, sulit dibangunkan, rewel terus, atau tersentak-sentak saat tidur.',
+  'Muntah berulang, tangan atau kaki gemetar atau lemah, jalan sempoyongan.',
+  'Napas cepat, sesak, atau tangan dan kaki dingin dan pucat.'
+ ],
+ kontrol: 'Kontrol bila demam lebih dari 3 hari atau anak tampak makin sakit.',
+ tb: [
+  'Makanan dan minuman apa yang sebaiknya diberikan?',
+  'Sebutkan 2 tanda yang membuat anak harus segera dibawa kembali.'
+ ],
+ src: ['NHS: Hand, foot and mouth disease (diakses 28 Des 2026)', 'WHO WPRO Guide to clinical management of HFMD 2011'],
+ vb: 'apa,obat,rumah,cegah',
+ cat: 'Lama penyakit, perawatan, & penularan dari NHS (NHS: anak boleh sekolah begitu merasa baik, tidak perlu menunggu lenting sembuh; kartu: sampai demam turun & lesi kering). Tanda neurologis/kardiorespirasi (enterovirus 71) dari kriteria konsul kartu/WHO WPRO, belum dicocokkan langsung. Waktu kontrol belum dicocokkan.'
+},
+
+'Campak (morbili)': {
+ apa: [
+  'Campak adalah infeksi virus yang sangat menular. Diawali demam, batuk, pilek, dan mata merah, lalu muncul ruam merah dari wajah ke seluruh tubuh.',
+  'Biasanya mulai membaik dalam sekitar 1 minggu, tetapi bisa menimbulkan komplikasi seperti radang paru, diare, radang telinga, dan radang otak, terutama pada anak kurang gizi.',
+  'Menular sejak 4 hari sebelum sampai 4 hari sesudah ruam muncul.'
+ ],
+ obat: [
+  'Vitamin A diberikan 1 kali sehari selama 2 hari sesuai usia. Ini penting untuk mencegah kerusakan mata dan mengurangi komplikasi.',
+  'Parasetamol atau ibuprofen sesuai takaran untuk demam.',
+  'Antibiotik hanya bila dokter menemukan infeksi bakteri.'
+ ],
+ rumah: [
+  'Istirahat dan minum banyak. Beri makan sedikit-sedikit tapi sering.',
+  'Bersihkan kotoran mata dengan kapas yang dibasahi air matang dingin.',
+  'Tetap di rumah, tidak sekolah atau bekerja, paling tidak 4 hari sejak ruam muncul.'
+ ],
+ cegah: [
+  'Imunisasi campak-rubela (MR) sesuai jadwal adalah perlindungan terbaik.',
+  'Jauhkan pasien dari bayi, ibu hamil, dan orang dengan daya tahan tubuh lemah. Mereka yang sempat kontak perlu segera konsultasi ke dokter.',
+  'Anggota keluarga yang belum imunisasi lengkap tanyakan ke Puskesmas.'
+ ],
+ bahaya: [
+  'Kejang.',
+  'Sesak napas berat, napas cepat, atau tidak bisa bicara.',
+  'Sangat mengantuk, tidak bisa tetap terjaga, bingung, atau lemas terkulai.',
+  'Ruam yang tidak memudar saat ditekan gelas.',
+  'Leher kaku atau silau.',
+  'Tidak mau makan atau minum, atau jarang kencing.',
+  'Diare berat, atau demam tidak turun dengan obat.'
+ ],
+ kontrol: 'Kontrol bila demam tidak turun dengan obat atau anak tampak makin sakit. Sebelum datang ke fasilitas kesehatan, beri tahu bahwa anak sakit campak supaya disiapkan ruang terpisah.',
+ tb: [
+  'Berapa lama anak harus tinggal di rumah?',
+  'Siapa saja yang harus dijauhkan dari anak?',
+  'Sebutkan 3 tanda bahaya.'
+ ],
+ rawat: [
+  'Pasien dirawat di ruang isolasi karena campak sangat menular lewat udara.',
+  'Pasien dirawat karena ada komplikasi seperti radang paru, diare berat, atau gizi kurang.',
+  'Pengunjung dibatasi. Bayi, ibu hamil, dan yang belum imunisasi sebaiknya tidak menjenguk.'
+ ],
+ src: ['NHS: Measles (diakses 28 Des 2026)', 'WHO Measles fact sheet', 'Kemenkes Pedoman Surveilans Campak-Rubela'],
+ vb: 'apa,rumah,cegah,bahaya',
+ cat: 'Masa menular, perawatan, kontak berisiko, dan tanda 999 dari NHS. Vitamin A 2 hari sesuai kartu (WHO). Wajib lapor surveilans (kartu).'
+},
+
+"Bell's palsy": {
+ apa: [
+  'Bell\'s palsy adalah kelumpuhan sementara saraf wajah di satu sisi. Akibatnya wajah mencong, mata sulit menutup, dan sudut mulut turun.',
+  'Ini BUKAN stroke. Pemeriksaan tidak menemukan tanda stroke: lengan dan tungkai tetap kuat dan bicara jelas.',
+  'Kebanyakan orang pulih, biasanya mulai membaik dalam 3 minggu dan pulih dalam 6 bulan, kadang lebih lama.'
+ ],
+ obat: [
+  'Minum tablet steroid sesuai jadwal selama 10 hari (dosis bisa menurun di akhir). Jangan berhenti mendadak. Lebih efektif bila dimulai dalam 3 hari sejak gejala.',
+  'Bila diberi obat antivirus, minum bersama steroid sampai habis.'
+ ],
+ rumah: [
+  'Lindungi mata yang sulit menutup: tetes air mata buatan beberapa kali sehari, salep atau gel mata di malam hari.',
+  'Saat tidur, tutup kelopak mata dengan plester khusus sesuai petunjuk.',
+  'Pakai kacamata saat keluar rumah untuk melindungi dari debu dan angin.',
+  'Latih otot wajah di depan cermin: mengangkat alis, menutup mata, tersenyum, mengembungkan pipi.',
+  'Makan dan minum pelan-pelan dari sisi yang sehat.'
+ ],
+ cegah: [
+  'Bell\'s palsy umumnya tidak bisa dicegah.'
+ ],
+ bahaya: [
+  'Lengan atau tungkai lemah, tidak bisa mengangkat kedua lengan dan menahannya.',
+  'Bicara pelo atau sulit bicara.',
+  'Pandangan ganda, sakit kepala hebat, atau pusing berputar hebat.',
+  'Mata merah, nyeri, atau penglihatan kabur.',
+  'Lenting di telinga atau mulut, atau kedua sisi wajah lumpuh.'
+ ],
+ kontrol: 'Kontrol bila belum ada perbaikan setelah 3 minggu, atau lebih cepat bila mata merah atau nyeri.',
+ tb: [
+  'Bagaimana cara melindungi mata saat tidur?',
+  'Apa bedanya dengan stroke, dan tanda apa yang membuat Bapak/Ibu harus segera kembali?'
+ ],
+ src: ['NHS: Bell\'s palsy (diakses 28 Des 2026)', 'AAO-HNS Bell\'s Palsy Guideline 2013'],
+ vb: 'apa,obat,rumah,bahaya,kontrol',
+ cat: 'Pemulihan (6 bulan; kontrol bila tidak membaik 3 minggu), steroid 10 hari mulai ≤72 jam, perawatan mata, dan tanda stroke dari NHS. Kacamata & latihan wajah belum dicocokkan. Lenting telinga = Ramsay Hunt, bilateral = atipik (kriteria konsul kartu).'
+},
+
+'Benda asing di hidung & telinga': {
+ apa: [
+  'Benda kecil di hidung atau telinga sering terjadi pada anak. Benda sudah dikeluarkan atau sedang ditangani dokter.',
+  'Benda yang tertinggal lama bisa menimbulkan bau, keluar cairan, atau infeksi.',
+  'Baterai kancing dan magnet sangat berbahaya karena bisa membakar jaringan dalam beberapa jam.'
+ ],
+ obat: [
+  'Bila diberi tetes atau salep, pakai sesuai petunjuk.'
+ ],
+ rumah: [
+  'Jangan mencoba mengeluarkan sendiri benda di hidung atau telinga dengan pinset, cotton bud, atau jari. Benda bisa terdorong lebih dalam.',
+  'Bila serangga masuk telinga dan gendang telinga tidak bermasalah, bisa diteteskan sedikit minyak sayur untuk mematikannya, lalu segera ke dokter.'
+ ],
+ cegah: [
+  'Simpan benda kecil, manik-manik, kacang, baterai kancing, dan magnet jauh dari jangkauan anak.',
+  'Periksa mainan, remote, dan jam: pastikan tutup baterainya kuat.'
+ ],
+ bahaya: [
+  'Anak menelan atau memasukkan baterai kancing atau magnet: segera ke IGD.',
+  'Sesak napas, batuk terus, atau napas berbunyi (benda bisa masuk saluran napas).',
+  'Mimisan yang tidak berhenti, nyeri hebat, atau keluar darah dari telinga.',
+  'Demam, bengkak, atau keluar cairan berbau dari hidung atau telinga.'
+ ],
+ kontrol: 'Kontrol bila keluar cairan atau bau dari hidung atau telinga setelah benda dikeluarkan, atau bila dokter belum berhasil mengeluarkannya dan menjadwalkan ke dokter THT.',
+ tb: [
+  'Benda apa saja yang paling berbahaya bila masuk hidung, telinga, atau tertelan?',
+  'Apa yang sebaiknya tidak dilakukan di rumah bila ini terjadi lagi?'
+ ],
+ src: ['MSD Manual Professional 2025–2026 (benda asing hidung & telinga)', 'AAP: button battery safety'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber untuk pasien. Bahaya baterai kancing/magnet sesuai kartu (MSD). Minyak untuk serangga: kartu menyebut lidokain/alkohol/minyak mineral oleh tenaga kesehatan; saran minyak di rumah belum dicocokkan, hapus bila tidak sesuai kebiasaan RS.'
+},
+
+'Hemoroid (termasuk trombosis eksterna)': {
+ apa: [
+  'Wasir (ambeien) adalah pelebaran pembuluh darah di sekitar dubur. Bisa menyebabkan benjolan, gatal, nyeri, dan darah segar saat BAB.',
+  'Pemicunya sering sembelit, mengejan keras, duduk lama di toilet, kehamilan, dan kurang serat.',
+  'Kebanyakan membaik dengan perawatan di rumah dalam beberapa hari.'
+ ],
+ obat: [
+  'Untuk nyeri pakai parasetamol. Hindari obat nyeri yang mengandung kodein karena membuat sembelit. Jangan minum ibuprofen bila wasir berdarah.',
+  'Salep atau supositoria wasir dipakai sesuai petunjuk, biasanya tidak lebih dari 1 minggu.',
+  'Obat pelunak BAB diminum sesuai resep.'
+ ],
+ rumah: [
+  'Makan banyak serat (sayur, buah, roti gandum) dan minum air cukup supaya BAB lunak.',
+  'Berendam di air hangat (duduk di baskom) sekitar 10 menit setelah BAB untuk mengurangi nyeri dan gatal. Keringkan dengan menepuk lembut.',
+  'Kompres es dibungkus kain untuk nyeri.',
+  'Bila benjolan keluar, coba dorong masuk perlahan.',
+  'Jangan menahan BAB, jangan mengejan keras, dan jangan duduk lama di toilet (termasuk main HP).'
+ ],
+ cegah: [
+  'Makan serat dan minum cukup setiap hari.',
+  'Olahraga teratur. Kurangi alkohol dan kopi.'
+ ],
+ bahaya: [
+  'Perdarahan banyak, ada gumpalan darah besar, atau tidak berhenti.',
+  'Nyeri sangat hebat.',
+  'Demam atau menggigil, atau keluar nanah.',
+  'Benjolan keras, kebiruan, dan tidak bisa dimasukkan kembali.',
+  'Lemas, pusing, atau pucat.'
+ ],
+ kontrol: 'Kontrol bila tidak membaik dengan perawatan di rumah dalam 1 minggu, sering kambuh, atau ada perubahan kebiasaan BAB. Darah dari dubur pada usia di atas 40–50 tahun perlu diperiksa lebih lanjut.',
+ tb: [
+  'Apa yang Bapak/Ibu makan dan minum supaya BAB lunak?',
+  'Apa saja kebiasaan di toilet yang harus dihindari?',
+  'Sebutkan 2 tanda yang membuat Bapak/Ibu harus segera ke IGD.'
+ ],
+ src: ['NHS: Piles (haemorrhoids) (diakses 28 Des 2026)', 'ASCRS Hemorrhoids Guideline 2018'],
+ vb: 'apa,obat,rumah,cegah,bahaya',
+ cat: 'Perawatan, larangan kodein/ibuprofen saat berdarah, dan tanda IGD dari NHS. Lama pemakaian salep ≤1 minggu & evaluasi perdarahan usia >40–50 th belum dicocokkan. Benjolan keras kebiruan = trombosis/strangulasi (kriteria konsul kartu).'
+},
+
+'Disentri (basiler & amuba)': {
+ apa: [
+  'Disentri adalah diare berdarah atau berlendir karena kuman yang merusak dinding usus besar. Sering disertai demam, mulas, dan rasa ingin BAB terus.',
+  'Penularannya lewat tangan, makanan, atau air yang tercemar tinja.',
+  'Hal terpenting adalah mencegah kekurangan cairan dan minum antibiotik yang tepat.'
+ ],
+ obat: [
+  'Oralit diminum setiap habis BAB. Untuk anak, zinc 1 kali sehari selama 10 hari.',
+  'Minum antibiotik sesuai jadwal sampai habis.',
+  'JANGAN minum obat penghenti diare (misalnya loperamid). Obat itu menahan kuman di usus.'
+ ],
+ rumah: [
+  'Minum banyak dan tetap makan, porsi kecil tapi sering. ASI diteruskan.',
+  'Cuci tangan dengan sabun setelah BAB dan sebelum menyiapkan makanan atau makan.',
+  'Tidak bekerja, sekolah, atau ke penitipan anak sampai 48 jam setelah diare berhenti.',
+  'Jangan menyiapkan makanan untuk orang lain selama sakit.'
+ ],
+ cegah: [
+  'Cuci tangan pakai sabun, minum air matang, dan makan makanan yang dimasak matang.',
+  'Gunakan jamban yang bersih.'
+ ],
+ bahaya: [
+  'Tanda kurang cairan: sangat lemas, mata cekung, sangat haus atau tidak bisa minum, jarang kencing.',
+  'Demam tinggi, kejang, atau sangat mengantuk.',
+  'Darah dalam tinja makin banyak, atau nyeri perut makin hebat.',
+  'Kencing sangat sedikit, wajah pucat, atau bengkak di wajah dan kaki.',
+  'Tidak membaik setelah 2 hari minum antibiotik.'
+ ],
+ kontrol: 'Kontrol 2 hari lagi, atau lebih cepat bila memburuk.',
+ tb: [
+  'Mengapa obat penghenti diare tidak boleh diminum?',
+  'Kapan boleh kembali bekerja atau sekolah?',
+  'Sebutkan 2 tanda kekurangan cairan.'
+ ],
+ src: ['NHS: Dysentery (diakses 28 Des 2026)', 'WHO Pocket Book of Hospital Care for Children 2013', 'Kemenkes MTBS 2022'],
+ vb: 'apa,obat,rumah',
+ cat: 'Pencegahan dehidrasi, larangan obat antidiare, dan libur 48 jam setelah diare berhenti dari NHS. Evaluasi 2 hari dari WHO Pocket Book (belum dicocokkan ulang). Tanda HUS (oliguria, pucat, edema) dari kriteria konsul kartu.'
+},
+
+'Hepatitis A': {
+ apa: [
+  'Hepatitis A adalah radang hati karena virus yang menular lewat makanan, minuman, atau tangan yang tercemar tinja.',
+  'Gejalanya lemas, mual, tidak nafsu makan, nyeri perut kanan atas, kencing seperti teh, mata dan kulit kuning.',
+  'Hampir semua sembuh sendiri, biasanya dalam kurang dari 2 bulan. Tidak menjadi penyakit hati menahun.'
+ ],
+ obat: [
+  'Tidak ada obat pembunuh virusnya. Yang penting istirahat dan cukup makan dan minum.',
+  'Jangan minum jamu, suplemen, atau obat-obatan tanpa tanya dokter, karena bisa membebani hati.',
+  'Parasetamol hanya dalam jumlah kecil sesuai anjuran dokter.'
+ ],
+ rumah: [
+  'Istirahat sesuai kemampuan. Tidak perlu tirah baring total.',
+  'Makan seperti biasa, porsi kecil tapi sering. Tidak perlu pantang makanan khusus.',
+  'Jangan minum alkohol.',
+  'Cuci tangan dengan sabun setelah dari toilet dan sebelum makan atau menyiapkan makanan. Jangan menyiapkan makanan untuk orang lain.'
+ ],
+ cegah: [
+  'Vaksin hepatitis A adalah pencegahan terbaik. Anggota keluarga yang belum divaksin dan baru kontak, tanyakan ke dokter tentang vaksinasi dalam 2 minggu.',
+  'Minum air matang dan cuci tangan.'
+ ],
+ bahaya: [
+  'Muntah terus sehingga tidak bisa makan atau minum.',
+  'Sangat mengantuk, bingung, gelisah, atau perilaku berubah.',
+  'Mudah berdarah: gusi, hidung, memar, muntah darah, atau BAB hitam.',
+  'Kuning makin pekat dan perut membesar atau kaki bengkak.'
+ ],
+ kontrol: 'Kontrol sesuai jadwal untuk cek fungsi hati, biasanya 1–2 minggu, atau lebih cepat bila memburuk.',
+ tb: [
+  'Bagaimana penyakit ini menular, dan bagaimana mencegah keluarga tertular?',
+  'Sebutkan 2 tanda bahaya yang membuat Bapak/Ibu harus segera kembali.'
+ ],
+ src: ['CDC: About Hepatitis A (diakses 28 Des 2026)', 'CDC Pink Book 2024 (profilaksis pascapajanan)'],
+ vb: 'apa,cegah',
+ cat: 'Cara penularan, lama gejala (<2 bulan), menular sampai 2 minggu sebelum gejala dari CDC. Profilaksis kontak ≤2 minggu & larangan alkohol/hepatotoksik dari kartu. Tanda gagal hati dari kriteria konsul kartu. Waktu kontrol belum dicocokkan.'
+},
+
+'Kecacingan (askariasis, cacing tambang, trikuriasis)': {
+ apa: [
+  'Cacingan terjadi karena telur cacing tertelan dari tanah, tangan, atau makanan yang kotor, atau larva cacing tambang masuk lewat kulit kaki yang tidak beralas.',
+  'Cacing di usus mencuri gizi dan menghisap darah, sehingga anak bisa kurang darah, kurus, lemas, sulit konsentrasi, dan perut buncit.'
+ ],
+ obat: [
+  'Obat cacing (albendazol atau mebendazol) diminum sesuai petunjuk: dosis tunggal atau selama 3 hari, tergantung jenis cacing.',
+  'Tablet albendazol bisa dikunyah atau dihaluskan untuk anak.',
+  'Bila diberi tablet penambah darah, minum sesuai jadwal.',
+  'Ibu hamil: beri tahu dokter, karena tidak semua obat cacing boleh.'
+ ],
+ rumah: [
+  'Cuci tangan dengan sabun sebelum makan dan setelah BAB atau bermain tanah.',
+  'Potong kuku pendek dan bersih.',
+  'Pakai alas kaki saat keluar rumah.',
+  'Cuci sayur dan buah dengan air bersih, masak makanan sampai matang.'
+ ],
+ cegah: [
+  'BAB di jamban. Jangan BAB sembarangan.',
+  'Minum obat cacing berkala sesuai program Kemenkes (anak usia sekolah, biasanya 1–2 kali setahun).'
+ ],
+ bahaya: [
+  'Perut kembung keras, muntah terus (apalagi muntah berwarna hijau atau keluar cacing), dan tidak bisa BAB atau buang angin.',
+  'Nyeri perut hebat.',
+  'Sangat pucat, lemas, atau sesak.',
+  'Kulit atau mata kuning dengan nyeri perut kanan atas.'
+ ],
+ kontrol: 'Kontrol bila keluhan tidak membaik dalam 2–3 minggu atau anak tetap pucat dan lemas.',
+ tb: [
+  'Bagaimana telur cacing bisa masuk ke tubuh?',
+  'Sebutkan 3 kebiasaan untuk mencegah cacingan.'
+ ],
+ src: ['WHO Soil-transmitted helminth infections fact sheet', 'Permenkes 15/2017 Penanggulangan Cacingan', 'CDC Soil-transmitted helminths'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber untuk pasien; disusun dari kartu (dosis albendazol/mebendazol, pirantel saat hamil, obstruksi → Sp.B). Jadwal POPM cacingan Kemenkes perlu dicek ulang.'
+},
+
+'Malaria (tanpa komplikasi)': {
+ apa: [
+  'Malaria disebabkan parasit yang ditularkan gigitan nyamuk Anopheles, biasanya malam hari. Gejalanya demam tinggi, menggigil, berkeringat, sakit kepala, dan pegal.',
+  'Malaria bisa sembuh total bila obat diminum lengkap. Bila tidak lengkap, bisa kambuh atau menjadi berat.'
+ ],
+ obat: [
+  'Minum obat malaria (DHP) 1 kali sehari selama 3 hari sesuai jumlah tablet yang ditulis untuk berat badan, sampai habis.',
+  'Minum juga primakuin sesuai resep: 1 hari saja untuk jenis falsiparum, atau 14 hari untuk jenis vivaks. Jangan berhenti walau sudah sehat.',
+  'Bila muntah dalam 30 menit setelah minum obat, ulangi dosisnya dan kabari dokter.',
+  'Bila kencing berubah menjadi gelap seperti teh atau kulit tampak kuning setelah minum primakuin, hentikan dan segera ke dokter.',
+  'Parasetamol untuk demam.'
+ ],
+ rumah: [
+  'Istirahat dan minum banyak.',
+  'Tidur memakai kelambu supaya nyamuk tidak menularkan ke keluarga.'
+ ],
+ cegah: [
+  'Tidur memakai kelambu berinsektisida, pakai losion anti nyamuk, dan pakaian tertutup di malam hari.',
+  'Bersihkan genangan air dan semak di sekitar rumah.',
+  'Bila keluarga ada yang demam, segera periksa darah.'
+ ],
+ bahaya: [
+  'Kejang, sangat mengantuk, bingung, atau tidak sadar.',
+  'Tidak bisa minum atau muntah terus sehingga obat tidak masuk.',
+  'Mata atau kulit kuning, atau kencing seperti teh atau sangat sedikit.',
+  'Sesak napas.',
+  'Perdarahan (gusi, hidung, muntah atau BAB berdarah) atau sangat pucat.',
+  'Sangat lemas sampai tidak bisa duduk atau berdiri.'
+ ],
+ kontrol: 'Kontrol untuk periksa darah ulang pada hari ke-3, 7, 14, 21, dan 28 sesuai jadwal dari petugas, walau sudah merasa sehat.',
+ tb: [
+  'Berapa hari obat malaria diminum, dan primakuin berapa hari?',
+  'Apa yang dilakukan bila muntah setelah minum obat?',
+  'Kapan jadwal periksa darah berikutnya?'
+ ],
+ rawat: [
+  'Pasien dirawat karena ada tanda malaria berat atau tidak bisa minum obat.',
+  'Obat malaria (artesunat) diberikan lewat suntikan atau infus, lalu dilanjutkan obat minum bila membaik.',
+  'Gula darah, kencing, dan kesadaran dipantau ketat.'
+ ],
+ src: ['Kemenkes: Buku Saku Tatalaksana Kasus Malaria 2023', 'WHO Guidelines for Malaria 2025'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber untuk pasien; disusun dari kartu (DHP 3 hari, primakuin 1/14 hari, evaluasi H3–H28) dan kriteria malaria berat. Aturan muntah <30 menit & tanda hemolisis primakuin dari WHO (belum dicocokkan ulang).'
+},
+
+'Leptospirosis': {
+ apa: [
+  'Leptospirosis disebabkan bakteri dari kencing hewan, terutama tikus. Bakteri masuk lewat luka, mata, atau mulut saat terkena air banjir, genangan, atau lumpur yang tercemar.',
+  'Gejalanya demam mendadak, sakit kepala, nyeri otot terutama betis, dan mata merah.',
+  'Dengan antibiotik dini, sebagian besar sembuh. Sebagian kecil bisa menjadi berat dan mengenai ginjal, hati, dan paru.'
+ ],
+ obat: [
+  'Minum antibiotik sesuai jadwal sampai HABIS, walau sudah merasa baik.',
+  'Doksisiklin diminum dengan segelas penuh air dan dalam posisi tegak, jangan langsung berbaring.',
+  'Parasetamol untuk demam dan nyeri.'
+ ],
+ rumah: [
+  'Istirahat dan minum cukup.',
+  'Perhatikan jumlah kencing setiap hari.'
+ ],
+ cegah: [
+  'Hindari berjalan di air banjir atau genangan tanpa sepatu bot. Bila terpaksa, tutup luka dengan plester tahan air dan segera mandi setelahnya.',
+  'Cuci tangan dengan sabun setelah memegang hewan atau bekerja di sawah atau selokan.',
+  'Basmi tikus dan simpan makanan tertutup.',
+  'Jangan minum air sungai atau air yang tidak dimasak.'
+ ],
+ bahaya: [
+  'Mata atau kulit kuning.',
+  'Kencing sangat sedikit atau tidak kencing.',
+  'Sesak napas, nyeri dada, atau batuk darah.',
+  'Bengkak di kaki atau tangan.',
+  'Perdarahan (gusi, hidung, bintik merah, BAB hitam).',
+  'Sangat mengantuk atau bingung.'
+ ],
+ kontrol: 'Kontrol 2–3 hari lagi untuk memastikan demam membaik dan kencing cukup, atau lebih cepat bila ada tanda bahaya.',
+ tb: [
+  'Bagaimana penyakit ini bisa tertular?',
+  'Sebutkan 3 tanda bahaya yang membuat Bapak/Ibu harus segera kembali.'
+ ],
+ rawat: [
+  'Pasien dirawat karena leptospirosis berat: kuning, gangguan ginjal, perdarahan, atau sesak.',
+  'Antibiotik diberikan lewat infus dan jumlah kencing dihitung ketat. Sebagian pasien perlu cuci darah sementara bila ginjal terganggu.'
+ ],
+ src: ['NHS: Leptospirosis (diakses 28 Des 2026)', 'MSD Manual 2025', 'Kemenkes Petunjuk Teknis Pengendalian Leptospirosis'],
+ vb: 'apa,obat,cegah,bahaya',
+ cat: 'Cara penularan, pencegahan, tanda mendesak (kuning, tidak bisa kencing, sesak, nyeri dada, bengkak), & habiskan antibiotik dari NHS. Perdarahan & penurunan kesadaran dari kriteria konsul kartu. Waktu kontrol belum dicocokkan.'
 }
 
 });

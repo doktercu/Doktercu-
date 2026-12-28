@@ -256,6 +256,7 @@ const ITEMS = [
  tx: [
   ['PILIH REPERFUSI: PCI primer bila dapat dikerjakan; target <90 menit dari KMP.', 'PNPK', 1],
   ['Bila PCI primer tidak mungkin <120 menit dari KMP dan onset <12 jam → fibrinolisis, mulai <30 menit dari KMP (target bolus litik).', 'PNPK', 1],
+  ['Titik awal berbeda antarpedoman: PNPK 2026 mengukur dari kontak medis pertama (bolus litik <30 menit). Target ESC "bolus litik ≤10 menit sejak diagnosis STEMI" (dipakai di kartu SKA) dihitung dari saat diagnosis; teks lengkap ESC 2023 belum bisa saya baca untuk mencocokkannya. Kedua target bisa dipenuhi bersamaan: secepatnya setelah diagnosis.', '', 0],
   ['Setelah fibrinolisis: segera transfer ke sentra PCI. Berhasil (resolusi ST ≥50% dalam 60–90 menit) → angiografi 2–24 jam. Gagal (resolusi <50%), hemodinamik/elektrik tidak stabil, iskemia memburuk, atau nyeri menetap → PCI rescue. Re-oklusi: angiografi segera; fibrinolisis ulang tidak dianjurkan.', 'PNPK', 1],
   ['Konsul Sp.JP segera untuk semua STEMI (aktifkan cath lab/jejaring); triase reperfusi darurat tanpa menunggu troponin.', 'ESC23', 1],
  ]},

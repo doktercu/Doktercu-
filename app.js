@@ -345,7 +345,8 @@ function tlHTML(p) {
   const L = (window.LANGKAH || {})[p.n];
   if (!L || !L.tl) return `<ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
   let k = 0;
-  return L.tl.map((t, j) => `<div class="fase"><div class="fh">${j + 1}. ${esc(t.f.replace(/^\d+\.\s*/, ""))}</div><ol start="${k + 1}">${t.l.map(x => (k++, `<li>${esc(x)}</li>`)).join('')}</ol></div>`).join('');
+  const ab = p._gd && !/TTV/.test(JSON.stringify(L.tl[0])) ? `<div class="meta" style="margin:4px 0 2px">Pasien gawat: mulai dengan TTV lengkap (RR 1 menit, nadi, TD, suhu, SpO2, kesadaran) dan survei ABCDE, lalu ikuti langkah di bawah.</div>` : '';
+  return ab + L.tl.map((t, j) => `<div class="fase"><div class="fh">${j + 1}. ${esc(t.f.replace(/^\d+\.\s*/, ""))}</div><ol start="${k + 1}">${t.l.map(x => (k++, `<li>${esc(x)}</li>`)).join('')}</ol></div>`).join('');
 }
 function pjHTML(p) {
   const L = (window.LANGKAH || {})[p.n];
@@ -409,7 +410,7 @@ function rAlat() {
   const q = norm(st.q.trim());
   const S = SKOR.map((s, i) => [s, i]).filter(([s]) => !q || norm(s.n).includes(q));
   const H = HIT.filter(h => !q || norm(h.n).includes(q));
-  const TL = {hitung: ['🧮', 'Kalkulator klinis', 'transfusi, insulin, elektrolit, diet, luka bakar, dehidrasi'], komorbid: ['⚖️', 'Pasien dengan komorbid', 'penyesuaian terapi pada gagal jantung, CKD/dialisis, DM, dll.'], ekg: ['💓', 'Panduan baca EKG', 'langkah sistematis, SKA, aritmia']};
+  const TL = {hitung: ['🧮', 'Kalkulator klinis', 'transfusi, insulin, elektrolit, diet, luka bakar, dehidrasi'], komorbid: ['⚖️', 'Pasien dengan komorbid', 'penyesuaian terapi pada gagal jantung, CKD/dialisis, DM, dll.'], ekg: ['💓', 'Panduan baca EKG', 'langkah sistematis, SKA, aritmia'], obgin: ['🤰', 'Alat obgin', 'usia kehamilan/HPL, MgSO4, obat hamil & menyusui']};
   const X = Object.keys(R).filter(k => !CORE_T.includes(k));
   const LUKA = `<a class="tile" href="https://claude.ai/artifact/9gfnZuWhLNAhwYPLMuJMNf" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><span class="ti">📷</span><span><b>Foto luka → DD</b><small>Butuh internet dan masuk ke claude.ai.</small></span></a>`;
   const xt = !q ? `<h3 class="gh">Alat lain</h3><div class="tiles">${X.map(k => {const t = TL[k] || ['📎', k, '']; return `<a class="tile" href="#${esc(k)}" style="text-decoration:none;color:inherit"><span class="ti">${t[0]}</span><span><b>${esc(t[1])}</b><small>${esc(t[2])}</small></span></a>`}).join('')}${LUKA}</div><h3 class="gh">Skor klinis</h3>` : '';

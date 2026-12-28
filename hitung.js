@@ -614,7 +614,7 @@ function rHitung() {
   const q = D.norm(D.st.q || '').trim();
   const list = SEC.filter(s => !q || D.norm(s[2] + ' ' + s[3] + ' ' + s[5]).includes(q));
   const cur = S._sec && SEC.some(s => s[0] === S._sec) ? S._sec : 'infus';
-  $('view').innerHTML = `<div class="tiles" id="hcTiles">${list.map(s => `<button class="tile" data-hsec="${s[0]}"${s[0] === cur ? ' style="border-color:var(--teal);box-shadow:0 0 0 2px var(--teal) inset"' : ''}><span class="ti">${s[1]}</span><span><b>${esc(s[2])}</b><small>${esc(s[3])}</small></span></button>`).join('')}</div>
+  $('view').innerHTML = `<div class="chips" id="hcTiles">${list.map(s => `<button class="chip${s[0] === cur ? ' on' : ''}" data-hsec="${s[0]}">${s[1]} ${esc(s[2])}</button>`).join('')}</div>${list.length ? '' : '<div class="empty">Tidak ada kalkulator yang cocok.</div>'}
    <div class="card" style="margin-top:10px"><div class="f">
      ${inp('pxU', 'Usia', '', 'mis. 2')}${sel('pxUs', 'Satuan usia', [['th', 'tahun'], ['bl', 'bulan']], 'th')}${sel('pxLP', 'Jenis kelamin', [['L', 'Laki-laki'], ['P', 'Perempuan']], 'L')}${sel('pxF', 'Set infus makro', [['20', '20 tetes/mL'], ['15', '15 tetes/mL']], '20')}
    </div><div class="meta" id="hcPx"></div></div>
