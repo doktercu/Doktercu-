@@ -803,5 +803,29 @@ window.VER_ISI = {
 "Tuli mendadak (sensorineural)": [
 "pato+px+rj",
 "MSD Sudden Hearing Loss"
+],
+"TIA (transient ischemic attack)": [
+"pato+px+rj",
+"MSD TIA (2026)"
+],
+"Mielitis transversa akut": [
+"pato+px+rj",
+"MSD Acute Transverse Myelitis (2025)"
+],
+"Koma / penurunan kesadaran (pendekatan awal)": [
+"pato+px+rj",
+"MSD Coma (2026)"
+],
+"Percobaan bunuh diri & self-harm": [
+"pato+px+rj",
+"MSD Suicidal Behavior (2026)"
+],
+"Kekerasan pada anak & KDRT": [
+"pato+px",
+"MSD Child Maltreatment (2026)"
+],
+"PTSD & reaksi stres akut": [
+"pato+px+rj",
+"MSD PTSD (2026)"
 ]
 };

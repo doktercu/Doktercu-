@@ -495,5 +495,37 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Tortikolis akut": {
 "sp": "Tidak perlu (Sp.OT/Sp.THT bila curiga trauma/abses)",
 "ks": "Umumnya tidak perlu konsul; segera bila trauma, abses, atau defisit neurologis."
+},
+"TIA (transient ischemic attack)": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N; rawat bila ABCD2 ≥4 atau AF/stenosis karotis."
+},
+"Mielitis transversa akut": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N segera (rawat); Sp.BS bila kompresi."
+},
+"Koma / penurunan kesadaran (pendekatan awal)": {
+"sp": "Sp.N / Sp.BS",
+"ks": "Konsul segera Sp.N/Sp.BS sesuai penyebab + ICU."
+},
+"Percobaan bunuh diri & self-harm": {
+"sp": "Sp.KJ",
+"ks": "Konsul Sp.KJ (wajib sebelum pulang); rawat dengan pengawasan."
+},
+"Kekerasan pada anak & KDRT": {
+"sp": "Sp.A / Sp.FM",
+"ks": "Konsul Sp.A/Sp.OG + Sp.FM; rawat bila keselamatan tidak terjamin."
+},
+"PTSD & reaksi stres akut": {
+"sp": "Sp.KJ",
+"ks": "Kontrol poli Sp.KJ; segera bila ide bunuh diri."
+},
+"Insomnia": {
+"sp": "Tidak perlu (Sp.KJ bila terkait gangguan jiwa)",
+"ks": "Tidak perlu konsul; poli Sp.KJ bila kronik/terkait gangguan jiwa."
+},
+"Neuropati perifer & nyeri neuropatik": {
+"sp": "Sp.N",
+"ks": "Kontrol poli Sp.N; segera bila kelemahan progresif."
 }
 });

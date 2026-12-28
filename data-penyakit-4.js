@@ -2823,5 +2823,202 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.OT/Sp.BS bila trauma atau defisit neurologis; Sp.THT-BKL bila abses leher dalam; Sp.N bila distonia menetap.",
 "ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "TIA (transient ischemic attack)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Iskemia fokal otak/retina sementara (emboli dari jantung/karotis, atau trombosis pembuluh kecil) yang pulih sebelum terjadi infark. Gejala biasanya <1 jam (kebanyakan <5 menit). TIA = peringatan: risiko stroke tertinggi dalam 24–48 jam pertama.",
+"px": [
+"Defisit fokal yang sudah pulih: kelemahan/baal sesisi, afasia/pelo, amaurosis fugax, diplopia, ataksia",
+"Pemeriksaan neurologis lengkap (defisit menetap = stroke, bukan TIA)",
+"Irama jantung (AF), bising karotis, TD",
+"ABCD2: Usia ≥60 (1); TD ≥140/90 (1); Klinis kelemahan (2) / gangguan bicara tanpa lemah (1); Durasi ≥60 mnt (2) / 10–59 mnt (1); Diabetes (1). Risiko stroke 2 hari: 0–3 = 1%, 4–5 = 4%, 6–7 = 8%",
+"Singkirkan hipoglikemia, kejang (Todd), migren aura"
+],
+"pj": "GDS, CT kepala segera (MRI DWI lebih akurat), CTA/Doppler karotis, EKG ± monitor irama, DL, profil lipid, HbA1c.",
+"pp": [
+"GDS dan CT kepala untuk singkirkan perdarahan/stroke",
+"Antiplatelet segera setelah perdarahan disingkirkan: aspirin (atau DAPT aspirin + klopidogrel untuk TIA risiko tinggi sesuai Sp.N; dosis & lama 21 hari belum dicocokkan)",
+"Statin",
+"AF/sumber emboli jantung → antikoagulan (Sp.N/Sp.JP)",
+"Stenosis karotis ipsilateral >70% → pertimbangkan endarterektomi/stenting",
+"Kendalikan faktor risiko (TD, DM, rokok)"
+],
+"rj": "Konsul Sp.N untuk semua TIA (rawat bila ABCD2 ≥4, defisit berulang, AF, atau stenosis karotis); sebagai stroke bila defisit menetap.",
+"ref": "MSD Manual Transient Ischemic Attack (Jan 2026)"
+},
+{
+"n": "Mielitis transversa akut",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Peradangan akut substansia abu-abu & putih pada satu/beberapa segmen medula spinalis (sering torakal), diduga imun-mediated pasca-infeksi/vaksinasi, atau bagian dari MS, NMOSD, MOGAD, infeksi (TB, sifilis, mikoplasma), SLE. Semua jaras di bawah lesi terganggu → kelemahan, gangguan sensorik setinggi level, dan otonom (kandung kemih).",
+"px": [
+"Nyeri punggung/leher, rasa terikat di dada/perut, kelemahan & kesemutan tungkai berkembang dalam jam–hari",
+"Level sensorik, paraparesis (lesi di bawah C7) atau tetraparesis (≥C5), refleks bisa menurun awal lalu meningkat",
+"Retensi urin, inkontinensia feses",
+"Gangguan penglihatan (neuritis optik) → curiga NMOSD/MS"
+],
+"pj": "MRI spinal (SEGERA singkirkan kompresi medula: abses, hematoma, tumor, HNP) + MRI otak; LCS; NMO-IgG, anti-MOG; serologi TB/sifilis, ANA.",
+"pp": [
+"Singkirkan kompresi medula (kedaruratan bedah) terlebih dulu",
+"Pasang kateter urin bila retensi; cegah dekubitus & DVT",
+"Kortikosteroid IV dosis tinggi sering diberikan (dosis sesuai Sp.N; belum dicocokkan), kadang plasmaferesis",
+"Obati penyebab bila ditemukan",
+"Pantau napas pada lesi servikal tinggi"
+],
+"rj": "Konsul Sp.N SEGERA (rawat); Sp.BS/Sp.OT spine bila MRI menunjukkan kompresi.",
+"ref": "MSD Manual Acute Transverse Myelitis (Mar 2025)"
+},
+{
+"n": "Koma / penurunan kesadaran (pendekatan awal)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Kesadaran butuh ARAS batang otak + kedua hemisfer. Koma terjadi bila batang otak terganggu atau kedua hemisfer terganggu difus. Penyebab struktural (perdarahan, infark batang otak, tumor, abses, trauma) vs nonstruktural (hipoglikemia, hiponatremia, uremia, ensefalopati hepatik, hipoksia, sepsis, meningitis/ensefalitis, obat/alkohol, CO). TIK naik → tekanan perfusi otak turun → iskemia sekunder → herniasi.",
+"px": [
+"ABC, GDS, suhu SEGERA",
+"GCS (E4 V5 M6; <8 = koma)",
+"Pupil: midposisi terfiksasi (mesensefalon); dilatasi unilateral tak reaktif (herniasi/N.III); pinpoint 1 mm (pons/opioid)",
+"Doll's eye (jangan bila curiga cedera servikal), pola napas, lateralisasi, kaku kuduk",
+"Tanda herniasi: pupil anisokor, dekortikasi/deserebrasi, Cushing (hipertensi, bradikardia, napas ireguler)",
+"Bau napas, bekas suntik, tanda trauma, ruam"
+],
+"pj": "GDS, AGD, elektrolit (Na), ureum-kreatinin, fungsi hati, DL, kultur bila demam, toksikologi, EKG, CT kepala; LP bila curiga infeksi dan CT aman.",
+"pp": [
+"Amankan jalan napas; intubasi bila distres/hipoksia, TIK tinggi, kejang, muntah, syok",
+"Imobilisasi servikal bila trauma",
+"Tiamin 100 mg IV/IM SEBELUM glukosa; bila hipoglikemia → dekstrosa 50% 50 mL IV (anak: D10% 2–5 mL/kg, sekunder)",
+"Curiga opioid: nalokson 0,4–2 mg IV, ulang sesuai kebutuhan",
+"Flumazenil 0,2 mg IV hanya pada pasien terpilih (risiko kejang/putus obat rendah), kumulatif maks 3 mg",
+"Curiga TIK naik: kepala 30° posisi tengah, hiperventilasi singkat (PCO2 ±30, hindari <25), manitol/salin 3%; antihipertensi hanya bila >180/95; hindari cairan hipotonik",
+"Obati kejang, demam, penyebab"
+],
+"rj": "Konsul Sp.N (atau Sp.BS bila struktural/perdarahan) dan ICU; Sp.PD/Sp.A sesuai penyebab metabolik.",
+"ref": "MSD Manual Overview of Coma and Impaired Consciousness (Okt 2026)"
+},
+{
+"n": "Percobaan bunuh diri & self-harm",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Bunuh diri muncul dari interaksi gangguan jiwa (depresi, bipolar, skizofrenia, gangguan kepribadian ambang, anoreksia, penyalahgunaan zat/alkohol, PTSD) dengan stresor (kehilangan, ekonomi, isolasi, trauma masa kecil) dan akses sarana mematikan. Riwayat percobaan sebelumnya = prediktor terkuat. Risiko tetap tinggi berminggu–bulan setelah pulang (6–12 bulan).",
+"px": [
+"Stabilkan medis dulu: cedera, overdosis (identifikasi zat, jumlah, waktu; parasetamol & organofosfat sering tidak bergejala awal)",
+"TANYAKAN LANGSUNG ide, rencana, persiapan, akses sarana (bertanya tidak memicu ide bunuh diri); instrumen C-SSRS/ASQ",
+"Status mental: depresi, psikosis (halusinasi perintah), intoksikasi",
+"Faktor pelindung & dukungan keluarga"
+],
+"pj": "Sesuai cara: kadar parasetamol, GD, elektrolit, AGD, EKG (TCA), fungsi hati-ginjal, uji kehamilan.",
+"pp": [
+"Antidot & tatalaksana keracunan/cedera sesuai kasus",
+"JANGAN tinggalkan pasien sendiri sampai di lingkungan aman; singkirkan benda berbahaya",
+"Penilaian risiko lengkap oleh Sp.KJ sebelum pulang",
+"Konseling pembatasan sarana (obat, pestisida, senjata, tali) bersama keluarga",
+"Safety planning, kontrol dalam minggu pertama; 1–2 kali telepon pasca-pulang menurunkan percobaan ulang",
+"Depresi/psikotik berat yang krisisnya belum teratasi → rawat psikiatri"
+],
+"rj": "Konsul Sp.KJ untuk SEMUA percobaan bunuh diri/self-harm sebelum dipulangkan; rawat medis (Sp.PD/Sp.A) bila keracunan/cedera berat, dengan pengawasan.",
+"ref": "MSD Manual Suicidal Behavior (Jan 2026)"
+},
+{
+"n": "Kekerasan pada anak & KDRT",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"kn": "SKD: child abuse/domestic violence",
+"pato": "Kekerasan fisik, seksual, emosional, dan penelantaran (tersering); juga kekerasan medis (Munchausen by proxy). Pelaku tersering orang tua/pengasuh. Bayi <1 tahun paling rentan meninggal (abusive head trauma: guncangan → robek vena jembatan → subdural, perdarahan retina, cedera aksonal). KDRT pada pasangan sering berulang dan meningkat; anak di rumah yang sama juga berisiko.",
+"px": [
+"Riwayat: cerita tidak cocok dengan luka/tahap perkembangan, berubah-ubah, keterlambatan berobat, respons pengasuh janggal",
+"Memar pada bayi belum merangkak, memar di punggung bawah/paha belakang/telinga/leher, memar berpola (tangan, ikat pinggang, cengkeraman)",
+"Luka bakar rokok atau celup simetris (kaus kaki/sarung tangan)",
+"Fraktur metafisis bucket-handle, iga posterior, skapula, sternum, tengkorak multipel; ±25% fraktur pada <1 tahun akibat kekerasan",
+"Bayi letargi/muntah/kejang tanpa sebab jelas → abusive head trauma (perdarahan retina 85–90%)",
+"Kekerasan seksual: sering tanpa tanda fisik; IMS pada anak <12 tahun hampir selalu akibat kekerasan seksual"
+],
+"pj": "<1 tahun: funduskopi dilatasi + pencitraan kepala; <24 bulan: skeletal survey; DL & koagulasi (singkirkan kelainan perdarahan); uji IMS & kehamilan bila kekerasan seksual; kumpulkan bukti forensik bila baru.",
+"pp": [
+"Tangani cedera dan amankan keselamatan anak/korban (jangan pulangkan ke situasi berbahaya)",
+"Pertanyaan TERBUKA, catat kutipan persis; foto & dokumentasi luka (ukuran, warna, lokasi)",
+"Aktifkan tim PPT/PKT RS; laporkan ke UPTD PPA/Unit PPA kepolisian sesuai prosedur (UU Perlindungan Anak 35/2014, UU PKDRT 23/2004) (sekunder)",
+"Visum et repertum dibuat atas permintaan tertulis penyidik",
+"Kekerasan seksual akut: kontrasepsi darurat, profilaksis IMS & PEP HIV sesuai pedoman"
+],
+"rj": "Konsul Sp.A (anak) atau Sp.OG (kekerasan seksual) dan Sp.FM (forensik/visum); Sp.KJ untuk dukungan psikologis; Sp.BS/Sp.M bila cedera kepala/retina.",
+"ref": "MSD Manual Overview of Child Maltreatment (Mei 2026); regulasi Indonesia (sekunder)"
+},
+{
+"n": "PTSD & reaksi stres akut",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Setelah peristiwa traumatis (kekerasan, kecelakaan, bencana, kekerasan seksual), memori ketakutan tidak terproses normal: amigdala hiperaktif, kontrol korteks prefrontal melemah, aksis stres terganggu → ingatan trauma terus muncul dan tubuh tetap waspada. Reaksi stres akut: dalam 1 bulan pertama; PTSD: gejala ≥1 bulan.",
+"px": [
+"Intrusi: kilas balik, mimpi buruk, distres saat teringat",
+"Penghindaran tempat/orang/pikiran terkait trauma",
+"Kognisi & suasana hati negatif: rasa bersalah, anhedonia, amnesia disosiatif",
+"Hiperarousal: sulit tidur, mudah marah, kaget berlebihan, hipervigilans, perilaku merusak diri",
+"Skrining ide bunuh diri dan penyalahgunaan zat (hingga 60%)"
+],
+"pj": "Klinis (DSM-5-TR); singkirkan cedera kepala, intoksikasi.",
+"pp": [
+"IGD: tempat aman dan tenang, tangani cedera, dukungan psikologis awal (psychological first aid)",
+"Psikoterapi berfokus trauma (CBT, prolonged exposure, EMDR) = bukti terkuat",
+"SSRI memperbaiki gejala; prazosin untuk mimpi buruk (oleh Sp.KJ)",
+"Benzodiazepin & alkohol sangat dibatasi/hindari",
+"Obat tidur jangka pendek bila insomnia berat"
+],
+"rj": "Konsul Sp.KJ bila ada ide bunuh diri, gejala berat/menetap >1 bulan, psikotik, atau penyalahgunaan zat; kontrol poli bila stabil.",
+"ref": "MSD Manual PTSD (Apr 2026)"
+},
+{
+"n": "Insomnia",
+"s": "Psikiatri",
+"k": "-",
+"k26": "T",
+"kn": "SKD: insomnia primer tuntas",
+"pato": "Sulit memulai/mempertahankan tidur atau bangun terlalu pagi ≥3 malam/minggu disertai gangguan fungsi siang. Hiperarousal (kognitif & fisiologis) dipicu stres, kebiasaan tidur buruk, kafein/alkohol/nikotin, nyeri, nokturia, sesak, OSA, depresi/cemas, obat (steroid, beta-agonis, dekongestan).",
+"px": [
+"Pola tidur, kebiasaan (gawai, kafein, tidur siang), jam kerja (sif malam)",
+"Skrining depresi, cemas, penyalahgunaan zat",
+"Gejala OSA (ngorok, apnea), restless legs, nyeri, nokturia",
+"Obat yang dipakai"
+],
+"pj": "Klinis; buku harian tidur.",
+"pp": [
+"Sleep hygiene: jam tidur-bangun teratur, kamar gelap & sejuk, batasi gawai, kafein, alkohol, tidur siang",
+"CBT-I = terapi lini pertama insomnia kronik",
+"Obat hipnotik hanya jangka pendek (beberapa hari–2 minggu) dan dosis terendah; hindari benzodiazepin jangka panjang & pada lansia (jatuh, delirium)",
+"Obati penyebab (depresi, nyeri, OSA)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.KJ bila insomnia terkait depresi/cemas berat atau ketergantungan obat tidur; Sp.N/Sp.P bila curiga gangguan tidur primer (OSA, narkolepsi).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Neuropati perifer & nyeri neuropatik",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"kn": "SKD: neuropati simetris, nyeri neuropatik",
+"pato": "Kerusakan serabut saraf tepi: tersering diabetes (polineuropati simetris distal 'stocking-glove'), alkohol, defisiensi B1/B12, uremia, obat (INH, kemoterapi), HIV, kusta. Serabut kecil rusak → nyeri terbakar, kesemutan; serabut besar → baal, gangguan propriosepsi, refleks menurun. Nyeri neuropatik timbul dari letupan ektopik saraf rusak dan sensitisasi sentral.",
+"px": [
+"Nyeri terbakar/tertusuk, kesemutan, baal mulai ujung kaki naik ke atas, memburuk malam",
+"Sensasi monofilamen, getar (garpu tala 128 Hz), posisi; refleks Achilles menurun",
+"Kaki: ulkus, deformitas (risiko kaki diabetik)",
+"Tanda bahaya: kelemahan cepat naik (GBS), asimetris akut (vaskulitis, kompresi) → bukan neuropati kronik biasa"
+],
+"pj": "GD/HbA1c, B12, fungsi ginjal & hati, TSH, DL; EMG/NCS (Sp.N).",
+"pp": [
+"Kendalikan penyebab (gula darah, stop alkohol, suplementasi B1/B12 bila defisiensi)",
+"Nyeri neuropatik: amitriptilin dosis rendah malam hari, gabapentin/pregabalin, atau duloksetin (titrasi; dosis lihat tab Obat bila ada)",
+"Parasetamol/OAINS kurang efektif untuk nyeri neuropatik murni",
+"Edukasi perawatan kaki",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.N bila kelemahan progresif cepat (curiga GBS: segera), asimetris, atau nyeri tak terkontrol; Sp.PD untuk penyebab sistemik.",
+"ref": "Belum dicocokkan (sekunder)"
 }
 ]);

@@ -467,5 +467,29 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Tuli mendadak (sensorineural)": [
 "prednison 60 mg 7–14 hari + tapering, intratimpani, antivirus tidak bermanfaat",
 "MSD"
+],
+"TIA (transient ischemic attack)": [
+"antiplatelet + statin, antikoagulan bila sumber jantung, endarterektomi >70%; dosis aspirin/DAPT tidak tercantum",
+"MSD (2026)"
+],
+"Mielitis transversa akut": [
+"steroid IV dosis tinggi ± plasmaferesis; dosis tidak tercantum",
+"MSD (2025)"
+],
+"Koma / penurunan kesadaran (pendekatan awal)": [
+"tiamin 100 mg, D50% 50 mL, nalokson 0,4–2 mg, flumazenil 0,2 mg maks 3 mg, target TIK & langkah kontrol",
+"MSD (2026)"
+],
+"Percobaan bunuh diri & self-harm": [
+"tidak dibiarkan sendiri, pembatasan sarana, safety plan, kontrol minggu pertama, rawat psikiatri bila krisis",
+"MSD (2026)"
+],
+"Kekerasan pada anak & KDRT": [
+"dokumentasi, pertanyaan terbuka, skeletal survey <24 bulan, funduskopi <1 tahun; jalur pelaporan Indonesia sekunder",
+"MSD (2026)"
+],
+"PTSD & reaksi stres akut": [
+"psikoterapi trauma, SSRI, prazosin, hindari benzodiazepin",
+"MSD (2026)"
 ]
 });
