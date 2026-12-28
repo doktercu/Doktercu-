@@ -895,5 +895,165 @@ window.VER_ISI = {
 "Toksoplasmosis": [
 "pato+px+rj",
 "MSD Toxoplasmosis (2026)"
+],
+"Malnutrisi energi-protein / gizi buruk anak": [
+"pato+px",
+"MSD Protein-Energy Undernutrition (Jan 2026); MSF Severe Acute Malnutrition (Feb 2024)"
+],
+"Laringitis akut": [
+"pato+px+rj",
+"MSD Laryngitis (Jul 2025)"
+],
+"Obstructive sleep apnea (OSA)": [
+"pato+px",
+"MSD Obstructive Sleep Apnea (Sept 2026)"
+],
+"Labirintitis": [
+"pato+px",
+"MSD Dizziness and Vertigo (Jan 2026)"
+],
+"Tortikolis akut": [
+"px",
+"MSD Dystonias (Mar 2026); MSD tabel efek samping akut antipsikotik"
+],
+"Insomnia": [
+"pato+px",
+"MSD Insomnia and EDS (Jul 2026)"
+],
+"Neuropati perifer & nyeri neuropatik": [
+"pato+px",
+"MSD Neuropathic Pain (Nov 2025)"
+],
+"Tinea kapitis & kerion celsi": [
+"pato+px",
+"MSD Tinea Capitis (Sep 2026)"
+],
+"Kuku tumbuh ke dalam (unguis inkarnatus)": [
+"pato+px",
+"MSD How To Treat an Ingrown Toenail (Mei 2025)"
+],
+"Dermatitis dishidrotik (pomfoliks)": [
+"pato+px",
+"MSD Hand and Foot Dermatitis (Nov 2025)"
+],
+"Xerosis kutis (kulit kering)": [
+"pato+px",
+"MSD Xeroderma (Feb 2025)"
+],
+"Klavus & kalus": [
+"pato+px",
+"MSD Calluses and Corns (Feb 2025)"
+],
+"Rosasea": [
+"pato+px",
+"MSD Rosacea (Sep 2026)"
+],
+"Vitiligo & alopesia areata": [
+"pato+px",
+"MSD Vitiligo; MSD Alopecia Areata (Sep 2026)"
+],
+"Lipoma": [
+"pato+px",
+"MSD Lipomas (Mei 2026)"
+],
+"Limfadenitis": [
+"pato+px",
+"MSD Lymphadenitis (Mei 2026)"
+],
+"Luka akibat kekerasan (tumpul, tajam, tembak) & visum korban hidup": [
+"rj",
+"hukumonline (Feb 2026) tentang UU 20/2025 Pasal 49"
+],
+"Pemeriksaan luar jenazah & surat keterangan kematian": [
+"rj",
+"hukumonline (Jan 2026) tentang UU 20/2025 Pasal 49–50"
+],
+"Asfiksia (gantung, jerat, cekik, bekap, tenggelam)": [
+"px",
+"MSD Drowning (Agu 2026)"
+],
+"Kejahatan seksual (pemeriksaan korban)": [
+"pato+px",
+"MSD Medical Examination of the Sexual Assault Victim"
+],
+"Kematian mendadak & toksikologi forensik": [
+"rj",
+"hukumonline (2026) tentang UU 20/2025 Pasal 49"
+],
+"Penyakit Parkinson (masalah di IGD)": [
+"pato+px",
+"MSD Parkinson Disease (Okt 2026)"
+],
+"Poliomielitis & lumpuh layuh akut (AFP)": [
+"pato+px",
+"MSD Poliomyelitis (Apr 2025)"
+],
+"Kandung kemih neurogenik": [
+"pato+px",
+"MSD Neurogenic Bladder (Apr 2026)"
+],
+"Ketergantungan nikotin (berhenti merokok)": [
+"pato+px",
+"MSD Smoking Cessation (Apr 2025)"
+],
+"Fobia spesifik & gangguan obsesif-kompulsif (OCD)": [
+"px",
+"MSD Specific Phobias (Apr 2026); MSD OCD (Jan 2026)"
+],
+"Gangguan makan (anoreksia & bulimia nervosa)": [
+"pato+px",
+"MSD Anorexia Nervosa (Jan 2026)"
+],
+"Otosklerosis & presbiakusis": [
+"pato+px+rj",
+"MSD Hearing Loss (Okt 2026)"
+],
+"Rinitis vasomotor (rinitis nonalergi)": [
+"pato+px",
+"MSD Nonallergic Rhinitis (Jun 2025)"
+],
+"Laserasi kelopak mata": [
+"px+rj",
+"MSD Manual (Consumer) Eyelid and Eyeball Lacerations (Sep 2026)"
+],
+"Dakrioadenitis & dakriosistitis": [
+"pato+px",
+"MSD Dacryocystitis (Jan 2026)"
+],
+"Presbiopia": [
+"pato+px",
+"MSD Overview of Refractive Error (Jan 2026)"
+],
+"Obesitas": [
+"pato+px",
+"MSD Obesity (2026)"
+],
+"Hiperurisemia asimtomatik": [
+"pato+px",
+"MSD Gout (Okt 2026)"
+],
+"Struma/goiter & rujuk balik penyakit tiroid": [
+"pato+px",
+"MSD Simple Nontoxic Goiter (2026)"
+],
+"Skistosomiasis": [
+"pato+px",
+"MSD Schistosomiasis (Sep 2026)"
+],
+"Polip/adenoma kolorektal & proktitis": [
+"pato+px",
+"MSD Polyps of the Colon and Rectum (Mei 2025); MSD Proctitis (Jan 2025)"
+],
+"Kegawatdaruratan onkologi (pasien kanker di IGD)": [
+"px",
+"MSD Neutropenia (Apr 2026); MSD Spinal Cord Compression (Mar 2025)"
+],
+"Eritrasma, skrofuloderma & telogen effluvium": [
+"px",
+"MSD Erythrasma (Mei 2026)"
+],
+"Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": [
+"px",
+"MSD Arterial Gas Embolism (Jun 2025)"
 ]
 };

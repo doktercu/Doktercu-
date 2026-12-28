@@ -18,7 +18,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Atasi penyebab dulu: hipoglikemia → D10% 2 mL/kg IV lalu infus glukosa (lihat daftar obat)",
 "Hipokalsemia → kalsium glukonas 10% IV pelan dengan monitor jantung, laju maks 0,5 mL/menit (MSD); dosis lazim 2 mL/kg (sekunder)",
 "Curiga sepsis/meningitis → antibiotik IV (ampisilin + gentamisin/sefotaksim); curiga HSV → asiklovir",
-"Kejang menetap setelah koreksi: fenobarbital loading IV 20 mg/kg dalam 15–20 menit, boleh tambahan 10 mg/kg s/d total 40 mg/kg (WHO 2011, sekunder; MSD tanpa dosis); siapkan bantuan napas",
+"Kejang menetap setelah koreksi: fenobarbital loading IV 20 mg/kg dalam 15–20 menit, boleh tambahan 10 mg/kg s/d total 40 mg/kg (WHO 2011; dosis loading 20 mg/kg + tambahan 10 mg/kg sudah dicocokkan di tab Obat: Queensland Paediatric); siap",
 "Lini berikut: levetiracetam atau fenitoin/fosfenitoin (loading pelan 30 menit); lorazepam untuk kejang berkepanjangan, waspada depresi napas",
 "Kejang refrakter tanpa sebab jelas: pertimbangkan piridoksin (konsul Sp.A)"
 ],
@@ -1139,14 +1139,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Klinis; PCR/Tzanck dari dasar vesikel bila tersedia. Skrining IMS lain (HIV, sifilis).",
 "pp": [
 "Antivirus paling efektif bila mulai ≤1 hari onset lesi",
-"Episode pertama (CDC 2021, sekunder): asiklovir 400 mg 3x/hari atau valasiklovir 1 g 2x/hari 7–10 hari",
-"Rekuren (sekunder): valasiklovir 500 mg 2x/hari 3 hari atau asiklovir 800 mg 2x/hari 5 hari",
+"Episode pertama (CDC 2021): asiklovir 400 mg 3x/hari, valasiklovir 1 g 2x/hari, atau famsiklovir 250 mg 3x/hari selama 7–10 hari (perpanjang bila lesi belum sembuh)",
+"Rekuren episodik (CDC 2021, mulai ≤1 hari/prodromal): valasiklovir 500 mg 2x/hari 3 hari atau 1 g 1x/hari 5 hari; asiklovir 800 mg 2x/hari 5 hari atau 800 mg 3x/hari 2 hari. Supresi: valasiklovir 500 mg–1 g 1x/hari atau asiklovir 400 mg 2x/hari",
 "Analgesik, rendam duduk air hangat; kateter bila retensi urin",
 "Sesuaikan dosis pada gangguan ginjal",
 "Hamil: asiklovir mulai 36 minggu bila pernah lesi; lesi aktif saat persalinan → SC"
 ],
 "rj": "Konsul Sp.OG bila hamil (terutama trimester 3/inpartu); Sp.DVE bila berat, sering kambuh, atau imunokompromais; Sp.N bila tanda meningitis.",
-"ref": "MSD Manual Genital Herpes (Jan 2026); dosis: CDC STI Treatment Guidelines 2021 (sekunder)"
+"ref": "MSD Manual Genital Herpes (Jan 2026); CDC STI Treatment Guidelines 2021 (Herpes, rev. Sep 2022)"
 },
 {
 "n": "Kista & abses kelenjar Bartolin",
@@ -1399,13 +1399,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis.",
 "pp": [
-"Oral (pilihan): ivermektin 200 mcg/kg dosis tunggal atau albendazol 400 mg/hari 3 hari (dosis sekunder; MSD tidak mencantumkan dosis)",
+"Oral (CDC): ivermektin 200 mcg/kg dosis tunggal (anak ≥15 kg), atau albendazol 400 mg/hari 3 hari (dewasa 3–7 hari; anak ≥2 tahun 3 hari). Anak <2 tahun atau <15 kg: topikal (tiabendazol/albendazol salep)",
 "Topikal alternatif: tiabendazol 10–15% hingga 1 minggu",
 "Antihistamin untuk gatal, obati infeksi sekunder",
 "Edukasi pakai alas kaki di pasir/tanah"
 ],
 "rj": "Tidak perlu konsul. Sp.KK bila luas atau gagal terapi.",
-"ref": "MSD Manual Cutaneous Larva Migrans (Nov 2025, update Sep 2026); dosis sekunder"
+"ref": "MSD Manual Cutaneous Larva Migrans (Sep 2026); CDC Clinical Care of Zoonotic Hookworm (Des 2026)"
 },
 {
 "n": "Erupsi obat (eksantematosa & fixed drug eruption)",
@@ -1848,12 +1848,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Tempat tenang, reassurance dan edukasi setelah penyebab medis disingkirkan",
 "Atur napas lambat (bukan napas ke kantong kertas bila belum pasti bukan hipoksia)",
-"Bila sangat berat: benzodiazepin dosis kecil jangka pendek (mis. lorazepam/alprazolam oral; dosis belum dicocokkan)",
+"Bila sangat berat: lorazepam 1–2 mg oral/SL dosis tunggal (dosis agitasi umum ACLP 2024), jangka pendek; hati-hati lansia & depresi napas",
 "Jangka panjang (rawat jalan): SSRI/SNRI dan CBT; benzodiazepin hanya awal lalu tapering",
 "Rujuk poli jiwa untuk gangguan panik"
 ],
 "rj": "Konsul Sp.KJ bila serangan berulang, disertai depresi/ide bunuh diri, atau penyalahgunaan zat.",
-"ref": "MSD Manual Panic Attacks and Panic Disorder (Apr 2026)"
+"ref": "MSD Manual Panic Attacks and Panic Disorder (Apr 2026); ACLP How-To Guide: Acute Agitation (2024)"
 },
 {
 "n": "Episode manik (gangguan afektif bipolar)",
@@ -1870,13 +1870,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "DL, elektrolit, fungsi ginjal-hati, TSH/T4, toksikologi urin bila ada; kadar litium/valproat bila sudah minum.",
 "pp": [
 "Amankan pasien & petugas; nilai risiko bunuh diri dan kekerasan",
-"Agitasi berat: antipsikotik generasi 2 sedatif ± benzodiazepin (lorazepam) atau haloperidol (dosis sesuai pedoman RS; belum dicocokkan)",
+"Agitasi berat (dewasa): olanzapin 5–10 mg PO/IM (maks 30 mg/24 jam) ATAU haloperidol 5 mg IM (± lorazepam 1–2 mg PO/IM/IV); JANGAN olanzapin IM bersama benzodiazepin parenteral (depresi napas); EKG/QTc bila haloperidol; lansia mulai dosis rendah",
 "Penstabil mood oleh spesialis: litium (efek 4–10 hari), valproat, kuetiapin, aripiprazol",
 "JANGAN beri antidepresan tunggal",
 "Rawat bila membahayakan diri/orang lain atau psikotik"
 ],
 "rj": "Konsul Sp.KJ segera.",
-"ref": "MSD Manual Bipolar Disorders"
+"ref": "MSD Manual Bipolar Disorders; ACLP How-To Guide: Acute Agitation (2024); Project BETA 2012"
 },
 {
 "n": "Gangguan psikotik akut & skizofrenia (eksaserbasi)",
@@ -1894,13 +1894,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Psikosis pertama: GDS, DL, elektrolit, fungsi ginjal-hati, TSH, toksikologi, HIV/sifilis; CT kepala bila tanda neurologis atau atipik.",
 "pp": [
 "Amankan lingkungan, de-eskalasi verbal dulu",
-"Agitasi berat: haloperidol atau olanzapin ± benzodiazepin (lorazepam/midazolam) sesuai pedoman RS; pantau napas (benzodiazepin) & EKG/QT (antipsikotik); dosis belum dicocokkan",
-"Distonia akut akibat antipsikotik: antikolinergik (difenhidramin/triheksifenidil; sekunder)",
+"Agitasi berat (dewasa): olanzapin 5–10 mg PO/IM (mulai 2,5–5 mg pada lansia/rapuh; ulang tiap 2–4 jam, maks 30 mg/24 jam) ATAU haloperidol 5 mg IM / 2–10 mg PO (± lorazepam 1–2 mg untuk mengurangi EPS); lorazepam/midazolam IV lebih andal daripada IM; JANGAN olanzapin IM + benzodiazepin parenteral; pantau napas & EKG/QTc (QTc panjang: pilih benzodiazepin)",
+"Distonia akut akibat antipsikotik: antikolinergik (difenhidramin 25–50 mg IV/IM dewasa; anak 1–1,25 mg/kg maks 50 mg — tab Obat: Drugs.com/Micromedex) — distonia laring dapat butuh intubasi",
 "Waspada NMS: demam, rigiditas, kesadaran turun, CK tinggi → hentikan antipsikotik, rawat",
 "Lanjutkan antipsikotik rutin; rawat bila membahayakan atau tidak bisa merawat diri"
 ],
 "rj": "Konsul Sp.KJ segera; Sp.N/Sp.PD bila curiga penyebab organik.",
-"ref": "MSD Manual Schizophrenia (Jul 2025, update Jan 2026); MSD tabel obat pasien agitasi"
+"ref": "MSD Manual Schizophrenia (Jan 2026); MSD tabel obat pasien agitasi; ACLP How-To Guide: Acute Agitation (2024); Project BETA (WestJEM 2012)"
 },
 {
 "n": "Gangguan depresi",
@@ -1985,12 +1985,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Lepas kanul IV bila penyebab",
 "Kompres hangat, elevasi, stoking kompresi, NSAID",
-"Tungkai, panjang ≥5 cm dan >3 cm dari persambungan safenofemoral: fondaparinux 45 hari (alternatif rivaroksaban atau enoksaparin dosis profilaksis); dosis belum dicocokkan",
-"≤3 cm dari persambungan safenofemoral: antikoagulan dosis terapeutik seperti DVT minimal 6 minggu",
+"Tungkai, panjang ≥5 cm dan >3 cm dari persambungan safenofemoral (risiko sedang): fondaparinux 2,5 mg SC 1x/hari selama 45 hari ATAU rivaroksaban 10 mg PO 1x/hari 45 hari (LMWH dosis profilaksis = pilihan kedua)",
+"≤3 cm dari persambungan safenofemoral/vena dalam atau disertai DVT/PE (risiko tinggi): antikoagulan dosis terapeutik seperti DVT selama 3 bulan; <5 cm & >3 cm: cukup NSAID + kompres",
 "Antibiotik hanya bila ada infeksi (flebitis supuratif)"
 ],
 "rj": "Konsul Sp.PD/Sp.B(V) bila dekat persambungan safenofemoral, DVT, berulang/berpindah (cari keganasan), atau supuratif.",
-"ref": "MSD Manual Superficial Venous Thrombosis (Jan 2026, update Mei 2026)"
+"ref": "MSD Manual Superficial Thrombophlebitis (2026); CMAJ 2026;198:E1615 (Decisions: superficial vein thrombosis)"
 },
 {
 "n": "Hipertiroid (tirotoksikosis tanpa krisis)",
@@ -2072,7 +2072,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "k26": "T",
 "pato": "Asupan energi dan protein kurang (± infeksi berulang, diare, kemiskinan) → tubuh memakai cadangan lemak lalu otot (marasmus: sangat kurus). Kwashiorkor: defisit protein relatif + stres oksidatif → albumin turun, edema, perlemakan hati, kulit/rambut berubah. Cadangan glikogen sedikit dan termoregulasi buruk → mudah HIPOGLIKEMIA dan HIPOTERMIA; imunitas turun → infeksi tanpa tanda khas; jantung lemah dan elektrolit kacau (K, Mg rendah) → mudah gagal jantung bila cairan/makanan terlalu cepat (refeeding).",
 "px": [
-"BB/TB (atau BB/PB) < -3 SD, LiLA <11,5 cm (6–59 bulan), atau edema bilateral pitting (mulai punggung kaki)",
+"WHZ (BB/TB atau BB/PB) < -3 SD, LiLA <115 mm (6–59 bulan), atau edema pitting bilateral (mulai punggung kaki) setelah penyebab lain disingkirkan",
 "Tanda bahaya: letargi, hipotermia (suhu aksila <35,5 °C), hipoglikemia, syok, dehidrasi, infeksi berat, anemia berat, tidak mau makan",
 "Marasmus: baggy pants, iga gambang, wajah tua; kwashiorkor: edema, moon face, rambut jagung mudah dicabut, crazy pavement dermatosis",
 "Cari infeksi (pneumonia, TB, ISK, diare), xeroftalmia (vit A)"
@@ -2082,14 +2082,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Pakai 10 langkah tatalaksana WHO/Kemenkes; komplikasi → rawat",
 "Hipoglikemia (GD <54 mg/dL): sadar → 50 mL glukosa/sukrosa 10% oral/NGT; tidak sadar → glukosa 10% 5 mL/kg IV, lalu makan tiap 2 jam siang-malam",
 "Hipotermia: hangatkan (kontak kulit/selimut), makan segera",
-"Dehidrasi tanpa syok: JANGAN infus rutin; ReSoMal 5 mL/kg tiap 30 menit selama 2 jam, lalu 5–10 mL/kg/jam (maks 12 jam); awasi napas & nadi (tanda overload)",
-"Syok: cairan IV pelan (sesuai protokol gizi buruk) + konsul segera",
-"Antibiotik rutin semua anak gizi buruk: tanpa komplikasi amoksisilin oral; dengan komplikasi ampisilin 50 mg/kg IV/IM tiap 6 jam ×2 hari lalu amoksisilin oral, + gentamisin 7,5 mg/kg/hari 1x (7 hari)",
-"Fase stabilisasi F-75 (±130 mL/kg/hari, 8–12x makan); lanjut F-100/RUTF bertahap; mikronutrien (vit A, asam folat, zinc, besi setelah fase stabilisasi)",
-"(Seluruh dosis di kartu ini belum dicocokkan ulang dengan pedoman: periksa Pedoman Gizi Buruk Kemenkes/WHO)"
+"Dehidrasi tanpa syok: JANGAN infus rutin; ReSoMal oral/NGT 20 mL/kg/jam selama 2 jam + 5 mL/kg tiap BAB cair (MSF 2024); bila tidak membaik: D5%-RL IV 10 mL/kg/jam selama 2 jam; awasi napas, nadi, hepar (overload). Pedoman lama WHO/Kemenkes: ReSoMal 5 mL/kg tiap 30 menit 2 jam lalu 5–10 mL/kg/jam (cek SPO RS)",
+"Syok: cairan IV sesuai protokol syok gizi buruk + seftriakson IV 80 mg/kg dosis awal; transfusi bila Hb <6 g/dL dengan gangguan sirkulasi; konsul segera",
+"Antibiotik rutin semua anak gizi buruk: tanpa komplikasi amoksisilin 50 mg/kg (maks 1 g) 2x/hari 5–7 hari; dengan komplikasi ampisilin 50 mg/kg IV tiap 8 jam + gentamisin 7,5 mg/kg IV 1x/hari (MSF 2024)",
+"Fase stabilisasi F-75 porsi kecil sering (6–12x/hari, <100 mL/kali), 1–7 hari; lalu F-100/RUTF bertahap hingga ±175 kkal/kg & protein 4 g/kg setelah ±1 minggu; magnesium & mikronutrien; pantau fosfat (sindrom refeeding); volume F-75 ±130 mL/kg/hari (sekunder: WHO)",
+"(Dosis hipoglikemia & volume F-75 bersumber WHO/sekunder; lainnya dicocokkan ke MSF 2024 & MSD 2026. Ikuti Pedoman Gizi Buruk Kemenkes bila berbeda)"
 ],
 "rj": "Konsul Sp.A (rawat) untuk semua gizi buruk dengan komplikasi medis, edema, atau tidak mau makan; segera bila syok, hipoglikemia, hipotermia, atau penurunan kesadaran.",
-"ref": "WHO Pocket Book of Hospital Care for Children 2013; Pedoman Pencegahan & Tatalaksana Gizi Buruk pada Balita, Kemenkes 2019 (belum dicocokkan ulang)"
+"ref": "MSF Clinical Guidelines: Severe Acute Malnutrition (Feb 2024); MSD Manual Protein-Energy Undernutrition (Jan 2026); WHO 2013 (sekunder)"
 },
 {
 "n": "Osteoartritis",
@@ -2220,18 +2220,18 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "px": [
 "Suara serak/afonia, batuk kering, nyeri tenggorok ringan, ISPA",
 "Tanda bahaya: stridor, sesak, drooling, sulit menelan, posisi tripod (curiga epiglotitis/abses) → jangan periksa tenggorok paksa",
-"Serak >3–4 minggu (terutama perokok) → curiga keganasan, perlu laringoskopi"
+"Serak menetap >2 minggu → laringoskopi (Sp.THT), terutama perokok (curiga keganasan); akut biasanya pulih ≤1–3 minggu"
 ],
 "pj": "Klinis; laringoskopi (Sp.THT) bila serak menetap atau tanda bahaya.",
 "pp": [
 "Istirahat suara (jangan berbisik), hidrasi, uap hangat, berhenti merokok",
 "Analgetik/antipiretik (parasetamol)",
 "Antibiotik TIDAK diperlukan pada laringitis virus",
-"Bila curiga refluks: PPI uji coba",
-"(Rekomendasi kartu ini belum dicocokkan dengan sumber primer)"
+"Atasi penyebab: refluks, obat (angioedema ACE-inhibitor = gawat), iritan; steroid TIDAK rutin sebelum laring dilihat",
+"Pseudomembran di faring/laring → curiga difteri (lihat kartu Difteri)"
 ],
-"rj": "Konsul Sp.THT-BKL segera bila stridor/sesak/drooling (curiga epiglotitis/obstruksi); kontrol poli bila serak >3–4 minggu.",
-"ref": "Belum dicocokkan (sekunder: pengetahuan klinis umum)"
+"rj": "Konsul Sp.THT-BKL segera bila stridor/sesak/drooling (curiga epiglotitis/obstruksi/angioedema); kontrol poli bila serak >2 minggu.",
+"ref": "MSD Manual Laryngitis (Jul 2025)"
 },
 {
 "n": "Prolaps rektum",
@@ -2747,19 +2747,19 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Tes tuberkulin (TST) atau IGRA; rontgen toraks untuk menyingkirkan TB aktif; fungsi hati bila risiko.",
 "pp": [
-"Pilihan TPT program nasional: 3HP (isoniazid + rifapentin seminggu sekali 12 dosis), 3HR (isoniazid + rifampisin harian 3 bulan), atau 6H (isoniazid harian 6 bulan) + vitamin B6",
+"Regimen (CDC 2025): 3HP = isoniazid 15 mg/kg (≥12 th; 25 mg/kg usia 2–11 th; maks 900 mg) + rifapentin per BB (10–14 kg 300 mg; 14,1–25 kg 450; 25,1–32 kg 600; 32,1–49,9 kg 750; ≥50 kg 900 mg) seminggu sekali 12 dosis; 3HR = isoniazid 5 mg/kg (anak 10–20; maks 300) + rifampisin 10 mg/kg (anak 15–20; maks 600) harian 3 bulan; 4R = rifampisin 10 mg/kg (anak 15–20; maks 600) harian 4 bulan; 6H = isoniazid 5 mg/kg (anak 10–20; maks 300) harian. Tambah vitamin B6 pada isoniazid (sekunder)",
 "Edukasi gejala hepatitis (mual, ikterus) → hentikan & periksa",
-"(Regimen & dosis belum dicocokkan dengan Juknis TPT Kemenkes)"
+"(Pilihan regimen di program Indonesia mengikuti Juknis TPT Kemenkes)"
 ],
 "rj": "Konsul Sp.P/Sp.A bila ragu TB aktif, efek samping hepatotoksik, atau kontak TB resistan obat.",
-"ref": "Belum dicocokkan: Petunjuk Teknis Penanganan Infeksi Laten TB, Kemenkes (sekunder)"
+"ref": "CDC Treatment for Latent TB Infection (Apr 2025); Juknis TPT Kemenkes"
 },
 {
 "n": "Obstructive sleep apnea (OSA)",
 "s": "Respirasi",
 "k": "-",
 "k26": "R",
-"pato": "Saat tidur tonus otot faring menurun → saluran napas atas kolaps berulang (diperberat obesitas, leher besar, tonsil/adenoid besar, retrognatia, alkohol, sedatif) → apnea/hipopnea → desaturasi dan terbangun berulang → tidur tidak efektif, aktivasi simpatis → hipertensi, aritmia, gagal jantung, stroke, kecelakaan.",
+"pato": "Saat tidur tonus otot faring menurun → saluran napas atas kolaps berulang (obesitas, leher besar: pria >43 cm, wanita >41 cm, tonsil/adenoid besar, retrognatia, alkohol, sedatif, pascamenopause) → apnea (henti aliran ≥10 detik dengan usaha napas)/hipopnea → desaturasi dan terbangun berulang → tidur tidak efektif, aktivasi simpatis → hipertensi, AF, gagal jantung, PJK, stroke, kecelakaan.",
 "px": [
 "Mendengkur keras, henti napas saat tidur disaksikan, terbangun tercekik",
 "Kantuk siang berlebihan, sakit kepala pagi, sulit konsentrasi",
@@ -2767,16 +2767,16 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Anak: tonsil-adenoid besar, ngorok, gangguan perilaku",
 "PERHATIAN IGD: risiko obstruksi jalan napas saat sedasi/opioid"
 ],
-"pj": "Skrining STOP-BANG; polisomnografi (baku emas).",
+"pj": "Skrining STOP-BANG/Berlin/Epworth (bukan diagnosis); polisomnografi baku emas: AHI 5–<15 ringan, 15–30 sedang, >30 berat.",
 "pp": [
 "Turun BB, hindari alkohol & sedatif sebelum tidur, tidur miring",
-"CPAP terapi utama OSA sedang–berat",
+"CPAP = lini pertama (tekanan umumnya 5–15 cmH2O); oral appliance setara untuk ringan–sedang; turun BB ≥15% bermanfaat; oksigen saja TIDAK dianjurkan",
 "Anak dengan hipertrofi adenotonsil: adenotonsilektomi",
 "Di IGD: hati-hati benzodiazepin/opioid, siapkan jalan napas",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Perioperatif/sedasi: risiko obstruksi; pasien membawa & memakai CPAP saat premedikasi dan pemulihan"
 ],
 "rj": "Konsul Sp.P/Sp.THT-BKL (poli) untuk polisomnografi & CPAP; anak → Sp.THT/Sp.A.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Obstructive Sleep Apnea (Sept 2026)"
 },
 {
 "n": "Labirintitis",
@@ -2789,18 +2789,18 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Pendengaran turun (sensorineural) di sisi sakit",
 "Nistagmus horizontal-torsional unidireksional, head impulse test abnormal",
 "Cari OMA/OMSK, demam tinggi, kaku kuduk (labirintitis supuratif/meningitis)",
-"Tanda sentral (HINTS: nistagmus berubah arah, skew deviation, ataksia berat) → curiga stroke"
+"Tanda sentral (HINTS): head impulse test NORMAL, nistagmus berubah arah, skew deviation → curiga stroke"
 ],
 "pj": "Otoskopi, audiometri; CT/MRI bila curiga supuratif, kolesteatoma, atau sentral.",
 "pp": [
-"Simtomatik singkat (≤3 hari): antiemetik, antihistamin vestibular (dimenhidrinat/betahistin) atau benzodiazepin singkat",
-"Cairan bila muntah",
+"Supresan vestibular HANYA beberapa hari pertama (antihistamin/antikolinergik: meklizin, prometazin, dimenhidrinat; atau benzodiazepin: diazepam) — pemakaian lama menghambat kompensasi (dosis lihat tab Obat)",
+"Mual: proklorperazin atau ondansetron; cairan bila muntah",
 "Bakteri (dengan OMA/OMSK): antibiotik + konsul THT",
-"Rehabilitasi vestibular dini",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Rehabilitasi vestibular bila vertigo menetap/berulang",
+"Curiga supuratif: CT tulang temporal; tuli unilateral + tinitus: MRI (Sp.THT)"
 ],
 "rj": "Konsul Sp.THT-BKL bila tuli, supuratif, atau OMSK; Sp.N segera bila tanda sentral.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Dizziness and Vertigo (Jan 2026)"
 },
 {
 "n": "Tortikolis akut",
@@ -2817,12 +2817,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Sesuai curiga: rontgen/CT servikal (trauma), CT leher (abses).",
 "pp": [
 "Spasme otot: analgetik/OAINS, kompres hangat, peregangan lembut",
-"Distonia akut obat: difenhidramin 1 mg/kg IV/IM (dewasa 25–50 mg) atau sulfas atropin/antikolinergik; hentikan obat pencetus (dosis sekunder)",
+"Distonia akut obat (antipsikotik, metoklopramid, proklorperazin): hentikan obat pencetus + antikolinergik — benztropin (2 mg, MSD) atau difenhidramin anak 1–1,25 mg/kg IV/IM maks 50 mg/dosis, dewasa 25–50 mg (tab Obat: Drugs.com/Micromedex)",
 "Trauma: kolar servikal, jangan dimanipulasi",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Distonia servikal kronik (bukan akut): injeksi toksin botulinum oleh Sp.N"
 ],
 "rj": "Konsul Sp.OT/Sp.BS bila trauma atau defisit neurologis; Sp.THT-BKL bila abses leher dalam; Sp.N bila distonia menetap.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Dystonias (Mar 2026); MSD tabel Treatment of Acute Adverse Effects of Antipsychotics"
 },
 {
 "n": "TIA (transient ischemic attack)",
@@ -2890,7 +2890,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Amankan jalan napas; intubasi bila distres/hipoksia, TIK tinggi, kejang, muntah, syok",
 "Imobilisasi servikal bila trauma",
-"Tiamin 100 mg IV/IM SEBELUM glukosa; bila hipoglikemia → dekstrosa 50% 50 mL IV (anak: D10% 2–5 mL/kg, sekunder)",
+"Tiamin 100 mg IV/IM SEBELUM glukosa; bila hipoglikemia → dekstrosa 50% 50 mL IV (anak: D10% 2–5 mL/kg, sudah dicocokkan di tab Obat: RCH/Queensland)",
 "Curiga opioid: nalokson 0,4–2 mg IV, ulang sesuai kebutuhan",
 "Flumazenil 0,2 mg IV hanya pada pasien terpilih (risiko kejang/putus obat rendah), kumulatif maks 3 mg",
 "Curiga TIK naik: kepala 30° posisi tengah, hiperventilasi singkat (PCO2 ±30, hindari <25), manitol/salin 3%; antihipertensi hanya bila >180/95; hindari cairan hipotonik",
@@ -2989,13 +2989,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Klinis; buku harian tidur.",
 "pp": [
 "Sleep hygiene: jam tidur-bangun teratur, kamar gelap & sejuk, batasi gawai, kafein, alkohol, tidur siang",
-"CBT-I = terapi lini pertama insomnia kronik",
-"Obat hipnotik hanya jangka pendek (beberapa hari–2 minggu) dan dosis terendah; hindari benzodiazepin jangka panjang & pada lansia (jatuh, delirium)",
-"Obati penyebab (depresi, nyeri, OSA)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Terapi perilaku-kognitif (edukasi, relaksasi, kontrol stimulus, restriksi waktu di tempat tidur) ± hipnotik = terapi optimal",
+"Hipnotik untuk bantuan cepat bila mengganggu fungsi siang, TIDAK dipakai terus-menerus; hati-hati benzodiazepin pada lansia (jatuh, delirium; sekunder)",
+"Obati penyebab: depresi (antidepresan sedatif dosis terapi penuh, mis. mirtazapin), nyeri, OSA, obat/zat (kafein, stimulan, putus zat)",
+"(Dosis hipnotik spesifik tidak tercantum di sumber)"
 ],
 "rj": "Konsul Sp.KJ bila insomnia terkait depresi/cemas berat atau ketergantungan obat tidur; Sp.N/Sp.P bila curiga gangguan tidur primer (OSA, narkolepsi).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Insomnia and Excessive Daytime Sleepiness (Jul 2026)"
 },
 {
 "n": "Neuropati perifer & nyeri neuropatik",
@@ -3013,13 +3013,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "GD/HbA1c, B12, fungsi ginjal & hati, TSH, DL; EMG/NCS (Sp.N).",
 "pp": [
 "Kendalikan penyebab (gula darah, stop alkohol, suplementasi B1/B12 bila defisiensi)",
-"Nyeri neuropatik: amitriptilin dosis rendah malam hari, gabapentin/pregabalin, atau duloksetin (titrasi; dosis lihat tab Obat bila ada)",
+"Lini pertama: TCA (amitriptilin/nortriptilin dosis rendah malam), gabapentin/pregabalin (sesuaikan fungsi ginjal), atau duloksetin (SNRI, lebih ditoleransi); lini kedua: topikal lidokain 5% atau kapsaisin; lini ketiga: opioid (kurang efektif) — dosis lihat tab Obat",
 "Parasetamol/OAINS kurang efektif untuk nyeri neuropatik murni",
 "Edukasi perawatan kaki",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Neuralgia trigeminal: karbamazepin (pantau DL, Na, hati; risiko SJS/TEN)"
 ],
 "rj": "Konsul Sp.N bila kelemahan progresif cepat (curiga GBS: segera), asimetris, atau nyeri tak terkontrol; Sp.PD untuk penyebab sistemik.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Neuropathic Pain (Nov 2025)"
 },
 {
 "n": "Partus lama / kala I memanjang & kala II macet",
@@ -3269,14 +3269,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "KOH rambut/kerokan, lampu Wood (Microsporum: fluoresensi hijau), kultur jamur.",
 "pp": [
-"Griseofulvin oral (anak ±20–25 mg/kg/hari microsize, 6–8 minggu, dengan makanan berlemak) atau terbinafin (dosis per BB) (sekunder)",
-"Sampo ketokonazol 2%/selenium sulfida 2–3x/minggu untuk mengurangi penularan",
-"Kerion: tetap antijamur oral; steroid oral singkat dapat dipertimbangkan Sp.DVE; antibiotik bila infeksi sekunder",
+"Antijamur ORAL wajib (topikal saja tidak cukup): terbinafin lini pertama untuk Trichophyton pada anak (durasi lebih singkat); griseofulvin lebih efektif untuk Microsporum. Dosis per BB (griseofulvin ±20–25 mg/kg/hari microsize 6–8 minggu; terbinafin per BB) = sekunder",
+"Sampo selenium sulfida 2,5% minimal 2x/minggu + krim imidazol/siklopiroks untuk cegah penularan; anak tetap boleh sekolah selama diobati",
+"Kerion (massa lembek meradang, sering disangka abses — JANGAN diinsisi): antijamur oral + prednison oral singkat, tappering 2 minggu (dosis awal sekunder), mengurangi gejala & mungkin jaringan parut",
 "Periksa & obati kontak, jangan berbagi sisir/topi",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Lampu Wood: fluoresensi biru-hijau pada M. canis/M. audouinii; T. tonsurans tidak berfluoresensi"
 ],
 "rj": "Konsul Sp.DVE untuk kerion, tidak respons terapi, atau diagnosis ragu.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Tinea Capitis (rev. Sep 2026)"
 },
 {
 "n": "Kuku tumbuh ke dalam (unguis inkarnatus)",
@@ -3291,14 +3291,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; rontgen bila curiga osteomielitis.",
 "pp": [
-"Ringan: rendam air hangat 3x/hari, selipkan kapas/benang gigi di bawah tepi kuku, sepatu longgar",
-"Infeksi: antibiotik (sefaleksin) bila selulitis",
-"Sedang–berat/berulang: ekstraksi parsial kuku (wedge resection) dengan blok digital ± matriksektomi (fenol)",
+"Peradangan minimal: splinting (pledget kapas/strip di bawah tepi kuku) atau angkat spikula; cuci tiap hari, sepatu longgar",
+"Cukup salep antibiotik tanpa neomisin + balutan nonoklusif; antibiotik sistemik (mis. sefaleksin) hanya bila selulitis meluas (sekunder)",
+"Peradangan luas/infeksi kronis/nyeri berat: blok digital lidokain 1% + tourniquet, eksisi parsial 3–4 mm tepi lateral sampai lipatan proksimal; dasar kuku perak nitrat 2 menit atau matriksektomi kimia (NaOH 10% 1–2 menit / fenol) cegah kambuh",
 "Edukasi potong kuku lurus, jangan terlalu pendek",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Pasca tindakan: rendam air hangat 2–3x/hari; kontrol 2–3 hari, lebih cepat bila DM/neuropati/PAD (waspada osteomielitis)"
 ],
 "rj": "Konsul Sp.B bila berulang, perlu matriksektomi, atau pada DM dengan infeksi dalam.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual How To Treat an Ingrown Toenail (Mei 2025)"
 },
 {
 "n": "Dermatitis dishidrotik (pomfoliks)",
@@ -3313,15 +3313,15 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; KOH bila curiga jamur.",
 "pp": [
-"Kompres dingin/larutan Burow untuk vesikel basah",
-"Steroid topikal potensi kuat jangka pendek",
+"Hindari iritan & alergen kontak (kontak air/deterjen lama = pemicu umum); kompres basah untuk vesikel (sekunder)",
+"Kortikosteroid topikal, potensi sesuai keparahan (telapak umumnya perlu potensi kuat, sekunder)",
 "Emolien, hindari sabun keras & pemicu",
-"Antihistamin sedatif malam untuk gatal",
-"Obati tinea bila ada; antibiotik bila infeksi sekunder",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Antihistamin untuk gatal",
+"Superinfeksi: antibiotik topikal/sistemik; singkirkan tinea bulosa (pola anular)",
+"Berat: steroid sistemik jangka pendek; kronis/refrakter: NB-UVB/PUVA, siklosporin/metotreksat (Sp.DVE)"
 ],
 "rj": "Konsul Sp.DVE bila berat, berulang, atau gagal terapi.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Hand and Foot Dermatitis (Nov 2025)"
 },
 {
 "n": "Xerosis kutis (kulit kering)",
@@ -3336,14 +3336,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Sesuai curiga: GD, ureum-kreatinin, TSH, fungsi hati.",
 "pp": [
-"Mandi singkat air hangat (bukan panas), sabun lembut/syndet",
-"Emolien (urea 5–10%, petrolatum) segera setelah mandi 2x/hari",
+"Kurangi frekuensi mandi, air suam (bukan panas), hindari sabun keras; humidifier, cukup minum",
+"Pelembap sering, terutama segera setelah mandi; petrolatum/berbasis minyak lebih efektif daripada losion; boleh mengandung ceramide, asam laktat/glikolat, salisilat (urea 5–10% = sekunder)",
 "Eksim asteatotik: steroid topikal potensi rendah–sedang singkat",
 "Antihistamin sedatif malam bila gatal mengganggu tidur",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Faktor: usia lanjut, iklim kering/dingin, atopik, mandi sering"
 ],
 "rj": "Umumnya tidak perlu konsul; Sp.DVE bila berat/eritroderma; Sp.PD bila penyakit sistemik.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Xeroderma (Feb 2025)"
 },
 {
 "n": "Klavus & kalus",
@@ -3358,14 +3358,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis.",
 "pp": [
-"Kurangi tekanan: sepatu longgar, bantalan/donat, ortotik",
-"Keratolitik: asam salisilat 10–40% (plester) atau urea 20–40%",
-"Pengikisan (paring) dengan skalpel setelah direndam",
-"Pada DM: perawatan kaki oleh tenaga terlatih, jangan pakai keratolitik kuat sendiri",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Kurangi tekanan: sepatu lembut berujung lebar, bantalan/cincin/moleskin, ortotik (untuk lesi metatarsal tidak panjang penuh)",
+"Keratolitik: asam salisilat 17% dalam kolodion, plester asam salisilat 40%, atau urea 40%; lindungi kulit sehat sekitar dengan vaselin",
+"Kikis dengan batu apung/kikir setelah mandi; paring oleh tenaga kesehatan. Beda veruka: setelah diparing veruka tampak titik hitam berdarah & garis kulit terputus; klavus tidak",
+"DM/gangguan sirkulasi perifer: perawatan kaki lebih intensif oleh tenaga terlatih, jangan keratolitik kuat sendiri",
+"Kambuh sering: perawatan podiatri rutin; operasi jarang diperlukan"
 ],
 "rj": "Konsul Sp.DVE/Sp.OT bila berulang dengan deformitas; pasien DM dengan ulkus → Sp.PD/Sp.B.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Calluses and Corns (Feb 2025)"
 },
 {
 "n": "Rosasea",
@@ -3381,14 +3381,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis.",
 "pp": [
-"Hindari pemicu, tabir surya, pembersih lembut",
-"JANGAN steroid topikal pada wajah (memperburuk/rosasea steroid)",
-"Papulopustular: metronidazol topikal, asam azelat, atau ivermektin krim; sedang–berat: doksisiklin oral dosis rendah (Sp.DVE)",
-"Okular: higiene kelopak, air mata buatan",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Hindari pemicu (matahari = tersering; alkohol, makanan pedas, minuman/mandi panas, stres, cuaca ekstrem); tabir surya, pembersih lembut",
+"JANGAN steroid topikal/nasal pada wajah (memperburuk)",
+"Lini pertama: metronidazol 0,75–1% 2x/hari atau asam azelat 15–20% 2x/hari; alternatif ivermektin krim 1% 1x/hari. Papul/pustul banyak: doksisiklin 40 mg 1x/hari (subantimikroba) atau 50–100 mg 2x/hari; refrakter: isotretinoin (Sp.DVE). Eritema persisten: brimonidin gel 0,33% 1x/hari",
+"Okular (blefarokonjungtivitis, keratitis): antibiotik oral (doksisiklin) + higiene kelopak; keratitis/iritis/skleritis → konsul Sp.M",
+"Pato: disregulasi vasomotor, Demodex, peptida antimikroba (katelisidin), angiogenesis"
 ],
 "rj": "Konsul Sp.DVE bila sedang–berat atau rinofima; Sp.M bila keterlibatan mata/kornea.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Rosacea (Sep 2026)"
 },
 {
 "n": "Vitiligo & alopesia areata",
@@ -3404,13 +3404,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; TSH bila ada gejala tiroid.",
 "pp": [
-"Vitiligo: steroid topikal potensi sedang–kuat atau inhibitor kalsineurin (wajah), tabir surya; fototerapi NB-UVB (Sp.DVE)",
-"Alopesia areata terbatas: steroid topikal potensi kuat atau injeksi intralesi (Sp.DVE); sering tumbuh kembali spontan",
+"Vitiligo: steroid topikal (± kalsipotriol; kombinasi lebih berhasil), takrolimus/pimekrolimus untuk wajah & lipatan; NB-UVB untuk yang luas, ruksolitinib topikal (Sp.DVE); lindungi dari matahari (mudah terbakar)",
+"Alopesia areata: triamsinolon asetonida intralesi 2,5–5 mg/mL, 0,1–3 mL tiap 4–8 minggu (pilihan utama dewasa, Sp.DVE); klobetasol 0,05% 2x/hari ±4 minggu; minoksidil 5%; berat: inhibitor JAK. Bisa pulih spontan, kambuh sering",
 "Dukungan psikologis",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Vitiligo: hingga 30% punya autoimun lain (Graves/Hashimoto) → pertimbangkan cek fungsi tiroid; lampu Wood: putih kapur"
 ],
 "rj": "Konsul Sp.DVE (poli) untuk vitiligo luas/progresif dan alopesia luas (totalis/universalis).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Vitiligo; MSD Manual Alopecia Areata (Sep 2026)"
 },
 {
 "n": "Lipoma",
@@ -3425,12 +3425,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; USG bila ragu; MRI bila curiga ganas/dalam.",
 "pp": [
-"Observasi bila kecil & tanpa keluhan",
-"Eksisi bila mengganggu, nyeri, kosmetik, atau ragu diagnosis",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Umumnya tidak perlu terapi (jinak, lunak, mudah digerakkan, kulit di atasnya normal)",
+"Bergejala/mengganggu: eksisi bedah lengkap (kuratif, kambuh jarang)",
+"Tumbuh cepat → biopsi/eksisi untuk singkirkan liposarkoma (Sp.B); kriteria ukuran >5 cm/keras/dalam = sekunder"
 ],
 "rj": "Konsul Sp.B (elektif) untuk eksisi; segera/onkologi bila tanda curiga liposarkoma.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Lipomas (Mei 2026)"
 },
 {
 "n": "Limfadenitis",
@@ -3446,13 +3446,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "DL, LED/CRP; USG (abses); bila kronik: rontgen toraks, tes TB, HIV, biopsi/FNAB.",
 "pp": [
-"Akut bakteri: antibiotik anti-stafilokokus/streptokokus (amoksisilin-klavulanat atau sefaleksin; dosis lihat tab Obat) 10 hari, kompres hangat, analgetik",
-"Abses: insisi drainase/aspirasi",
-"Evaluasi ulang 2 minggu: tidak mengecil → biopsi",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Antibiotik oral empiris terhadap S. aureus & S. pyogenes (mis. amoksisilin-klavulanat/sefaleksin; dosis lihat tab Obat; lama 10 hari = sekunder), kompres hangat, NSAID; anak & infeksi berat sering perlu antibiotik IV",
+"Abses: drainase bedah + antibiotik",
+"Biopsi/aspirasi bila etiologi tidak jelas, curiga kanker, atau kelenjar unilateral, keras, besar, terfiksasi/matted, menetap/kambuh/tidak respons (waktu evaluasi ulang 2 minggu = sekunder)",
+"Nyeri tekan + eritema membedakan dari limfadenopati non-inflamasi; pikirkan TB (skrofula), cat-scratch, Kawasaki pada anak"
 ],
 "rj": "Konsul Sp.B bila abses atau perlu biopsi; Sp.A/Sp.PD bila curiga TB, keganasan, atau sistemik.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Lymphadenitis (Mei 2026)"
 },
 {
 "n": "Luka akibat kekerasan (tumpul, tajam, tembak) & visum korban hidup",
@@ -3471,13 +3471,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Sesuai cedera; rontgen untuk proyektil/fraktur.",
 "pp": [
 "Rekam medis rinci = dasar visum; tulis apa adanya (objektif), tanpa kesimpulan siapa pelaku",
-"Visum et repertum dibuat atas permintaan TERTULIS penyidik (bukan atas permintaan keluarga/korban langsung) (KUHAP Pasal 133, sekunder)",
-"Kesimpulan derajat luka: ringan (tidak menimbulkan penyakit/halangan pekerjaan), sedang (halangan sementara), berat (kriteria luka berat dalam KUHP) (sekunder)",
+"Visum et repertum dibuat atas permintaan TERTULIS penyidik yang menyebut tegas jenis pemeriksaan (luka, keracunan, mayat, bedah mayat) — KUHAP baru UU 20/2025 Pasal 49 (berlaku 2 Jan 2026; dulu KUHAP 1981 Pasal 133); bukan atas permintaan keluarga/korban langsung",
+"Kesimpulan derajat luka (ringan/sedang/berat) mengikuti kriteria KUHP; sejak 2 Jan 2026 berlaku KUHP baru UU 1/2023 (penganiayaan Pasal 466) — rumusan rinci derajat luka = sekunder, ikuti Sp.FM",
 "Barang bukti (pakaian, proyektil) dalam amplop kertas, diberi label & tanda tangan",
-"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+"(Dasar hukum dicocokkan dengan ringkasan hukumonline Feb 2026, bukan teks UU langsung; prinsip pemeriksaan luka = buku ajar forensik, sekunder: cek SPO RS dan Sp.FM)"
 ],
 "rj": "Konsul Sp.B/Sp.BS/Sp.OT sesuai cedera; Sp.FM untuk visum kompleks (luka tembak, kekerasan multipel, kasus pidana berat).",
-"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik; KUHAP)"
+"ref": "UU 20/2025 (KUHAP) Pasal 49 via hukumonline (Feb 2026); prinsip ilmu kedokteran forensik (sekunder)"
 },
 {
 "n": "Pemeriksaan luar jenazah & surat keterangan kematian",
@@ -3494,12 +3494,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Tidak rutin; sesuai keperluan (atas permintaan penyidik).",
 "pp": [
 "Kematian WAJAR (penyakit jelas, tanpa tanda kekerasan): dokter dapat menerbitkan surat keterangan kematian; isi sebab kematian berurutan (sebab langsung → antara → dasar) sesuai format WHO/ICD (sekunder)",
-"Kematian TIDAK WAJAR/curiga (trauma, keracunan, mendadak tanpa sebab jelas, tahanan, anak): JANGAN terbitkan surat kematian wajar; lapor penyidik/polisi; pemeriksaan luar atas permintaan tertulis penyidik; otopsi atas permintaan penyidik",
+"Kematian TIDAK WAJAR/curiga (trauma, keracunan, mendadak tanpa sebab jelas, tahanan, anak): JANGAN terbitkan surat kematian wajar; lapor penyidik/polisi; pemeriksaan luar/otopsi atas permintaan tertulis penyidik (UU 20/2025 Pasal 49); keluarga diberi tahu & dijelaskan oleh penyidik (Pasal 50); jenazah diberi label identitas & disegel",
 "Jaga jenazah & barang bukti, jangan dibersihkan/dimandikan sebelum diperiksa bila kasus pidana",
-"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+"Menghalangi pemeriksaan jenazah untuk pengadilan dapat dipidana (KUHP baru UU 1/2023 Pasal 283). (Dasar hukum via ringkasan hukumonline Jan 2026; bagian pemeriksaan jenazah = sekunder: cek SPO RS dan Sp.FM)"
 ],
 "rj": "Konsul Sp.FM untuk semua kematian tidak wajar/curiga atau bila diminta pemeriksaan jenazah/otopsi.",
-"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+"ref": "UU 20/2025 (KUHAP) Pasal 49–50; UU 1/2023 Pasal 283 via hukumonline (Jan 2026); prinsip forensik (sekunder)"
 },
 {
 "n": "Asfiksia (gantung, jerat, cekik, bekap, tenggelam)",
@@ -3518,12 +3518,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Korban hidup: oksigen, amankan jalan napas (intubasi dini bila cedera laring), observasi minimal 24 jam",
 "Percobaan gantung diri: tatalaksana + konsul Sp.KJ (lihat kartu percobaan bunuh diri)",
-"Tenggelam: ventilasi & oksigenasi = prioritas, hangatkan, observasi gejala paru",
+"Tenggelam: hipoksia = cedera utama → ventilasi dulu (berbeda dari RJP biasa), O2 100% lalu titrasi sesuai AGD, PEEP/NPPV bila perlu; hangatkan; fiksasi servikal HANYA bila curiga trauma/terjun; antibiotik hanya bila air sangat tercemar; steroid TIDAK dianjurkan",
 "Dokumentasi jejas rinci dan foto; kasus mati: lapor penyidik, jangan lepas simpul (potong jauh dari simpul)",
-"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+"Tenggelam asimtomatik dengan pemeriksaan normal: observasi 4–6 jam; tenggelam air dingin >1 jam masih bisa selamat (anak) → resusitasi agresif. (Bagian jejas gantung/jerat/cekik = prinsip forensik, sekunder: cek Sp.FM)"
 ],
 "rj": "Konsul Sp.An/ICU & Sp.THT-BKL bila cedera laring/jalan napas; Sp.KJ untuk percobaan bunuh diri; Sp.FM untuk jenazah/kasus pidana.",
-"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+"ref": "MSD Manual Drowning (Agu 2026); prinsip ilmu kedokteran forensik (sekunder)"
 },
 {
 "n": "Kejahatan seksual (pemeriksaan korban)",
@@ -3540,15 +3540,15 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Swab vagina/anal/oral (sperma, DNA), tes kehamilan, skrining IMS (sifilis, HIV, hepatitis B, GO/klamidia).",
 "pp": [
-"Kontrasepsi darurat (levonorgestrel) bila ≤72–120 jam dan tidak hamil",
-"Profilaksis IMS dan PEP HIV (sebaiknya <72 jam) sesuai pedoman; vaksin hepatitis B",
+"Kontrasepsi darurat untuk semua wanita dengan tes hamil negatif: oral (jauh kurang efektif >72 jam; levonorgestrel 1,5 mg dosis tunggal = sekunder) atau AKDR (efektif hingga 5 hari)",
+"Profilaksis IMS (dewasa/remaja): seftriakson 500 mg IM dosis tunggal (1 g bila BB ≥150 kg) + doksisiklin 100 mg 2x/hari 7 hari; wanita + metronidazol 500 mg 2x/hari 7 hari. PEP HIV sebaiknya <4 jam, tidak diberikan >72 jam (paduan sesuai pedoman Kemenkes). Vaksin hepatitis B (bulan 0, 1, 6) bila belum imun; HPV usia 9–26 th",
 "Dukungan psikologis, aktifkan PPT/PKT RS & UPTD PPA",
-"Visum atas permintaan tertulis penyidik; simpan pakaian & sampel (amplop kertas, rantai barang bukti)",
+"Visum atas permintaan tertulis penyidik (UU 20/2025 Pasal 49); bukti makin hilang >36 jam (pengambilan bisa hingga 7 hari); simpan pakaian & sampel (amplop kertas, rantai barang bukti); polisi diberi tahu bila korban setuju",
 "Jangan menghakimi; dokumentasi kutipan persis",
-"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+"Kontrol: 1 mgg (GO/klamidia/trikomonas bila menolak profilaksis), 2 mgg (tes hamil), 4–6 mgg & 3 bln (sifilis, HIV, hepatitis); konseling psikologis"
 ],
 "rj": "Konsul Sp.OG (dewasa) atau Sp.A/Sp.OG (anak), Sp.FM (visum/barang bukti), Sp.KJ (psikologis).",
-"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik; pedoman PEP HIV Kemenkes)"
+"ref": "MSD Manual Medical Examination of the Sexual Assault Victim; UU 20/2025 Pasal 49 (via hukumonline 2026)"
 },
 {
 "n": "Kematian mendadak & toksikologi forensik",
@@ -3568,10 +3568,10 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Sampel disegel & disimpan dingin, catat rantai barang bukti (siapa menyerahkan/menerima)",
 "Kematian mendadak tanpa sebab jelas, muda, atau curiga: jangan terbitkan surat kematian wajar; lapor penyidik",
 "Identifikasi jenazah tak dikenal: data primer (sidik jari, gigi, DNA) & sekunder (ciri, pakaian, foto), libatkan polisi/DVI",
-"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+"Pemeriksaan keracunan/mayat atas permintaan tertulis penyidik (UU 20/2025 Pasal 49, via hukumonline 2026). (Prinsip pengambilan sampel & identifikasi = sekunder: cek SPO RS dan Sp.FM)"
 ],
 "rj": "Konsul Sp.FM untuk kematian mendadak tidak jelas, curiga keracunan/pidana, atau identifikasi; Sp.PD/ICU untuk korban hidup.",
-"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+"ref": "UU 20/2025 (KUHAP) Pasal 49 via hukumonline (2026); prinsip ilmu kedokteran forensik (sekunder)"
 },
 {
 "n": "Botulisme",
@@ -3635,14 +3635,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Sesuai masalah: DL, elektrolit, CK, urinalisis, rontgen toraks.",
 "pp": [
-"JANGAN hentikan levodopa mendadak (puasa/operasi: beri lewat NGT tepat waktu)",
-"Hindari antagonis dopamin: haloperidol, metoklopramid, proklorperazin; antiemetik lebih aman: domperidon/ondansetron (sekunder)",
-"Psikosis/agitasi: konsul (quetiapin/klozapin pilihan Sp.N/Sp.KJ)",
+"JANGAN hentikan levodopa mendadak (risiko sindrom mirip NMS); puasa/operasi: beri lewat NGT tepat waktu (waktu paruh levodopa hanya 1,5–2 jam)",
+"Hindari antipsikotik (memperburuk parkinsonisme) dan antagonis dopamin lain (metoklopramid, proklorperazin: sekunder); domperidon mengurangi mual tetapi berisiko jantung",
+"Psikosis: kuetiapin, klozapin (pantau DL), atau pimavanserin tidak memperburuk parkinsonisme (oleh Sp.N/Sp.KJ)",
 "Obati pencetus (infeksi, dehidrasi)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Dosis levodopa harian umumnya 400–1200 mg; jangan diubah di IGD tanpa Sp.N"
 ],
 "rj": "Konsul Sp.N bila perburukan motorik akut, sindrom hiperpireksia, atau psikosis; Sp.PD untuk penyakit penyerta.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Parkinson Disease (Okt 2026)"
 },
 {
 "n": "Poliomielitis & lumpuh layuh akut (AFP)",
@@ -3658,13 +3658,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "2 spesimen feses selang ≥24 jam dalam 14 hari sejak lumpuh (dikirim dingin ke lab rujukan) (sekunder); LCS bila perlu.",
 "pp": [
-"Suportif: istirahat, analgetik, pantau napas & menelan (ventilasi bila perlu), cegah kontraktur",
-"LAPOR segera sebagai kasus AFP ke surveilans dinkes (sekunder)",
+"Suportif: istirahat, analgetik, antipiretik; tidak ada antivirus spesifik; pantau napas & menelan (keterlibatan bulbar → ventilasi/ICU); cegah kontraktur",
+"LAPOR segera sebagai kasus AFP ke surveilans dinkes; ambil 2 sampel tinja berjarak ≥24 jam (+ swab tenggorok, LCS) untuk kultur virus",
 "Isolasi kontak & higiene tinja; cek imunisasi kontak",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Tanda khas: lumpuh flaksid ASIMETRIS berkembang 2–3 hari, sensorik normal (beda dengan GBS), pada anak belum imunisasi; termasuk cVDPV (virus turunan vaksin) pada yang tidak divaksin"
 ],
 "rj": "Konsul Sp.A (anak) atau Sp.N SEGERA; ICU bila bulbar/gagal napas.",
-"ref": "Belum dicocokkan (sekunder: Pedoman Surveilans AFP Kemenkes)"
+"ref": "MSD Manual Poliomyelitis (Apr 2025); Pedoman Surveilans AFP Kemenkes (sekunder)"
 },
 {
 "n": "Kandung kemih neurogenik",
@@ -3680,14 +3680,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Urinalisis & kultur, ureum-kreatinin, USG ginjal-kandung kemih (residu), MRI bila curiga kompresi.",
 "pp": [
-"Retensi: kateterisasi (intermiten bersih lebih baik daripada menetap jangka panjang)",
-"Disrefleksia otonom: dudukkan, longgarkan pakaian, kosongkan kandung kemih/ganti kateter, atasi pemicu; antihipertensi bila TD tetap tinggi",
+"Flaksid/retensi: kateterisasi segera; kateterisasi intermiten mandiri lebih disukai daripada kateter menetap (ISK berulang, pada pria uretritis/abses prostat/fistula); suprapubik bila tak bisa mandiri; perbanyak minum",
+"Disrefleksia otonom (lesi torakal tinggi/servikal; mengancam nyawa): hipertensi berat, bradi/takikardia, sakit kepala, berkeringat → dudukkan, longgarkan pakaian, kosongkan kandung kemih/ganti kateter, atasi impaksi feses; antihipertensi bila TD tetap tinggi (sekunder)",
 "ISK: kultur dulu, antibiotik sesuai",
 "Curiga cauda equina: MRI segera + konsul bedah saraf",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Spastik: antikolinergik dapat efektif; evaluasi: residu pascamiksi, USG ginjal, kreatinin; urodinamik oleh Sp.U"
 ],
 "rj": "Konsul Sp.U (urodinamik, tatalaksana jangka panjang); SEGERA Sp.BS/Sp.OT spine bila curiga cauda equina/kompresi.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Neurogenic Bladder (Apr 2026)"
 },
 {
 "n": "Ketergantungan nikotin (berhenti merokok)",
@@ -3703,13 +3703,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Tidak rutin.",
 "pp": [
-"Intervensi singkat 5A (Ask, Advise, Assess, Assist, Arrange) di setiap kunjungan IGD",
-"Terapi pengganti nikotin (patch/permen), varenisiklin, atau bupropion bila tersedia (dosis sesuai label)",
+"Intervensi singkat 5A tiap kunjungan; tetapkan tanggal berhenti dalam 2 minggu, kontrol minggu pertama",
+"Farmakoterapi + konseling (lebih efektif bersama): NRT (dosis ±1 mg per batang/hari; patch 10 minggu + permen/lozenge untuk craving = kombinasi lebih efektif), varenisiklin 12–24 minggu, atau bupropion SR 7–12 minggu (kontraindikasi: kejang, gangguan makan, MAOI) — titrasi dosis lihat label",
 "Rujuk Layanan Upaya Berhenti Merokok (UBM) / konseling",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Gejala putus nikotin terberat 3 hari pertama, mereda 2–4 minggu; BB naik rata-rata 4–5 kg; rokok elektrik belum terbukti sebagai alat berhenti"
 ],
 "rj": "Tidak perlu konsul; poli UBM/Sp.KJ/Sp.P bila gagal berulang.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Smoking Cessation (Apr 2025)"
 },
 {
 "n": "Fobia spesifik & gangguan obsesif-kompulsif (OCD)",
@@ -3720,19 +3720,19 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pato": "Fobia: rasa takut berlebihan pada objek/situasi tertentu (darah-jarum, ketinggian, hewan) → penghindaran; respons rasa takut dikondisikan dan diperkuat penghindaran. Fobia darah-injeksi bisa menimbulkan sinkop vasovagal. OCD: obsesi (pikiran intrusif) dan kompulsi (ritual) yang menyita waktu; melibatkan sirkuit korteks orbitofrontal-striatum-talamus dan serotonin.",
 "px": [
 "Fobia: takut tidak proporsional, segera muncul saat terpapar, menghindar ≥6 bulan",
-"Pasien takut jarum/darah: baringkan saat tindakan (risiko pingsan)",
+"Fobia darah-jarum: refleks vasovagal (bradikardia, diaforesis, hipotensi) → baringkan saat tindakan",
 "OCD: obsesi (kontaminasi, ragu, simetri, pikiran tabu) + kompulsi (cuci tangan, cek, hitung) >1 jam/hari",
 "Skrining depresi & ide bunuh diri"
 ],
 "pj": "Klinis.",
 "pp": [
 "IGD: tenangkan, posisi berbaring untuk prosedur pada fobia darah-jarum, teknik napas",
-"Fobia: terapi paparan bertahap (CBT); benzodiazepin hanya sesekali untuk situasi tak terhindarkan",
-"OCD: CBT dengan exposure and response prevention + SSRI dosis cukup (oleh Sp.KJ)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Fobia: exposure therapy paling efektif (±85%, satu sesi pun bermanfaat); benzodiazepin (lorazepam) atau propranolol 1–2 jam sebelum paparan yang tak terhindarkan, sesekali",
+"OCD: CBT dengan exposure and response prevention + SSRI (dosis sering lebih tinggi daripada untuk depresi) atau klomipramin; augmentasi antipsikotik atipikal bila respons kurang (oleh Sp.KJ)",
+"OCD: hingga 50% pernah ide bunuh diri, ±15% pernah mencoba → skrining"
 ],
 "rj": "Konsul Sp.KJ (poli) untuk OCD dan fobia yang mengganggu fungsi; segera bila ide bunuh diri.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Specific Phobias (Apr 2026); MSD Manual OCD (Jan 2026)"
 },
 {
 "n": "Gangguan makan (anoreksia & bulimia nervosa)",
@@ -3748,13 +3748,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Elektrolit (K, Na, Mg, fosfat), GD, EKG, DL, fungsi hati & ginjal.",
 "pp": [
-"Rawat bila: HR <50, TD <90/45, suhu <35,5, elektrolit kacau, QTc panjang, sinkop, IMT sangat rendah, ide bunuh diri (kriteria sekunder)",
-"Koreksi elektrolit; refeeding pelan dengan pemantauan fosfat, K, Mg (cegah sindrom refeeding), tiamin",
+"Rawat bila BB <±75% BB ideal, BB turun sangat cepat/berat, hipotensi simptomatik, bradikardia ekstrem, aritmia, gangguan elektrolit, atau ide bunuh diri; 'bila ragu, rawat' (MSD). Batas angka HR/TD/suhu spesifik = sekunder",
+"Koreksi elektrolit (K, Na); refeeding mulai ±30–40 kkal/kg/hari lalu naik bertahap (target naik ≤1,5 kg/minggu saat rawat); pantau fosfat (sindrom refeeding)",
 "Pendekatan empatik; libatkan keluarga",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Jangka panjang: CBT, terapi berbasis keluarga (remaja), olanzapin dapat membantu kenaikan BB; terapi ≥1 tahun setelah BB pulih"
 ],
 "rj": "Konsul Sp.KJ + Sp.PD/Sp.A (rawat bila instabilitas medis); gizi klinik untuk refeeding.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Anorexia Nervosa (Jan 2026)"
 },
 {
 "n": "Adiksi game/internet",
@@ -3856,13 +3856,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Audiometri nada murni & timpanometri (poli THT).",
 "pp": [
-"Otosklerosis: alat bantu dengar atau stapedektomi (Sp.THT)",
-"Presbiakusis: alat bantu dengar, strategi komunikasi (bicara jelas di hadapan pasien, kurangi bising); implan koklea bila berat",
-"Lindungi dari bising; tinjau obat ototoksik",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Otosklerosis (fiksasi stapes, tuli konduktif, onset 20–30-an, riwayat keluarga): alat bantu dengar atau bedah rekonstruksi ossikel (stapedektomi: sekunder) oleh Sp.THT",
+"Presbiakusis (sensorineural, frekuensi tinggi dulu → konsonan sulit; bicara lebih keras tidak banyak membantu): alat bantu dengar; implan koklea bila berat; komunikasi: kurangi bising, hadapkan wajah, bicara jelas",
+"Tinjau obat ototoksik (aminoglikosida, vankomisin, sisplatin, furosemid, aspirin dosis tinggi, kina): hentikan/turunkan bila mungkin",
+"Tuli mendadak/cepat memburuk = tanda bahaya → konsul Sp.THT segera"
 ],
 "rj": "Konsul Sp.THT-BKL (poli) untuk audiometri & alat bantu dengar; segera bila mendadak/asimetris.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Hearing Loss (Okt 2026)"
 },
 {
 "n": "Rinitis vasomotor (rinitis nonalergi)",
@@ -3878,14 +3878,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; tes alergi negatif (bila dilakukan).",
 "pp": [
-"Hindari pemicu; irigasi salin",
-"Kortikosteroid nasal dan/atau antihistamin nasal (azelastin)",
-"Rinore dominan: ipratropium nasal",
-"Rinitis medikamentosa: hentikan dekongestan semprot (ganti steroid nasal)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Hindari pemicu (udara dingin/kering, bau menyengat); humidifikasi; irigasi salin (sekunder)",
+"Kortikosteroid nasal (mis. mometason 2 semprot 2x/hari) dan/atau antihistamin nasal (azelastin/olopatadin 1 semprot 2x/hari)",
+"Rinore dominan/post-nasal drip: ipratropium nasal; pseudoefedrin oral kadang dipakai",
+"Dekongestan semprot maks 3 hari (lebih lama → kongesti rebound/rinitis medikamentosa: hentikan, ganti steroid nasal)",
+"Pato: aktivasi kanal TRPV1 saraf sensorik → substansi P/CGRP → vasodilatasi; dominasi parasimpatis"
 ],
 "rj": "Konsul Sp.THT-BKL bila gagal terapi, sumbatan unilateral menetap, atau curiga polip/tumor.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Nonallergic Rhinitis (Jun 2025)"
 },
 {
 "n": "Vocal cord dysfunction akut (obstruksi laring induksi)",
@@ -3924,13 +3924,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "CT orbita bila curiga benda asing/fraktur/ruptur globe.",
 "pp": [
-"Curiga ruptur globe: JANGAN tekan mata, pasang pelindung (shield), puasa, antiemetik, konsul segera",
-"Laserasi superfisial kecil tanpa margin/kanalikulus: irigasi & jahit sederhana (benang halus) atau perekat",
-"Profilaksis tetanus; antibiotik bila gigitan/luka kotor",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Curiga ruptur bola mata: JANGAN tekan/jangan dibebat; pasang pelindung kaku (shield) tanpa tekanan; benda asing menancap dibiarkan; antiemetik, analgetik, puasa; CT + konsul Sp.M segera; antibiotik IV pra-operasi, hindari salep",
+"Konsul Sp.M bila dekat/mengenai tepi kelopak, tembus seluruh tebal (ptosis), atau mengenai saluran air mata (sudut medial). Luka kulit superfisial: plester penutup luka/perekat jaringan atau jahit sederhana benang halus",
+"Tetanus segera sesuai status; antibiotik oral bila gigitan/luka kotor (sekunder)",
+"Selalu periksa visus & bola mata pada setiap cedera kelopak; bila bengkak menghalangi pemeriksaan → konsul Sp.M"
 ],
 "rj": "Konsul Sp.M bila melibatkan margin kelopak, kanalikulus lakrimal (medial), levator, lemak orbita, kehilangan jaringan, atau curiga trauma bola mata (segera).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Consumer: Eyelid and Eyeball Lacerations (Sep 2026)"
 },
 {
 "n": "Dakrioadenitis & dakriosistitis",
@@ -3945,14 +3945,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; CT orbita bila curiga selulitis orbita/abses.",
 "pp": [
-"Kompres hangat, analgetik",
-"Bakteri: antibiotik oral anti-stafilokokus (amoksisilin-klavulanat/sefaleksin; dosis lihat tab Obat)",
-"Virus: suportif",
+"Dakriosistitis (obstruksi duktus nasolakrimal, Staph/Strep): kompres hangat + antibiotik",
+"Ringan: oral (sefalosporin generasi 1 atau penisilin tahan penisilinase, mis. sefaleksin/dikloksasilin; dosis lihat tab Obat); berat: IV; tidak respons → pikirkan MRSA; abses → drainase & kultur",
+"Kronis: dakriosistorinostomi (Sp.M). Dakrioadenitis virus: suportif (sekunder)",
 "Selulitis orbita: rawat, antibiotik IV, konsul segera",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Dakrioadenitis tidak dibahas di sumber primer yang dipakai (sekunder)"
 ],
 "rj": "Konsul Sp.M; SEGERA bila tanda selulitis orbita atau abses; dakriosistitis berulang → Sp.M untuk DCR.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Dacryocystitis (Jan 2026)"
 },
 {
 "n": "Presbiopia",
@@ -3967,12 +3967,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Visus jauh & dekat (Jaeger), koreksi addisi.",
 "pp": [
-"Kacamata baca (addisi sesuai usia, ±+1,00 D pada 40 th hingga ±+3,00 D pada 60 th, sekunder)",
+"Lensa plus (cembung) untuk dekat: kacamata baca terpisah, bifokal, atau lensa fokus variabel (addisi ±+1,00 D di usia 40 hingga ±+3,00 D di usia 60 = sekunder)",
 "Pencahayaan cukup",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Mulai terasa awal–pertengahan 40-an (lensa kehilangan daya akomodasi); penurunan visus mendadak/nyeri/mata merah bukan presbiopia → konsul Sp.M"
 ],
 "rj": "Konsul Sp.M bila disertai penurunan visus jauh, katarak, glaukoma, atau DM (skrining retina).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Overview of Refractive Error (Jan 2026)"
 },
 {
 "n": "Glositis",
@@ -4057,13 +4057,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "GD/HbA1c, profil lipid, fungsi hati, TSH; kortisol bila curiga Cushing.",
 "pp": [
-"Target turun BB 5–10% dalam 6 bulan: defisit kalori ±500 kkal/hari, aktivitas ≥150 menit/minggu, tidur cukup",
+"Target turun BB 5–10% (sudah bermanfaat): pembatasan kalori moderat; aktivitas fisik 150 menit/minggu (kesehatan), 300–360 menit/minggu untuk turun & mempertahankan BB",
 "Terapi perilaku; obati komorbid",
-"Farmakoterapi (mis. agonis GLP-1) atau bedah bariatrik untuk obesitas berat (Sp.PD/Sp.GK)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Farmakoterapi bila IMT ≥30, atau ≥27 dengan komorbid: semaglutid/tirzepatid lini pertama (Sp.PD/Sp.GK); bedah bariatrik = terapi paling efektif untuk obesitas berat (ambang IMT dewasa = sekunder)",
+"Klasifikasi IMT MSD: ≥25 overweight, ≥30 obesitas; Asia memakai titik potong lebih rendah (Asia-Pasifik ≥23/≥25 = sekunder)"
 ],
 "rj": "Konsul Sp.PD/Sp.GK (poli) bila obesitas dengan komorbid atau curiga penyebab endokrin; Sp.A untuk anak.",
-"ref": "Belum dicocokkan (sekunder: kriteria WHO Asia-Pasifik)"
+"ref": "MSD Manual Obesity (rev. Okt 2025/2026)"
 },
 {
 "n": "Hiperurisemia asimtomatik",
@@ -4078,14 +4078,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Asam urat, kreatinin, GD, profil lipid, urinalisis.",
 "pp": [
-"Umumnya TIDAK diberi obat penurun asam urat bila tanpa gejala (sekunder)",
-"Gaya hidup: kurangi alkohol (terutama bir), minuman manis/fruktosa, jeroan & seafood; turun BB; hidrasi",
-"Tinjau obat (diuretik tiazid/loop)",
-"Pengecualian (terapi): sindrom lisis tumor/kemoterapi, kadar sangat tinggi dengan batu berulang (oleh Sp.PD)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Umumnya TIDAK perlu obat penurun asam urat bila tanpa gejala (MSD); urat >6,8–7 mg/dL = hiperurisemia",
+"Hindari bir (termasuk bir nonalkohol) & minuman tinggi fruktosa; batasi makanan tinggi purin (diet ketat hanya turunkan ±1 mg/dL); susu rendah lemak dianjurkan; turun BB",
+"Tinjau obat: tiazid/diuretik loop menaikkan urat; aspirin dosis rendah efeknya sepele — JANGAN dihentikan bila indikasi kardiovaskular; losartan/fenofibrat bersifat urikosurik",
+"Pengecualian: ekskresi urat berlebih dengan batu asam urat berulang → alopurinol; sindrom lisis tumor (Sp.PD). Bila sudah gout: terapi penurun urat bila tofus, ≥2 serangan/tahun, batu, atau urat >9 mg/dL; target <6 mg/dL"
 ],
 "rj": "Tidak perlu konsul; Sp.PD bila gout berulang, tofus, batu, PGK, atau risiko sindrom lisis tumor.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Gout (Okt 2026)"
 },
 {
 "n": "Struma/goiter & rujuk balik penyakit tiroid",
@@ -4102,14 +4101,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "TSH, FT4; USG tiroid; FNAB untuk nodul curiga (poli).",
 "pp": [
-"Rujuk balik stabil: lanjutkan obat sesuai resep Sp.PD, cek TSH/FT4 berkala",
+"Rujuk balik stabil: lanjutkan obat sesuai resep Sp.PD, cek TSH/FT4 berkala. Goiter sederhana: cek TSH, T4, antibodi tiroid; USG (FNA nodul mencurigakan)",
 "Pasien obat antitiroid dengan demam + nyeri tenggorok: STOP obat, cek DL segera (agranulositosis)",
 "Hipertiroid simtomatik: propranolol (lihat kartu hipertiroid)",
-"Kompresi jalan napas: amankan jalan napas, konsul segera",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Goiter besar dengan sesak/disfagia/suara serak: amankan jalan napas, konsul Sp.B (bedah)",
+"Defisiensi iodium = penyebab tersering di dunia (garam beriodium); goitrogen: singkong, kubis, obat (amiodaron, litium). Levotiroksin tidak dianjurkan rutin, terutama lansia dengan goiter nodular (risiko hipertiroid)"
 ],
 "rj": "Konsul Sp.PD-KEMD bila TSH/FT4 tidak terkontrol, nodul curiga, efek samping obat; Sp.B-Onk/Sp.THT-KL bila kompresi atau curiga ganas (segera bila stridor).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Simple Nontoxic Goiter (2026)"
 },
 {
 "n": "Stunting / perawakan pendek",
@@ -4191,14 +4190,14 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis; KOH/salin/pH duh; tes selotip (oksiuris) pada anak; kultur bila menetap.",
 "pp": [
-"Kandida: azol topikal (mikonazol/klotrimazol) atau flukonazol 150 mg dosis tunggal (dewasa, tidak hamil) (sekunder)",
+"Kandida (CDC 2021): flukonazol 150 mg oral dosis tunggal, atau klotrimazol krim 1% 5 g intravagina 7–14 hari / 2% 3 hari, mikonazol krim 2% 7 hari / supositoria 200 mg 3 hari; berat: flukonazol 150 mg 2 dosis berjarak 72 jam. HAMIL: hanya azol topikal 7 hari (flukonazol jangan)",
 "Iritan: hentikan pemicu, rendam duduk air hangat, emolien/zinc",
 "Anak: higiene (cebok depan-ke-belakang, celana katun, hindari sabun busa), obati oksiuris bila ada",
 "Atrofi: estrogen topikal (Sp.OG)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"(Bagian vulvovaginitis anak & atrofi masih sekunder)"
 ],
 "rj": "Konsul Sp.OG/Sp.A bila berulang, benda asing, perdarahan, curiga kekerasan seksual (protokol forensik), atau lesi tidak khas (curiga neoplasia vulva).",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "CDC STI Treatment Guidelines 2021 (Vulvovaginal Candidiasis); bagian anak: sekunder"
 },
 {
 "n": "Infertilitas (wanita dan pria)",
@@ -4234,12 +4233,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Feses (telur; kato-katz), DL (eosinofilia), USG hati (fibrosis periportal).",
 "pp": [
-"Prazikuantel (program pengobatan massal daerah endemis; dosis untuk S. japonicum 60 mg/kg dibagi 2–3 dosis dalam 1 hari, sekunder)",
+"Prazikuantel oral 1 hari (CDC): S. japonicum (ada di Indonesia) & S. mekongi 60 mg/kg/hari dibagi 3 dosis; S. mansoni/haematobium 40 mg/kg/hari dibagi 2 dosis. Program massal WHO: anak ≥2 tahun & ibu hamil boleh",
 "Perdarahan varises: tatalaksana seperti hematemesis (lihat kartu)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Demam Katayama (14–84 hari setelah paparan: demam, urtikaria, eosinofilia): prednison dosis rendah 5 hari (dewasa); hepatosplenik: granuloma telur → fibrosis periportal → hipertensi portal, varises"
 ],
 "rj": "Konsul Sp.PD bila hipertensi portal, perdarahan varises, atau komplikasi; kasus tanpa komplikasi diobati program.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Schistosomiasis (Sep 2026); CDC Clinical Care of Schistosomiasis (Mar 2024)"
 },
 {
 "n": "Rujuk balik hepatitis C & TB resistan obat (MDR/RR-TB)",
@@ -4277,13 +4276,12 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "DL, darah samar feses; kolonoskopi; proktitis: swab IMS (NAAT GO/klamidia), serologi sifilis & HIV.",
 "pp": [
-"Polip: kolonoskopi + polipektomi (Sp.PD-KGEH/Sp.B-KBD)",
-"Proktitis IMS (empiris): seftriakson + doksisiklin (lihat kartu gonore/IMS), obati pasangan",
-"Proktitis UC: mesalamin rektal (Sp.PD)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"Polip: angkat lengkap saat kolonoskopi total (snare/forsep); adenoma ≥10 mm/vilosa/displasia berat = advanced (progresi ke kanker ±1–5%/tahun), kolonoskopi ulang 3 tahun; banyak polip → pikirkan FAP (Sp.PD-KGEH/Sp.B-KBD)",
+"Proktitis IMS (tenesmus, darah, lendir; nyeri hebat pada GO/HSV): swab rektum NAAT GO/klamidia, serologi sifilis; empiris seftriakson IM + doksisiklin 100 mg 2x/hari 7 hari (MSD Jan 2025 menulis seftriakson 250 mg; pedoman CDC 2021 terbaru 500 mg — lihat kartu gonore); obati pasangan",
+"Proktitis UC: mesalamin rektal (dosis sekunder, Sp.PD); pasca-antibiotik: cek toksin C. difficile (vankomisin/fidaksomisin 10 hari); radiasi berdarah: enema steroid atau sukralfat 2 g/20 mL 2x/hari"
 ],
 "rj": "Konsul Sp.PD-KGEH/Sp.B-KBD untuk kolonoskopi bila perdarahan rektum, anemia, atau tanda alarm; Sp.DVE untuk proktitis IMS bila perlu.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Polyps of the Colon and Rectum (Mei 2025); MSD Manual Proctitis (Jan 2025)"
 },
 {
 "n": "Kegawatdaruratan onkologi (pasien kanker di IGD)",
@@ -4301,15 +4299,15 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "DL + hitung jenis (ANC), kultur darah 2 set, elektrolit (K, Ca, fosfat), asam urat, kreatinin, EKG; MRI spinal (kompresi).",
 "pp": [
-"Neutropenia febris: kultur lalu antibiotik IV spektrum luas anti-Pseudomonas (sefepim/piperasilin-tazobaktam/meropenem) dalam 1 jam (sekunder)",
-"Kompresi medula: deksametason IV dosis tinggi + MRI segera + konsul (sekunder)",
+"Neutropenia (berat <500/µL) + demam = anggap infeksi: ≥2 set kultur darah (perifer + kateter), urin, sputum, foto toraks, lalu SEGERA antibiotik IV spektrum luas dosis tinggi (pilihan sefepim/piperasilin-tazobaktam/meropenem & target 1 jam = sekunder); vankomisin hanya bila curiga Gram-positif resisten; antijamur bila demam menetap 3–4 hari",
+"Kompresi medula (nyeri punggung/perkusi + defisit): deksametason SEGERA bila ada defisit/nyeri (dosis sekunder) + MRI segera (CT mielografi bila tidak ada) + konsul Sp.BS/Sp.Onk Rad (radioterapi/bedah)",
 "Hiperkalsemia: NaCl 0,9% agresif, lalu bisfosfonat (Sp.PD)",
 "Lisis tumor: hidrasi agresif, atasi hiperkalemia, alopurinol/rasburikase",
 "Nyeri: analgetik bertahap hingga opioid",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"(Sebagian isi kartu ini masih dari sumber sekunder; lihat label verifikasi)"
 ],
 "rj": "Konsul Sp.PD-KHOM (atau Sp.A onkologi) segera untuk kegawatan onkologi; Sp.BS/Sp.Onk.Rad untuk kompresi medula; Sp.BTKV/Sp.JP untuk tamponade.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Neutropenia (Apr 2026); MSD Manual Spinal Cord Compression (Mar 2025)"
 },
 {
 "n": "Melasma, lentigo, albinisme & akne scar",
@@ -4350,13 +4348,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Wood lamp (eritrasma); skrofuloderma: rontgen toraks, tes TB, biopsi/kultur; telogen: DL, feritin, TSH.",
 "pp": [
-"Eritrasma: eritromisin/klindamisin topikal atau eritromisin oral bila luas (sekunder); jaga kering",
+"Eritrasma (C. minutissimum, lampu Wood merah koral): topikal eritromisin/klindamisin/mupirosin/asam fusidat atau azol; luas: klaritromisin 1 g dosis tunggal atau eritromisin 250 mg 4x/hari 14 hari; sering kambuh",
 "Skrofuloderma: OAT standar seperti TB (lihat kartu TB); lapor program",
 "Telogen effluvium: edukasi (umumnya pulih 3–6 bulan), atasi pemicu (besi, tiroid, gizi)",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"(Sebagian isi kartu ini masih dari sumber sekunder; lihat label verifikasi)"
 ],
 "rj": "Konsul Sp.DVE bila diagnosis ragu atau tidak respons; Sp.P/Sp.PD untuk TB dengan keterlibatan organ lain.",
-"ref": "Belum dicocokkan (sekunder)"
+"ref": "MSD Manual Erythrasma (Mei 2026); skrofuloderma & telogen effluvium: sekunder"
 },
 {
 "n": "Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma",
@@ -4374,11 +4372,11 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Aborsi dengan komplikasi: tatalaksana medis DULU (resusitasi, antibiotik IV, evakuasi) tanpa menghakimi; rahasia medis dijaga; kewajiban pelaporan sesuai SPO RS & hukum (sekunder)",
 "Bayi meninggal curiga infantisida: lapor penyidik, jangan bersihkan jenazah, konsul Sp.FM",
-"Penyelam dengan gejala dekompresi/emboli gas: oksigen 100% (NRM), posisi berbaring, cairan, JANGAN terbang; rujuk terapi oksigen hiperbarik",
+"Penyelam dengan defisit neurologis/penurunan kesadaran menit setelah naik (emboli gas arteri) atau gejala dekompresi: O2 100% masker rapat, telentang bila tidak stabil (Trendelenburg/posisi Durant tidak lagi dianjurkan), cairan oral/IV, SEGERA rujuk ruang rekompresi hiperbarik; transport udara hanya bila sangat menghemat waktu dengan tekanan kabin setara permukaan laut",
 "Barotrauma telinga: analgetik, dekongestan, hindari menyelam/terbang sampai sembuh",
-"(Kartu ini belum dicocokkan dengan sumber primer)"
+"(Bagian aborsi & infantisida = prinsip forensik, sekunder: cek SPO RS dan Sp.FM)"
 ],
 "rj": "Konsul Sp.OG segera (aborsi berkomplikasi); Sp.FM (infantisida/kasus pidana); Sp.KL/hiperbarik & Sp.P/Sp.N (dekompresi/emboli gas), Sp.THT-BKL (barotrauma telinga).",
-"ref": "Belum dicocokkan (sekunder: prinsip ilmu kedokteran forensik & kedokteran penyelaman)"
+"ref": "MSD Manual Arterial Gas Embolism (Jun 2025); prinsip forensik (sekunder)"
 }
 ]);

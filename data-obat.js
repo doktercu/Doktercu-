@@ -339,7 +339,7 @@ window.OBAT = [
  r:[{i:'SKA / terapi DVT-EP',mg:[1,1],x:'SC tiap 12 jam',max:null}],
  dw:'STEMI + fibrinolisis (<75 th): 30 mg IV bolus + 1 mg/kg SC tiap 12 jam. CrCl <30: 1 mg/kg 1x/hari',src:'ESC ACS 2023'},
 {n:'Fondaparinuks',k:'Kardiovaskular',al:'fondaparinux arixtra',s:[{l:'Injeksi 2,5 mg/0,5 mL',c:5}],
- r:[{i:'NSTE-ACS',f:'2,5 mg SC 1x/hari'}],src:'ESC ACS 2023'},
+ r:[{i:'NSTE-ACS',f:'2,5 mg SC 1x/hari'},{i:'Tromboflebitis superfisial tungkai ≥5 cm, >3 cm dari SFJ',f:'2,5 mg SC 1x/hari selama 45 hari'}],src:'ESC ACS 2023; CMAJ 2026 (SVT)'},
 {n:'Alteplase',k:'Kardiovaskular',al:'rtpa actilyse trombolitik stroke',s:[{l:'Vial 50 mg (1 mg/mL)',c:1}],
  r:[{i:'Stroke iskemik ≤4,5 jam',mg:[0.9,0.9],x:'total; 10% bolus 1 menit, 90% infus 60 menit',max:90}],
  c:'Hanya di RS dengan CT & tim stroke. Target TD <185/110 sebelum dan <180/105 selama 24 jam setelah. Alternatif setara: tenekteplase 0,25 mg/kg IV bolus (maks 25 mg).',src:'AHA/ASA 2026 (terbit 26 Jan 2026)'},

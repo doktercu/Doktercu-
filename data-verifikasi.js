@@ -90,7 +90,7 @@ window.VER = {
 'Klopidogrel': {r: 'all', s: 'PNPK SKA KMK 876/2026 (Tabel 10 & 14); ESC ACS 2023 (sekunder)'},
 'Tikagrelor': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis)'},
 'Enoksaparin': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis); CrCl <30: 1 mg/kg 1x/hari'},
-'Fondaparinuks': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis); hindari bila CrCl <20'},
+'Fondaparinuks': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis); SVT: CMAJ 2026;198:E1615; hindari bila CrCl <20'},
 'Alteplase': {r: 'all', s: 'AHA/ASA Acute Ischemic Stroke 2026 (ringkasan UIC Drug Information Group, Mar 2026)'},
 'Oksitosin': {r: 'all', s: 'Royal Hospital for Women NSW (2021, rev. 2024); label via Drugs.com (PPH: 10 IU IM; infus 10–40 IU dalam larutan, maks 40 IU/1000 mL)'},
 'Nikardipin': {r: 'all', s: 'Drugs.com/Micromedex (Jun 2026)'},

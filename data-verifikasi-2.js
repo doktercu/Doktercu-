@@ -1,8 +1,8 @@
 /* Verifikasi tatalaksana penyakit tambahan (dibuat otomatis) */
 Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Kejang pada neonatus": [
-"koreksi penyebab, urutan antikonvulsan",
-"MSD (Jul 2026); dosis fenobarbital & kalsium glukonas dari WHO 2011/BNFc (sekunder)"
+"koreksi penyebab, urutan antikonvulsan, fenobarbital loading; dosis kalsium glukonas neonatus sekunder",
+"MSD (Jul 2026); Queensland Paediatric (fenobarbital, lihat tab Obat)"
 ],
 "Gagal napas akut & ARDS": [
 "O2, HFNC/NIV, kriteria intubasi, ventilasi protektif, prone",
@@ -197,8 +197,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (2026)"
 ],
 "Herpes genital": [
-"waktu mulai, hamil & SC (MSD); dosis (CDC 2021, sekunder)",
-"MSD; CDC 2021"
+"waktu mulai, hamil & SC (MSD); dosis episode pertama, rekuren, supresi (CDC 2021)",
+"MSD; CDC STI Guidelines 2021"
 ],
 "Kista & abses kelenjar Bartolin": [
 "kateter Word/marsupialisasi, indikasi & pilihan antibiotik",
@@ -245,8 +245,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (tabel terapi kutu)"
 ],
 "Cutaneous larva migrans (creeping eruption)": [
-"pilihan ivermektin/albendazol, tiabendazol topikal (dosis oral sekunder)",
-"MSD (2026)"
+"pilihan obat (MSD); dosis ivermektin & albendazol (CDC)",
+"MSD (2026); CDC Zoonotic Hookworm (Des 2026)"
 ],
 "Erupsi obat (eksantematosa & fixed drug eruption)": [
 "hentikan obat, antihistamin/steroid topikal, steroid sistemik pada DRESS",
@@ -325,16 +325,16 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (2025)"
 ],
 "Serangan panik & gangguan panik": [
-"reassurance, SSRI/SNRI, CBT, benzodiazepin jangka pendek",
-"MSD (2026)"
+"reassurance, SSRI/SNRI, CBT, benzodiazepin jangka pendek; dosis lorazepam dari ACLP 2024",
+"MSD (2026); ACLP How-To Guide Acute Agitation (2024)"
 ],
 "Episode manik (gangguan afektif bipolar)": [
-"pilihan lini pertama mania, hindari antidepresan tunggal, indikasi rawat",
-"MSD"
+"lini pertama mania, hindari antidepresan tunggal, indikasi rawat; dosis agitasi dari ACLP 2024",
+"MSD; ACLP How-To Guide Acute Agitation (2024)"
 ],
 "Gangguan psikotik akut & skizofrenia (eksaserbasi)": [
-"pilihan obat agitasi & kewaspadaan (dosis belum dicocokkan)",
-"MSD tabel agitasi"
+"dosis agitasi haloperidol/olanzapin/lorazepam, larangan olanzapin IM + benzodiazepin, QTc, difenhidramin",
+"ACLP How-To Guide Acute Agitation (2024); MSD (2026); Drugs.com/Micromedex"
 ],
 "Gangguan depresi": [
 "skrining bunuh diri, psikoterapi/SSRI, indikasi rawat",
@@ -349,8 +349,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (AHA/ACC 2025)"
 ],
 "Tromboflebitis superfisial": [
-"konservatif, fondaparinux 45 hari, antikoagulasi ≤3 cm dari SFJ (dosis belum dicocokkan)",
-"MSD (2026)"
+"konservatif, fondaparinux 2,5 mg SC 45 hari, rivaroksaban 10 mg, terapeutik 3 bulan bila ≤3 cm SFJ",
+"MSD (2026); CMAJ 2026;198(43):E1615"
 ],
 "Hipertiroid (tirotoksikosis tanpa krisis)": [
 "dosis metimazol, PTU, beta-bloker, agranulositosis",
@@ -363,6 +363,10 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Dislipidemia": [
 "dosis statin intensitas tinggi/sedang, target LDL, ezetimib, efek samping",
 "MSD (2026)"
+],
+"Malnutrisi energi-protein / gizi buruk anak": [
+"ReSoMal, cairan IV, seftriakson syok, antibiotik rutin & komplikasi, fase F-75/RUTF, refeeding; dosis glukosa & volume F-75 sekunder",
+"MSF (2024); MSD (2026)"
 ],
 "Osteoartritis": [
 "urutan terapi: nonfarmakologi, OAINS topikal/oral, parasetamol, duloksetin, steroid intraartikular, hindari opioid",
@@ -383,6 +387,10 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Otitis media serosa (efusi)": [
 "observasi, antibiotik/dekongestan tidak rutin, pipa ventilasi >3 bulan",
 "MSD"
+],
+"Laringitis akut": [
+"istirahat suara, hidrasi, uap, tanpa antibiotik rutin, steroid tidak rutin",
+"MSD (2025)"
 ],
 "Prolaps rektum": [
 "anak konservatif, dewasa operasi; reduksi manual & pelunak feses belum dicocokkan (tidak disebut sumber)",
@@ -468,6 +476,22 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "prednison 60 mg 7–14 hari + tapering, intratimpani, antivirus tidak bermanfaat",
 "MSD"
 ],
+"Infeksi TB laten (TPT)": [
+"dosis 3HP, 3HR, 4R, 6H per kg & maks; piridoksin sekunder",
+"CDC LTBI Treatment (Apr 2025)"
+],
+"Obstructive sleep apnea (OSA)": [
+"turun BB, CPAP lini pertama, oral appliance, bedah, oksigen tidak dianjurkan, perioperatif",
+"MSD (2026)"
+],
+"Labirintitis": [
+"supresan vestibular hanya beberapa hari, antiemetik, rehabilitasi; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Tortikolis akut": [
+"penyebab obat, benztropin, distonia laring → intubasi; difenhidramin dicocokkan lewat tab Obat",
+"MSD (2026); Drugs.com/Micromedex"
+],
 "TIA (transient ischemic attack)": [
 "antiplatelet + statin, antikoagulan bila sumber jantung, endarterektomi >70%; dosis aspirin/DAPT tidak tercantum",
 "MSD (2026)"
@@ -491,6 +515,14 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "PTSD & reaksi stres akut": [
 "psikoterapi trauma, SSRI, prazosin, hindari benzodiazepin",
 "MSD (2026)"
+],
+"Insomnia": [
+"sleep hygiene, CBT, hipnotik jangka pendek, antidepresan sedatif pada depresi",
+"MSD (2026)"
+],
+"Neuropati perifer & nyeri neuropatik": [
+"urutan lini TCA/antikonvulsan/SNRI, topikal, opioid; dosis tidak tercantum",
+"MSD (2025)"
 ],
 "Partus lama / kala I memanjang & kala II macet": [
 "kriteria laten/aktif/kala II, oksitosin bila janin <5000 g, vakum/forsep station +2, SC, terbutalin 0,25 mg",
@@ -532,12 +564,88 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "azitromisin 30 mg/kg maks 2 g, benzatin penisilin, doksisiklin, obati kontak",
 "MSD"
 ],
+"Tinea kapitis & kerion celsi": [
+"pilihan terbinafin vs griseofulvin, sampo selenium, prednison untuk kerion; dosis mg/kg tidak tercantum",
+"MSD (2026)"
+],
+"Kuku tumbuh ke dalam (unguis inkarnatus)": [
+"splint, eksisi parsial, matriksektomi, perawatan pasca; antibiotik sistemik tidak dibahas",
+"MSD (2025)"
+],
+"Dermatitis dishidrotik (pomfoliks)": [
+"steroid topikal, antihistamin, steroid sistemik singkat, fototerapi; kompres sekunder",
+"MSD (2025)"
+],
+"Xerosis kutis (kulit kering)": [
+"mandi, pelembap petrolatum, humektan; steroid untuk eksim asteatotik sekunder",
+"MSD (2025)"
+],
+"Klavus & kalus": [
+"salisilat 17%/40%, urea 40%, bantalan, sepatu, DM",
+"MSD (2025)"
+],
+"Rosasea": [
+"metronidazol, asam azelat, ivermektin, doksisiklin 40 mg/50–100 mg, brimonidin",
+"MSD (2026)"
+],
+"Vitiligo & alopesia areata": [
+"steroid/kalsineurin/NB-UVB; triamsinolon IL 2,5–5 mg/mL, klobetasol, minoksidil",
+"MSD (2026)"
+],
+"Lipoma": [
+"observasi, eksisi lengkap, tumbuh cepat biopsi",
+"MSD (2026)"
+],
+"Limfadenitis": [
+"empiris S. aureus/S. pyogenes, drainase, kriteria biopsi; nama & lama antibiotik sekunder",
+"MSD (2026)"
+],
+"Luka akibat kekerasan (tumpul, tajam, tembak) & visum korban hidup": [
+"dasar hukum permintaan visum diperbarui ke KUHAP baru; derajat luka sekunder",
+"hukumonline (2026)"
+],
+"Pemeriksaan luar jenazah & surat keterangan kematian": [
+"alur permintaan penyidik & pemberitahuan keluarga; format sebab kematian sekunder",
+"hukumonline (2026)"
+],
+"Asfiksia (gantung, jerat, cekik, bekap, tenggelam)": [
+"tenggelam: ventilasi, O2, observasi 4–6 jam, antibiotik/steroid; bagian forensik sekunder",
+"MSD (2026)"
+],
+"Kejahatan seksual (pemeriksaan korban)": [
+"kontrasepsi darurat, seftriakson+doksisiklin+metronidazol, PEP HIV <72 jam, HBV/HPV, kontrol; dosis levonorgestrel sekunder",
+"MSD"
+],
 "Botulisme": [
 "antitoksin segera (<72 jam), ventilasi, NGT, debridemen + penisilin/metronidazol",
 "MSD (2026)"
 ],
 "Tremor (esensial vs Parkinson vs fisiologis)": [
 "propranolol/primidon lini pertama, topiramat/gabapentin; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Penyakit Parkinson (masalah di IGD)": [
+"jangan hentikan levodopa, hindari antipsikotik, pilihan obat psikosis; metoklopramid sekunder",
+"MSD (2026)"
+],
+"Poliomielitis & lumpuh layuh akut (AFP)": [
+"suportif, tanpa antivirus, lapor, 2 sampel tinja ≥24 jam",
+"MSD (2025)"
+],
+"Kandung kemih neurogenik": [
+"kateterisasi intermiten mandiri, disrefleksia otonom, antikolinergik",
+"MSD (2026)"
+],
+"Ketergantungan nikotin (berhenti merokok)": [
+"5A, NRT/kombinasi, varenisiklin 12–24 mgg, bupropion 7–12 mgg; titrasi dosis tidak tercantum",
+"MSD (2025)"
+],
+"Fobia spesifik & gangguan obsesif-kompulsif (OCD)": [
+"exposure therapy, benzodiazepin/propranolol situasional, ERP + SSRI/klomipramin, augmentasi",
+"MSD (2026)"
+],
+"Gangguan makan (anoreksia & bulimia nervosa)": [
+"kriteria rawat, refeeding 30–40 kkal/kg, fosfat, psikoterapi, olanzapin",
 "MSD (2026)"
 ],
 "Strongiloidiasis": [
@@ -552,6 +660,26 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "antibiotik seperti OMA, tetes siprofloksasin-deksametason, pecah bula",
 "MSD (2026)"
 ],
+"Otosklerosis & presbiakusis": [
+"alat bantu dengar, implan koklea, komunikasi, ototoksik; stapedektomi sekunder",
+"MSD (2026)"
+],
+"Rinitis vasomotor (rinitis nonalergi)": [
+"mometason, azelastin, ipratropium, dekongestan ≤3 hari",
+"MSD (2025)"
+],
+"Laserasi kelopak mata": [
+"shield tanpa tekanan, kriteria Sp.M, tetanus, antibiotik IV pra-op",
+"MSD Consumer (2026)"
+],
+"Dakrioadenitis & dakriosistitis": [
+"kompres, golongan antibiotik oral/IV, MRSA, DCR; dakrioadenitis sekunder",
+"MSD (2026)"
+],
+"Presbiopia": [
+"lensa plus, bifokal/variabel; tabel addisi sekunder",
+"MSD (2026)"
+],
 "Lupus eritematosus sistemik (SLE) & lupus kulit": [
 "HCQ 5 mg/kg maks 400, prednison 0,5–1 mg/kg, pulse 1 g x3, IVIG, imunosupresan",
 "MSD (2025)"
@@ -559,5 +687,41 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Toksoplasmosis": [
 "regimen pirimetamin-sulfadiazin-leukovorin, kotrimoksazol, spiramisin hamil, profilaksis CD4 <100; dosis tidak tercantum",
 "MSD (2026)"
+],
+"Obesitas": [
+"target 5–10%, aktivitas 150/300 menit, ambang farmakoterapi, GLP-1",
+"MSD (2026)"
+],
+"Hiperurisemia asimtomatik": [
+"tidak diobati, pengecualian batu, diet bir/fruktosa, obat pemicu",
+"MSD (2026)"
+],
+"Struma/goiter & rujuk balik penyakit tiroid": [
+"iodium, levotiroksin tidak rutin, bedah bila kompresi; agranulositosis lihat kartu hipertiroid",
+"MSD (2026)"
+],
+"Vulvitis & vulvovaginitis (termasuk anak)": [
+"regimen kandida dewasa & hamil (CDC 2021); anak & atrofi sekunder",
+"CDC STI Guidelines 2021"
+],
+"Skistosomiasis": [
+"dosis prazikuantel per spesies (CDC), Katayama (MSD)",
+"CDC Clinical Care of Schistosomiasis (2024); MSD (2026)"
+],
+"Polip/adenoma kolorektal & proktitis": [
+"polipektomi & surveilans, proktitis IMS/C. difficile/radiasi; mesalamin sekunder",
+"MSD (2025)"
+],
+"Kegawatdaruratan onkologi (pasien kanker di IGD)": [
+"neutropenia febris (kultur, antibiotik IV, vankomisin selektif), kompresi medula; dosis & hiperkalsemia/lisis tumor sekunder",
+"MSD (2025–2026)"
+],
+"Eritrasma, skrofuloderma & telogen effluvium": [
+"eritrasma topikal & oral; skrofuloderma/telogen effluvium sekunder",
+"MSD (2026)"
+],
+"Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": [
+"emboli gas: O2 100%, posisi, rekompresi; aborsi/infantisida sekunder",
+"MSD (2025)"
 ]
 });
