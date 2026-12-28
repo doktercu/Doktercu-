@@ -553,5 +553,256 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.N bila red flags, pola berubah, atau nyeri kronik/harian.",
 "ref": "Meta-analisis parasetamol vs ibuprofen TTH, Sci Rep 2023 (PMC10700436); Cochrane ibuprofen TTH 2015"
+},
+{
+"n": "Artritis gout (serangan akut)",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "T",
+"pato": "Hiperurisemia (terutama karena ekskresi urat ginjal menurun) → kristal monosodium urat mengendap di sendi. Kristal difagosit makrofag → aktivasi inflamasom NLRP3 → IL-1β → inflamasi neutrofilik hebat. Pemicu serangan: trauma, infeksi, operasi, alkohol, diuretik tiazid, perubahan mendadak kadar urat (termasuk awal terapi alopurinol).",
+"px": [
+"Monoartritis akut, nyeri hebat sering malam hari, merah-bengkak-hangat; tersering MTP-1 (podagra)",
+"Serangan pertama biasanya reda sendiri dalam 7–10 hari",
+"Tofus pada gout kronik (telinga, siku, jari)",
+"WAJIB pikirkan artritis septik bila demam/tampak sakit: aspirasi sendi (Gram, kultur, kristal)"
+],
+"pj": "Analisis cairan sendi (kristal jarum birefringen negatif) = baku emas. Asam urat serum bisa NORMAL saat serangan (±30%). DL, kreatinin.",
+"pp": [
+"Mulai sedini mungkin (paling efektif dalam 12–24 jam)",
+"Kolkisin 1,2 mg lalu 0,6 mg 1 jam kemudian; lanjut 0,6 mg 1–2x/hari sampai reda (kurangi/hindari pada gangguan ginjal & interaksi CYP3A4)",
+"ATAU NSAID dosis antiinflamasi penuh (hati-hati lansia, dehidrasi, penyakit ginjal)",
+"ATAU prednison ±0,5 mg/kg/hari lalu tapering; injeksi steroid intraartikular bila 1 sendi dan septik sudah disingkirkan",
+"Alopurinol yang sudah diminum: LANJUTKAN, jangan dihentikan saat serangan",
+"Istirahatkan sendi, kompres dingin"
+],
+"rj": "Konsul Sp.PD (KR) bila serangan berulang/poliartikular, tofus, atau gangguan ginjal; Sp.OT bila curiga artritis septik.",
+"ref": "MSD Manual Gout"
+},
+{
+"n": "Skabies",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Tungau Sarcoptes scabiei betina menggali terowongan di stratum korneum dan bertelur. Gatal adalah reaksi hipersensitivitas tipe lambat terhadap tungau, telur, dan feses tungau, sehingga baru muncul 4–6 minggu setelah infestasi pertama (lebih cepat pada infestasi ulang). Menular lewat kontak kulit erat; kebersihan buruk BUKAN faktor risiko.",
+"px": [
+"Gatal hebat terutama malam hari; anggota serumah ikut gatal",
+"Papul eritema & terowongan (garis halus berkelok beberapa mm–1 cm) di sela jari, pergelangan, siku, ketiak, pinggang, bokong, genital, areola",
+"Bayi: dapat mengenai telapak tangan-kaki, kepala, leher",
+"Skabies berkrusta (Norwegia): krusta tebal, gatal minimal, jutaan tungau, sangat menular, pada imunokompromais",
+"Cari infeksi sekunder (impetigo)"
+],
+"pj": "Klinis; kerokan terowongan dengan minyak mineral (jangan KOH).",
+"pp": [
+"Permetrin 5% krim: oles seluruh tubuh dari leher ke bawah (bayi & anak kecil juga kepala dan leher, hindari mata-mulut), bilas setelah 8–14 jam, ULANG 1 minggu kemudian",
+"Bayi <2 bulan atau hamil: salep sulfur 6–10% 24 jam, 3 malam berturut-turut",
+"Ivermektin 200 mcg/kg oral dosis tunggal, ulang 7–10 hari: bila gagal topikal/berkrusta (tidak untuk hamil, menyusui, anak <15 kg)",
+"Obati SEMUA kontak serumah bersamaan meski tanpa gejala",
+"Cuci pakaian/seprai 2–3 hari terakhir dengan air panas ≥50 °C atau simpan dalam plastik tertutup 1 minggu",
+"Gatal: antihistamin oral (gatal bisa menetap 2–4 minggu setelah terapi berhasil)"
+],
+"rj": "Konsul Sp.KK bila skabies berkrusta, imunokompromais, atau gagal 2 siklus terapi.",
+"ref": "MSD Manual Scabies (Nov 2025, update Sep 2026)"
+},
+{
+"n": "Impetigo & ektima",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi bakteri superfisial epidermis oleh S. aureus dan/atau Streptococcus pyogenes, masuk lewat kulit yang rusak (gigitan, garukan, dermatitis). Toksin eksfoliatif stafilokokus memisahkan lapisan epidermis → bula. Ektima = bentuk lebih dalam sampai dermis (ulkus, parut). Strain streptokokus nefritogenik dapat memicu GNAPS (antibiotik kemungkinan tidak mencegahnya).",
+"px": [
+"Krustosa (70%): vesikel/pustul pecah → krusta kuning madu, sering di wajah sekitar hidung-mulut",
+"Bulosa (30%): bula kendur berisi cairan jernih lalu keruh, krusta tipis",
+"Ektima: ulkus 'punched-out' berkrusta coklat-hitam, sering di tungkai",
+"Waspada: selulitis, limfangitis; 1–3 minggu kemudian edema, urin seperti teh, hipertensi = GNAPS"
+],
+"pj": "Klinis. Kultur bila berulang/curiga MRSA. Urinalisis bila curiga GNAPS.",
+"pp": [
+"Bersihkan krusta dengan sabun dan air beberapa kali sehari",
+"Lesi terbatas: antibiotik topikal (mupirosin atau asam fusidat) 5–7 hari",
+"Oral bila ektima, lesi luas/banyak, berulang, imunokompromais, atau wabah: sefaleksin atau dikloksasilin 7 hari (dosis per BB: lihat tab Obat)",
+"Alergi penisilin: klindamisin 300 mg 4x/hari atau eritromisin 250 mg 4x/hari (dewasa)",
+"Kuku pendek, handuk terpisah, anak boleh sekolah setelah 24 jam antibiotik"
+],
+"rj": "Konsul Sp.KK bila luas/berulang atau tidak membaik; Sp.A/Sp.PD bila tanda GNAPS atau selulitis luas.",
+"ref": "MSD Manual Impetigo and Ecthyma (Mei 2026)"
+},
+{
+"n": "Dermatitis kontak (iritan & alergi)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Iritan: kerusakan langsung sawar kulit oleh zat toksik (sabun, deterjen, pelarut, asam/basa), tanpa sensitisasi, bisa pada paparan pertama. Alergi: hipersensitivitas tipe IV (sel T) setelah sensitisasi; paparan ulang memicu reaksi ≥1 hari kemudian, memuncak 2–3 hari. Alergen tersering: nikel, karet, pewangi, getah tanaman.",
+"px": [
+"Eritema, edema, papul-vesikel sampai bula, skuama; batas tegas sesuai area kontak, pola linear/geometris",
+"Iritan: perih/terbakar lebih dominan; Alergi: gatal dominan, bisa meluas di luar area kontak",
+"Tanyakan pekerjaan, kosmetik, perhiasan, obat topikal, tanaman"
+],
+"pj": "Klinis. Uji tempel (patch test) oleh Sp.KK bila berulang.",
+"pp": [
+"Hentikan dan hindari pencetus; cuci area dengan air",
+"Kompres dingin salin/larutan Burow untuk lesi basah",
+"Kortikosteroid topikal potensi sedang–tinggi (mis. betametason valerat 0,1%) untuk badan/tangan; potensi rendah untuk wajah & lipatan",
+"Luas atau berat (bula, >20% tubuh, wajah bengkak): kortikosteroid oral 7–14 hari",
+"Antihistamin sedatif (mis. hidroksizin/difenhidramin) untuk gatal malam"
+],
+"rj": "Konsul Sp.KK bila luas/berat, berulang, terkait pekerjaan, atau perlu uji tempel.",
+"ref": "MSD Manual Contact Dermatitis (Apr 2025)"
+},
+{
+"n": "Sprain pergelangan kaki (ankle sprain)",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"pato": "Tersering mekanisme inversi → robek ligamen lateral, dimulai dari ligamen talofibular anterior (ATFL). Eversi lebih sering menyebabkan avulsi maleolus medial (ligamen deltoid sangat kuat) atau high ankle sprain (sindesmosis tibiofibular). Derajat: 1 regang, 2 robek sebagian, 3 robek total (sendi tidak stabil).",
+"px": [
+"Nyeri, bengkak, memar di sisi lateral; nilai kemampuan menapak",
+"Ottawa ankle rules: foto bila nyeri pergelangan + (tak mampu menapak 4 langkah segera setelah cedera DAN di IGD, ATAU nyeri tekan tulang di 6 cm distal tepi/ujung posterior maleolus lateral atau medial)",
+"Ottawa foot: nyeri tekan os navikular atau basis metatarsal V",
+"Periksa juga fibula proksimal, tendon Achilles, neurovaskular distal"
+],
+"pj": "Rontgen ankle/kaki hanya bila memenuhi Ottawa (berlaku usia ≥2 th; tidak andal bila neuropati/intoksikasi).",
+"pp": [
+"PRICE: protection, rest, ice (15–20 menit), compression, elevation",
+"Derajat 1: mobilisasi dan menapak sedini mungkin (beberapa hari)",
+"Derajat 2: bebat/bidai posterior atau boot posisi netral, lalu mobilisasi + fisioterapi",
+"Derajat 3 & high ankle sprain: imobilisasi (gips), konsul ortopedi",
+"Analgesik: parasetamol/NSAID"
+],
+"rj": "Konsul Sp.OT bila fraktur, derajat 3/tidak stabil, high ankle sprain, atau nyeri menetap >6 minggu.",
+"ref": "MSD Manual Ankle Sprains (Okt 2025, update Sep 2026)"
+},
+{
+"n": "Ruptur tendon Achilles",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"pato": "Tendon yang tegang mendapat beban eksentrik mendadak (dorsifleksi paksa saat lari/lompat) → robek, biasanya 2–6 cm proksimal insersi (zona vaskularisasi buruk). Tersering pria paruh baya 'weekend warrior'. Fluorokuinolon & kortikosteroid meningkatkan risiko (jarang).",
+"px": [
+"Nyeri betis distal mendadak ('seperti ditendang'), sulit berjalan/jinjit",
+"Gap teraba pada tendon",
+"Thompson test: remas betis (pasien tengkurap) → TIDAK ada plantar fleksi = ruptur total (sens 96%, spes 93%)",
+"Matles test: tengkurap, lutut 90° → kaki jatuh ke posisi netral (normal 20–30° plantar fleksi)",
+"Masih bisa plantar fleksi TIDAK menyingkirkan ruptur (otot fleksor lain)"
+],
+"pj": "Klinis (lebih sensitif dari MRI). USG bila ragu.",
+"pp": [
+"Bidai posterior dengan pergelangan kaki dalam PLANTAR FLEKSI (equinus)",
+"Tidak menapak, kruk, elevasi, kompres dingin, analgesik",
+"Konservatif (bidai/boot bertahap) dan operasi memberi hasil jangka panjang serupa; keputusan oleh Sp.OT"
+],
+"rj": "Konsul Sp.OT segera (perlu keputusan operasi vs konservatif).",
+"ref": "MSD Manual Achilles Tendon Tears (Okt 2025, update Sep 2026)"
+},
+{
+"n": "Ileus paralitik",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Henti sementara peristaltik usus tanpa sumbatan mekanik. Penyebab: pascaoperasi abdomen (tersering; kolon paling lama pulih 48–72 jam), inflamasi intra/retroperitoneal (apendisitis, perforasi, pankreatitis), hematoma retroperitoneal/trauma, hipokalemia, obat (opioid, antikolinergik), juga fraktur iga bawah, pneumonia lobus bawah, infark miokard.",
+"px": [
+"Distensi abdomen, mual-muntah, rasa tidak nyaman samar (bukan kolik hebat)",
+"Bising usus menurun/hilang ('silent abdomen')",
+"Abdomen tidak nyeri tekan kecuali penyebabnya inflamasi",
+"Bedakan dengan obstruksi mekanik: kolik, bising usus meningkat/metalik, tanda strangulasi"
+],
+"pj": "Foto polos abdomen 3 posisi (gas tersebar di usus halus DAN kolon); elektrolit (K, Mg); CT kontras bila ragu obstruksi mekanik.",
+"pp": [
+"Puasa, pasang NGT dekompresi",
+"Cairan IV & koreksi elektrolit: pertahankan K >4 mEq/L",
+"Hentikan/kurangi opioid dan antikolinergik",
+"Cari & obati penyebab (sepsis, inflamasi, hematoma)",
+"Menetap >1 minggu → curigai penyebab mekanik"
+],
+"rj": "Konsul Sp.B bila curiga obstruksi mekanik, peritonitis, atau tidak membaik; Sp.PD untuk penyebab medis.",
+"ref": "MSD Manual Ileus (Jul 2024)"
+},
+{
+"n": "Hemoroid (termasuk trombosis eksterna)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Pelebaran pleksus vena hemoroidalis akibat tekanan vena anorektal meningkat: mengejan (konstipasi), kehamilan, angkat beban. Interna (di atas linea dentata, mukosa, tidak nyeri, berdarah). Eksterna (di bawah linea dentata, kulit, nyeri bila trombosis). Strangulasi = prolaps terjepit → iskemia/nekrosis.",
+"px": [
+"Interna: darah merah segar menetes/melapisi feses tanpa nyeri; derajat I (tanpa prolaps), II (prolaps, masuk spontan), III (perlu didorong), IV (tidak bisa masuk)",
+"Eksterna trombosis: benjolan kebiruan sangat nyeri di tepi anus",
+"Strangulasi: prolaps nyeri, edema, kehitaman/nekrosis",
+"Colok dubur & anoskopi; jangan anggap perdarahan rektal sebagai hemoroid sebelum keganasan disingkirkan"
+],
+"pj": "Hb bila perdarahan banyak. Kolonoskopi/sigmoidoskopi untuk menyingkirkan penyebab lain (terutama usia lanjut, anemia, perubahan pola BAB).",
+"pp": [
+"Serat & cairan cukup, pelunak feses (psyllium/laktulosa), hindari mengejan",
+"Sitz bath air hangat ±10 menit setelah BAB",
+"Salep anestesi lokal (lidokain), NSAID untuk nyeri",
+"Trombosis eksterna <3 hari: eksisi bekuan dengan anestesi lokal dapat dilakukan; >3 hari: konservatif"
+],
+"rj": "Konsul Sp.B (KBD) bila derajat III–IV, strangulasi/nekrosis, perdarahan berat, atau gagal terapi konservatif.",
+"ref": "MSD Manual Hemorrhoids (Jan 2025)"
+},
+{
+"n": "Kolik renal (batu saluran kemih)",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "-",
+"pato": "Batu turun ke ureter dan tersangkut (terutama >5 mm) di penyempitan (UPJ, persilangan iliaka, UVJ) → obstruksi → peningkatan tekanan intraluminal dan spasme ureter → nyeri kolik viseral. Obstruksi menurunkan LFG; obstruksi + infeksi = pionefrosis/urosepsis (kegawatan).",
+"px": [
+"Nyeri pinggang kolik hebat 20–60 menit, menjalar ke lipat paha/genital (batu distal), pasien gelisah tidak bisa diam",
+"Mual-muntah; nyeri ketok CVA",
+"Demam/menggigil = curiga obstruksi terinfeksi (kegawatan)",
+"Singkirkan: aneurisma aorta (lansia), KET, torsio, apendisitis"
+],
+"pj": "Urinalisis (hematuria; piuria/nitrit = infeksi), kreatinin, DL. CT non-kontras = pilihan; USG (hidronefrosis) bila hamil/muda.",
+"pp": [
+"Analgesik: NSAID (ketorolak 15–30 mg IV, sekunder) lini pertama; opioid bila tidak cukup",
+"Antiemetik (ondansetron) bila muntah",
+"Batu ≤5 mm sering keluar spontan; terapi ekspulsi: tamsulosin 0,4 mg 1x/hari (batu <1 cm, tanpa infeksi, nyeri terkontrol)",
+"Hidrasi berlebihan TIDAK mempercepat keluarnya batu",
+"Obstruksi + infeksi: antibiotik IV + dekompresi segera (stent/nefrostomi)"
+],
+"rj": "Konsul Sp.U segera bila obstruksi dengan infeksi/demam, AKI, ginjal tunggal, nyeri tidak teratasi, atau batu >1 cm.",
+"ref": "MSD Manual Urinary Calculi; dosis ketorolak/tamsulosin: label (sekunder)"
+},
+{
+"n": "Retensi urin akut",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "-",
+"pato": "Ketidakmampuan berkemih mendadak. Obstruktif tersering (BPH ±53%, striktur, bekuan, batu), obat (antikolinergik, dekongestan alfa-agonis, opioid, antihistamin, CCB), neurologis (cedera medula, kauda ekuina, DM, pascaoperasi/anestesi), konstipasi berat. Retensi volume besar dapat menyebabkan hidronefrosis dan AKI.",
+"px": [
+"Tidak bisa BAK, nyeri suprapubik, kandung kemih teraba/perkusi pekak",
+"Colok dubur: ukuran prostat, impaksi feses, tonus sfingter",
+"Neurologis: saddle anesthesia, kelemahan tungkai (curiga kompresi kauda ekuina = kegawatan)",
+"Riwayat obat (termasuk obat flu bebas)"
+],
+"pj": "USG kandung kemih/bladder scan; ureum-kreatinin, elektrolit, urinalisis.",
+"pp": [
+"Kateter uretra (oleh tenaga berpengalaman; jangan paksa, percobaan berulang mencederai uretra); coudé atau suprapubik bila gagal",
+"Dekompresi cepat bisa memicu hematuria & diuresis pascaobstruksi: pantau TD, urin output, elektrolit",
+"Drainase kontinu minimal 3 hari",
+"Mulai alfa-bloker (tamsulosin) bila BPH; trial lepas kateter setelah 3–7 hari",
+"Hentikan obat pencetus"
+],
+"rj": "Konsul Sp.U bila kateter gagal, hematuria berat, striktur/trauma, atau trial lepas kateter gagal; Sp.BS/Sp.N bila tanda neurologis.",
+"ref": "AAFP Urinary Retention in Adults 2018; MSD Manual Urinary Retention (2026)"
+},
+{
+"n": "Dislokasi bahu",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "-",
+"pato": "Anterior (≥95%): abduksi + rotasi eksterna paksa → kaput humerus keluar ke depan-bawah glenoid; dapat disertai robekan rotator cuff (lansia), fraktur tuberositas mayor, lesi Hill-Sachs/Bankart, cedera n. aksilaris. Posterior (jarang, sering terlewat): kejang, sengatan listrik.",
+"px": [
+"Anterior: bahu 'kotak' (akromion menonjol), lengan sedikit abduksi-rotasi eksterna, kaput humerus teraba di anterior",
+"Posterior: lengan adduksi-rotasi interna, tidak bisa rotasi eksterna",
+"Periksa n. aksilaris (sensasi kulit deltoid) dan nadi radial SEBELUM dan SESUDAH reposisi"
+],
+"pj": "Rontgen AP + lateral skapula (Y) atau aksilar sebelum reposisi (singkirkan fraktur) dan sesudahnya.",
+"pp": [
+"Analgesia: sedasi prosedural atau anestesi intraartikular; beberapa teknik bisa tanpa sedasi bila otot relaks",
+"Teknik: rotasi eksterna (Hennepin), manipulasi skapula, FARES, Stimson (tengkurap, beban 30 menit), Cunningham",
+"Imobilisasi sling segera setelah reposisi; >40 tahun cukup 5–7 hari lalu ROM dini (cegah frozen shoulder)",
+"Dislokasi dengan fraktur atau gagal reposisi → jangan dipaksa"
+],
+"rj": "Konsul Sp.OT bila fraktur-dislokasi, gagal reposisi, defisit neurovaskular, posterior/inferior, atau dislokasi berulang.",
+"ref": "MSD Manual Shoulder Dislocations & reduction techniques"
 }
 ]);

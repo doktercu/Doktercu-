@@ -95,5 +95,49 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Tension-type headache": [
 "ibuprofen 400 mg / parasetamol 1 g",
 "Sci Rep 2023; Cochrane 2015 (sekunder)"
+],
+"Artritis gout (serangan akut)": [
+"kolkisin, NSAID, prednison 0,5 mg/kg, lanjutkan alopurinol",
+"MSD Manual Gout"
+],
+"Skabies": [
+"cara pakai permetrin, sulfur, ivermektin, kontak & dekontaminasi",
+"MSD (2026)"
+],
+"Impetigo & ektima": [
+"topikal 5–7 hari, indikasi oral 7 hari, klindamisin/eritromisin",
+"MSD (2026)"
+],
+"Dermatitis kontak (iritan & alergi)": [
+"hindari pencetus, steroid topikal, steroid oral 7–14 hari, antihistamin",
+"MSD (2025)"
+],
+"Sprain pergelangan kaki (ankle sprain)": [
+"PRICE, tatalaksana per derajat, Ottawa",
+"MSD (2026)"
+],
+"Ruptur tendon Achilles": [
+"bidai plantar fleksi & konsul segera",
+"MSD (2026)"
+],
+"Ileus paralitik": [
+"NGT, puasa, cairan, K >4, hindari opioid/antikolinergik",
+"MSD (2024)"
+],
+"Hemoroid (termasuk trombosis eksterna)": [
+"konservatif, sitz bath, eksisi trombosis <3 hari",
+"MSD (2025)"
+],
+"Kolik renal (batu saluran kemih)": [
+"analgesik, ekspulsi <1 cm, dekompresi bila infeksi (MSD); dosis (sekunder)",
+"MSD"
+],
+"Retensi urin akut": [
+"kateter, drainase 3 hari, alfa-bloker, trial 3–7 hari",
+"AAFP 2018"
+],
+"Dislokasi bahu": [
+"teknik reposisi, imobilisasi 5–7 hari >40 th",
+"MSD"
 ]
 });

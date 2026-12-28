@@ -95,5 +95,49 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Tension-type headache": {
 "sp": "Sp.N",
 "ks": "Konsul Sp.N bila red flags atau nyeri kronik harian."
+},
+"Artritis gout (serangan akut)": {
+"sp": "Sp.PD",
+"ks": "Konsul Sp.PD bila poliartikular, berulang, tofus, atau gangguan ginjal; Sp.OT bila curiga septik."
+},
+"Skabies": {
+"sp": "Sp.KK",
+"ks": "Konsul Sp.KK bila berkrusta, imunokompromais, atau gagal terapi."
+},
+"Impetigo & ektima": {
+"sp": "Sp.KK",
+"ks": "Konsul Sp.KK bila luas, berulang, atau gagal terapi; Sp.A/Sp.PD bila tanda GNAPS."
+},
+"Dermatitis kontak (iritan & alergi)": {
+"sp": "Sp.KK",
+"ks": "Konsul Sp.KK bila luas, berat, berulang, atau perlu uji tempel."
+},
+"Sprain pergelangan kaki (ankle sprain)": {
+"sp": "Sp.OT",
+"ks": "Konsul Sp.OT bila fraktur, derajat 3, high ankle sprain, atau nyeri menetap >6 minggu."
+},
+"Ruptur tendon Achilles": {
+"sp": "Sp.OT",
+"ks": "Konsul Sp.OT segera setelah dibidai posisi plantar fleksi."
+},
+"Ileus paralitik": {
+"sp": "Sp.B / Sp.PD",
+"ks": "Konsul Sp.B bila curiga obstruksi mekanik atau peritonitis; Sp.PD untuk penyebab medis."
+},
+"Hemoroid (termasuk trombosis eksterna)": {
+"sp": "Sp.B",
+"ks": "Konsul Sp.B bila derajat III–IV, strangulasi, perdarahan berat, atau gagal konservatif."
+},
+"Kolik renal (batu saluran kemih)": {
+"sp": "Sp.U",
+"ks": "Konsul Sp.U segera bila obstruksi + infeksi (perlu dekompresi), AKI, ginjal tunggal, nyeri tak teratasi, atau batu >1 cm."
+},
+"Retensi urin akut": {
+"sp": "Sp.U",
+"ks": "Konsul Sp.U bila kateterisasi gagal, hematuria berat, striktur/trauma, atau trial gagal; Sp.BS/Sp.N bila ada defisit neurologis."
+},
+"Dislokasi bahu": {
+"sp": "Sp.OT",
+"ks": "Konsul Sp.OT bila fraktur-dislokasi, gagal reposisi, defisit neurovaskular, atau berulang."
 }
 });

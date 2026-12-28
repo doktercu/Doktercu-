@@ -427,5 +427,49 @@ window.VER_ISI = {
 "Inversio uteri": [
 "pato+px",
 "MSD Manual Uterine Inversion (2026)"
+],
+"Artritis gout (serangan akut)": [
+"pato+px",
+"MSD Manual Gout"
+],
+"Skabies": [
+"pato+px",
+"MSD Manual Scabies (2026)"
+],
+"Impetigo & ektima": [
+"pato+px",
+"MSD Impetigo and Ecthyma (2026)"
+],
+"Dermatitis kontak (iritan & alergi)": [
+"pato+px",
+"MSD Contact Dermatitis (2025)"
+],
+"Sprain pergelangan kaki (ankle sprain)": [
+"pato+px",
+"MSD Ankle Sprains (2026)"
+],
+"Ruptur tendon Achilles": [
+"pato+px+rj",
+"MSD Achilles Tendon Tears (2026)"
+],
+"Ileus paralitik": [
+"pato+px",
+"MSD Manual Ileus (2024)"
+],
+"Hemoroid (termasuk trombosis eksterna)": [
+"pato+px",
+"MSD Manual Hemorrhoids (2025)"
+],
+"Kolik renal (batu saluran kemih)": [
+"pato+px",
+"MSD Manual Urinary Calculi"
+],
+"Retensi urin akut": [
+"pato+px+rj",
+"AAFP 2018; MSD 2026"
+],
+"Dislokasi bahu": [
+"pato+px",
+"MSD Manual Shoulder Dislocations"
 ]
 };
