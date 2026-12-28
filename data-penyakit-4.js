@@ -18,7 +18,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Atasi penyebab dulu: hipoglikemia → D10% 2 mL/kg IV lalu infus glukosa (lihat daftar obat)",
 "Hipokalsemia (aterm <7 mg/dL, prematur <6 mg/dL) → kalsium glukonas 10% IV pelan selama 30 menit dengan monitor jantung (terlalu cepat → bradikardia) & awasi infiltrasi; lalu rumatan 400 mg/kg/hari (s/d 800) dalam infus (MSD Jun 2026); dosis bolus lazim 2 mL/kg (sekunder)",
 "Curiga sepsis/meningitis → antibiotik IV (ampisilin + gentamisin/sefotaksim); curiga HSV → asiklovir",
-"Kejang menetap setelah koreksi: fenobarbital loading IV 20 mg/kg dalam 15–20 menit, boleh tambahan 10 mg/kg s/d total 40 mg/kg (WHO 2011; dosis loading 20 mg/kg + tambahan 10 mg/kg sudah dicocokkan di tab Obat: Queensland Paediatric); siap",
+"Kejang menetap setelah koreksi: fenobarbital loading IV 20 mg/kg dalam 15–20 menit, boleh tambahan 10 mg/kg s/d total 40 mg/kg (WHO 2011; dosis loading 20 mg/kg + tambahan 10 mg/kg sudah dicocokkan di tab Obat: Queensland Paediatric); siapkan bantuan napas karena fenobarbital dapat menekan napas",
 "Lini berikut: levetiracetam atau fenitoin/fosfenitoin (loading pelan 30 menit); lorazepam untuk kejang berkepanjangan, waspada depresi napas",
 "Kejang refrakter tanpa sebab jelas: pertimbangkan piridoksin (konsul Sp.A)"
 ],
