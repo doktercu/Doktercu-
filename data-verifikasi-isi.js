@@ -623,5 +623,37 @@ window.VER_ISI = {
 "Fraktur hidung & hematoma septum": [
 "pato+px+rj",
 "MSD Nasal Fractures (2026)"
+],
+"Hematoma epidural": [
+"pato+px+rj",
+"MSD Manual Traumatic Brain Injury"
+],
+"Hematoma subdural (akut & kronik)": [
+"pato+px+rj",
+"MSD Manual Traumatic Brain Injury"
+],
+"Fraktur basis kranii": [
+"px",
+"MSD Manual Traumatic Brain Injury"
+],
+"HNP lumbal & sindrom radikular": [
+"pato+px+rj",
+"MSD Lumbar Disc Herniation (2026); Cauda Equina (2025)"
+],
+"Cluster headache": [
+"pato+px+rj",
+"MSD Cluster Headache (2025)"
+],
+"Neuritis vestibularis": [
+"pato+px",
+"MSD Vestibular Neuronitis (2026)"
+],
+"Epilepsi & kejang pertama tanpa provokasi (dewasa)": [
+"px",
+"MSD Seizure Disorders"
+],
+"Carpal tunnel syndrome": [
+"px",
+"MSD Carpal Tunnel Syndrome (2025)"
 ]
 };

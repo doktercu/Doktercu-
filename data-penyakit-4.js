@@ -1652,5 +1652,185 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.THT-BKL segera bila hematoma septum atau rinore CSF; elektif 3–5 hari untuk reposisi bila deformitas.",
 "ref": "MSD Manual Nasal Fractures (Apr 2026)"
+},
+{
+"n": "Hematoma epidural",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"pato": "Fraktur tulang temporal merobek arteri meningea media → darah arteri terkumpul di antara tulang dan duramater. Duramater melekat erat pada sutura sehingga hematoma tidak melewati sutura (bentuk lensa bikonveks). Volume cepat bertambah → TIK naik → herniasi unkus.",
+"px": [
+"Trauma kepala (sering temporal), pingsan sebentar lalu sadar (lucid interval), kemudian nyeri kepala memberat, muntah, kesadaran turun",
+"Tanda herniasi: pupil anisokor/dilatasi ipsilateral tidak reaktif, hemiparesis kontralateral, trias Cushing (hipertensi, bradikardia, napas ireguler)",
+"Nilai GCS serial, cari fraktur/jejas kepala"
+],
+"pj": "CT kepala tanpa kontras segera: lesi hiperdens bikonveks, tidak melewati sutura.",
+"pp": [
+"ABC + proteksi servikal; oksigenasi & ventilasi adekuat, hindari hipotensi & hipoksia",
+"PaCO2 normal 38–42; hiperventilasi (PaCO2 30–35) hanya sementara bila tanda herniasi",
+"Kepala 30°, posisi netral",
+"Tanda herniasi/TIK tinggi: salin hipertonik (3%) atau manitol sambil menyiapkan operasi",
+"Hematoma besar → evakuasi bedah segera"
+],
+"rj": "Konsul Sp.BS segera (CITO).",
+"ref": "MSD Manual Traumatic Brain Injury"
+},
+{
+"n": "Hematoma subdural (akut & kronik)",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"pato": "Robekan vena penghubung (bridging veins) antara korteks dan sinus dura → darah di bawah duramater, mengikuti permukaan otak (bulan sabit, bisa melewati sutura). Akut: trauma berat, sering bersama kontusio & edema. Kronik: lansia (atrofi otak meregangkan vena), antikoagulan/antiplatelet, alkohol; trauma ringan bahkan tidak diingat.",
+"px": [
+"Akut: penurunan kesadaran setelah trauma, defisit neurologis fokal, tanda herniasi",
+"Kronik: nyeri kepala progresif, mengantuk, bingung, perubahan perilaku, hemiparesis ringan, berminggu-minggu; sering dikira demensia/stroke",
+"Tanyakan antikoagulan/antiplatelet, alkohol, jatuh"
+],
+"pj": "CT kepala: akut hiperdens bulan sabit, kronik hipodens. Faal koagulasi/INR, DL.",
+"pp": [
+"ABC, cegah hipoksia & hipotensi; kepala 30°",
+"Hentikan antikoagulan/antiplatelet; reversal sesuai obat (vit K + PCC/FFP untuk warfarin) bersama spesialis",
+"Tanda herniasi: salin hipertonik/manitol, hiperventilasi sementara",
+"Profilaksis kejang (levetirasetam/fenitoin) bila lesi struktural signifikan atau GCS <10, hentikan setelah 1 minggu bila tidak kejang",
+"Pergeseran garis tengah >5 mm atau perburukan → evakuasi bedah"
+],
+"rj": "Konsul Sp.BS segera; kronik pun perlu konsul Sp.BS untuk drainase.",
+"ref": "MSD Manual Traumatic Brain Injury"
+},
+{
+"n": "Fraktur basis kranii",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"pato": "Fraktur dasar tengkorak (fossa anterior, media, posterior) akibat trauma kepala berat. Robekan dura → kebocoran CSF (rinore/otore) dan jalur masuk kuman (meningitis). Dapat mencederai saraf kranial (I, VII, VIII), arteri karotis, dan sinus.",
+"px": [
+"Raccoon eyes (ekimosis periorbita bilateral) → fossa anterior",
+"Battle sign (ekimosis retroaurikular/mastoid, muncul 1–3 hari) → fossa media",
+"Hemotimpanum, otore/rinore CSF (cairan jernih, halo sign), anosmia, paresis wajah, tuli",
+"Cari cedera intrakranial & servikal penyerta"
+],
+"pj": "CT kepala dengan window tulang (potongan tipis basis). Rinore: β2-transferin bila tersedia.",
+"pp": [
+"ABC + proteksi servikal",
+"JANGAN pasang NGT atau suction lewat hidung bila curiga fraktur basis anterior (risiko masuk ke intrakranial) → gunakan OGT",
+"Jangan tampon/cuci hidung-telinga yang bocor CSF; kepala ditinggikan",
+"Pantau tanda meningitis; antibiotik profilaksis rutin tidak dianjurkan (keputusan spesialis)"
+],
+"rj": "Konsul Sp.BS; Sp.THT-BKL bila kebocoran CSF menetap atau cedera telinga, Sp.M bila gangguan penglihatan.",
+"ref": "MSD Manual Traumatic Brain Injury (tanda fraktur basis); larangan NGT nasal: praktik ATLS (sekunder)"
+},
+{
+"n": "HNP lumbal & sindrom radikular",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Degenerasi diskus → nukleus pulposus menonjol melalui robekan anulus fibrosus (umumnya posterolateral) → menekan/menginflamasi radiks saraf (tersering L5 atau S1) → nyeri menjalar sesuai dermatom (iskialgia), parestesia, kelemahan. Herniasi besar sentral dapat menekan kauda ekuina.",
+"px": [
+"Nyeri punggung bawah menjalar ke tungkai di bawah lutut, memberat saat batuk/mengejan/duduk",
+"SLR positif (nyeri menjalar di 30–70°); femoral stretch untuk L2–L4",
+"Defisit radiks: L4 (refleks patela, dorsofleksi kaki/ekstensi lutut), L5 (dorsofleksi ibu jari, refleks normal), S1 (plantar fleksi, refleks Achilles)",
+"RED FLAGS: retensi/inkontinensia urin-feses, saddle anesthesia, kelemahan progresif bilateral (kauda ekuina); demam, riwayat kanker, BB turun, nyeri malam, trauma, usia >50 onset baru"
+],
+"pj": "Tidak perlu MRI pada awal tanpa red flags. MRI segera bila red flags/defisit progresif.",
+"pp": [
+"Tetap aktif ringan, hindari angkat berat; tirah baring lama & traksi TIDAK dianjurkan",
+"Parasetamol/NSAID; steroid oral (mis. metilprednisolon 24 mg turun 4 mg/hari dalam 6 hari) manfaat kecil & sementara",
+"Nyeri neuropatik refrakter: gabapentin/amitriptilin pada pasien terpilih",
+"Fisioterapi; ±85% membaik tanpa operasi dalam 6 minggu",
+"Red flags kauda ekuina: MRI segera + konsul bedah segera"
+],
+"rj": "Konsul Sp.BS/Sp.OT segera bila kauda ekuina atau defisit progresif; Sp.N bila nyeri refrakter >6 minggu.",
+"ref": "MSD Manual Lumbar Disc Herniation (Okt 2026); Cauda Equina Syndrome (Mar 2025)"
+},
+{
+"n": "Cluster headache",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Nyeri kepala trigeminal-otonom; diduga berasal dari disfungsi hipotalamus (periodik harian & musiman) yang mengaktifkan refleks trigeminal-otonom → nyeri orbita hebat + gejala parasimpatis ipsilateral. Alkohol memicu serangan hanya selama periode cluster.",
+"px": [
+"Nyeri sangat hebat unilateral orbita/temporal, memuncak dalam menit, 30 menit–1 jam (bisa sampai 3 jam), sering di jam yang sama/malam",
+"Ipsilateral: mata merah berair, hidung tersumbat/berair, ptosis-miosis (Horner), wajah berkeringat",
+"Pasien GELISAH, mondar-mandir (beda dengan migren yang diam)",
+"Serangan ≥1x/hari selama 1–3 bulan lalu remisi; tersering pria 20–40 th",
+"Serangan pertama/atipik → singkirkan sekunder (CT/MRI)"
+],
+"pj": "Klinis. Pencitraan bila pertama kali, atipik, atau defisit neurologis.",
+"pp": [
+"Oksigen 100% lewat masker non-rebreathing (12–15 L/menit selama 15–20 menit, sekunder)",
+"Sumatriptan 6 mg SC (kontraindikasi: PJK, stroke, hipertensi tak terkontrol) atau zolmitriptan semprot hidung",
+"Hindari alkohol selama periode serangan",
+"Pencegahan oleh spesialis: verapamil; prednison (mis. 60 mg/hari) sebagai jembatan"
+],
+"rj": "Konsul Sp.N untuk profilaksis (semua pasien perlu pencegahan).",
+"ref": "MSD Manual Cluster Headache (Feb–Apr 2025); dosis O2 & sumatriptan: sekunder"
+},
+{
+"n": "Neuritis vestibularis",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Inflamasi akut divisi vestibular nervus VIII (diduga pascavirus), unilateral → input vestibular asimetris mendadak → vertigo berat. Koklea tidak terkena (pendengaran normal; bila tuli = labirinitis). Otak kemudian mengkompensasi dalam hari–minggu.",
+"px": [
+"Vertigo berat terus-menerus berhari-hari (bukan detik seperti BPPV), mual-muntah, masih bisa berjalan walau goyah",
+"Nistagmus horizontal unidireksional spontan ke arah sisi sehat",
+"Pendengaran NORMAL, tanpa tinnitus",
+"HINTS (oleh pemeriksa terlatih): head impulse ABNORMAL (saccade korektif), nistagmus satu arah, tanpa skew = perifer. Head impulse normal, nistagmus berubah arah/vertikal, skew (+), atau tidak bisa berdiri/defisit neurologis lain → curiga STROKE (serebelum/batang otak)"
+],
+"pj": "Klinis (HINTS). MRI/CT bila ada tanda sentral, faktor risiko vaskular tinggi, atau HINTS meragukan.",
+"pp": [
+"Antiemetik/supresan vestibular hanya beberapa hari (prometazin/proklorperazin, antihistamin, atau benzodiazepin)",
+"Cairan IV bila muntah terus",
+"Steroid (burst lalu tapering) opsional",
+"Mobilisasi & rehabilitasi vestibular sedini mungkin; supresan jangka panjang menghambat kompensasi dan meningkatkan risiko jatuh"
+],
+"rj": "Konsul Sp.N segera bila ada tanda sentral/curiga stroke; Sp.THT-BKL bila gangguan pendengaran.",
+"ref": "MSD Manual Vestibular Neuronitis (Okt 2025, update Sep 2026)"
+},
+{
+"n": "Epilepsi & kejang pertama tanpa provokasi (dewasa)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Epilepsi = kecenderungan kejang berulang tanpa provokasi akibat eksitabilitas neuron kortikal berlebihan (fokus struktural, genetik, pascacedera). Kejang terprovokasi (hipoglikemia, hiponatremia, putus alkohol, infeksi SSP, eklampsia, obat) bukan epilepsi dan diatasi penyebabnya.",
+"px": [
+"Saksi: tonik-klonik, gerakan fokal, onset fokal (aura), durasi, pemulihan; menggigit lidah lateral, inkontinensia, bingung pascaiktal",
+"Bedakan sinkop (singkat, pulih cepat, pucat) dan kejang psikogenik",
+"Cari pemicu: putus obat antiepilepsi, kurang tidur, alkohol, infeksi, hamil",
+"Defisit fokal pascakejang (Todd) harus menghilang; menetap → cari lesi"
+],
+"pj": "GDS segera, elektrolit (Na, Ca, Mg), fungsi ginjal-hati, tes kehamilan, kadar obat antiepilepsi bila ada; CT kepala bila kejang pertama, defisit fokal, trauma, antikoagulan, kanker, HIV; EEG/MRI rawat jalan.",
+"pp": [
+"Kejang aktif >5 menit = status epileptikus → lihat kartu Status epileptikus (benzodiazepin IV/IM/bukal lalu lini 2)",
+"Posisi miring, jalan napas, oksigen, jangan masukkan benda ke mulut",
+"Koreksi penyebab: hipoglikemia (dekstrosa), tiamin bila alkoholik",
+"Kejang pertama tanpa provokasi dengan pemeriksaan normal & pulih penuh: umumnya tidak langsung mulai OAE; keputusan bersama Sp.N",
+"Pasien epilepsi kambuh karena putus obat: lanjutkan obat sebelumnya; pilihan obat sesuai tipe kejang (tonik-klonik umum: valproat; fokal: karbamazepin, levetirasetam, lamotrigin)",
+"Edukasi: jangan mengemudi, berenang sendiri, atau bekerja di ketinggian sampai dievaluasi"
+],
+"rj": "Konsul Sp.N untuk kejang pertama, perubahan pola, kejang berulang di IGD, atau defisit menetap.",
+"ref": "MSD Manual Seizure Disorders (tabel pilihan obat)"
+},
+{
+"n": "Carpal tunnel syndrome",
+"s": "Saraf",
+"k": "-",
+"k26": "T",
+"pato": "Kompresi nervus medianus di terowongan karpal (di bawah ligamen transversum). Tekanan meningkat bila jaringan sinovial/edema bertambah: hamil, DM, hipotiroid, artritis reumatoid, akromegali, amiloidosis; sebagian besar idiopatik. Iskemia saraf → parestesia, lama-lama demielinasi & atrofi.",
+"px": [
+"Kesemutan/baal di ibu jari, telunjuk, jari tengah, setengah jari manis (sisi palmar); sering terbangun malam, mengibaskan tangan",
+"Tinel (ketuk volar pergelangan) & Phalen (fleksi pergelangan 60 detik) memicu parestesia; tes kompresi medianus positif <30 detik",
+"Lanjut: atrofi tenar, lemah abduksi-oposisi ibu jari"
+],
+"pj": "Klinis. Studi konduksi saraf bila berat atau diagnosis ragu. Cek GDS/TSH bila ada petunjuk.",
+"pp": [
+"Bidai pergelangan posisi netral terutama malam hari",
+"Koreksi ergonomi; parasetamol/NSAID",
+"Obati penyakit dasar (DM, hipotiroid); terkait hamil sering membaik setelah melahirkan",
+"Gagal konservatif: injeksi kortikosteroid (lebih efektif pada kasus ringan/hamil) atau dekompresi bedah",
+"Atrofi/kelemahan: operasi"
+],
+"rj": "Konsul Sp.N (konduksi saraf) atau Sp.OT/Sp.BP-RE untuk operasi bila atrofi, kelemahan, atau gagal konservatif.",
+"ref": "MSD Manual Carpal Tunnel Syndrome (Mei 2024, update Sep 2025)"
 }
 ]);

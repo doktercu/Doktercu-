@@ -291,5 +291,37 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Fraktur hidung & hematoma septum": [
 "drainase hematoma segera, waktu reposisi 3–5 hari < 2 minggu",
 "MSD (2026)"
+],
+"Hematoma epidural": [
+"target PaCO2, kepala 30°, hipertonik/manitol, indikasi operasi",
+"MSD Manual Traumatic Brain Injury"
+],
+"Hematoma subdural (akut & kronik)": [
+"indikasi operasi >5 mm, profilaksis kejang, TIK",
+"MSD Manual Traumatic Brain Injury"
+],
+"Fraktur basis kranii": [
+"(larangan NGT nasal dari ATLS, sekunder)",
+"ATLS (sekunder)"
+],
+"HNP lumbal & sindrom radikular": [
+"aktivitas, analgesik, steroid oral, indikasi operasi",
+"MSD (2026)"
+],
+"Cluster headache": [
+"O2 100% non-rebreathing, triptan, prednison jembatan (dosis O2 sekunder)",
+"MSD (2025)"
+],
+"Neuritis vestibularis": [
+"supresan singkat, cairan, steroid opsional, rehabilitasi",
+"MSD (2026)"
+],
+"Epilepsi & kejang pertama tanpa provokasi (dewasa)": [
+"pilihan OAE per tipe kejang, lini status epileptikus",
+"MSD (tabel)"
+],
+"Carpal tunnel syndrome": [
+"bidai netral malam, injeksi steroid, operasi bila atrofi",
+"MSD (2025)"
 ]
 });

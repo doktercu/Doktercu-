@@ -291,5 +291,37 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Fraktur hidung & hematoma septum": {
 "sp": "Sp.THT-BKL",
 "ks": "Konsul segera bila hematoma septum atau rinore CSF; reposisi dalam 3–14 hari bila deformitas."
+},
+"Hematoma epidural": {
+"sp": "Sp.BS",
+"ks": "Konsul Sp.BS CITO; epidural besar perlu operasi segera."
+},
+"Hematoma subdural (akut & kronik)": {
+"sp": "Sp.BS",
+"ks": "Konsul Sp.BS segera; operasi bila midline shift >5 mm atau perburukan."
+},
+"Fraktur basis kranii": {
+"sp": "Sp.BS",
+"ks": "Konsul Sp.BS; Sp.THT-BKL bila CSF bocor menetap."
+},
+"HNP lumbal & sindrom radikular": {
+"sp": "Sp.N (Sp.BS segera bila kauda ekuina)",
+"ks": "Konsul Sp.BS/Sp.OT segera bila kauda ekuina atau defisit progresif; Sp.N bila refrakter."
+},
+"Cluster headache": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N untuk terapi pencegahan; segera bila atipik atau ada defisit neurologis."
+},
+"Neuritis vestibularis": {
+"sp": "Sp.N / Sp.THT-BKL",
+"ks": "Konsul Sp.N segera bila HINTS sentral atau defisit neurologis; Sp.THT-BKL bila tuli."
+},
+"Epilepsi & kejang pertama tanpa provokasi (dewasa)": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N untuk kejang pertama, kejang berulang, atau defisit neurologis menetap."
+},
+"Carpal tunnel syndrome": {
+"sp": "Sp.N / Sp.OT",
+"ks": "Konsul bila atrofi tenar, kelemahan, atau gagal terapi konservatif."
 }
 });
