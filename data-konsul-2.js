@@ -251,5 +251,45 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Erupsi obat (eksantematosa & fixed drug eruption)": {
 "sp": "Sp.KK",
 "ks": "Konsul Sp.KK segera bila tanda SJS/TEN, DRESS, AGEP, atau eritroderma."
+},
+"Hordeolum & kalazion": {
+"sp": "Sp.M",
+"ks": "Konsul Sp.M bila tidak membaik, berulang, selulitis preseptal; segera bila selulitis orbita."
+},
+"Perdarahan subkonjungtiva & episkleritis": {
+"sp": "Tidak perlu (Sp.M bila tanda bahaya)",
+"ks": "Tuntas; konsul Sp.M bila nyeri hebat, visus turun, trauma berat, atau berulang."
+},
+"Abrasi kornea & benda asing kornea": {
+"sp": "Sp.M",
+"ks": "Konsul Sp.M segera bila curiga tembus, cincin karat, ulkus, atau visus turun; kontrol 1–2 hari."
+},
+"Keratitis & ulkus kornea": {
+"sp": "Sp.M",
+"ks": "Konsul Sp.M segera (hari yang sama)."
+},
+"Serumen prop (impaksi serumen)": {
+"sp": "Sp.THT-BKL bila gagal",
+"ks": "Konsul Sp.THT-BKL bila gagal, ada kontraindikasi irigasi, atau tuli memburuk."
+},
+"Otitis media supuratif kronik (OMSK)": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul Sp.THT-BKL; segera bila tanda komplikasi (vertigo, paresis wajah, mastoiditis, tanda intrakranial)."
+},
+"Mastoiditis akut": {
+"sp": "Sp.THT-BKL (Sp.A anak)",
+"ks": "Konsul Sp.THT-BKL segera; Sp.BS/Sp.N bila komplikasi intrakranial."
+},
+"Perforasi membran timpani traumatik": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul segera bila vertigo/tuli berat atau trauma temporal; elektif bila menetap >2 bulan."
+},
+"Rinitis alergi": {
+"sp": "Tidak perlu (Sp.THT-BKL bila gagal)",
+"ks": "Tuntas; konsul Sp.THT-BKL bila gagal terapi, polip, atau sinusitis berulang."
+},
+"Fraktur hidung & hematoma septum": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul segera bila hematoma septum atau rinore CSF; reposisi dalam 3–14 hari bila deformitas."
 }
 });

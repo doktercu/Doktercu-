@@ -251,5 +251,45 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Erupsi obat (eksantematosa & fixed drug eruption)": [
 "hentikan obat, antihistamin/steroid topikal, steroid sistemik pada DRESS",
 "MSD"
+],
+"Hordeolum & kalazion": [
+"kompres hangat 5–10 menit 2–3x, insisi, antibiotik oral bila interna/selulitis",
+"MSD (2026)"
+],
+"Perdarahan subkonjungtiva & episkleritis": [
+"(tatalaksana suportif; sumber hanya tabel diagnosis)",
+"MSD"
+],
+"Abrasi kornea & benda asing kornea": [
+"cara angkat benda asing, salep antibiotik, tanpa patch/steroid, sikloplegik, shield",
+"MSD (2026)"
+],
+"Keratitis & ulkus kornea": [
+"fluorokuinolon tiap 15 menit lalu tiap jam, tanpa patch",
+"MSD (2026)"
+],
+"Serumen prop (impaksi serumen)": [
+"seruminolitik, manual, irigasi & kontraindikasinya",
+"MSD (2026)"
+],
+"Otitis media supuratif kronik (OMSK)": [
+"aural toilet, siprofloksasin 4–5 tetes 2x14 hari, hindari aminoglikosida, amoksisilin",
+"MSD (2026)"
+],
+"Mastoiditis akut": [
+"seftriakson 50–75 mg/kg maks 2 g ≥2 minggu, bedah bila gagal",
+"MSD (2026)"
+],
+"Perforasi membran timpani traumatik": [
+"jaga kering, antibiotik bila terinfeksi, hindari aminoglikosida, operasi >2 bulan",
+"MSD (2026)"
+],
+"Rinitis alergi": [
+"steroid nasal, antihistamin, dekongestan 3–5 hari, montelukast",
+"MSD (2026)"
+],
+"Fraktur hidung & hematoma septum": [
+"drainase hematoma segera, waktu reposisi 3–5 hari < 2 minggu",
+"MSD (2026)"
 ]
 });

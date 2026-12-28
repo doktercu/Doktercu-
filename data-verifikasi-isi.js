@@ -583,5 +583,45 @@ window.VER_ISI = {
 "Erupsi obat (eksantematosa & fixed drug eruption)": [
 "pato+px+rj",
 "MSD Drug Eruptions and Reactions"
+],
+"Hordeolum & kalazion": [
+"pato+px",
+"MSD Chalazion and Hordeolum (2026)"
+],
+"Perdarahan subkonjungtiva & episkleritis": [
+"px",
+"MSD Red Eye table"
+],
+"Abrasi kornea & benda asing kornea": [
+"pato+px+rj",
+"MSD Corneal Abrasions (2026)"
+],
+"Keratitis & ulkus kornea": [
+"pato+px+rj",
+"MSD Corneal Ulcer (2026)"
+],
+"Serumen prop (impaksi serumen)": [
+"px",
+"MSD External Ear Obstructions (2026)"
+],
+"Otitis media supuratif kronik (OMSK)": [
+"pato+px",
+"MSD CSOM (2026)"
+],
+"Mastoiditis akut": [
+"pato+px+rj",
+"MSD Mastoiditis (2026)"
+],
+"Perforasi membran timpani traumatik": [
+"pato+px+rj",
+"MSD Traumatic TM Perforation (2026)"
+],
+"Rinitis alergi": [
+"px",
+"MSD Allergic Rhinitis (2026)"
+],
+"Fraktur hidung & hematoma septum": [
+"pato+px+rj",
+"MSD Nasal Fractures (2026)"
 ]
 };

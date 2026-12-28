@@ -1429,5 +1429,228 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.KK segera bila tanda SJS/TEN, DRESS, AGEP, atau eritroderma (lihat kartu SJS & TEN).",
 "ref": "MSD Manual Drug Eruptions and Reactions"
+},
+{
+"n": "Hordeolum & kalazion",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Hordeolum: infeksi akut (umumnya stafilokokus) kelenjar kelopak. Eksterna = folikel bulu mata/kelenjar Zeis-Moll; interna = kelenjar Meibom. Sering terkait blefaritis. Kalazion: sumbatan kelenjar Meibom (sekret kental) → peradangan granulomatosa steril, bukan infeksi.",
+"px": [
+"Hordeolum eksterna: benjolan nyeri merah di tepi kelopak dengan pustul kuning di pangkal bulu mata; pecah dalam 2–4 hari",
+"Hordeolum interna: nyeri & merah di sisi dalam kelopak, bisa berat dengan demam",
+"Kalazion: benjolan tidak nyeri di tengah kelopak, sembuh 2–8 minggu",
+"Waspada selulitis preseptal (kelopak bengkak merah difus) dan orbita (proptosis, nyeri gerak bola mata, visus turun)"
+],
+"pj": "Klinis.",
+"pp": [
+"Kompres hangat 5–10 menit, 2–3x/hari",
+"Hordeolum eksterna tidak membaik: insisi dengan pisau tajam",
+"Antibiotik topikal biasanya TIDAK efektif; hordeolum interna: antibiotik oral ± insisi-drainase",
+"Ada selulitis preseptal: antibiotik sistemik (mis. doksisiklin/eritromisin; anak sesuai BB)",
+"Kalazion menetap berminggu-minggu: insisi-kuretase atau injeksi triamsinolon intralesi (oleh Sp.M)"
+],
+"rj": "Konsul Sp.M bila tidak membaik, kalazion menetap/berulang (biopsi), atau selulitis preseptal; segera bila tanda selulitis orbita.",
+"ref": "MSD Manual Chalazion and Hordeolum (Jan 2026)"
+},
+{
+"n": "Perdarahan subkonjungtiva & episkleritis",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Perdarahan subkonjungtiva: pecahnya pembuluh kecil konjungtiva akibat Valsalva (batuk, mengejan, muntah), trauma ringan, hipertensi, atau antikoagulan/antiplatelet. Episkleritis: inflamasi jinak lapisan episklera, sering idiopatik atau terkait penyakit autoimun; berbeda dari skleritis yang nyeri hebat dan mengancam penglihatan.",
+"px": [
+"Perdarahan subkonjungtiva: bercak merah terang berbatas tegas, satu mata, TANPA nyeri, visus normal, tanpa sekret",
+"Episkleritis: kemerahan fokal/sektoral, iritasi ringan, sedikit berair, visus normal",
+"Skleritis (bedakan!): nyeri hebat 'menusuk' sampai membangunkan tidur, fotofobia, warna ungu, nyeri tekan bola mata → konsul segera",
+"Trauma dengan perdarahan 360° atau kemosis hemoragik → curiga ruptur bola mata"
+],
+"pj": "Klinis. Cek TD; bila berulang atau ada perdarahan lain: DL, faal koagulasi/INR (pengguna warfarin).",
+"pp": [
+"Perdarahan subkonjungtiva: edukasi, menghilang sendiri dalam 1–2 minggu; tidak perlu tetes mata",
+"Atasi penyebab: batuk, konstipasi, kontrol hipertensi; tinjau antikoagulan bila INR tinggi",
+"Episkleritis: air mata buatan dingin; sembuh sendiri; NSAID oral bila tidak nyaman",
+"Jangan beri tetes steroid tanpa pemeriksaan Sp.M"
+],
+"rj": "Konsul Sp.M bila nyeri hebat (skleritis), visus turun, trauma berat/curiga ruptur, atau berulang.",
+"ref": "MSD Manual Red Eye (tabel penyebab mata merah)"
+},
+{
+"n": "Abrasi kornea & benda asing kornea",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"pato": "Defek epitel kornea superfisial karena goresan (kuku, ranting, lensa kontak) atau benda asing (serpih logam, debu). Kornea kaya saraf → sangat nyeri. Epitel menutup sendiri dalam 1–3 hari. Benda asing besi yang tertinggal beberapa jam membentuk cincin karat. Bahan organik & lensa kontak meningkatkan risiko keratitis (Pseudomonas, jamur).",
+"px": [
+"Rasa mengganjal, nyeri, berair, fotofobia; visus normal kecuali di sentral",
+"Tetes anestesi (proparakain 0,5%) → nyeri hilang membantu pemeriksaan",
+"Fluoresein + cahaya biru: defek hijau; goresan vertikal multipel → eversi kelopak atas cari benda asing",
+"CURIGA TEMBUS: Seidel positif, pupil tidak bulat, bilik mata dangkal, mekanisme kecepatan tinggi (gerinda, palu-logam, ledakan)"
+],
+"pj": "Pemeriksaan visus, fluoresein. CT orbita bila curiga benda asing intraokular (JANGAN MRI bila logam).",
+"pp": [
+"Benda asing superfisial: irigasi, atau angkat dengan kapas lembap/jarum 25–27G dari samping (bukan tegak lurus)",
+"Salep antibiotik (kloramfenikol/eritromisin) sampai epitel menutup; pemakai lensa kontak: antipseudomonas (siprofloksasin)",
+"JANGAN pakai penutup (patch) mata; JANGAN steroid topikal",
+"Nyeri: analgesik oral; abrasi luas: sikloplegik (siklopentolat 1%) sekali",
+"Lepas lensa kontak sampai sembuh; kontrol Sp.M 1–2 hari bila benda asing diangkat/organik",
+"Curiga tembus: pasang pelindung (shield/gelas plastik) tanpa menekan, antiemetik, analgesik, puasa, konsul segera"
+],
+"rj": "Konsul Sp.M segera bila curiga perforasi/benda asing intraokular, cincin karat, infiltrat/ulkus, visus turun; kontrol 1–2 hari untuk benda asing organik.",
+"ref": "MSD Manual Corneal Abrasions and Corneal Foreign Bodies (Sep 2026)"
+},
+{
+"n": "Keratitis & ulkus kornea",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"pato": "Infeksi kornea yang menembus epitel ke stroma: bakteri (tersering, terutama Pseudomonas pada pemakai lensa kontak, cepat nekrosis), jamur (trauma bahan tumbuhan, lambat), Acanthamoeba (air + lensa kontak), HSV (ulkus dendritik). Bisa perforasi dan buta.",
+"px": [
+"Mata merah nyeri, fotofobia, berair/sekret, visus turun",
+"Infiltrat putih-abu di kornea yang menyerap fluoresein; injeksi siliar (merah di sekitar limbus)",
+"Hipopion pada kasus berat; jamur: lesi satelit; HSV: lesi bercabang (dendritik)",
+"Tanyakan lensa kontak, trauma ranting/daun, riwayat herpes"
+],
+"pj": "Fluoresein. Kultur kerokan oleh Sp.M (kecuali ulkus sangat kecil).",
+"pp": [
+"Lepas lensa kontak",
+"Mulai tetes fluorokuinolon (moksifloksasin 0,5% atau levofloksasin) sambil konsul: tiap 15 menit 4 dosis, lalu tiap jam",
+"JANGAN patch; JANGAN steroid (terutama bila curiga HSV/jamur)",
+"Analgesik oral",
+"Konsul Sp.M SEGERA (hari yang sama)"
+],
+"rj": "Konsul Sp.M segera.",
+"ref": "MSD Manual Corneal Ulcer (Jun 2026)"
+},
+{
+"n": "Serumen prop (impaksi serumen)",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Serumen (hasil kelenjar seruminosa & sebasea liang telinga luar) normalnya keluar sendiri. Cotton bud, alat bantu dengar, earplug, liang sempit, atau serumen keras membuatnya terdorong dan menumpuk → sumbatan.",
+"px": [
+"Telinga terasa penuh, pendengaran turun, tinnitus, gatal, kadang nyeri atau vertigo ringan",
+"Otoskopi: massa serumen menutupi liang telinga/membran timpani",
+"Tanyakan riwayat perforasi, operasi telinga, DM, imunokompromais, radioterapi, antikoagulan (kontraindikasi irigasi)"
+],
+"pj": "Otoskopi; tes penala (konduktif).",
+"pp": [
+"Seruminolitik (karbamid peroksida, gliserin, minyak mineral, natrium dokusat) beberapa hari untuk serumen keras",
+"Pengangkatan manual dengan kuret/hook tumpul/suction di bawah penerangan baik",
+"Irigasi air hangat bila tidak ada kontraindikasi: perforasi membran timpani, curiga infeksi, DM, imunokompromais, kelainan liang, riwayat radioterapi kepala-leher, antikoagulan",
+"Edukasi: hentikan cotton bud"
+],
+"rj": "Konsul Sp.THT-BKL bila gagal dibersihkan, ada kontraindikasi irigasi, atau pendengaran memburuk setelah tindakan.",
+"ref": "MSD Manual External Ear Obstructions (Mei 2026, update Okt 2026)"
+},
+{
+"n": "Otitis media supuratif kronik (OMSK)",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Perforasi membran timpani menetap dengan otore >6 minggu. Infeksi berulang oleh bakteri Gram negatif (Pseudomonas, Proteus) atau S. aureus yang masuk lewat perforasi/tuba. Kolesteatoma (epitel skuamosa tumbuh ke telinga tengah) mengikis tulang → komplikasi: mastoiditis, paresis fasialis, labirinitis, abses otak, meningitis.",
+"px": [
+"Otore kronik/berulang, umumnya tidak nyeri, tuli konduktif",
+"Perforasi membran timpani; polip/jaringan granulasi di liang → hampir selalu kolesteatoma",
+"TANDA BAHAYA komplikasi: nyeri telinga hebat, demam, nyeri kepala, vertigo, nistagmus, paresis wajah, bengkak belakang telinga, kaku kuduk, penurunan kesadaran"
+],
+"pj": "Otoskopi, kultur sekret bila berulang; CT temporal/MRI bila curiga kolesteatoma atau komplikasi.",
+"pp": [
+"Bersihkan telinga (aural toilet/suction) agar obat sampai",
+"Tetes siprofloksasin/ofloksasin 4–5 tetes 2x/hari selama 14 hari",
+"HINDARI tetes aminoglikosida (neomisin, gentamisin) & polimiksin: ototoksik bila perforasi",
+"Jaga telinga kering (kapas + vaselin saat mandi, jangan berenang)",
+"Eksaserbasi berat: amoksisilin 250–500 mg tiap 8 jam 10 hari atau sefalosporin generasi 3"
+],
+"rj": "Konsul Sp.THT-BKL untuk timpanoplasti/kolesteatoma; segera bila tanda komplikasi intratemporal/intrakranial.",
+"ref": "MSD Manual Chronic Suppurative Otitis Media (Jun 2026)"
+},
+{
+"n": "Mastoiditis akut",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Perluasan otitis media akut ke antrum dan sel udara mastoid; pus terkumpul → osteitis septa, koalesensi sel udara. Kuman sama dengan OMA (tersering S. pneumoniae). Dapat meluas: abses subperiosteal, abses Bezold (leher), trombosis sinus lateral, meningitis, abses otak.",
+"px": [
+"Beberapa hari–minggu setelah OMA: demam, nyeri telinga berdenyut",
+"Belakang telinga merah, bengkak, nyeri tekan, fluktuasi; daun telinga terdorong ke lateral-bawah (menonjol)",
+"Membran timpani hiperemis/bulging atau otore",
+"Tanda bahaya: nyeri kepala hebat, kaku kuduk, kejang, penurunan kesadaran, paresis wajah, vertigo"
+],
+"pj": "Klinis; CT temporal dengan kontras (pilihan) terutama bila curiga komplikasi. DL, kultur.",
+"pp": [
+"Rawat, antibiotik IV empiris: seftriakson anak 50–75 mg/kg/hari (1x atau dibagi 2, maks 2 g/hari) minimal 2 minggu; alternatif ampisilin-sulbaktam",
+"Analgesik-antipiretik",
+"Bila tidak respons/komplikasi: miringotomi ± pipa ventilasi atau mastoidektomi (Sp.THT-BKL)"
+],
+"rj": "Konsul Sp.THT-BKL segera; Sp.BS/Sp.N bila komplikasi intrakranial; Sp.A untuk anak.",
+"ref": "MSD Manual Mastoiditis (Jun 2026)"
+},
+{
+"n": "Perforasi membran timpani traumatik",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Robekan membran timpani karena benda (cotton bud), tamparan/ledakan (gelombang tekanan), barotrauma (terbang, menyelam), trauma kepala (fraktur temporal), atau iatrogenik (irigasi). Bila energi besar, rantai osikel atau telinga dalam ikut cedera.",
+"px": [
+"Nyeri mendadak, darah dari telinga, tuli konduktif, tinnitus",
+"Otoskopi: robekan membran timpani; otore purulen bisa muncul 24–48 jam bila air masuk",
+"TANDA BAHAYA (cedera telinga dalam): vertigo berat, tuli berat, nistagmus → konsul segera",
+"Trauma kepala: cari tanda fraktur basis (hemotimpanum, Battle sign, otorea CSF, paresis wajah)"
+],
+"pj": "Otoskopi, tes penala/audiometri.",
+"pp": [
+"Jaga telinga KERING (kapas + vaselin saat mandi, jangan berenang); jangan irigasi",
+"Tetes antibiotik tidak rutin; beri profilaksis bila terkontaminasi (air kotor, benda kotor)",
+"Bila infeksi: tetes siprofloksasin/ofloksasin atau amoksisilin 500 mg tiap 8 jam 7 hari",
+"HINDARI tetes aminoglikosida/polimiksin (ototoksik)",
+"Sebagian besar menutup sendiri; evaluasi operasi bila menetap >2 bulan"
+],
+"rj": "Konsul Sp.THT-BKL segera bila vertigo berat/tuli berat atau trauma tulang temporal; elektif bila tidak menutup >2 bulan.",
+"ref": "MSD Manual Traumatic Perforation of the Tympanic Membrane (Jun 2026)"
+},
+{
+"n": "Rinitis alergi",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Hipersensitivitas tipe I (IgE) terhadap alergen hirup (tungau debu, serbuk sari, bulu hewan, jamur). Ikatan alergen-IgE pada sel mast mukosa hidung → histamin & leukotrien (fase cepat: bersin, gatal, rinorea), lalu infiltrasi eosinofil (fase lambat: hidung tersumbat).",
+"px": [
+"Bersin berulang, rinorea encer, hidung tersumbat, gatal hidung-mata-langit-langit",
+"Konka inferior bengkak, lembap, kebiruan",
+"Sering bersama konjungtivitis alergi, asma, dermatitis atopik",
+"Bedakan: rinitis infeksi (demam, sekret purulen), rinitis medikamentosa (pemakaian dekongestan semprot lama)"
+],
+"pj": "Klinis. Tes kulit/IgE spesifik oleh spesialis bila perlu.",
+"pp": [
+"Hindari alergen; cuci hidung salin",
+"Persisten/sedang-berat: kortikosteroid semprot hidung (lini pertama) ± antihistamin",
+"Intermiten/ringan: antihistamin oral (cetirizin, loratadin) atau semprot hidung",
+"Dekongestan maks 3–5 hari",
+"Montelukast dengan hati-hati (peringatan efek neuropsikiatri)"
+],
+"rj": "Konsul Sp.THT-BKL bila gagal terapi, polip, sinusitis berulang; pertimbangkan imunoterapi.",
+"ref": "MSD Manual Allergic Rhinitis (Sep 2026)"
+},
+{
+"n": "Fraktur hidung & hematoma septum",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Tulang hidung paling sering patah pada trauma wajah. Perdarahan di antara perikondrium dan kartilago septum = hematoma septum → suplai darah kartilago terputus → nekrosis kartilago, abses, deformitas 'saddle nose'. Fraktur lempeng kribriformis dapat menyebabkan kebocoran CSF.",
+"px": [
+"Nyeri, bengkak, epistaksis, deformitas/deviasi, krepitasi, memar periorbita",
+"WAJIB inspeksi septum: tonjolan keunguan lunak = hematoma septum (kegawatan)",
+"Rinore jernih setelah trauma → curiga CSF; cari fraktur wajah lain (maloklusi, diplopia, mati rasa pipi)"
+],
+"pj": "Klinis; rontgen hidung TIDAK membantu. CT wajah bila curiga fraktur wajah lain/komplikasi.",
+"pp": [
+"Hentikan epistaksis (tekan, tampon bila perlu), kompres dingin, analgesik, kepala ditinggikan",
+"Hematoma septum: insisi & drainase SEGERA + tampon",
+"Reposisi (bila deformitas/obstruksi) setelah bengkak turun, 3–5 hari dan sebelum 2 minggu",
+"Rinore CSF: rawat, elevasi kepala, tirah baring, konsul"
+],
+"rj": "Konsul Sp.THT-BKL segera bila hematoma septum atau rinore CSF; elektif 3–5 hari untuk reposisi bila deformitas.",
+"ref": "MSD Manual Nasal Fractures (Apr 2026)"
 }
 ]);
