@@ -5397,6 +5397,587 @@ window.EDUKASI = Object.assign(window.EDUKASI || {}, {
  src: ['WHO Guidelines leprosy 2018', 'Kemenkes Pedoman Nasional P2 Kusta'],
  vb: '',
  cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Akne vulgaris': {
+ apa: ['Jerawat terjadi karena pori tersumbat minyak dan sel kulit, lalu meradang oleh bakteri. Sering saat remaja karena hormon.', 'Pengobatan butuh waktu 6–12 minggu untuk terlihat hasilnya.'],
+ obat: ['Oleskan obat jerawat tipis ke seluruh area berjerawat (bukan hanya di jerawatnya) sesuai jadwal. Awalnya kulit bisa sedikit kering atau merah.', 'Bila diberi antibiotik minum, minum sesuai lama yang ditulis; biasanya dikombinasi obat oles.'],
+ rumah: ['Cuci muka 2 kali sehari dengan sabun lembut. Jangan menggosok keras.', 'JANGAN memencet jerawat karena bisa meninggalkan bekas.', 'Pilih kosmetik dan tabir surya yang tidak menyumbat pori (non-komedogenik).'],
+ bahaya: ['Jerawat besar, nyeri, dan meninggalkan bekas luka; atau sangat memengaruhi perasaan dan percaya diri.'],
+ kontrol: 'Kontrol setelah 6–8 minggu pengobatan.',
+ tb: ['Berapa lama sampai obat jerawat terlihat hasilnya?'],
+ src: ['AAD Acne Guidelines 2024', 'NICE NG198'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Kondiloma akuminata & veruka vulgaris': {
+ apa: ['Kutil disebabkan virus HPV. Kutil biasa sering di tangan atau kaki. Kutil kelamin (kondiloma) menular lewat hubungan seksual.', 'Kutil bisa hilang dengan pengobatan, tetapi bisa kambuh.'],
+ obat: ['Bila diberi obat oles, pakai sesuai petunjuk dan hanya pada kutil, jangan pada kulit sehat. Jangan memakai obat kutil biasa di kelamin.'],
+ rumah: ['Jangan mencungkil atau menggaruk kutil.', 'Kutil kelamin: pakai kondom; pasangan sebaiknya diperiksa.'],
+ cegah: ['Vaksin HPV mencegah kutil kelamin dan kanker serviks.', 'Perempuan dengan kutil kelamin: ikuti skrining kanker serviks.'],
+ bahaya: ['Kutil berdarah, cepat membesar, atau berubah bentuk.'],
+ kontrol: 'Kontrol sesuai jadwal tindakan (krioterapi atau lainnya).',
+ tb: ['Bagaimana mencegah penularan kutil kelamin?'],
+ src: ['CDC STI Treatment Guidelines 2021', 'BAD Viral warts'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Moluskum kontagiosum': {
+ apa: ['Moluskum adalah bintil kecil mengkilap berlekuk di tengah karena virus, sering pada anak. Tidak berbahaya dan biasanya hilang sendiri dalam beberapa bulan sampai 1–2 tahun.'],
+ rumah: ['Jangan dipencet atau digaruk supaya tidak menyebar.', 'Jangan berbagi handuk. Tutup bintil dengan pakaian atau plester saat berenang.', 'Anak tetap boleh sekolah.'],
+ bahaya: ['Bintil merah, bengkak, bernanah, dan nyeri.', 'Bintil di kelopak mata dengan mata merah.'],
+ kontrol: 'Kontrol bila sangat banyak, terinfeksi, atau mengganggu.',
+ tb: ['Apakah anak boleh tetap sekolah?'],
+ src: ['AAD Molluscum contagiosum', 'NHS: Molluscum contagiosum'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Kandidosis kutis & dermatitis popok (napkin eczema)': {
+ apa: ['Ruam popok terjadi karena kulit lama terkena kencing dan BAB. Bila terinfeksi jamur, ruam merah terang dengan bintik-bintik di tepinya dan di lipatan.'],
+ obat: ['Oleskan krim antijamur tipis 2 kali sehari sampai sembuh dan beberapa hari setelahnya. Bila diberi krim pelindung (zinc), oles tebal setiap ganti popok.'],
+ rumah: ['Ganti popok sesering mungkin, segera setelah basah atau kotor.', 'Bersihkan dengan air hangat dan kapas, keringkan dengan menepuk. Hindari tisu basah beralkohol atau berpewangi.', 'Biarkan tanpa popok beberapa waktu setiap hari.'],
+ bahaya: ['Lenting bernanah, luka terbuka, demam, atau bayi rewel dan tidak mau menyusu.'],
+ kontrol: 'Kontrol bila tidak membaik dalam 3–7 hari.',
+ tb: ['Seberapa sering popok diganti?'],
+ src: ['NICE CKS Nappy rash', 'AAD'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Miliaria (biang keringat)': {
+ apa: ['Biang keringat adalah bintik kecil merah atau bening karena saluran keringat tersumbat saat panas dan berkeringat. Tidak berbahaya.'],
+ rumah: ['Jaga suhu sejuk, kipas atau ruangan ber-AC. Pakai baju tipis dari katun.', 'Mandi air sejuk dan keringkan dengan baik. Hindari bedak tebal dan krim yang berminyak.'],
+ bahaya: ['Bintik bernanah, demam, atau bayi lemas.'],
+ kontrol: 'Kontrol bila tidak membaik dalam beberapa hari setelah kulit dijaga sejuk.',
+ tb: ['Bagaimana mencegah biang keringat?'],
+ src: ['AAD Miliaria'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Filariasis limfatik': {
+ apa: ['Kaki gajah disebabkan cacing kecil yang ditularkan gigitan nyamuk. Cacing merusak saluran getah bening sehingga tungkai, lengan, atau kantong buah zakar membengkak.', 'Obat bisa membunuh cacing; pembengkakan yang sudah lama dirawat dengan perawatan kulit dan latihan.'],
+ obat: ['Minum obat cacing filaria sesuai resep. Ikuti Pemberian Obat Pencegahan Massal (POPM) dari Puskesmas.'],
+ rumah: ['Cuci bagian yang bengkak dengan sabun dan air setiap hari, keringkan terutama sela jari.', 'Angkat kaki saat istirahat dan gerakkan kaki.', 'Pakai alas kaki dan obati luka kecil supaya tidak infeksi.'],
+ cegah: ['Tidur memakai kelambu dan cegah gigitan nyamuk.'],
+ bahaya: ['Kaki tiba-tiba merah, panas, nyeri, dan demam (serangan akut).'],
+ kontrol: 'Kontrol ke Puskesmas sesuai jadwal.',
+ tb: ['Bagaimana merawat kaki yang bengkak setiap hari?'],
+ src: ['WHO Lymphatic filariasis', 'Kemenkes Eliminasi Filariasis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Blue child / tet spell (serangan hipersianotik)': {
+ apa: ['Anak dengan kelainan jantung bawaan tertentu (misalnya Tetralogi Fallot) bisa tiba-tiba sangat biru dan sesak, sering saat menangis, BAB, atau bangun tidur. Ini serangan yang berbahaya.'],
+ rawat: ['Anak ditenangkan dan dilipat lututnya ke dada, diberi oksigen dan obat. Dokter jantung anak akan merencanakan operasi.'],
+ rumah: ['Bila serangan di rumah: tenangkan anak, gendong dengan lutut ditekuk ke dada (posisi jongkok), lalu segera ke IGD.', 'Cegah anak kekurangan cairan, terutama saat demam atau diare.'],
+ bahaya: ['Anak makin biru, lemas, tidak sadar, atau kejang.'],
+ kontrol: 'Kontrol ke dokter jantung anak sesuai jadwal.',
+ tb: ['Coba peragakan posisi lutut ke dada saat anak biru.'],
+ src: ['AHA Congenital heart disease', 'MSD Manual Tetralogy of Fallot'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Miokarditis': {
+ apa: ['Miokarditis adalah radang otot jantung, sering setelah infeksi virus. Bisa menyebabkan nyeri dada, sesak, berdebar, atau lemah jantung.'],
+ rawat: ['Pasien dirawat dengan monitor jantung, istirahat, dan obat sesuai kondisi jantung.'],
+ rumah: ['JANGAN olahraga berat atau kompetitif selama 3–6 bulan atau sampai dokter jantung mengizinkan.'],
+ bahaya: ['Nyeri dada, sesak, berdebar, pingsan, atau kaki bengkak.'],
+ kontrol: 'Kontrol ke dokter jantung sesuai jadwal, termasuk USG jantung ulang.',
+ tb: ['Berapa lama olahraga berat harus dihindari?'],
+ src: ['ESC Myocarditis & Pericarditis 2025', 'AHA/ACC 2024 expert consensus'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Pneumonia nosokomial (HAP)': {
+ apa: ['Radang paru ini terjadi saat pasien sedang dirawat di rumah sakit. Kumannya sering lebih kebal, sehingga butuh antibiotik yang lebih kuat.'],
+ rawat: ['Pasien mendapat antibiotik lewat infus, oksigen, dan fisioterapi napas. Dahak mungkin diperiksa untuk menentukan kuman.', 'Membantu pasien duduk, bergerak, dan batuk efektif mempercepat pemulihan.'],
+ cegah: ['Cuci tangan sebelum dan sesudah menyentuh pasien. Bantu pasien menjaga kebersihan mulut.'],
+ bahaya: ['Sesak bertambah, bibir kebiruan, demam tinggi, atau bingung.'],
+ kontrol: 'Sesuai rencana dokter.',
+ tb: ['Apa yang bisa keluarga lakukan untuk mencegah infeksi?'],
+ src: ['IDSA/ATS HAP/VAP 2016'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Trakeitis bakterial': {
+ apa: ['Trakeitis bakterial adalah infeksi kuman pada batang tenggorokan anak, sering setelah croup atau flu. Anak demam tinggi, batuk, dan napas berbunyi, dan bisa memburuk cepat.'],
+ rawat: ['Anak dirawat, mendapat antibiotik infus, dan diawasi ketat. Sebagian anak perlu selang napas di ICU untuk membersihkan nanah di saluran napas.'],
+ bahaya: ['Sesak bertambah, anak biru, gelisah, atau sangat mengantuk.'],
+ kontrol: 'Kontrol ke dokter anak sesuai jadwal.',
+ tb: ['Tanda apa yang perlu segera dilaporkan?'],
+ src: ['MSD Manual Bacterial tracheitis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Flu burung (avian influenza H5N1/H7N9)': {
+ apa: ['Flu burung disebabkan virus influenza dari unggas yang kadang menular ke manusia, biasanya setelah kontak dengan unggas sakit atau mati. Bisa menyebabkan radang paru berat.', 'Flu burung wajib dilaporkan.'],
+ rawat: ['Pasien dirawat di ruang isolasi, mendapat obat antivirus secepatnya, dan oksigen. Petugas memakai alat pelindung.', 'Keluarga yang kontak akan dipantau dan mungkin diberi obat pencegahan.'],
+ cegah: ['Jangan menyentuh unggas yang sakit atau mati tanpa pelindung. Cuci tangan setelah memegang unggas. Masak daging dan telur unggas sampai matang.', 'Laporkan unggas mati mendadak ke petugas.'],
+ bahaya: ['Anggota keluarga yang kontak mengalami demam, batuk, atau sesak dalam 10 hari: segera periksa dan sebutkan riwayat kontak.'],
+ kontrol: 'Sesuai arahan petugas surveilans.',
+ tb: ['Apa yang dilakukan bila ada unggas mati mendadak di sekitar rumah?'],
+ src: ['WHO Avian influenza', 'Kemenkes Pedoman Kesiapsiagaan Flu Burung'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Tuli mendadak (sensorineural)': {
+ apa: ['Pendengaran satu telinga turun mendadak dalam waktu kurang dari 3 hari, sering disertai telinga berdenging atau penuh. Penyebab pasti sering tidak diketahui.', 'Pengobatan sedini mungkin (sebaiknya dalam 2 minggu) memberi peluang pulih lebih besar.'],
+ obat: ['Minum obat steroid sesuai jadwal dan dosis yang menurun bila diresepkan. Jangan berhenti mendadak.'],
+ rumah: ['Hindari suara keras. Kontrol gula darah bila diabetes saat minum steroid.'],
+ bahaya: ['Pusing berputar hebat, wajah mencong, bicara pelo, atau lemah sebelah.'],
+ kontrol: 'Kontrol ke dokter THT secepatnya (dalam beberapa hari) untuk tes pendengaran.',
+ tb: ['Mengapa harus segera ke dokter THT?'],
+ src: ['AAO-HNS Sudden Hearing Loss 2019'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Infeksi TB laten (TPT)': {
+ apa: ['TB laten berarti kuman TB ada di tubuh tetapi "tidur", tidak menimbulkan gejala, dan tidak menular.', 'Obat pencegahan (TPT) diberikan supaya kuman tidak aktif menjadi sakit TBC di kemudian hari, terutama pada anak, kontak serumah, dan orang dengan HIV.'],
+ obat: ['Minum obat pencegahan sesuai paket (misalnya 3–6 bulan) setiap hari atau setiap minggu sesuai jadwal, sampai selesai.'],
+ bahaya: ['Mata atau kulit kuning, mual muntah terus, nyeri perut kanan atas, ruam, atau kesemutan.', 'Muncul batuk lebih dari 2 minggu, demam, keringat malam, atau berat badan turun.'],
+ kontrol: 'Kontrol ke Puskesmas sesuai jadwal ambil obat.',
+ tb: ['Mengapa obat diminum walau tidak sakit?'],
+ src: ['WHO TB Preventive Treatment 2024', 'Kemenkes Juknis TPT'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Obstructive sleep apnea (OSA)': {
+ apa: ['OSA adalah saluran napas yang menutup berulang saat tidur, sehingga mendengkur keras, napas terhenti sebentar, dan mengantuk di siang hari. Bisa meningkatkan risiko darah tinggi, stroke, dan kecelakaan.'],
+ rumah: ['Turunkan berat badan, hindari alkohol dan obat tidur, tidur miring.', 'Jangan menyetir saat mengantuk.'],
+ bahaya: ['Sangat mengantuk sampai tertidur saat menyetir atau bekerja.', 'Sesak atau kaki bengkak.'],
+ kontrol: 'Kontrol ke dokter paru atau THT untuk pemeriksaan tidur dan alat bantu napas (CPAP) bila perlu.',
+ tb: ['Apa saja yang bisa memperberat dengkuran dan henti napas?'],
+ src: ['AASM OSA guidelines 2019'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien. Pasien OSA berisiko saat sedasi.'
+},
+
+'Labirintitis': {
+ apa: ['Labirintitis adalah radang telinga dalam, biasanya karena virus. Pusing berputar disertai gangguan pendengaran atau telinga berdenging.'],
+ obat: ['Obat antipusing hanya beberapa hari pertama.'],
+ rumah: ['Bergerak bertahap sedini mungkin dengan aman. Jangan menyetir saat masih pusing.'],
+ bahaya: ['Pendengaran hilang total, wajah mencong, sakit kepala hebat, demam tinggi, atau leher kaku.', 'Bicara pelo, lemah sebelah, atau pandangan ganda.'],
+ kontrol: 'Kontrol ke dokter THT dalam 1–2 minggu untuk tes pendengaran.',
+ tb: ['Tanda apa yang perlu segera ke IGD?'],
+ src: ['NHS: Labyrinthitis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Tortikolis akut': {
+ apa: ['Leher kaku dan nyeri sehingga kepala miring atau sulit menoleh, sering setelah tidur dengan posisi salah. Biasanya membaik dalam beberapa hari sampai 1–2 minggu.'],
+ obat: ['Obat nyeri sesuai takaran.'],
+ rumah: ['Kompres hangat, gerakkan leher pelan-pelan sesuai kemampuan.', 'Pakai bantal yang tidak terlalu tinggi.', 'Jangan diurut atau dipijat keras.'],
+ bahaya: ['Demam, sulit menelan, ngiler, atau sesak (curiga infeksi leher dalam).', 'Lemah atau baal di lengan.', 'Setelah jatuh atau benturan.', 'Mata atau kepala bergerak tidak normal setelah minum obat antimual atau penenang.'],
+ kontrol: 'Kontrol bila tidak membaik dalam 1 minggu.',
+ tb: ['Tanda apa yang menunjukkan bukan leher kaku biasa?'],
+ src: ['NHS: Stiff neck'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'TIA (transient ischemic attack)': {
+ apa: ['TIA (stroke ringan sementara) adalah gejala stroke yang hilang sendiri dalam beberapa menit sampai jam. Ini PERINGATAN: risiko stroke sungguhan tinggi dalam beberapa hari ke depan.'],
+ obat: ['Minum obat pengencer darah dan penurun kolesterol sesuai resep setiap hari mulai sekarang.'],
+ rumah: ['Jangan menyetir sampai diizinkan dokter.', 'Kendalikan tekanan darah, gula, dan kolesterol. Berhenti merokok.'],
+ bahaya: ['Gejala muncul lagi: wajah mencong, lemah atau baal sebelah, bicara pelo, pandangan gelap atau ganda, pusing berat: SEGERA ke IGD, catat jam.'],
+ kontrol: 'Kontrol ke dokter saraf secepatnya (dalam 24 jam sampai beberapa hari) untuk pemeriksaan lengkap.',
+ tb: ['Mengapa TIA disebut peringatan?'],
+ src: ['AHA/ASA 2021 Secondary prevention', 'NICE NG128'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Mielitis transversa akut': {
+ apa: ['Mielitis transversa adalah radang sumsum tulang belakang. Kedua kaki melemah, baal, dan BAK atau BAB terganggu, berkembang dalam beberapa jam sampai hari.'],
+ rawat: ['Pasien dirawat, diperiksa MRI, dan mendapat obat anti radang dosis tinggi. Pemulihan bisa butuh berminggu-minggu sampai berbulan-bulan dengan fisioterapi.'],
+ bahaya: ['Kelemahan naik ke lengan atau sesak napas.'],
+ kontrol: 'Kontrol ke dokter saraf dan rehabilitasi sesuai jadwal.',
+ tb: ['Tanda apa yang perlu segera dilaporkan?'],
+ src: ['AAN Transverse myelitis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Koma / penurunan kesadaran (pendekatan awal)': {
+ apa: ['Pasien mengalami penurunan kesadaran. Tim menjaga napas dan sirkulasi sambil mencari penyebabnya, misalnya gula darah, infeksi, stroke, keracunan, atau gangguan organ.'],
+ rawat: ['Pasien mungkin perlu bantuan napas, infus, selang makan dan kencing, serta pemeriksaan darah dan CT scan.', 'Mohon sampaikan riwayat penyakit, obat, zat yang mungkin tertelan, dan kapan pasien terakhir terlihat normal.'],
+ bahaya: ['Napas berubah, mendengkur keras, atau kejang: segera panggil perawat.'],
+ kontrol: 'Sesuai penyebab.',
+ tb: ['Informasi apa yang bisa keluarga berikan?'],
+ src: ['MSD Manual Coma'],
+ vb: '',
+ cat: 'Penjelasan keluarga umum; belum dicocokkan ke sumber pasien. Sama dengan kartu "Koma & penurunan kesadaran".'
+},
+
+'Percobaan bunuh diri & self-harm': {
+ apa: ['Pikiran atau tindakan menyakiti diri adalah tanda penderitaan berat yang bisa ditolong, bukan kelemahan atau mencari perhatian.'],
+ rawat: ['Setelah kondisi fisik aman, pasien didampingi dokter kesehatan jiwa. Pasien diawasi dan benda berbahaya dijauhkan.'],
+ rumah: ['Jauhkan dan kunci obat, racun, tali, dan benda tajam di rumah.', 'Jangan tinggalkan pasien sendirian di masa awal; dengarkan tanpa menghakimi.', 'Simpan nomor darurat 119 dan layanan konseling kesehatan jiwa setempat.'],
+ bahaya: ['Pasien bicara ingin mati, berpamitan, atau mencari cara menyakiti diri: segera ke IGD atau hubungi 119.'],
+ kontrol: 'Kontrol ke psikiater atau poli jiwa dalam beberapa hari setelah pulang (sebaiknya ≤7 hari).',
+ tb: ['Barang apa yang perlu dijauhkan di rumah?'],
+ src: ['NICE NG225 Self-harm 2022', 'WHO LIVE LIFE 2021'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien. Sama dengan kartu "Ide/percobaan bunuh diri & self-harm".'
+},
+
+'Kekerasan pada anak & KDRT': {
+ apa: ['Kekerasan dalam rumah tangga dan kekerasan pada anak bukan salah korban. Korban berhak atas perlindungan dan pertolongan.', 'Petugas kesehatan akan merawat luka, mencatat dengan rahasia, dan membantu menghubungkan dengan layanan perlindungan.'],
+ rawat: ['Pemeriksaan dan visum dilakukan dengan persetujuan dan dijaga kerahasiaannya.', 'Bila keselamatan terancam, petugas dapat membantu menghubungi layanan perlindungan (UPTD PPA, polisi, atau rumah aman).'],
+ rumah: ['Siapkan rencana keselamatan: nomor telepon penting, tempat aman untuk pergi, dan dokumen penting.', 'Hubungi layanan SAPA 129 (KemenPPPA) atau UPTD PPA setempat untuk pendampingan.'],
+ bahaya: ['Ancaman pembunuhan, kekerasan makin sering atau berat, atau ada senjata di rumah.', 'Anak terluka, takut pulang, atau menunjukkan perubahan perilaku.'],
+ kontrol: 'Kontrol luka sesuai jadwal; tindak lanjut dengan pendamping atau layanan perlindungan.',
+ tb: ['Ke mana Anda bisa meminta pertolongan bila terjadi lagi?'],
+ src: ['WHO Responding to IPV & sexual violence 2013', 'UU 23/2004 PKDRT; UU 35/2014 Perlindungan Anak'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien. Cek ulang nomor SAPA 129 (KemenPPPA). Sampaikan secara pribadi, jangan di depan terduga pelaku.'
+},
+
+'PTSD & reaksi stres akut': {
+ apa: ['Setelah kejadian yang sangat menakutkan (kecelakaan, kekerasan, bencana), wajar muncul mimpi buruk, teringat terus, mudah kaget, sulit tidur, atau menghindari hal yang mengingatkan.', 'Pada banyak orang, keluhan ini berkurang dalam beberapa minggu. Bila menetap lebih dari 1 bulan, perlu pertolongan tenaga kesehatan jiwa.'],
+ rumah: ['Jaga rutinitas, tidur, dan makan. Bicarakan perasaan dengan orang yang dipercaya.', 'Hindari alkohol atau obat untuk menenangkan diri.'],
+ bahaya: ['Pikiran menyakiti diri sendiri, atau tidak bisa menjalani aktivitas sehari-hari.'],
+ kontrol: 'Kontrol ke psikolog atau psikiater bila keluhan lebih dari 1 bulan atau sangat mengganggu.',
+ tb: ['Kapan perlu mencari pertolongan lebih lanjut?'],
+ src: ['NICE NG116 PTSD 2018', 'WHO mhGAP'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Insomnia': {
+ apa: ['Insomnia adalah sulit memulai tidur, sering terbangun, atau bangun terlalu pagi sehingga siang hari lelah. Sering dipicu stres, kebiasaan tidur, kopi, atau penyakit lain.'],
+ obat: ['Obat tidur hanya untuk jangka pendek bila diresepkan, karena bisa menimbulkan ketergantungan dan jatuh pada lansia.'],
+ rumah: ['Tidur dan bangun di jam yang sama setiap hari, termasuk hari libur.', 'Pakai tempat tidur hanya untuk tidur. Bila 20 menit belum tidur, bangun dan lakukan hal santai, kembali saat mengantuk.', 'Hindari kopi, teh, rokok setelah sore, dan layar HP 1 jam sebelum tidur. Hindari tidur siang lama.', 'Olahraga teratur, tetapi tidak menjelang tidur.'],
+ bahaya: ['Sedih berkepanjangan atau pikiran menyakiti diri.', 'Mendengkur keras dengan henti napas saat tidur.'],
+ kontrol: 'Kontrol bila tidak membaik setelah 2–4 minggu menerapkan kebiasaan tidur sehat.',
+ tb: ['Sebutkan 3 kebiasaan untuk tidur lebih baik.'],
+ src: ['AASM Insomnia 2017/2021', 'NICE CKS Insomnia'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Neuropati perifer & nyeri neuropatik': {
+ apa: ['Saraf tepi terganggu sehingga tangan atau kaki kesemutan, baal, panas terbakar, atau nyeri seperti tersetrum. Sering karena diabetes, kekurangan vitamin B12, alkohol, atau obat tertentu.'],
+ obat: ['Obat nyeri saraf diminum teratur sesuai resep; efeknya bertahap dan bisa membuat mengantuk atau pusing. Jangan menyetir bila mengantuk.'],
+ rumah: ['Periksa kaki setiap hari untuk luka yang tidak terasa. Pakai alas kaki yang nyaman.', 'Cek suhu air mandi dengan siku atau termometer, bukan dengan kaki.', 'Kendalikan gula darah bila diabetes.'],
+ bahaya: ['Kelemahan bertambah cepat, sulit berjalan, atau sesak.', 'Luka kaki bernanah atau menghitam.'],
+ kontrol: 'Kontrol ke dokter saraf atau penyakit dalam sesuai jadwal.',
+ tb: ['Mengapa kaki harus diperiksa setiap hari?'],
+ src: ['NICE CG173 Neuropathic pain', 'ADA Diabetic neuropathy 2017'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Partus lama / kala I memanjang & kala II macet': {
+ apa: ['Persalinan berjalan lebih lama dari normal. Penyebabnya bisa kontraksi rahim lemah, posisi bayi, atau ukuran bayi dan panggul yang tidak sesuai.', 'Persalinan terlalu lama berisiko bagi ibu (infeksi, perdarahan, robekan rahim) dan bayi (kekurangan oksigen).'],
+ rawat: ['Ibu dipasang infus, dipantau kontraksi dan detak jantung bayi. Dokter kandungan menilai apakah bisa diberi obat penguat kontraksi, dibantu alat, atau perlu operasi sesar.', 'Keluarga diminta mendampingi dan siap memberi persetujuan tindakan bila perlu.'],
+ bahaya: ['Ibu demam, perdarahan banyak, nyeri perut terus-menerus di antara kontraksi, atau gerak bayi berkurang: segera beri tahu bidan atau dokter.'],
+ kontrol: 'Sesuai rencana dokter kandungan.',
+ tb: ['Apa yang mungkin dilakukan bila persalinan tidak maju?'],
+ src: ['WHO Intrapartum care 2018', 'PNPK/POGI'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Malpresentasi (sungsang, letak lintang, muka, dahi)': {
+ apa: ['Posisi bayi dalam rahim tidak dengan kepala di bawah seperti biasanya, misalnya bokong di bawah (sungsang) atau melintang.', 'Posisi ini bisa membuat persalinan normal sulit atau berbahaya, sehingga cara persalinan direncanakan oleh dokter kandungan.'],
+ rawat: ['Dokter kandungan menilai posisi bayi dengan USG lalu menjelaskan pilihan: persalinan normal dengan pertolongan khusus atau operasi sesar. Letak lintang saat persalinan memerlukan sesar.'],
+ bahaya: ['Ketuban pecah, terutama bila tali pusat terlihat atau teraba di jalan lahir: segera ke IGD, ibu menungging (lutut-dada).', 'Perdarahan, kontraksi teratur, atau gerak bayi berkurang.'],
+ kontrol: 'Kontrol ke dokter kandungan sesuai jadwal untuk rencana persalinan.',
+ tb: ['Apa yang harus segera dilakukan bila ketuban pecah?'],
+ src: ['RCOG Breech presentation (patient info)', 'WHO'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Oksiuriasis (cacing kremi)': {
+ apa: ['Cacing kremi adalah cacing kecil putih yang bertelur di sekitar anus pada malam hari, sehingga anus gatal, terutama malam. Sangat mudah menular di dalam keluarga.'],
+ obat: ['Minum obat cacing sesuai resep. Biasanya diulang 2 minggu kemudian. Seluruh anggota keluarga sebaiknya ikut minum obat.'],
+ rumah: ['Potong kuku pendek, cuci tangan dengan sabun sebelum makan dan setelah dari WC.', 'Mandi pagi untuk membersihkan telur di sekitar anus. Ganti pakaian dalam setiap hari.', 'Cuci sprei, handuk, dan pakaian dengan air panas. Jangan menggaruk anus.'],
+ bahaya: ['Nyeri perut hebat, BAB berdarah, atau pada anak perempuan keputihan atau nyeri saat BAK.'],
+ kontrol: 'Kontrol bila masih gatal setelah dosis kedua.',
+ tb: ['Siapa saja yang perlu minum obat cacing?'],
+ src: ['NHS: Threadworms', 'CDC Enterobiasis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Taeniasis & neurosistiserkosis': {
+ apa: ['Taeniasis adalah cacing pita di usus karena makan daging babi atau sapi yang kurang matang. Telur cacing pita babi bisa masuk ke otak (neurosistiserkosis) dan menyebabkan kejang.'],
+ obat: ['Minum obat cacing sesuai resep. Bila ada kista di otak, pengobatan diatur dokter saraf (obat antikejang dan antiradang).'],
+ rumah: ['Cuci tangan dengan sabun setelah BAB dan sebelum makan.'],
+ cegah: ['Masak daging babi dan sapi sampai matang. Gunakan jamban sehat.', 'Anggota keluarga sebaiknya diperiksa.'],
+ bahaya: ['Kejang, sakit kepala hebat, muntah, atau pandangan kabur.'],
+ kontrol: 'Kontrol untuk periksa tinja ulang dan ke dokter saraf bila ada kista otak.',
+ tb: ['Bagaimana mencegah cacing pita?'],
+ src: ['CDC Taeniasis/Cysticercosis', 'IDSA/ASTMH Neurocysticercosis 2017'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Blefaritis': {
+ apa: ['Blefaritis adalah radang tepi kelopak mata, sehingga kelopak merah, gatal, berkerak, dan mata terasa berpasir. Sering kambuh, tetapi bisa dikendalikan dengan membersihkan kelopak setiap hari.'],
+ obat: ['Bila diberi salep atau tetes mata, pakai sesuai petunjuk.'],
+ rumah: ['Setiap hari: kompres hangat kelopak 5–10 menit, pijat lembut tepi kelopak, lalu bersihkan kerak dengan kapas dan air matang hangat.', 'Hindari makeup mata selama meradang. Jangan menggosok mata.'],
+ bahaya: ['Mata sangat nyeri, pandangan kabur, sangat silau, atau kelopak bengkak merah dan panas.'],
+ kontrol: 'Kontrol bila tidak membaik setelah beberapa minggu membersihkan kelopak.',
+ tb: ['Coba ceritakan cara membersihkan kelopak setiap hari.'],
+ src: ['NHS: Blepharitis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Mata kering (keratokonjungtivitis sika)': {
+ apa: ['Mata kering terjadi bila air mata kurang atau cepat menguap, sehingga mata perih, berpasir, merah, atau justru berair.'],
+ obat: ['Teteskan air mata buatan sesuai kebutuhan, beberapa kali sehari.'],
+ rumah: ['Istirahatkan mata saat menatap layar: tiap 20 menit lihat jauh 20 detik dan berkedip.', 'Hindari angin kipas atau AC langsung ke mata. Minum cukup.'],
+ bahaya: ['Mata sangat nyeri, pandangan kabur, sangat silau, atau ada bercak putih di mata hitam.'],
+ kontrol: 'Kontrol ke dokter mata bila tidak membaik.',
+ tb: ['Apa yang bisa dilakukan saat lama di depan layar?'],
+ src: ['NHS: Dry eyes'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Xeroftalmia (defisiensi vitamin A)': {
+ apa: ['Xeroftalmia adalah kerusakan mata karena kekurangan vitamin A. Awalnya anak sulit melihat di senja hari (rabun senja), lalu mata kering dan bisa menjadi buta bila tidak diobati.'],
+ obat: ['Kapsul vitamin A diberikan sesuai jadwal dari dokter (biasanya hari ini, besok, dan 2 minggu lagi).'],
+ rumah: ['Beri makanan kaya vitamin A: hati, telur, ikan, sayur hijau, wortel, pepaya, dan mangga. Teruskan ASI.'],
+ cegah: ['Ikuti pemberian kapsul vitamin A di Posyandu setiap Februari dan Agustus.'],
+ bahaya: ['Mata hitam keruh, luka di mata, atau anak tidak mau membuka mata.', 'Anak sangat kurus, lemas, atau sakit campak atau diare.'],
+ kontrol: 'Kontrol sesuai jadwal kapsul vitamin A berikutnya.',
+ tb: ['Makanan apa yang mengandung vitamin A?'],
+ src: ['WHO Vitamin A supplementation', 'Kemenkes Juknis Vitamin A'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Neuralgia pascaherpetik': {
+ apa: ['Setelah cacar ular (herpes zoster) sembuh, saraf yang rusak bisa tetap nyeri terbakar atau tersetrum di area bekas ruam selama berbulan-bulan.'],
+ obat: ['Obat nyeri saraf diminum teratur sesuai resep, efeknya bertahap dalam beberapa minggu. Bisa mengantuk atau pusing; hati-hati menyetir dan jatuh.'],
+ rumah: ['Pakai baju longgar dari katun. Kompres dingin dapat membantu.'],
+ cegah: ['Vaksin zoster tersedia untuk orang dewasa yang lebih tua; tanyakan ke dokter.'],
+ bahaya: ['Pikiran menyakiti diri karena nyeri tak tertahankan.', 'Ruam baru di dekat mata atau mata merah.'],
+ kontrol: 'Kontrol ke dokter saraf atau klinik nyeri bila nyeri tidak terkendali.',
+ tb: ['Berapa lama obat nyeri saraf mulai bekerja?'],
+ src: ['NHS: Postherpetic neuralgia', 'NICE CG173'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Folikulitis': {
+ apa: ['Folikulitis adalah radang atau infeksi pangkal rambut, tampak sebagai bintil kecil merah atau bernanah di sekitar rambut, sering setelah mencukur atau berkeringat.'],
+ obat: ['Oleskan obat sesuai petunjuk sampai bersih.'],
+ rumah: ['Cuci dengan sabun dan air hangat. Jangan dipencet.', 'Hindari mencukur area itu dulu; bila mencukur, pakai pisau bersih searah tumbuh rambut. Jangan berbagi handuk atau pisau cukur.', 'Pakai baju longgar.'],
+ bahaya: ['Benjolan membesar dan nyeri, merah meluas, atau demam.'],
+ kontrol: 'Kontrol bila tidak membaik dalam 1–2 minggu atau sering kambuh.',
+ tb: ['Apa yang perlu dihindari supaya tidak kambuh?'],
+ src: ['NHS: Folliculitis', 'AAD'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Frambusia (yaws)': {
+ apa: ['Frambusia adalah infeksi kulit oleh kuman yang menular lewat kontak kulit dengan luka penderita. Bila tidak diobati, bisa merusak tulang dan kulit.', 'Frambusia bisa sembuh dengan satu kali minum antibiotik.'],
+ obat: ['Minum antibiotik sesuai resep. Orang serumah dan kontak dekat juga diberi obat.'],
+ rumah: ['Tutup luka dengan kain bersih. Jangan berbagi pakaian atau handuk.', 'Mandi dengan sabun setiap hari.'],
+ bahaya: ['Luka tidak membaik dalam 4 minggu setelah minum obat.'],
+ kontrol: 'Kontrol ke Puskesmas sesuai jadwal pemantauan.',
+ tb: ['Siapa saja yang perlu ikut minum obat?'],
+ src: ['WHO Yaws'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien. Wajib lapor program eradikasi.'
+},
+
+'Tinea kapitis & kerion celsi': {
+ apa: ['Tinea kapitis adalah infeksi jamur kulit kepala, sering pada anak. Rambut rontok berbercak dan bersisik. Kerion adalah benjolan bengkak bernanah karena reaksi radang yang kuat.', 'Butuh obat minum beberapa minggu, karena obat oles tidak bisa mencapai akar rambut.'],
+ obat: ['Minum obat antijamur sesuai resep selama waktu yang ditentukan (biasanya beberapa minggu), sebaiknya bersama makanan berlemak bila disarankan. Jangan berhenti walau terlihat membaik.', 'Sampo antijamur bila diresepkan, untuk mengurangi penularan.'],
+ rumah: ['Jangan berbagi sisir, topi, handuk, atau sarung bantal. Cuci benda-benda itu.', 'Periksa juga anggota keluarga dan hewan peliharaan.', 'Benjolan kerion jangan ditusuk atau dipencet.'],
+ bahaya: ['Benjolan makin besar, demam, atau nyeri hebat.'],
+ kontrol: 'Kontrol setelah beberapa minggu pengobatan untuk menilai kesembuhan.',
+ tb: ['Mengapa obatnya harus diminum, bukan dioles saja?'],
+ src: ['BAD Tinea capitis 2014', 'NHS: Ringworm'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Kuku tumbuh ke dalam (unguis inkarnatus)': {
+ apa: ['Pinggir kuku (biasanya jempol kaki) tumbuh menusuk kulit sehingga nyeri, merah, dan bisa bernanah.'],
+ obat: ['Bila diberi antibiotik atau obat nyeri, minum sesuai resep.'],
+ rumah: ['Rendam kaki dalam air hangat bersabun 10–15 menit beberapa kali sehari, lalu keringkan.', 'Potong kuku lurus, jangan terlalu pendek dan jangan membulat di sudut.', 'Pakai sepatu yang longgar di ujung atau sandal terbuka.', 'Setelah tindakan: jaga luka bersih dan kering, ganti perban sesuai petunjuk.'],
+ bahaya: ['Merah meluas ke kaki, bengkak, demam, atau nanah banyak. Pasien diabetes: periksa lebih cepat.'],
+ kontrol: 'Kontrol 2–3 hari setelah tindakan atau sesuai jadwal.',
+ tb: ['Bagaimana cara memotong kuku yang benar?'],
+ src: ['NHS: Ingrown toenail'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Dermatitis dishidrotik (pomfoliks)': {
+ apa: ['Dishidrotik adalah eksim yang menimbulkan lenting kecil sangat gatal di telapak tangan, jari, atau telapak kaki. Sering kambuh, terutama saat stres atau berkeringat.'],
+ obat: ['Oleskan krim steroid sesuai petunjuk, hanya selama yang dianjurkan.'],
+ rumah: ['Pakai pelembap sesering mungkin, terutama setelah cuci tangan.', 'Hindari sabun keras dan deterjen; pakai sarung tangan saat mencuci.', 'Jangan memecah lenting.'],
+ bahaya: ['Lenting bernanah, merah meluas, nyeri, atau demam.'],
+ kontrol: 'Kontrol bila tidak membaik dalam 2 minggu.',
+ tb: ['Bagaimana melindungi tangan saat mencuci?'],
+ src: ['NHS: Pompholyx'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Xerosis kutis (kulit kering)': {
+ apa: ['Kulit kering terjadi karena lapisan minyak pelindung kulit berkurang, sering pada lansia, cuaca dingin atau AC, dan sering mandi air panas. Kulit bersisik dan gatal.'],
+ obat: ['Pakai pelembap (emolien) setidaknya 2 kali sehari dan segera setelah mandi.'],
+ rumah: ['Mandi dengan air hangat suam-suam, tidak lama, dan sabun lembut. Keringkan dengan menepuk.', 'Jangan menggaruk; potong kuku pendek.'],
+ bahaya: ['Kulit pecah berdarah, bernanah, atau gatal hebat yang tidak membaik.'],
+ kontrol: 'Kontrol bila tidak membaik dalam 2 minggu.',
+ tb: ['Kapan waktu terbaik memakai pelembap?'],
+ src: ['AAD Dry skin'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Klavus & kalus': {
+ apa: ['Kapalan (kalus) dan mata ikan (klavus) adalah penebalan kulit karena tekanan atau gesekan berulang, misalnya sepatu sempit.'],
+ rumah: ['Pakai sepatu yang pas dan lebar di ujung, bantalan pelindung bila perlu.', 'Rendam kaki air hangat lalu gosok lembut dengan batu apung, kemudian pakai pelembap.', 'Jangan memotong sendiri dengan silet, terutama bila diabetes.'],
+ bahaya: ['Kapalan berdarah, bernanah, atau terdapat luka di bawahnya. Pasien diabetes atau gangguan aliran darah: periksa segera.'],
+ kontrol: 'Kontrol bila tetap nyeri atau sering kambuh.',
+ tb: ['Mengapa tidak boleh memotong sendiri dengan silet?'],
+ src: ['NHS: Corns and calluses'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Rosasea': {
+ apa: ['Rosasea adalah penyakit kulit wajah jangka panjang: kemerahan di pipi dan hidung, pembuluh darah halus terlihat, kadang bintil seperti jerawat. Bukan karena kotor dan tidak menular.'],
+ obat: ['Pakai obat oles atau minum sesuai resep; hasil terlihat dalam beberapa minggu.'],
+ rumah: ['Kenali dan hindari pemicu: sinar matahari, panas, makanan pedas, alkohol, minuman panas.', 'Pakai tabir surya setiap hari dan sabun wajah yang lembut.', 'Jangan memakai krim steroid di wajah.'],
+ bahaya: ['Mata merah, nyeri, atau pandangan kabur.'],
+ kontrol: 'Kontrol setelah 6–8 minggu pengobatan.',
+ tb: ['Apa saja pemicu yang perlu dihindari?'],
+ src: ['NHS: Rosacea'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Vitiligo & alopesia areata': {
+ apa: ['Vitiligo adalah bercak putih karena sel pigmen kulit hilang. Alopesia areata adalah kebotakan berbentuk bulat. Keduanya karena sistem kekebalan menyerang tubuh sendiri, tidak menular.', 'Pengobatan bisa membantu tetapi butuh waktu lama dan hasilnya berbeda pada tiap orang.'],
+ obat: ['Pakai obat oles sesuai petunjuk dan lama yang dianjurkan.'],
+ rumah: ['Lindungi bercak putih dari matahari dengan tabir surya atau pakaian.', 'Bicarakan bila penyakit ini membuat sedih atau minder.'],
+ bahaya: ['Sedih berkepanjangan atau pikiran menyakiti diri.'],
+ kontrol: 'Kontrol ke dokter kulit sesuai jadwal.',
+ tb: ['Apakah penyakit ini menular?'],
+ src: ['NHS: Vitiligo', 'NHS: Alopecia'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Lipoma': {
+ apa: ['Lipoma adalah benjolan lemak jinak di bawah kulit, lunak dan bisa digerakkan. Tidak berbahaya dan tidak perlu diangkat kecuali mengganggu.'],
+ rumah: ['Setelah operasi kecil: jaga luka bersih dan kering, kontrol sesuai jadwal angkat jahitan.'],
+ bahaya: ['Benjolan cepat membesar, keras, nyeri, menempel, atau lebih dari 5 cm.', 'Setelah operasi: luka merah, bengkak, bernanah, atau demam.'],
+ kontrol: 'Kontrol bila benjolan berubah atau untuk angkat jahitan.',
+ tb: ['Tanda apa pada benjolan yang perlu diperiksa lagi?'],
+ src: ['NHS: Lipoma'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Limfadenitis': {
+ apa: ['Kelenjar getah bening membengkak dan nyeri karena melawan infeksi di dekatnya, misalnya radang tenggorokan atau luka.'],
+ obat: ['Bila diberi antibiotik, minum sampai habis sesuai jadwal. Obat demam dan nyeri bila perlu.'],
+ rumah: ['Kompres hangat dapat mengurangi nyeri. Istirahat dan minum cukup.'],
+ bahaya: ['Benjolan makin besar, sangat merah, lunak berisi nanah, sulit menelan atau bernapas, atau demam tinggi.', 'Benjolan tidak nyeri, keras, terus membesar lebih dari 2–4 minggu, disertai berat badan turun atau keringat malam.'],
+ kontrol: 'Kontrol 2–3 hari bila diberi antibiotik, dan bila benjolan masih ada setelah 2–4 minggu.',
+ tb: ['Kapan benjolan perlu diperiksa ulang?'],
+ src: ['MSD Manual Lymphadenitis'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Botulisme': {
+ apa: ['Botulisme adalah keracunan racun kuman yang melumpuhkan otot, sering dari makanan kaleng atau awetan yang rusak, atau madu pada bayi. Kelumpuhan mulai dari mata dan mulut lalu menurun.'],
+ rawat: ['Pasien dirawat dengan pengawasan napas ketat; sebagian perlu alat bantu napas di ICU. Pemulihan bisa berminggu-minggu.', 'Kasus ini wajib dilaporkan. Sampaikan makanan apa yang dimakan; orang lain yang makan makanan sama perlu diperiksa.'],
+ cegah: ['Buang makanan kaleng yang menggembung, bocor, atau berbau. Jangan beri madu pada bayi di bawah 1 tahun.'],
+ bahaya: ['Orang lain yang makan makanan sama mengalami pandangan ganda, kelopak turun, sulit menelan, atau bicara pelo: segera ke IGD.'],
+ kontrol: 'Sesuai rencana dokter.',
+ tb: ['Mengapa bayi tidak boleh diberi madu?'],
+ src: ['CDC Botulism', 'WHO Botulism'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Tremor (esensial vs Parkinson vs fisiologis)': {
+ apa: ['Tremor adalah gerakan gemetar yang tidak disengaja. Bisa karena cemas, kopi, obat, tiroid, gula darah rendah, keturunan (tremor esensial), atau penyakit Parkinson.'],
+ obat: ['Bila diberi obat, minum sesuai resep. Jangan berhenti mendadak.'],
+ rumah: ['Kurangi kopi dan teh. Cukup tidur dan kelola stres.', 'Catat kapan tremor paling terasa (saat diam atau saat bergerak).'],
+ bahaya: ['Tremor disertai lemah sebelah, bicara pelo, bingung, demam, atau berdebar hebat dan berkeringat.'],
+ kontrol: 'Kontrol ke dokter saraf untuk mencari penyebabnya.',
+ tb: ['Apa saja yang bisa memperberat gemetar?'],
+ src: ['NHS: Tremor'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Penyakit Parkinson (masalah di IGD)': {
+ apa: ['Parkinson adalah penyakit saraf yang membuat gerakan lambat, kaku, dan gemetar. Obat Parkinson sangat penting dan harus tepat waktu.'],
+ obat: ['JANGAN telat atau berhenti minum obat Parkinson. Berhenti mendadak bisa menyebabkan kaku berat dan demam yang berbahaya.', 'Saat dirawat, bawa daftar obat dan jam minumnya, ingatkan perawat.'],
+ rumah: ['Cegah jatuh: lantai tidak licin, pegangan di kamar mandi, alas kaki yang aman.', 'Makan berserat dan cukup minum untuk mencegah sembelit.'],
+ bahaya: ['Kaku berat, demam tinggi, bingung, atau tidak bisa menelan obat.', 'Jatuh dengan benturan kepala, tersedak, atau sesak.'],
+ kontrol: 'Kontrol ke dokter saraf sesuai jadwal.',
+ tb: ['Apa yang terjadi bila obat Parkinson berhenti mendadak?'],
+ src: ['Parkinson\'s UK: Get It On Time', 'NICE NG71'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Poliomielitis & lumpuh layuh akut (AFP)': {
+ apa: ['Lumpuh layuh akut adalah kelumpuhan yang muncul mendadak dan lemas (tidak kaku), terutama pada anak. Salah satu penyebabnya polio, sehingga setiap kasus wajib diperiksa dan dilaporkan.'],
+ rawat: ['Anak dirawat, dipantau napasnya, dan petugas akan mengambil 2 sampel tinja untuk pemeriksaan polio.', 'Fisioterapi membantu pemulihan otot.'],
+ cegah: ['Lengkapi imunisasi polio (tetes dan suntik) sesuai jadwal.', 'Cuci tangan dengan sabun dan gunakan jamban sehat.'],
+ bahaya: ['Kelemahan menjalar ke lengan, sulit menelan, atau sesak.'],
+ kontrol: 'Petugas surveilans akan memeriksa ulang setelah 60 hari.',
+ tb: ['Mengapa sampel tinja anak perlu diperiksa?'],
+ src: ['WHO Poliomyelitis', 'Kemenkes Surveilans AFP'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Kandung kemih neurogenik': {
+ apa: ['Saraf yang mengatur kandung kemih terganggu (misalnya karena cedera tulang belakang, stroke, atau diabetes), sehingga kencing tidak bisa keluar tuntas atau tidak bisa ditahan.'],
+ obat: ['Bila memakai kateter berkala atau menetap, lakukan dengan tangan bersih sesuai jadwal yang diajarkan.'],
+ rumah: ['Minum cukup sesuai anjuran. Cegah sembelit.', 'Jaga kebersihan selang kateter dan kantong urin selalu lebih rendah dari kandung kemih.'],
+ bahaya: ['Demam, menggigil, urin keruh berbau atau berdarah, atau nyeri pinggang.', 'Kateter tidak mengalir atau perut bawah membesar.', 'Pada cedera tulang belakang tinggi: sakit kepala berdenyut, wajah merah, berkeringat (tekanan darah naik mendadak): cek kateter dan segera ke IGD.'],
+ kontrol: 'Kontrol ke dokter urologi atau rehabilitasi sesuai jadwal.',
+ tb: ['Tanda apa yang menunjukkan infeksi saluran kemih?'],
+ src: ['NICE CG148 Urinary incontinence in neurological disease'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+},
+
+'Ketergantungan nikotin (berhenti merokok)': {
+ apa: ['Kecanduan rokok disebabkan nikotin. Berhenti merokok adalah hal terpenting untuk melindungi jantung, paru, dan keluarga.', 'Banyak orang perlu beberapa kali mencoba; bantuan konseling dan obat menggandakan peluang berhasil.'],
+ obat: ['Bila diberi obat bantu berhenti merokok atau pengganti nikotin, pakai sesuai jadwal.'],
+ rumah: ['Tentukan tanggal berhenti, singkirkan rokok dan asbak, beri tahu keluarga.', 'Kenali pemicu (kopi, setelah makan, stres) dan siapkan penggantinya: minum air, jalan, permen tanpa gula.', 'Keinginan merokok biasanya hilang dalam beberapa menit; tunggu sampai lewat.', 'Termasuk rokok elektrik: jangan diganti dengan vape tanpa saran dokter.'],
+ bahaya: ['Sedih berat atau pikiran menyakiti diri selama berhenti merokok atau memakai obat.'],
+ kontrol: 'Kontrol ke layanan berhenti merokok; hubungi Quitline Kemenkes 0800-177-6565.',
+ tb: ['Apa rencana Anda saat keinginan merokok datang?'],
+ src: ['WHO Tobacco cessation guideline 2024', 'NHS Better Health Quit smoking'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien. Cek ulang nomor Quitline.'
 }
 
 });
