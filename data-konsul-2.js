@@ -767,5 +767,9 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": {
 "sp": "Sp.OG / Sp.FM",
 "ks": "Konsul segera sesuai kasus; lapor penyidik bila pidana."
+},
+"Leishmaniasis & tripanosomiasis (penyakit impor)": {
+"sp": "Sp.PD-KPTI / Sp.A",
+"ks": "Konsul segera bila riwayat perjalanan endemis + demam & splenomegali/pansitopenia atau gejala neurologis."
 }
 });

@@ -1055,5 +1055,41 @@ window.VER_ISI = {
 "Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": [
 "px",
 "MSD Arterial Gas Embolism (Jun 2025)"
+],
+"Vocal cord dysfunction akut (obstruksi laring induksi)": [
+"pato+px",
+"MSD Vocal Fold Dysfunction (Feb 2026)"
+],
+"Glositis": [
+"pato+px",
+"MSD Tongue Discoloration and Other Changes (Apr 2026)"
+],
+"Lesi prakanker serviks & skrining (IVA/Pap/HPV)": [
+"px",
+"WHO Q&A Guideline cervical pre-cancer (Jul 2021)"
+],
+"Antenatal care terpadu & KB pascapersalinan": [
+"px",
+"WHO MEC 2025 (via LactEd, 2025)"
+],
+"Vulvitis & vulvovaginitis (termasuk anak)": [
+"pato+px",
+"MSD Vaginitis in Children (Okt 2026)"
+],
+"Infertilitas (wanita dan pria)": [
+"pato+px",
+"MSD Overview of Infertility (Apr 2025)"
+],
+"Rujuk balik hepatitis C & TB resistan obat (MDR/RR-TB)": [
+"px",
+"WHO consolidated guidelines DR-TB 2025 (TB Knowledge Sharing Platform)"
+],
+"Melasma, lentigo, albinisme & akne scar": [
+"pato+px",
+"MSD Hyperpigmentation (Agu 2024)"
+],
+"Leishmaniasis & tripanosomiasis (penyakit impor)": [
+"pato+px",
+"MSD Leishmaniasis (Okt 2026); MSD African Trypanosomiasis (Sep 2025)"
 ]
 };

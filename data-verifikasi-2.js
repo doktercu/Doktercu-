@@ -13,8 +13,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (Jun 2026); dosis amoksisilin dari AAP 2013 (sekunder)"
 ],
 "Faringitis & tonsilitis akut (termasuk abses peritonsil)": [
-"antibiotik GAS, deksametason, abses",
-"MSD (Mei 2025); dosis amoksisilin & benzatin dari IDSA 2012 (sekunder)"
+"antibiotik GAS & dosis lengkap termasuk alergi (CDC 2025), deksametason, abses (MSD)",
+"MSD (Mei 2025); CDC Clinical Guidance GAS Pharyngitis (Nov 2025)"
 ],
 "Selulitis & erisipelas": [
 "antibiotik purulen/nonpurulen, 5 hari, kriteria rawat",
@@ -29,8 +29,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD PROM (2026), ACOG PB 217"
 ],
 "Persalinan preterm (partus prematurus iminens)": [
-"steroid, tokolitik, GBS",
-"MSD (Jul 2024); dosis MgSO4 dari ACOG/WHO (sekunder)"
+"steroid, tokolitik, GBS (MSD); dosis & pemantauan MgSO4 (NHS 2026)",
+"MSD (Jul 2024); NHS Lanarkshire MgSO4 neuroprotection v4 (Mar 2026)"
 ],
 "Distosia bahu": [
 "urutan manuver & larangan",
@@ -357,8 +357,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (2026)"
 ],
 "Diabetes melitus tipe 2 (hiperglikemia tanpa krisis)": [
-"kontraindikasi metformin, risiko hipoglikemia sulfonilurea, insulin U/kg, SGLT2i/GLP-1 RA; dosis awal metformin & insulin basal belum dicocokkan (sekunder)",
-"MSD (2026)"
+"kontraindikasi & dosis metformin (label 2026), hipoglikemia sulfonilurea, insulin U/kg, SGLT2i/GLP-1 RA; dosis awal insulin basal sekunder",
+"MSD (2026); label metformin DailyMed (Jun 2026)"
 ],
 "Dislipidemia": [
 "dosis statin intensitas tinggi/sedang, target LDL, ezetimib, efek samping",
@@ -549,8 +549,8 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "MSD (2026)"
 ],
 "Xeroftalmia (defisiensi vitamin A)": [
-"dosis per usia hari 1, 2, 14 (dari regimen campak), batas 10.000 IU hamil",
-"MSD (2026)"
+"dosis per usia hari 1, 2, 8 (MSF) vs 14 (WHO lama), ibu hamil, salep tetrasiklin",
+"MSD (2026); MSF Clinical Guidelines (2026)"
 ],
 "Neuralgia pascaherpetik": [
 "gabapentin/pregabalin, TCA, kapsaisin/lidokain, opioid, vaksin; dosis tidak tercantum",
@@ -668,6 +668,10 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "mometason, azelastin, ipratropium, dekongestan ≤3 hari",
 "MSD (2025)"
 ],
+"Vocal cord dysfunction akut (obstruksi laring induksi)": [
+"teknik napas, terapi wicara, psikoterapi, GERD; heliox/CPAP & hindari intubasi sekunder",
+"MSD (2026)"
+],
 "Laserasi kelopak mata": [
 "shield tanpa tekanan, kriteria Sp.M, tetanus, antibiotik IV pra-op",
 "MSD Consumer (2026)"
@@ -678,6 +682,10 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 ],
 "Presbiopia": [
 "lensa plus, bifokal/variabel; tabel addisi sekunder",
+"MSD (2026)"
+],
+"Glositis": [
+"besi/B12/niasin, kandida, lidah geografis; nama antijamur sekunder",
 "MSD (2026)"
 ],
 "Lupus eritematosus sistemik (SLE) & lupus kulit": [
@@ -700,13 +708,29 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "iodium, levotiroksin tidak rutin, bedah bila kompresi; agranulositosis lihat kartu hipertiroid",
 "MSD (2026)"
 ],
+"Lesi prakanker serviks & skrining (IVA/Pap/HPV)": [
+"HPV DNA primer, usia mulai, syarat ablasi, kolposkopi; interval sekunder",
+"WHO (2021)"
+],
+"Antenatal care terpadu & KB pascapersalinan": [
+"KB pascapersalinan menurut WHO MEC 2025; ANC sekunder",
+"WHO MEC 2025 (ringkasan LactEd)"
+],
 "Vulvitis & vulvovaginitis (termasuk anak)": [
-"regimen kandida dewasa & hamil (CDC 2021); anak & atrofi sekunder",
-"CDC STI Guidelines 2021"
+"kandida dewasa & hamil (CDC 2021); anak (MSD 2026); atrofi sekunder",
+"CDC STI Guidelines 2021; MSD (2026)"
+],
+"Infertilitas (wanita dan pria)": [
+"kapan evaluasi, evaluasi bersama, waktu hubungan, gaya hidup; asam folat sekunder",
+"MSD (2025)"
 ],
 "Skistosomiasis": [
 "dosis prazikuantel per spesies (CDC), Katayama (MSD)",
 "CDC Clinical Care of Schistosomiasis (2024); MSD (2026)"
+],
+"Rujuk balik hepatitis C & TB resistan obat (MDR/RR-TB)": [
+"QT >500 ms tahan obat, kalium, linezolid; HCV sekunder",
+"WHO (2025)"
 ],
 "Polip/adenoma kolorektal & proktitis": [
 "polipektomi & surveilans, proktitis IMS/C. difficile/radiasi; mesalamin sekunder",
@@ -716,6 +740,10 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "neutropenia febris (kultur, antibiotik IV, vankomisin selektif), kompresi medula; dosis & hiperkalsemia/lisis tumor sekunder",
 "MSD (2025–2026)"
 ],
+"Melasma, lentigo, albinisme & akne scar": [
+"melasma (triple, hidrokuinon, azelat, hamil), lentigo; albino & akne scar sekunder",
+"MSD (2024)"
+],
 "Eritrasma, skrofuloderma & telogen effluvium": [
 "eritrasma topikal & oral; skrofuloderma/telogen effluvium sekunder",
 "MSD (2026)"
@@ -723,5 +751,9 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": [
 "emboli gas: O2 100%, posisi, rekompresi; aborsi/infantisida sekunder",
 "MSD (2025)"
+],
+"Leishmaniasis & tripanosomiasis (penyakit impor)": [
+"pilihan obat (amfoterisin B liposomal, miltefosin, fexinidazol, NECT); dosis tidak tercantum",
+"MSD (2025–2026)"
 ]
 });
