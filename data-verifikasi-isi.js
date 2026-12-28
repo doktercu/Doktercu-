@@ -41,8 +41,8 @@ window.VER_ISI = {
 "StatPearls Community-Acquired Pneumonia (2026); PF dewasa & CURB-65: MSD CAP (Sep 2026); napas cepat anak dari WHO/MTBS (sekunder)"
 ],
 "Gastroenteritis akut dengan dehidrasi": [
-"px",
-"StatPearls Pediatric Dehydration (Jun 2024)"
+"pato+px",
+"StatPearls Pediatric Dehydration (Jun 2024); Pato: MSD Overview of Gastroenteritis (Mei 2025); cAMP–CFTR & SGLT1 dari fisiologi dasar (sekunder)"
 ],
 "Reaksi anafilaktik": [
 "pato+px",
@@ -57,8 +57,8 @@ window.VER_ISI = {
 "StatPearls Croup (Sep 2026)"
 ],
 "Status epileptikus": [
-"pato",
-"Alshehri dkk. Int J Mol Sci 2025 (Pathophysiology of SE Revisited)"
+"pato+px",
+"Alshehri dkk. Int J Mol Sci 2025 (Pathophysiology of SE Revisited); PF: MSD Seizure Disorders (Mar 2026) sebagian; GDS segera & pupil dari ILAE/AES (sekunder)"
 ],
 "Syok (hipovolemik, distributif, kardiogenik, obstruktif)": [
 "pato+px",
@@ -109,8 +109,8 @@ window.VER_ISI = {
 "StatPearls Hypertensive Crisis (Jun 2026)"
 ],
 "Tetanus": [
-"pato",
-"CDC Pink Book bab 21 (Apr 2024), sebagian; mekanisme molekuler (sinaptobrevin) dari buku teks, belum dicek ke sumber primer"
+"pato+px",
+"CDC Pink Book bab 21 (Apr 2024), sebagian; mekanisme molekuler (sinaptobrevin) dari buku teks, belum dicek ke sumber primer; PF: MSD Tetanus (Des 2025); uji spatula (sekunder)"
 ],
 "Emboli paru": [
 "pato+px",
@@ -145,16 +145,16 @@ window.VER_ISI = {
 "StatPearls Acute Pancreatitis (Agu 2025), bagian pankreatitis saja; PF kolesistitis: MSD Acute Cholecystitis (Okt 2025); pankreatitis PF belum dicek di bagian ini"
 ],
 "Koma & penurunan kesadaran": [
-"pato",
-"StatPearls Unconscious Patient (Okt 2023); PX tambahan (pupil pin-point, asteriksis) dari buku teks, belum dicocokkan"
+"pato+px",
+"StatPearls Unconscious Patient (Okt 2023); PX tambahan (pupil pin-point, asteriksis) dari buku teks, belum dicocokkan; PF: MSD Coma (Okt 2026); Kussmaul & ikterus dari literatur lain"
 ],
 "Krisis tiroid (tirotoksikosis berat)": [
 "pato+px",
 "MSD Manual Professional, Hyperthyroidism (Jan 2026); skor Burch-Wartofsky ≥45 dari literatur asli (belum dibuka)"
 ],
 "Gangguan elektrolit (hiperkalemia, hipokalemia, hiponatremia)": [
-"pato",
-"MSD Manual Hyperkalemia (Jun 2025), bagian hiperkalemia"
+"pato+px",
+"MSD Manual Hyperkalemia (Jun 2025), bagian hiperkalemia; PF: MSD Hyperkalemia (Jun 2025), Hyponatremia (Des 2025)"
 ],
 "Krisis adrenal": [
 "pato+px",
@@ -165,12 +165,12 @@ window.VER_ISI = {
 "MSD Manual AKI (Okt 2026): kriteria KDIGO & indikasi dialisis; PF uremia: MSD AKI (Okt 2026)"
 ],
 "Takiaritmia (SVT, VT, fibrilasi atrium/flutter)": [
-"pato",
-"MSD Manual Reentrant SVT (Nov 2026), bagian SVT"
+"pato+px",
+"MSD Manual Reentrant SVT (Nov 2026), bagian SVT; PF: kriteria tidak stabil dari AHA ACLS (sekunder); MSD VT (Sep 2024) tidak merinci"
 ],
 "Bradiaritmia & blok AV": [
-"pato+rj",
-"MSD Manual Atrioventricular block (Sep 2024)"
+"pato+px+rj",
+"MSD Manual Atrioventricular block (Sep 2024); PF: kriteria perfusi buruk dari AHA ACLS (sekunder)"
 ],
 "Difteri": [
 "pato+px",
@@ -217,8 +217,8 @@ window.VER_ISI = {
 "MSD Manual Angioedema (Sep 2026)"
 ],
 "Torsio testis": [
-"px",
-"MSD Manual Scrotal Pain (Sep 2024); angka 90%/<6 jam & detorsi 'buka buku' dari literatur urologi lain, belum dicek sumber primer"
+"pato+px",
+"MSD Manual Scrotal Pain (Sep 2024); angka 90%/<6 jam & detorsi 'buka buku' dari literatur urologi lain, belum dicek sumber primer; Pato: StatPearls Testicular Torsion (Jun 2023)"
 ],
 "Sinkop vasovagal": [
 "pato+px",
@@ -257,32 +257,32 @@ window.VER_ISI = {
 "MSD Manual Hyperemesis Gravidarum (Jul 2026); GDF15 dari Fejzo dkk. Nature 2024 (tidak disebut MSD)"
 ],
 "Trauma multipel (primary survey ATLS)": [
-"px",
-"MSD Manual Approach to the Trauma Patient (Apr 2026); trimodal & lethal triad tidak disebut MSD (dari ATLS, sekunder)"
+"pato+px",
+"MSD Manual Approach to the Trauma Patient (Apr 2026); trimodal & lethal triad tidak disebut MSD (dari ATLS, sekunder); Pato: StatPearls Polytraumatized Patient (2023, ditandai historis)"
 ],
 "Fraktur terbuka & tertutup": [
 "pato+px",
 "MSD Manual Overview of Fractures (Sep 2026); volume perdarahan femur/pelvis dari ATLS (sekunder)"
 ],
 "Gastritis & dispepsia": [
-"pato",
-"MSD Manual Overview of Gastritis (Jan 2025), hanya penyebab utama; dosis PPI belum dicek"
+"pato+px",
+"MSD Manual Overview of Gastritis (Jan 2025), hanya penyebab utama; dosis PPI belum dicek; PF: tanda peritoneal perforasi dari MSD GI Perforation (Jul 2024); sisanya pemeriksaan dasar (sekunder)"
 ],
 "Infeksi saluran kemih & pielonefritis tanpa komplikasi": [
-"pato",
-"MSD Manual Bacterial UTI (Okt 2026)"
+"pato+px",
+"MSD Manual Bacterial UTI (Okt 2026); PF dewasa: MSD UTI (Okt 2026); temuan bayi & genitalia dari AAP (sekunder)"
 ],
 "Keracunan makanan": [
-"pato",
-"MSD Manual Staphylococcal Food Poisoning (Mei 2025)"
+"pato+px",
+"MSD Manual Staphylococcal Food Poisoning (Mei 2025); PF botulisme: MSD Botulism (Jun 2026)"
 ],
 "Lesi korosif esofagus (tertelan asam/basa)": [
-"pato",
-"MSD Manual Caustic Ingestion (Apr 2025)"
+"pato+px",
+"MSD Manual Caustic Ingestion (Apr 2025); PF: MSD Caustic Ingestion (Apr 2025)"
 ],
 "Keracunan racun alam (jengkol, jamur, singkong/sianida, bisa ular)": [
-"pato",
-"Hanya bagian sianida: MSD Manual Specific Poisons (Apr 2025). Jengkol, jamur, ular belum dicek di bagian ini"
+"pato+px",
+"Hanya bagian sianida: MSD Manual Specific Poisons (Apr 2025). Jengkol, jamur, ular belum dicek di bagian ini; Bagian ular: MSD Snakebites (Jul 2025); jengkol & jamur belum dicek"
 ],
 "Parafimosis": [
 "pato+px",
@@ -305,12 +305,12 @@ window.VER_ISI = {
 "MSD Manual Delirium (Nov 2026)"
 ],
 "Vulnus laseratum & punctum": [
-"px",
-"MSD Manual Skin Lacerations (Sep 2026)"
+"pato+px",
+"MSD Manual Skin Lacerations (Sep 2026); Pato: batas waktu jahit dari MSD Skin Lacerations (Sep 2026); fase penyembuhan dari teks dasar (sekunder)"
 ],
 "Benda asing di hidung & telinga": [
-"px",
-"MSD Manual Nasal Foreign Bodies (Jun 2025), External Ear Obstructions (Okt 2026)"
+"pato+px",
+"MSD Manual Nasal Foreign Bodies (Jun 2025), External Ear Obstructions (Okt 2026); Pato: StatPearls Nasal Foreign Body (Jul 2023); pembengkakan benda organik dari literatur THT (sekunder)"
 ],
 "Ide/percobaan bunuh diri & self-harm": [
 "pato+px",
@@ -331,5 +331,9 @@ window.VER_ISI = {
 "Hipoglikemia berat": [
 "pato+px",
 "MSD Hypoglycemia (Des 2025)"
+],
+"Aspirasi benda asing (tersedak)": [
+"pato+px",
+"MSD Choking (Sep 2026); efek katup & bronkus kanan dari literatur lain (sekunder)"
 ]
 };

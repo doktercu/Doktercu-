@@ -74,7 +74,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
  rj:'Rujuk segera ke RS dengan bedah toraks/WSD setelah dekompresi; pneumotoraks spontan besar atau simptomatik juga dirujuk.',ref:'ATLS 10th ed. 2018; BTS Pleural Disease Guideline 2023'},
 {n:'Aspirasi benda asing (tersedak)',s:'Respirasi',k:'3B',
  pato:'Benda (kacang, makanan, mainan kecil) masuk ke laring/trakea/bronkus. Sumbatan total di laring/trakea → tidak ada ventilasi → hipoksia dan henti jantung dalam beberapa menit. Sumbatan parsial di bronkus (lebih sering kanan karena lebih vertikal) → efek katup → hiperinflasi unilateral, atelektasis, atau pneumonia berulang bila tidak dikenali.',
- px:['Batuk efektif (bisa bersuara, menangis) vs tidak efektif (tidak bisa bicara/batuk, sianosis)','Stridor, wheezing unilateral, suara napas asimetris','Riwayat tersedak mendadak saat makan/bermain'],
+ px:['Batuk efektif (bisa bersuara, menangis, bernapas cukup → dorong batuk, jangan intervensi) vs tidak efektif (tidak bisa bicara/batuk/bernapas, memegang leher dengan dua tangan, sianosis) (MSD 2026)','Stridor, wheezing unilateral, suara napas asimetris','Riwayat tersedak mendadak saat makan/bermain'],
  pj:'Foto toraks inspirasi-ekspirasi (hiperinflasi unilateral) bila stabil; banyak benda tidak radio-opak.',
  pp:['Batuk efektif: dorong terus batuk, awasi','Tidak efektif & sadar: bayi <1 th 5 back blow + 5 chest thrust; anak/dewasa 5 back blow + 5 abdominal thrust (Heimlich)','Tidak sadar: mulai RJP, lihat mulut sebelum ventilasi, ambil benda bila tampak (jangan sapuan buta)','Laringoskopi + forsep Magill bila tersedia'],
  rj:'Semua curiga aspirasi benda asing dirujuk untuk bronkoskopi, walaupun gejala sudah membaik.',ref:'AHA 2025 (choking); ERC 2021'},
