@@ -1183,13 +1183,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Klinis. USG payudara bila curiga abses; kultur ASI bila berat/berulang.",
 "pp": [
-"TETAP menyusui/memompa dari sisi sakit (aman untuk bayi); kosongkan payudara tuntas, kompres hangat sebelum, dingin sesudah",
+"TETAP menyusui/memompa dari sisi sakit (aman untuk bayi) sesuai kebutuhan bayi, jangan memompa berlebihan; kompres DINGIN ±10 menit (boleh tiap jam), hindari kompres hangat & pijat keras (ABM Protocol #36 2022; NHS 2026)",
 "Parasetamol atau ibuprofen; cukup cairan",
 "Bila tidak membaik atau berat: antibiotik anti-stafilokokus oral (dikloksasilin; alergi penisilin: sefaleksin atau klindamisin); lama umumnya 10–14 hari (sekunder)",
 "Abses: aspirasi jarum (bisa berulang) atau insisi-drainase + antibiotik"
 ],
 "rj": "Konsul Sp.OG/Sp.B bila abses, sepsis, atau gagal antibiotik oral (perlu antibiotik IV).",
-"ref": "MSD Manual Mastitis; lama antibiotik: sekunder"
+"ref": "MSD Manual Mastitis; ABM Clinical Protocol #36 (2022); NHS Mastitis (diakses 28 Des 2026); lama antibiotik: sekunder"
 },
 {
 "n": "Mola hidatidosa",
