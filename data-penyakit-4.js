@@ -3453,5 +3453,124 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.B bila abses atau perlu biopsi; Sp.A/Sp.PD bila curiga TB, keganasan, atau sistemik.",
 "ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Luka akibat kekerasan (tumpul, tajam, tembak) & visum korban hidup",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "T",
+"kn": "SKD: kekerasan tumpul & tajam tuntas; luka tembak tatalaksana awal dan rujuk",
+"pato": "Kekerasan tumpul → memar (pembuluh pecah di bawah kulit utuh), lecet (epidermis terkikis; arah kekerasan dari tumpukan epidermis), luka robek (tepi tidak rata, jembatan jaringan, dasar kotor). Kekerasan tajam → luka iris (panjang > dalam), tusuk (dalam > panjang; berbahaya bagi organ dalam), bacok (tepi rata, sering mengenai tulang). Luka tembak: luka masuk (kecil, cincin lecet/abrasi, kelim jelaga & tato mesiu bila jarak dekat) dan luka keluar (lebih besar, tidak beraturan, tanpa kelim).",
+"px": [
+"Tatalaksana medis selalu DIDAHULUKAN (ATLS); dokumentasi tidak boleh menunda penyelamatan",
+"Deskripsi tiap luka: lokasi (koordinat dari garis tengah tubuh & titik anatomis), jenis, ukuran (cm), bentuk, tepi, dasar, sekitar luka, warna memar (perkiraan umur)",
+"Foto dengan skala, sebelum dijahit bila kondisi memungkinkan",
+"Luka tembak: JANGAN sebut 'masuk/keluar' dengan pasti bila ragu; jangan potong melalui lubang pakaian; simpan proyektil & pakaian (rantai barang bukti)",
+"Pola luka tangkisan di lengan bawah (perlawanan)"
+],
+"pj": "Sesuai cedera; rontgen untuk proyektil/fraktur.",
+"pp": [
+"Rekam medis rinci = dasar visum; tulis apa adanya (objektif), tanpa kesimpulan siapa pelaku",
+"Visum et repertum dibuat atas permintaan TERTULIS penyidik (bukan atas permintaan keluarga/korban langsung) (KUHAP Pasal 133, sekunder)",
+"Kesimpulan derajat luka: ringan (tidak menimbulkan penyakit/halangan pekerjaan), sedang (halangan sementara), berat (kriteria luka berat dalam KUHP) (sekunder)",
+"Barang bukti (pakaian, proyektil) dalam amplop kertas, diberi label & tanda tangan",
+"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+],
+"rj": "Konsul Sp.B/Sp.BS/Sp.OT sesuai cedera; Sp.FM untuk visum kompleks (luka tembak, kekerasan multipel, kasus pidana berat).",
+"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik; KUHAP)"
+},
+{
+"n": "Pemeriksaan luar jenazah & surat keterangan kematian",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "T",
+"pato": "Tanda pasti kematian: lebam mayat (livor: darah mengendap di bagian terendah, mulai ±20–30 menit, menetap ±8–12 jam), kaku mayat (rigor: mulai ±2 jam dari otot kecil, lengkap ±12 jam, lalu menghilang), penurunan suhu (algor), pembusukan (mulai ±24 jam). Lebam yang tidak sesuai posisi → jenazah pernah dipindahkan.",
+"px": [
+"Pastikan kematian: tidak ada nadi sentral, napas, bunyi jantung, pupil lebar tanpa refleks; EKG asistol",
+"Catat waktu pemeriksaan, lebam (lokasi, warna, hilang ditekan atau tidak), kaku, suhu, tanda pembusukan",
+"Periksa seluruh tubuh: luka, tanda kekerasan, bekas suntikan, tanda asfiksia, warna lebam (merah cerah: CO/sianida/dingin)",
+"Identitas: ciri umum & khusus (tato, bekas operasi), pakaian, perhiasan"
+],
+"pj": "Tidak rutin; sesuai keperluan (atas permintaan penyidik).",
+"pp": [
+"Kematian WAJAR (penyakit jelas, tanpa tanda kekerasan): dokter dapat menerbitkan surat keterangan kematian; isi sebab kematian berurutan (sebab langsung → antara → dasar) sesuai format WHO/ICD (sekunder)",
+"Kematian TIDAK WAJAR/curiga (trauma, keracunan, mendadak tanpa sebab jelas, tahanan, anak): JANGAN terbitkan surat kematian wajar; lapor penyidik/polisi; pemeriksaan luar atas permintaan tertulis penyidik; otopsi atas permintaan penyidik",
+"Jaga jenazah & barang bukti, jangan dibersihkan/dimandikan sebelum diperiksa bila kasus pidana",
+"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+],
+"rj": "Konsul Sp.FM untuk semua kematian tidak wajar/curiga atau bila diminta pemeriksaan jenazah/otopsi.",
+"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+},
+{
+"n": "Asfiksia (gantung, jerat, cekik, bekap, tenggelam)",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "R",
+"pato": "Gangguan pertukaran O2–CO2 akibat sumbatan jalan napas (bekap, benda asing), tekanan leher (gantung, jerat, cekik: oklusi vena → kongesti, oklusi arteri karotis → hipoksia otak cepat, refleks vagal → henti jantung), penekanan dada, atau tenggelam. Tanda klasik nonspesifik: sianosis, bendungan wajah, petekie konjungtiva/wajah (vena tertekan, arteri masih mengalirkan darah).",
+"px": [
+"Korban hidup: ABC, imobilisasi servikal bila mekanisme gantung/jatuh, nilai stridor, suara serak, disfagia, emfisema subkutan (cedera laring)",
+"Jejas: gantung (alur miring ke atas, simpul, tidak melingkar penuh); jerat (melingkar horizontal); cekik (memar bulat ujung jari, lecet kuku)",
+"Petekie konjungtiva & wajah, perdarahan subkonjungtiva",
+"Tenggelam: buih halus di mulut/hidung (pada jenazah)",
+"Nilai status neurologis & risiko edema paru/ARDS tertunda (24–72 jam)"
+],
+"pj": "Korban hidup: AGD, rontgen toraks, CT servikal/CTA leher bila curiga cedera vaskular/laring.",
+"pp": [
+"Korban hidup: oksigen, amankan jalan napas (intubasi dini bila cedera laring), observasi minimal 24 jam",
+"Percobaan gantung diri: tatalaksana + konsul Sp.KJ (lihat kartu percobaan bunuh diri)",
+"Tenggelam: ventilasi & oksigenasi = prioritas, hangatkan, observasi gejala paru",
+"Dokumentasi jejas rinci dan foto; kasus mati: lapor penyidik, jangan lepas simpul (potong jauh dari simpul)",
+"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+],
+"rj": "Konsul Sp.An/ICU & Sp.THT-BKL bila cedera laring/jalan napas; Sp.KJ untuk percobaan bunuh diri; Sp.FM untuk jenazah/kasus pidana.",
+"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+},
+{
+"n": "Kejahatan seksual (pemeriksaan korban)",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "R",
+"pato": "Kekerasan seksual sering TANPA luka fisik (terutama setelah >72 jam atau pada anak). Bukti biologis (sperma, DNA) cepat hilang: sebaiknya diambil dalam 72 jam (sebagian hingga 5–7 hari). Robekan selaput dara: lama (sampai dasar, tepi sudah menyatu) vs baru (tepi merah, berdarah); selaput dara utuh tidak menyingkirkan penetrasi.",
+"px": [
+"Utamakan keselamatan & stabilitas medis; ruang privat, pendamping, persetujuan tertulis (informed consent) korban/wali",
+"Anamnesis terbuka: waktu kejadian, jenis kontak, mandi/ganti pakaian setelahnya",
+"Pemeriksaan umum: luka di tubuh (cengkeraman, gigitan, perlawanan)",
+"Genital/anal: luka, robekan (tulis arah jarum jam), cairan; anak oleh pemeriksa berpengalaman/Sp.OG/Sp.A",
+"Status mental, ide bunuh diri"
+],
+"pj": "Swab vagina/anal/oral (sperma, DNA), tes kehamilan, skrining IMS (sifilis, HIV, hepatitis B, GO/klamidia).",
+"pp": [
+"Kontrasepsi darurat (levonorgestrel) bila ≤72–120 jam dan tidak hamil",
+"Profilaksis IMS dan PEP HIV (sebaiknya <72 jam) sesuai pedoman; vaksin hepatitis B",
+"Dukungan psikologis, aktifkan PPT/PKT RS & UPTD PPA",
+"Visum atas permintaan tertulis penyidik; simpan pakaian & sampel (amplop kertas, rantai barang bukti)",
+"Jangan menghakimi; dokumentasi kutipan persis",
+"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+],
+"rj": "Konsul Sp.OG (dewasa) atau Sp.A/Sp.OG (anak), Sp.FM (visum/barang bukti), Sp.KJ (psikologis).",
+"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik; pedoman PEP HIV Kemenkes)"
+},
+{
+"n": "Kematian mendadak & toksikologi forensik",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "R",
+"kn": "SKD: kematian mendadak, toksikologi forensik, identifikasi",
+"pato": "Kematian mendadak = tidak terduga dalam waktu singkat (umumnya <24 jam dari gejala). Dewasa tersering penyakit jantung (PJK, kardiomiopati, aritmia), lalu otak (perdarahan), paru (emboli). Bayi: SIDS (diagnosis eksklusi). Toksikologi diperlukan bila curiga keracunan/narkoba; sampel harus diambil sebelum terapi mengubah kadar bila memungkinkan.",
+"px": [
+"Riwayat penyakit, obat, saksi, posisi & lokasi ditemukan",
+"Pemeriksaan luar lengkap: tanda kekerasan, bekas suntik, bau, warna lebam, muntahan, pupil",
+"Kasus keracunan hidup: identifikasi zat (kemasan, sisa obat), waktu, jumlah"
+],
+"pj": "Korban hidup curiga keracunan: SIMPAN sampel darah (tabung fluorida/EDTA) & urin awal sebelum terapi, muntahan/bilasan lambung pertama, kemasan; beri label, tanggal, jam, tanda tangan.",
+"pp": [
+"Korban hidup: tatalaksana keracunan sesuai zat (lihat kartu keracunan) didahulukan",
+"Sampel disegel & disimpan dingin, catat rantai barang bukti (siapa menyerahkan/menerima)",
+"Kematian mendadak tanpa sebab jelas, muda, atau curiga: jangan terbitkan surat kematian wajar; lapor penyidik",
+"Identifikasi jenazah tak dikenal: data primer (sidik jari, gigi, DNA) & sekunder (ciri, pakaian, foto), libatkan polisi/DVI",
+"(Kartu medikolegal ini disusun dari prinsip umum ilmu kedokteran forensik dan belum dicocokkan dengan teks peraturan/buku acuan: cek SPO RS dan Sp.FM)"
+],
+"rj": "Konsul Sp.FM untuk kematian mendadak tidak jelas, curiga keracunan/pidana, atau identifikasi; Sp.PD/ICU untuk korban hidup.",
+"ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
 }
 ]);

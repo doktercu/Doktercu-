@@ -603,5 +603,25 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Limfadenitis": {
 "sp": "Tidak perlu (Sp.B bila abses/biopsi)",
 "ks": "Tidak perlu konsul; Sp.B bila abses atau curiga ganas."
+},
+"Luka akibat kekerasan (tumpul, tajam, tembak) & visum korban hidup": {
+"sp": "Sesuai cedera (+ Sp.FM)",
+"ks": "Konsul bedah sesuai cedera; Sp.FM bila kasus pidana berat/luka tembak."
+},
+"Pemeriksaan luar jenazah & surat keterangan kematian": {
+"sp": "Sp.FM (bila tidak wajar)",
+"ks": "Kematian wajar: tidak perlu; tidak wajar: lapor penyidik + konsul Sp.FM."
+},
+"Asfiksia (gantung, jerat, cekik, bekap, tenggelam)": {
+"sp": "Sp.An / Sp.FM",
+"ks": "Korban hidup: konsul ICU/Sp.THT sesuai jalan napas; jenazah: Sp.FM."
+},
+"Kejahatan seksual (pemeriksaan korban)": {
+"sp": "Sp.OG + Sp.FM",
+"ks": "Konsul Sp.OG/Sp.A + Sp.FM segera (bukti cepat hilang)."
+},
+"Kematian mendadak & toksikologi forensik": {
+"sp": "Sp.FM",
+"ks": "Konsul Sp.FM dan lapor penyidik bila tidak wajar."
 }
 });
