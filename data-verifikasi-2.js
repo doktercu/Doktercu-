@@ -167,5 +167,21 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Kecacingan (askariasis, cacing tambang, trikuriasis)": [
 "dosis albendazol/mebendazol per jenis cacing, kehamilan",
 "CDC STH (2024); MSD (2026)"
+],
+"TB paru (tuberkulosis) tanpa komplikasi": [
+"dosis OAT mg/kg & pita BB, B6, isolasi airborne",
+"MSD (tabel dosis OAT)"
+],
+"COVID-19": [
+"derajat, antivirus & dosis nirmatrelvir, steroid & imunomodulator per derajat",
+"MSD (2026); deksametason dosis sekunder"
+],
+"Anemia defisiensi besi": [
+"besi oral 65 mg elemental selang sehari, vit C, lama, indikasi IV",
+"MSD (2025)"
+],
+"Hipotensi ortostatik": [
+"definisi & cara ukur, nonfarmakologis, fludrokortison/midodrin",
+"MSD (2026)"
 ]
 });

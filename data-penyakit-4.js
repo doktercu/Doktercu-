@@ -962,5 +962,99 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.B/Sp.BA bila obstruksi usus, kolik bilier/pankreatitis akibat cacing; Sp.A bila anemia berat/gizi buruk.",
 "ref": "MSD Manual Ascariasis (update Jul 2026); CDC Clinical Care of STH (2024)"
+},
+{
+"n": "TB paru (tuberkulosis) tanpa komplikasi",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "Mycobacterium tuberculosis ditularkan lewat droplet nuclei (airborne). Basil difagosit makrofag alveolus, bertahan hidup, memicu respons imun seluler → granuloma perkijuan. Sebagian besar menjadi infeksi laten; 5–15% berkembang menjadi TB aktif (risiko naik pada HIV, DM, gagal ginjal, imunosupresan). Reaktivasi tersering di apeks paru (oksigen tinggi) → kavitas.",
+"px": [
+"Batuk >2–3 minggu (± dahak, hemoptisis), demam ringan, keringat malam, BB turun, nafsu makan turun",
+"Ronki di apeks; bisa normal",
+"Tanda bahaya (rawat/konsul): hemoptisis masif, sesak/gagal napas, pneumotoraks, TB milier, tanda meningitis (nyeri kepala, kaku kuduk, penurunan kesadaran)",
+"Tanyakan kontak TB, status HIV, DM"
+],
+"pj": "Tes cepat molekuler (TCM/Xpert MTB/RIF: hasil ±2 jam + resistensi rifampisin), BTA dahak, rontgen toraks (infiltrat/kavitas lobus atas), tes HIV, gula darah.",
+"pp": [
+"Pakai masker N95 untuk petugas, masker bedah untuk pasien; ruang isolasi airborne bila rawat",
+"OAT lini 1 (2 bulan HRZE lalu 4 bulan HR; dosis harian): H 5 mg/kg (maks 300 mg), R 10 mg/kg (maks 600 mg), Z: 40–55 kg 1 g / 56–75 kg 1,5 g / ≥76 kg 2 g, E: 40–55 kg 800 mg / 56–75 kg 1.200 mg / ≥76 kg 1.600 mg",
+"Anak: H 10–20 mg/kg, R 10–20 mg/kg, Z 15–30 mg/kg, E 15–20 mg/kg",
+"Di Indonesia gunakan paket KDT sesuai pita BB program TB nasional; notifikasi ke program TB (SITB)",
+"Piridoksin (B6) 25–50 mg/hari untuk cegah neuropati INH",
+"Pengobatan umumnya dimulai oleh poli/DOTS; IGD fokus stabilisasi & isolasi"
+],
+"rj": "Konsul Sp.P/Sp.PD bila hemoptisis masif, gagal napas, pneumotoraks, milier/meningitis, HIV, atau curiga resisten obat; Sp.A untuk anak.",
+"ref": "MSD Manual Tuberculosis; MSD Table Dosing of Oral First-Line Anti-TB Drugs"
+},
+{
+"n": "COVID-19",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "SARS-CoV-2 masuk sel lewat reseptor ACE2 (epitel napas, endotel). Fase awal didominasi replikasi virus (antivirus paling bermanfaat); fase lanjut didominasi inflamasi berlebihan dan koagulopati (steroid & imunomodulator bermanfaat) → pneumonia, ARDS, trombosis.",
+"px": [
+"Demam, batuk, nyeri tenggorok, pilek, anosmia, lelah, mialgia, diare",
+"Nilai derajat: berat bila SpO2 ≤94% udara ruangan atau butuh O2; kritis bila butuh HFNC/NIV/ventilator",
+"Risiko tinggi: usia >75 th (juga 65–74), imunokompromais, kanker, penyakit jantung/paru/ginjal/hati kronik, DM, obesitas, hamil",
+"Waspada happy hypoxia: SpO2 rendah tanpa sesak berat"
+],
+"pj": "Antigen/PCR SARS-CoV-2; bila sedang–berat: rontgen toraks, DL, CRP, D-dimer, fungsi ginjal-hati, AGD.",
+"pp": [
+"Isolasi: di rumah sampai ≥24 jam bebas demam tanpa obat dan gejala membaik, lalu 5 hari masker & jaga jarak",
+"Ringan–sedang risiko tinggi: nirmatrelvir/ritonavir 300/100 mg 2x/hari 5 hari, mulai ≤5 hari sejak gejala (cek interaksi obat; sesuaikan bila CrCl ≤60); alternatif remdesivir IV 3 hari (≤7 hari gejala) atau molnupiravir (dewasa, bukan hamil)",
+"Butuh O2: deksametason (6 mg/hari s.d. 10 hari, dosis RECOVERY, sekunder) + pertimbangkan remdesivir; profilaksis antikoagulan",
+"HFNC/NIV/ventilator: deksametason + pertimbangkan tocilizumab atau baricitinib",
+"TIDAK dianjurkan: ivermektin, hidroksiklorokuin, azitromisin rutin, plasma konvalesen"
+],
+"rj": "Konsul Sp.P/Sp.PD bila SpO2 ≤94%, butuh O2, risiko tinggi dengan perburukan; Sp.An/ICU bila butuh HFNC/NIV/ventilator.",
+"ref": "MSD Manual COVID-19 (update Sep 2026, kriteria IDSA); dosis deksametason: RECOVERY trial (sekunder)"
+},
+{
+"n": "Anemia defisiensi besi",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "T",
+"pato": "Besi tubuh berkurang karena kehilangan darah kronik (perdarahan saluran cerna tersembunyi pada pria & pascamenopause, menstruasi banyak, cacing tambang), kebutuhan naik (bayi, remaja, hamil), atau absorpsi turun (gastrektomi, celiac, H. pylori). Simpanan (feritin) habis dulu, lalu besi serum turun, lalu eritropoiesis terganggu → anemia mikrositik hipokromik.",
+"px": [
+"Lelah, lemah, sesak saat aktivitas, pusing, pucat konjungtiva/telapak",
+"Berat/kronik: koilonikia, glositis, keilitis, pica",
+"Cari sumber perdarahan: melena, hematokezia, menoragia; hemoroid; cacingan",
+"Tanda dekompensasi: takikardia, sesak saat istirahat, nyeri dada, gagal jantung → kegawatan"
+],
+"pj": "DL + indeks (MCV, MCH rendah, RDW tinggi), retikulosit, apusan darah, feritin (<30 ng/mL spesifik; ≤100 masih sesuai bila ada inflamasi), besi serum/TIBC/saturasi transferin, feses (darah samar, telur cacing).",
+"pp": [
+"Cari & atasi penyebab; pria & pascamenopause tanpa sumber jelas → evaluasi saluran cerna (kanker)",
+"Besi oral dewasa: 65 mg besi elemental (≈ sulfas ferosus 325 mg) selang sehari, 30 menit sebelum makan; dosis lebih sering tidak lebih terserap",
+"Vitamin C 500 mg bersama besi meningkatkan absorpsi",
+"Lanjutkan ≥6 bulan setelah Hb normal; respons: retikulosit naik ±1 minggu, Hb naik ±1 g/dL dalam 2 minggu",
+"Besi IV bila intoleran/gagal oral, perdarahan berlanjut, perlu cepat (anemia berat, trimester 3)",
+"Transfusi bila hemodinamik tidak stabil/gejala iskemia (keputusan klinis)"
+],
+"rj": "Konsul Sp.PD (KHOM/KGEH) bila Hb sangat rendah dengan gejala, perdarahan aktif, curiga keganasan GI, atau gagal terapi oral; Sp.OG bila menoragia; Sp.A untuk anak.",
+"ref": "MSD Manual Iron Deficiency Anemia (Mar–Apr 2025)"
+},
+{
+"n": "Hipotensi ortostatik",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "T",
+"pato": "Saat berdiri, ±500–1.000 mL darah tertampung di tungkai dan splanknik → preload & curah jantung turun. Normalnya baroreseptor memicu vasokonstriksi dan takikardia. Hipotensi ortostatik terjadi bila volume kurang (dehidrasi, perdarahan), obat mengganggu respons (antihipertensi, nitrat, alfa-bloker, diuretik, antipsikotik, TCA, alkohol), atau saraf otonom rusak (DM, Parkinson, usia lanjut).",
+"px": [
+"Pusing/berkunang-kunang, lemas, pandangan gelap, sampai sinkop saat bangun berdiri",
+"Ukur TD & nadi setelah berbaring 5 menit, lalu menit ke-1 & ke-3 berdiri: turun sistolik ≥20 atau diastolik ≥10 mmHg",
+"Nadi naik >30 x/menit (atau tidak naik pada neurogenik)",
+"Cari perdarahan (melena), dehidrasi, aritmia, stenosis aorta, infark"
+],
+"pj": "EKG, DL (Hb), elektrolit, gula darah, ureum-kreatinin; darah samar feses bila curiga perdarahan.",
+"pp": [
+"Akut: baringkan, angkat tungkai, cairan oral/IV bila hipovolemia; obati penyebab (perdarahan, diare)",
+"Tinjau & kurangi obat pencetus",
+"Edukasi: bangun bertahap (duduk dulu), cukup cairan, batasi alkohol, tinggikan kepala tempat tidur",
+"Garam 6–10 g/hari bila tidak ada hipertensi/gagal jantung; stoking kompresi",
+"Kronik neurogenik (oleh spesialis): fludrokortison 0,1 mg malam (titrasi) atau midodrin 2,5–10 mg 3x/hari"
+],
+"rj": "Konsul Sp.PD/Sp.JP bila sinkop dengan tanda kardiak, perdarahan, atau tidak membaik; Sp.N bila curiga neurogenik.",
+"ref": "MSD Manual Orthostatic Hypotension (update Okt 2026)"
 }
 ]);

@@ -499,5 +499,21 @@ window.VER_ISI = {
 "Kecacingan (askariasis, cacing tambang, trikuriasis)": [
 "pato+px",
 "MSD Ascariasis (2026)"
+],
+"TB paru (tuberkulosis) tanpa komplikasi": [
+"pato+px",
+"MSD Manual Tuberculosis"
+],
+"COVID-19": [
+"pato+px",
+"MSD COVID-19 (2026)"
+],
+"Anemia defisiensi besi": [
+"pato+px",
+"MSD Iron Deficiency Anemia (2025)"
+],
+"Hipotensi ortostatik": [
+"pato+px",
+"MSD Orthostatic Hypotension (2026)"
 ]
 };

@@ -167,5 +167,21 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Kecacingan (askariasis, cacing tambang, trikuriasis)": {
 "sp": "Sp.A / Sp.B",
 "ks": "Konsul Sp.B bila obstruksi usus atau komplikasi bilier; Sp.A bila anemia berat atau gizi buruk."
+},
+"TB paru (tuberkulosis) tanpa komplikasi": {
+"sp": "Sp.P / Sp.PD (Sp.A anak)",
+"ks": "Konsul bila hemoptisis masif, gagal napas, pneumotoraks, TB milier/meningitis, HIV, atau curiga TB resisten obat."
+},
+"COVID-19": {
+"sp": "Sp.P / Sp.PD (ICU bila kritis)",
+"ks": "Konsul bila SpO2 ≤94%, butuh oksigen, atau perburukan; ICU bila butuh HFNC/NIV/ventilator."
+},
+"Anemia defisiensi besi": {
+"sp": "Sp.PD (Sp.OG/Sp.A sesuai penyebab)",
+"ks": "Konsul bila anemia berat bergejala, perdarahan aktif, curiga keganasan saluran cerna, atau gagal terapi oral."
+},
+"Hipotensi ortostatik": {
+"sp": "Sp.PD / Sp.JP",
+"ks": "Konsul bila sinkop dengan tanda kardiak, perdarahan, atau gejala menetap; Sp.N bila curiga neurogenik."
 }
 });
