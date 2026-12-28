@@ -183,5 +183,33 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Hipotensi ortostatik": [
 "definisi & cara ukur, nonfarmakologis, fludrokortison/midodrin",
 "MSD (2026)"
+],
+"Gonore & uretritis/servisitis (sindrom duh genital)": [
+"seftriakson 500 mg, doksisiklin, alternatif, pasangan",
+"MSD (2026)"
+],
+"Sifilis": [
+"benzatin penisilin per stadium, doksisiklin, hamil, J-H",
+"MSD (2025)"
+],
+"Duh vagina (vaginosis bakterialis, kandidiasis, trikomoniasis)": [
+"dosis BV, kandida, trikomonas, kehamilan, pasangan",
+"MSD (2026)"
+],
+"Herpes genital": [
+"waktu mulai, hamil & SC (MSD); dosis (CDC 2021, sekunder)",
+"MSD; CDC 2021"
+],
+"Kista & abses kelenjar Bartolin": [
+"kateter Word/marsupialisasi, indikasi & pilihan antibiotik",
+"MSD (2026)"
+],
+"Mastitis laktasi & abses payudara": [
+"tetap menyusui, analgesik, pilihan antibiotik, drainase abses (dosis belum dicocokkan)",
+"MSD"
+],
+"Mola hidatidosa": [
+"kuretase isap, pantau hCG, kontrasepsi 12 bulan",
+"MSD (2024)"
 ]
 });

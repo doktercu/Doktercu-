@@ -183,5 +183,33 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Hipotensi ortostatik": {
 "sp": "Sp.PD / Sp.JP",
 "ks": "Konsul bila sinkop dengan tanda kardiak, perdarahan, atau gejala menetap; Sp.N bila curiga neurogenik."
+},
+"Gonore & uretritis/servisitis (sindrom duh genital)": {
+"sp": "Sp.DVE (Sp.OG bila PID)",
+"ks": "Konsul bila gagal terapi, infeksi diseminata, PID berat, atau abses."
+},
+"Sifilis": {
+"sp": "Sp.DVE (Sp.OG bila hamil, Sp.N bila neurosifilis)",
+"ks": "Konsul bila hamil, neurosifilis/okular/otik, HIV, atau alergi penisilin yang perlu desensitisasi."
+},
+"Duh vagina (vaginosis bakterialis, kandidiasis, trikomoniasis)": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG bila hamil dengan komplikasi, curiga PID, atau gagal/berulang."
+},
+"Herpes genital": {
+"sp": "Sp.DVE (Sp.OG bila hamil)",
+"ks": "Konsul Sp.OG bila hamil/inpartu; Sp.DVE bila berat atau sering kambuh; Sp.N bila meningitis."
+},
+"Kista & abses kelenjar Bartolin": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG untuk drainase definitif, abses berulang, atau curiga keganasan."
+},
+"Mastitis laktasi & abses payudara": {
+"sp": "Sp.OG / Sp.B",
+"ks": "Konsul bila abses, tanda sepsis, atau tidak membaik dengan antibiotik oral."
+},
+"Mola hidatidosa": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG segera untuk evakuasi dan pemantauan hCG."
 }
 });

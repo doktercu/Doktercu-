@@ -515,5 +515,33 @@ window.VER_ISI = {
 "Hipotensi ortostatik": [
 "pato+px",
 "MSD Orthostatic Hypotension (2026)"
+],
+"Gonore & uretritis/servisitis (sindrom duh genital)": [
+"px",
+"MSD Gonorrhea (2026)"
+],
+"Sifilis": [
+"pato+px",
+"MSD Syphilis (2025)"
+],
+"Duh vagina (vaginosis bakterialis, kandidiasis, trikomoniasis)": [
+"pato+px",
+"MSD Vaginitis (2026)"
+],
+"Herpes genital": [
+"px",
+"MSD Genital Herpes (2026)"
+],
+"Kista & abses kelenjar Bartolin": [
+"pato+px+rj",
+"MSD Bartholin (2026)"
+],
+"Mastitis laktasi & abses payudara": [
+"px",
+"MSD Mastitis"
+],
+"Mola hidatidosa": [
+"px",
+"MSD Molar Pregnancy (2024, versi konsumen)"
 ]
 };

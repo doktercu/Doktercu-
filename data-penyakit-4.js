@@ -1056,5 +1056,161 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.PD/Sp.JP bila sinkop dengan tanda kardiak, perdarahan, atau tidak membaik; Sp.N bila curiga neurogenik.",
 "ref": "MSD Manual Orthostatic Hypotension (update Okt 2026)"
+},
+{
+"n": "Gonore & uretritis/servisitis (sindrom duh genital)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Neisseria gonorrhoeae (diplokokus Gram negatif intrasel) menginfeksi epitel kolumnar uretra, serviks, rektum, faring, konjungtiva → inflamasi purulen. Sering bersama Chlamydia trachomatis (uretritis non-gonore). Infeksi naik pada wanita → PID, infertilitas, KET; pada pria → epididimitis. <1% menjadi diseminata (demam, pustul kulit, artritis).",
+"px": [
+"Pria: disuria, duh uretra purulen kuning-hijau (bisa asimtomatik)",
+"Wanita: ±90% asimtomatik; duh serviks mukopurulen, serviks merah mudah berdarah",
+"Nyeri goyang serviks/nyeri adneksa → PID; skrotum nyeri → epididimitis",
+"Ekstragenital: proktitis, faringitis, konjungtivitis; diseminata: artritis, pustul"
+],
+"pj": "Gram duh uretra pria (diplokokus intrasel); NAAT (sekaligus klamidia) bila ada; tes HIV & sifilis.",
+"pp": [
+"Seftriakson 500 mg IM dosis tunggal (≥150 kg: 1 g)",
+"Bila klamidia belum disingkirkan: + doksisiklin 100 mg 2x/hari 7 hari (hamil/alergi: azitromisin 1 g dosis tunggal)",
+"Seftriakson tidak ada: sefiksim 800 mg oral dosis tunggal; alergi sefalosporin: gentamisin 240 mg IM + azitromisin 2 g",
+"Obati pasangan 60 hari terakhir; tidak berhubungan seksual sampai terapi selesai",
+"Skrining HIV, sifilis, hepatitis B"
+],
+"rj": "Konsul Sp.DVE/Sp.KK bila gagal terapi atau diseminata; Sp.OG bila PID berat/abses tubo-ovarium; Sp.U bila epididimitis berat.",
+"ref": "MSD Manual Gonorrhea (2026)"
+},
+{
+"n": "Sifilis",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Treponema pallidum masuk lewat mikrolesi mukosa/kulit (seksual, vertikal). Primer: chancre di tempat masuk. Bakteri menyebar hematogen → sekunder (ruam, kondiloma lata). Lalu laten tanpa gejala; sepertiga tanpa terapi menjadi tersier (gumma, aortitis, neurosifilis). Penularan ke janin 50–70% pada sifilis dini → sifilis kongenital, IUFD.",
+"px": [
+"Primer (3–4 minggu pascapajanan): ulkus tunggal, dasar bersih, tepi keras, TIDAK nyeri + pembesaran KGB inguinal",
+"Sekunder (6–12 minggu setelah chancre): ruam makulopapular termasuk telapak tangan-kaki, kondiloma lata, lesi mukosa, demam, limfadenopati",
+"Neurosifilis/okular/otik: nyeri kepala, gangguan penglihatan/pendengaran, defisit saraf"
+],
+"pj": "RPR/VDRL (non-treponemal) + TPHA/TP rapid (treponemal); keduanya positif 3–6 minggu setelah infeksi. Tes HIV.",
+"pp": [
+"Primer, sekunder, laten dini (<1 th): benzatin penisilin G 2,4 juta unit IM dosis tunggal (1,2 juta di tiap bokong)",
+"Laten lanjut/tidak diketahui: 2,4 juta unit IM 1x/minggu selama 3 minggu",
+"Alergi penisilin (tidak hamil): doksisiklin 100 mg 2x/hari 14 hari (28 hari bila laten lanjut)",
+"HAMIL alergi penisilin: rawat untuk desensitisasi (jangan doksisiklin/azitromisin)",
+"Edukasi reaksi Jarisch-Herxheimer (demam 6–12 jam pascaterapi, hilang dalam 24 jam); obati pasangan"
+],
+"rj": "Konsul Sp.DVE/Sp.KK; Sp.N bila neurosifilis (penisilin IV), Sp.M/Sp.THT bila okular/otik; Sp.OG bila hamil.",
+"ref": "MSD Manual Syphilis (Agu 2025)"
+},
+{
+"n": "Duh vagina (vaginosis bakterialis, kandidiasis, trikomoniasis)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Vaginosis bakterialis: laktobasilus berkurang → pH naik, bakteri anaerob (Gardnerella dll.) bertambah → amin berbau amis. Kandidiasis: pertumbuhan berlebih Candida (antibiotik, hamil, DM, imunosupresi) → inflamasi gatal. Trikomoniasis: protozoa menular seksual → inflamasi PMN. BV & trikomonas terkait persalinan preterm.",
+"px": [
+"BV: sekret abu-putih tipis homogen, bau amis (terutama setelah koitus), tidak gatal; pH >4,5; whiff test +; clue cell >20%",
+"Kandida: gatal, perih, sekret putih kental seperti keju, vulva merah; pH <4,5; KOH: pseudohifa/hifa",
+"Trikomonas: sekret kuning-hijau berbusa, berbau, banyak; serviks 'strawberry'; pH >4,5; trikomonas motil di sediaan basah",
+"Nyeri perut bawah/demam/nyeri goyang serviks → pikirkan PID; hamil → hati-hati KPD"
+],
+"pj": "pH sekret, whiff test (KOH), sediaan basah salin & KOH; NAAT trikomonas bila ada.",
+"pp": [
+"BV: metronidazol 500 mg 2x/hari 7 hari (atau gel 0,75% 5 g intravaginal 5 hari; klindamisin krim 2% 7 hari); hamil bergejala tetap diobati (metronidazol oral/gel, klindamisin oral)",
+"Kandida: flukonazol 150 mg oral dosis tunggal; berat: 150 mg tiap 72 jam 2–3 dosis; azol topikal (klotrimazol/mikonazol) alternatif",
+"Trikomonas: wanita metronidazol 500 mg 2x/hari 7 hari; pria 2 g dosis tunggal; obati pasangan 60 hari terakhir; metronidazol aman pada kehamilan",
+"Hindari alkohol selama metronidazol"
+],
+"rj": "Konsul Sp.OG bila hamil dengan komplikasi, curiga PID, atau berulang/gagal terapi.",
+"ref": "MSD Manual Overview of Vaginitis; Bacterial Vaginosis (Jul 2026); Candidal Vaginitis (Jul 2026); Trichomoniasis (Agu 2026)"
+},
+{
+"n": "Herpes genital",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "HSV-2 (dan HSV-1) masuk lewat mukosa genital, bereplikasi di epitel → vesikel; virus naik ke ganglion sakral dan laten, lalu reaktivasi (rekuren hingga 80% pada HSV-2). Infeksi primer lebih berat. Penularan ke neonatus saat persalinan (lesi aktif) dapat fatal.",
+"px": [
+"Vesikel berkelompok di dasar eritema → ulkus dangkal multipel NYERI di genital/perianal, 4–7 hari setelah kontak",
+"Episode pertama: lebih luas, nyeri, lama, demam, limfadenopati inguinal nyeri",
+"Komplikasi: retensi urin, disuria berat, konstipasi, neuralgia sakral; meningitis aseptik",
+"Hamil: tanya riwayat & lesi aktif saat inpartu"
+],
+"pj": "Klinis; PCR/Tzanck dari dasar vesikel bila tersedia. Skrining IMS lain (HIV, sifilis).",
+"pp": [
+"Antivirus paling efektif bila mulai ≤1 hari onset lesi",
+"Episode pertama (CDC 2021, sekunder): asiklovir 400 mg 3x/hari atau valasiklovir 1 g 2x/hari 7–10 hari",
+"Rekuren (sekunder): valasiklovir 500 mg 2x/hari 3 hari atau asiklovir 800 mg 2x/hari 5 hari",
+"Analgesik, rendam duduk air hangat; kateter bila retensi urin",
+"Sesuaikan dosis pada gangguan ginjal",
+"Hamil: asiklovir mulai 36 minggu bila pernah lesi; lesi aktif saat persalinan → SC"
+],
+"rj": "Konsul Sp.OG bila hamil (terutama trimester 3/inpartu); Sp.DVE bila berat, sering kambuh, atau imunokompromais; Sp.N bila tanda meningitis.",
+"ref": "MSD Manual Genital Herpes (Jan 2026); dosis: CDC STI Treatment Guidelines 2021 (sekunder)"
+},
+{
+"n": "Kista & abses kelenjar Bartolin",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Duktus kelenjar Bartolin (di posterolateral introitus) tersumbat → lendir menumpuk → kista. Kista terinfeksi (flora campuran, makin sering MRSA; jarang gonore) → abses.",
+"px": [
+"Kista: benjolan unilateral di labia mayor bagian bawah dekat introitus, tidak nyeri bila kecil",
+"Abses: nyeri vulva hebat, sulit duduk/berjalan, benjolan merah-hangat-fluktuatif, kadang demam",
+"Cari selulitis sekitar & tanda sistemik; massa padat/terfiksasi pada usia ≥40 → curiga keganasan"
+],
+"pj": "Klinis. Kultur pus bila berulang/curiga MRSA atau IMS.",
+"pp": [
+"Kista asimtomatik: tidak perlu tindakan",
+"Abses: insisi-drainase dengan pemasangan kateter Word (dibiarkan 4–6 minggu) atau marsupialisasi; drainase sederhana sering kambuh",
+"Analgesik, rendam duduk air hangat",
+"Antibiotik TIDAK rutin; beri bila selulitis, tanda sistemik, berulang, atau risiko MRSA: kotrimoksazol ± amoksisilin-klavulanat atau + metronidazol",
+"DM tidak terkontrol/imunokompromais: rawat untuk antibiotik IV"
+],
+"rj": "Konsul Sp.OG untuk drainase (kateter Word/marsupialisasi), abses berulang, atau curiga keganasan.",
+"ref": "MSD Manual Bartholin Gland Cyst and Abscess (Okt 2025, update Feb 2026)"
+},
+{
+"n": "Mastitis laktasi & abses payudara",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Stasis ASI (pengosongan tidak tuntas, perlekatan buruk, puting lecet) → inflamasi jaringan payudara; dapat terinfeksi, tersering Staphylococcus aureus. Bila tidak ditangani dapat terbentuk abses.",
+"px": [
+"Payudara nyeri, merah, hangat, bengkak, indurasi (biasanya satu sisi), demam tinggi, menggigil, beberapa minggu postpartum",
+"Bedakan dengan bendungan ASI (bilateral, tanpa demam tinggi/eritema fokal)",
+"Massa fluktuatif atau tidak membaik 48–72 jam antibiotik → curiga abses"
+],
+"pj": "Klinis. USG payudara bila curiga abses; kultur ASI bila berat/berulang.",
+"pp": [
+"TETAP menyusui/memompa dari sisi sakit (aman untuk bayi); kosongkan payudara tuntas, kompres hangat sebelum, dingin sesudah",
+"Parasetamol atau ibuprofen; cukup cairan",
+"Bila tidak membaik atau berat: antibiotik anti-stafilokokus oral (dikloksasilin; alergi penisilin: sefaleksin atau klindamisin); lama umumnya 10–14 hari (sekunder)",
+"Abses: aspirasi jarum (bisa berulang) atau insisi-drainase + antibiotik"
+],
+"rj": "Konsul Sp.OG/Sp.B bila abses, sepsis, atau gagal antibiotik oral (perlu antibiotik IV).",
+"ref": "MSD Manual Mastitis; lama antibiotik: sekunder"
+},
+{
+"n": "Mola hidatidosa",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Penyakit trofoblas gestasional akibat fertilisasi abnormal: mola komplet (kromosom seluruhnya dari ayah, tanpa janin) atau parsial (triploid, ada jaringan janin). Trofoblas berproliferasi berlebihan → hCG sangat tinggi (memicu hiperemesis, hipertiroid, kista teka lutein, preeklampsia dini). 2–3% menjadi koriokarsinoma.",
+"px": [
+"Amenore + perdarahan per vaginam, kadang keluar jaringan seperti anggur",
+"Uterus lebih besar dari usia kehamilan, tidak ada DJJ",
+"Mual-muntah berat, preeklampsia <20 minggu, tanda hipertiroid (takikardia, tremor)",
+"Waspada syok hemoragik"
+],
+"pj": "β-hCG kuantitatif (sangat tinggi), USG (gambaran 'snowstorm'/vesikuler), DL, golongan darah, fungsi tiroid, rontgen toraks.",
+"pp": [
+"Stabilkan: 2 jalur IV, resusitasi, siapkan darah bila perdarahan",
+"Kontrol TD bila preeklampsia; beta-bloker bila hipertiroid bergejala",
+"Evakuasi dengan kuretase isap oleh Sp.OG; histopatologi",
+"Pantau hCG sampai normal (umumnya ±10 minggu); kontrasepsi efektif, tunda hamil 12 bulan"
+],
+"rj": "Konsul Sp.OG segera (evakuasi & pemantauan hCG).",
+"ref": "MSD Manual (Consumer) Molar Pregnancy (update Apr 2024)"
 }
 ]);
