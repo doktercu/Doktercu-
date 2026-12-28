@@ -47,5 +47,53 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Artritis septik": [
 "antibiotik empiris & dosis, drainase",
 "MSD (Okt 2026)"
+],
+"Migren (serangan akut)": [
+"pilihan obat IGD (AHS 2016) & dosis (AAFP 2011, sekunder)",
+"AHS 2016; AAFP 2011"
+],
+"Bell's palsy": [
+"prednison, antivirus, proteksi mata",
+"AAFP 2023"
+],
+"Herpes zoster": [
+"jendela 72 jam & IV imunokompromais (MSD); dosis (label, sekunder)",
+"MSD; Drugs.com"
+],
+"Varisela (cacar air)": [
+"indikasi antivirus 24 jam, IV, isolasi, VZIG (MSD); dosis (label, sekunder)",
+"MSD; Drugs.com"
+],
+"Campak (morbili)": [
+"isolasi, vitamin A per usia, antibiotik",
+"MSD Manual Measles (2025)"
+],
+"Konjungtivitis akut": [
+"tetes antibiotik 2–4x/hari 7–10 hari, gonokokus seftriakson 1 g IM",
+"MSD (2025)"
+],
+"Otitis eksterna akut": [
+"pembersihan, tetes, wick, siprofloksasin oral",
+"MSD (2026)"
+],
+"Sinusitis akut (rinosinusitis)": [
+"kriteria bakteri & dosis amoksisilin-klavulanat dewasa/anak",
+"MSD (2025)"
+],
+"Disentri (basiler & amuba)": [
+"rehidrasi, tanpa antimotilitas, pilihan antibiotik (dosis belum dicocokkan)",
+"MSD (2024)"
+],
+"Torsi/ruptur kista ovarium (torsi adneksa)": [
+"laparoskopi segera untuk detorsi",
+"MSD (2026)"
+],
+"Inversio uteri": [
+"reposisi, relaksan uterus dosis, uterotonika sesudahnya",
+"MSD (2026)"
+],
+"Tension-type headache": [
+"ibuprofen 400 mg / parasetamol 1 g",
+"Sci Rep 2023; Cochrane 2015 (sekunder)"
 ]
 });

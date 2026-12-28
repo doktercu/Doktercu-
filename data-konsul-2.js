@@ -47,5 +47,53 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Artritis septik": {
 "sp": "Sp.OT",
 "ks": "Konsul Sp.OT segera untuk drainase/pencucian sendi; Sp.A pada anak."
+},
+"Migren (serangan akut)": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N bila red flags, defisit neurologis, atau status migrenosus tidak respons terapi IGD."
+},
+"Bell's palsy": {
+"sp": "Sp.N (+ Sp.M bila keratitis)",
+"ks": "Konsul Sp.N bila atipik; Sp.M bila tanda keratitis."
+},
+"Herpes zoster": {
+"sp": "Sp.KK (Sp.M bila oftalmikus)",
+"ks": "Konsul Sp.M segera bila tanda Hutchinson/zoster oftalmikus; Sp.KK/Sp.PD bila diseminata atau imunokompromais."
+},
+"Varisela (cacar air)": {
+"sp": "Sp.A / Sp.PD (Sp.OG bila hamil)",
+"ks": "Konsul bila pneumonia, ensefalitis, imunokompromais, neonatus, atau hamil."
+},
+"Campak (morbili)": {
+"sp": "Sp.A / Sp.PD",
+"ks": "Konsul bila pneumonia, ensefalitis, dehidrasi berat, atau gizi buruk; rawat di ruang isolasi."
+},
+"Konjungtivitis akut": {
+"sp": "Sp.M (Sp.A bila neonatus)",
+"ks": "Konsul Sp.M bila visus turun, nyeri hebat, fotofobia, gonokokus, neonatus, atau tidak membaik 2–3 hari."
+},
+"Otitis eksterna akut": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul Sp.THT-BKL bila curiga maligna (DM, granulasi, paresis saraf), selulitis meluas, atau gagal terapi topikal."
+},
+"Sinusitis akut (rinosinusitis)": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul segera bila komplikasi orbita/intrakranial (bersama Sp.M atau Sp.BS); juga bila gagal terapi."
+},
+"Disentri (basiler & amuba)": {
+"sp": "Sp.A / Sp.PD",
+"ks": "Konsul bila dehidrasi berat, sepsis, curiga HUS, atau abses hati amuba."
+},
+"Torsi/ruptur kista ovarium (torsi adneksa)": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG segera; torsi perlu laparoskopi segera."
+},
+"Inversio uteri": {
+"sp": "Sp.OG + Sp.An",
+"ks": "Panggil Sp.OG dan Sp.An segera; reposisi tidak boleh ditunda."
+},
+"Tension-type headache": {
+"sp": "Sp.N",
+"ks": "Konsul Sp.N bila red flags atau nyeri kronik harian."
 }
 });

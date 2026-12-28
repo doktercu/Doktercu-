@@ -283,5 +283,275 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.OT segera untuk drainase; Sp.A pada anak.",
 "ref": "MSD Manual Acute Infectious Arthritis (Okt 2026)"
+},
+{
+"n": "Migren (serangan akut)",
+"s": "Saraf",
+"k": "-",
+"k26": "T",
+"pato": "Gangguan neurovaskular primer: aktivasi sistem trigeminovaskular melepas neuropeptida (CGRP, substansi P) → vasodilatasi dan inflamasi neurogenik meningen → nyeri berdenyut. Aura terjadi akibat cortical spreading depression (gelombang depolarisasi korteks). Sensitisasi sentral menjelaskan alodinia dan nyeri makin sulit diatasi bila terapi ditunda.",
+"px": [
+"Nyeri kepala unilateral berdenyut, sedang–berat, 4–72 jam, memberat dengan aktivitas",
+"Mual/muntah, fotofobia, fonofobia; aura visual pada sebagian pasien",
+"Pemeriksaan neurologis NORMAL (wajib diperiksa: kaku kuduk, papiledema, defisit fokal)",
+"Red flags → pikirkan sekunder: thunderclap/onset tiba-tiba, pertama dan terberat, usia >50 th onset baru, demam + kaku kuduk, defisit neurologis, pasca-trauma, imunokompromais, kanker, hamil, berubah pola"
+],
+"pj": "Tidak rutin bila klinis khas dan neurologis normal. CT kepala bila ada red flags.",
+"pp": [
+"Ruang tenang dan gelap, hidrasi IV bila muntah",
+"Metoklopramid 10 mg IV (lini IGD, AHS 2016) atau proklorperazin 10 mg IV",
+"Ketorolak IV/IM atau NSAID oral: ibuprofen 400–800 mg, naproksen 500 mg",
+"Sumatriptan 6 mg SC (boleh ulang setelah 1 jam, maks 12 mg/hari) bila tidak ada kontraindikasi: PJK, stroke, hipertensi tak terkontrol, migren hemiplegik/basilar, hamil",
+"Deksametason 10–25 mg IV dosis tunggal untuk mencegah kambuh setelah pulang",
+"HINDARI opioid (morfin, hidromorfon) sebagai lini pertama"
+],
+"rj": "Konsul Sp.N bila ada red flags, defisit neurologis, atau status migrenosus (>72 jam) yang tidak respons.",
+"ref": "MSD Manual Migraine; AHS Evidence Assessment ED 2016 (Headache 56:911); AAFP 2011 (dosis)"
+},
+{
+"n": "Bell's palsy",
+"s": "Saraf",
+"k": "-",
+"k26": "T",
+"pato": "Paralisis nervus fasialis (VII) perifer idiopatik akut. Saraf yang meradang dan edema terjepit di kanal fasialis tulang temporal yang sempit → iskemia dan demielinasi. Reaktivasi virus herpes (HSV-1) diduga sebagai pemicu (hipotesis, belum pasti).",
+"px": [
+"Lumpuh wajah satu sisi onset akut (memuncak dalam 1–3 hari), DAHI IKUT LUMPUH (tidak bisa mengerutkan dahi) = perifer",
+"Dahi tidak ikut lumpuh atau kelemahan bilateral → curiga lesi sentral (stroke)",
+"Mata tidak bisa menutup rapat (lagoftalmus), Bell phenomenon, sudut mulut turun",
+"Cari: vesikel di telinga (Ramsay Hunt), gangguan dengar/vertigo, kelemahan anggota gerak, gangguan bulbar, massa parotis → bukan Bell's palsy"
+],
+"pj": "Klinis. Pertimbangkan GDS (DM), dan pencitraan bila atipik/kambuh di sisi sama.",
+"pp": [
+"Prednison 50–60 mg/hari selama 5 hari lalu tapering 5 hari (dewasa), mulai sedini mungkin (umumnya ≤72 jam dari onset)",
+"Pertimbangkan tambahan valasiklovir 1 g 3x/hari 7 hari atau asiklovir 400 mg 5x/hari 10 hari (kombinasi dengan steroid; antivirus SAJA tidak dianjurkan)",
+"Lindungi mata: air mata buatan siang, gel/salep pelumas dan plester kelopak malam",
+"Edukasi: 66–85% pulih lengkap dalam 3 minggu–beberapa bulan"
+],
+"rj": "Konsul Sp.N bila atipik (dahi tidak ikut, bilateral, defisit lain). Konsul Sp.M bila ada tanda keratitis/mata merah nyeri.",
+"ref": "AAFP Bell Palsy: Rapid Evidence Review 2023"
+},
+{
+"n": "Herpes zoster",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Reaktivasi virus varisela-zoster yang laten di ganglion sensorik (radiks dorsal/kranial) setelah cacar air, terutama saat imunitas seluler turun (usia lanjut, imunosupresi). Virus berjalan sepanjang saraf ke kulit → nyeri neuritik lalu vesikel sesuai satu dermatom. Kerusakan saraf → neuralgia pascaherpetik.",
+"px": [
+"Nyeri/terbakar/gatal dermatomal 2–3 hari sebelum ruam",
+"Vesikel berkelompok di dasar eritema, unilateral, tidak melewati garis tengah, satu dermatom",
+"Zoster oftalmikus: lesi di ujung hidung (tanda Hutchinson) → risiko keterlibatan mata",
+"Ramsay Hunt: vesikel di telinga + lumpuh wajah + gangguan dengar/vertigo",
+"Diseminata (>3 dermatom/ menyeluruh) → curiga imunokompromais"
+],
+"pj": "Klinis. Tzanck/PCR bila ragu.",
+"pp": [
+"Antivirus dalam ≤72 jam sejak ruam (tetap beri bila lesi baru masih muncul atau imunokompromais)",
+"Asiklovir 800 mg 5x/hari 7–10 hari, ATAU valasiklovir 1 g 3x/hari 7 hari",
+"Imunokompromais/diseminata: asiklovir 10 mg/kg IV tiap 8 jam (BB ideal) ≥7 hari, rawat",
+"Analgesik adekuat (parasetamol/NSAID; pertimbangkan gabapentin bila nyeri neuropatik)",
+"Kompres, jaga lesi kering; hindari kontak dengan ibu hamil/bayi/imunokompromais yang belum pernah varisela"
+],
+"rj": "Konsul Sp.M segera bila zoster oftalmikus/tanda Hutchinson. Konsul Sp.KK/Sp.PD bila diseminata atau imunokompromais.",
+"ref": "MSD Manual Herpes Zoster; dosis: Drugs.com (label FDA, sekunder)"
+},
+{
+"n": "Varisela (cacar air)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi primer virus varisela-zoster lewat droplet/aerosol atau kontak lesi. Replikasi di saluran napas → viremia → kulit (ruam berbagai stadium). Sesudahnya virus laten di ganglion sensorik (kelak bisa jadi zoster). Lebih berat pada dewasa, hamil, bayi, dan imunokompromais (pneumonia, ensefalitis).",
+"px": [
+"Prodromal ringan (demam, malaise) lalu ruam makula → papul → vesikel 'tetesan embun' → krusta",
+"Lesi berbagai stadium bersamaan, mulai di badan/wajah, gatal; bisa di mukosa",
+"Komplikasi: infeksi bakteri sekunder (selulitis), pneumonia varisela (sesak, batuk, terutama dewasa/hamil), ensefalitis/ataksia serebelar",
+"Menular 1–2 hari sebelum ruam sampai semua lesi berkrusta"
+],
+"pj": "Klinis. Rontgen toraks bila sesak.",
+"pp": [
+"Simtomatik: parasetamol (HINDARI aspirin: sindrom Reye), antihistamin untuk gatal, kuku pendek",
+"Antivirus dalam 24 jam pada risiko komplikasi (usia >12 th, dewasa, penyakit kulit/paru kronik, steroid): asiklovir anak ≥2 th 20 mg/kg 4x/hari 5 hari (maks 800 mg/dosis); dewasa 800 mg 4x/hari 5 hari",
+"Imunokompromais/pneumonia/ensefalitis: asiklovir 10 mg/kg IV tiap 8 jam, rawat isolasi",
+"Isolasi sampai semua lesi berkrusta; kontak rentan berisiko tinggi: VZIG ≤10 hari pascapajanan"
+],
+"rj": "Konsul Sp.A/Sp.PD bila pneumonia, ensefalitis, imunokompromais, atau neonatus; Sp.OG bila hamil.",
+"ref": "MSD Manual Chickenpox; dosis: Drugs.com (label FDA, sekunder)"
+},
+{
+"n": "Campak (morbili)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Paramiksovirus sangat menular (attack rate sekunder >90%) lewat droplet & aerosol (bertahan ±2 jam di ruangan). Replikasi di epitel napas dan limfoid → viremia → ruam. Virus menekan imunitas berbulan-bulan (immune amnesia) → mudah infeksi bakteri sekunder. Defisiensi vitamin A memperberat penyakit.",
+"px": [
+"Prodromal 3–7 hari: demam, batuk, pilek, konjungtivitis (3C)",
+"Koplik spot (bintik putih di mukosa bukal) muncul ±2 hari sebelum ruam: patognomonik",
+"Ruam makulopapular mulai wajah & belakang telinga → badan → ekstremitas dalam 24–48 jam, menetap 4–7 hari, sisa hiperpigmentasi/deskuamasi",
+"Tanda komplikasi: demam kambuh, sesak (pneumonia), diare-dehidrasi, otitis, kejang/penurunan kesadaran (ensefalitis), tanda defisiensi vitamin A (xeroftalmia)"
+],
+"pj": "Klinis; konfirmasi RT-PCR swab tenggorok/nasofaring atau IgM (bisa negatif s.d. hari ke-3). Wajib lapor (suspek campak).",
+"pp": [
+"Isolasi airborne segera (masker N95 untuk petugas); menular 4 hari sebelum s.d. 4 hari sesudah ruam",
+"Suportif: antipiretik, cairan, nutrisi",
+"Vitamin A oral 1x/hari selama 2 hari: <6 bln 50.000 IU; 6–11 bln 100.000 IU; ≥12 bln 200.000 IU. Ulang dosis ke-3 2–4 minggu kemudian bila ada tanda defisiensi",
+"Antibiotik HANYA bila infeksi bakteri sekunder terbukti (pneumonia, otitis)",
+"Lapor ke surveilans/ PPI RS"
+],
+"rj": "Konsul Sp.A (anak) / Sp.PD (dewasa) bila komplikasi: pneumonia, ensefalitis, dehidrasi berat, gizi buruk.",
+"ref": "MSD Manual Measles (Jun 2025, update Sep 2025)"
+},
+{
+"n": "Konjungtivitis akut",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Inflamasi konjungtiva. Bakteri (S. aureus, S. pneumoniae, H. influenzae, Moraxella) → sekret purulen PMN. Virus (adenovirus) → sekret cair, folikel, kelenjar preaurikular, sangat menular. Alergi (IgE-sel mast) → gatal dominan. N. gonorrhoeae → hiperakut, dapat menembus kornea dan menyebabkan perforasi/kebutaan.",
+"px": [
+"Mata merah, visus NORMAL, tanpa nyeri hebat, pupil normal (bila visus turun/nyeri hebat/fotofobia/pupil abnormal → curiga keratitis, uveitis, glaukoma akut)",
+"Bakteri: sekret purulen, kelopak lengket pagi hari, sering satu mata lalu menular ke mata lain",
+"Virus: sekret cair, kelenjar preaurikular teraba, riwayat ISPA; Alergi: gatal, bilateral, edema kelopak",
+"Gonokokus: sekret purulen sangat banyak, edema kelopak berat, kemosis, onset 12–48 jam; neonatus hari ke 2–5 (gonokokus) atau 5–14 (klamidia)"
+],
+"pj": "Klinis. Gram & kultur sekret bila hiperakut, neonatus, atau tidak membaik 2–3 hari.",
+"pp": [
+"Bakteri: tetes antibiotik spektrum luas (mis. fluorokuinolon, kloramfenikol) 2–4x/hari 7–10 hari; bersihkan sekret",
+"Virus: kompres dingin, air mata buatan, cuci tangan (sangat menular 2 minggu)",
+"Alergi: kompres dingin, antihistamin/stabilisator sel mast topikal",
+"Gonokokus dewasa: seftriakson 1 g IM dosis tunggal + azitromisin 1 g oral (+ obati pasangan); irigasi salin sering",
+"Neonatus: perlakukan sebagai kegawatan, terapi sistemik"
+],
+"rj": "Konsul Sp.M bila visus turun, nyeri hebat, fotofobia, lesi kornea, gonokokus/hiperakut, neonatus, atau tidak membaik 2–3 hari.",
+"ref": "MSD Manual Acute Bacterial Conjunctivitis (Apr 2025)"
+},
+{
+"n": "Otitis eksterna akut",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Serumen asam dan hidrofobik melindungi liang telinga. Air (berenang), cotton bud, atau earplug merusak sawar kulit-serumen → maserasi → infeksi, tersering Pseudomonas aeruginosa dan S. aureus (jamur pada otomikosis). Pada lansia DM/imunokompromais dapat menjadi otitis eksterna maligna (osteomielitis basis tengkorak).",
+"px": [
+"Nyeri telinga hebat saat aurikula ditarik atau tragus ditekan (khas)",
+"Liang telinga eritema, edema, debris/sekret; membran timpani sering sulit dinilai",
+"Otomikosis: gatal dominan, debris hitam/putih seperti kapas",
+"Waspada maligna: DM/lansia, nyeri berat menetap, jaringan granulasi di liang, demam, paresis saraf kranial (VII)"
+],
+"pj": "Tidak rutin. CT/MRI bila curiga maligna.",
+"pp": [
+"Bersihkan liang telinga (suction/kapas kering di bawah penglihatan); JANGAN irigasi air",
+"Ringan: asam asetat 2% + hidrokortison 5 tetes 3x/hari 7 hari",
+"Sedang: tambah tetes antibiotik (ofloksasin/siprofloksasin) 7–10 hari; pasang wick bila liang sangat bengkak (24–72 jam)",
+"Berat/selulitis meluas: siprofloksasin oral 500–750 mg 2x/hari 10 hari (dewasa; hindari kuinolon oral pada anak)",
+"Analgesik (NSAID) 24–48 jam pertama; jaga telinga kering"
+],
+"rj": "Konsul Sp.THT-BKL bila curiga otitis eksterna maligna, selulitis meluas, atau tidak membaik dengan terapi topikal.",
+"ref": "MSD Manual External Otitis (Acute) (Mei 2026)"
+},
+{
+"n": "Sinusitis akut (rinosinusitis)",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Saat ISPA, mukosa membengkak dan menyumbat ostium sinus → oksigen terserap → tekanan negatif yang nyeri. Bila berlanjut, transudat menjadi media bakteri (S. pneumoniae, H. influenzae, M. catarrhalis) → inflamasi dan tekanan positif. Hampir selalu viral pada imunokompeten.",
+"px": [
+"Hidung tersumbat, sekret purulen, nyeri/tekanan wajah yang memberat saat menunduk, hiposmia",
+"Curiga BAKTERI bila: gejala ≥10 hari tanpa perbaikan, gejala berat (demam ≥39°C + nyeri berat) ≥3–4 hari, atau memburuk lagi setelah membaik (double sickening)",
+"Red flags komplikasi: edema/kemerahan periorbita, proptosis, oftalmoplegia, visus turun, nyeri kepala berat, kaku kuduk, penurunan kesadaran"
+],
+"pj": "Klinis. CT sinus/kepala dengan kontras bila curiga komplikasi orbita/intrakranial.",
+"pp": [
+"Simtomatik: irigasi salin, uap hangat; dekongestan topikal (oksimetazolin) maks 3–5 hari",
+"Antibiotik bila kriteria bakteri: dewasa amoksisilin-klavulanat 875 mg tiap 12 jam 5–7 hari (risiko resisten: 2 g tiap 12 jam, 7–10 hari)",
+"Anak: amoksisilin-klavulanat 25 mg/kg tiap 12 jam (risiko resisten 45 mg/kg tiap 12 jam) 10–14 hari",
+"Alergi penisilin: doksisiklin atau levofloksasin (dewasa); makrolid, kotrimoksazol, sefalosporin tunggal tidak lagi dianjurkan",
+"Evaluasi 3–5 hari"
+],
+"rj": "Konsul Sp.THT-BKL segera bila komplikasi orbita (dan Sp.M) atau intrakranial (dan Sp.BS/Sp.N); juga bila gagal terapi.",
+"ref": "MSD Manual Sinusitis (Jun 2025)"
+},
+{
+"n": "Disentri (basiler & amuba)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Shigella (dosis infeksi hanya 10–100 kuman) menembus mukosa kolon → inflamasi, ulkus, tinja berdarah-lendir. S. dysenteriae tipe 1 menghasilkan toksin Shiga → dapat menyebabkan HUS (±7 hari setelah gejala). Entamoeba histolytica menginvasi mukosa kolon (ulkus 'botol') dan dapat menyebar ke hati (abses hati amuba).",
+"px": [
+"Tinja berdarah dan berlendir, sering dengan tenesmus dan nyeri perut kolik",
+"Shigella: demam tiba-tiba, bisa kejang demam pada anak; amuba: onset lebih bertahap, demam ringan",
+"Nilai dehidrasi (MTBS/WHO)",
+"Waspada HUS: pucat, letargi, urin berkurang ±1 minggu setelah diare; abses hati: nyeri kuadran kanan atas, hepatomegali"
+],
+"pj": "Mikroskopis tinja (leukosit, trofozoit amuba hematofagus), kultur tinja. DL, ureum-kreatinin bila curiga HUS.",
+"pp": [
+"Rehidrasi oralit/IV sesuai derajat dehidrasi + zinc pada anak",
+"JANGAN beri antimotilitas (loperamid)",
+"Shigella (anak, lansia, imunokompromais, sedang–berat): azitromisin oral atau seftriakson IV (anak), siprofloksasin/azitromisin/seftriakson (dewasa); dosis ikuti pedoman lokal (MTBS/PPK)",
+"Amuba: metronidazol (dosis per pedoman, sekunder) lalu obat luminal",
+"Kendala resistensi: banyak isolat resisten ampisilin, kotrimoksazol, tetrasiklin"
+],
+"rj": "Konsul Sp.A/Sp.PD bila dehidrasi berat, sepsis, curiga HUS, atau abses hati amuba.",
+"ref": "MSD Manual Shigellosis (Jun 2024)"
+},
+{
+"n": "Torsi/ruptur kista ovarium (torsi adneksa)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Ovarium (kadang bersama tuba) berputar pada pedikelnya → aliran darah terganggu → iskemia, lalu nekrosis bila tidak segera didetorsi. Risiko utama: ovarium membesar >4 cm (kista/tumor jinak), kehamilan dengan korpus luteum besar, induksi ovulasi. Ruptur kista dapat menimbulkan hemoperitoneum.",
+"px": [
+"Nyeri panggul/perut bawah mendadak hebat, sering dengan mual-muntah; bisa didahului nyeri hilang-timbul beberapa hari",
+"Nyeri tekan adneksa dan massa adneksa unilateral; tanda peritoneal biasanya muncul belakangan",
+"Ruptur: nyeri mendadak setelah aktivitas/koitus, tanda perdarahan intraabdomen (takikardia, hipotensi)",
+"Selalu tes kehamilan: singkirkan KET"
+],
+"pj": "Tes kehamilan, USG transvaginal + Doppler (aliran turun/hilang mendukung; aliran ada tidak menyingkirkan torsi), DL.",
+"pp": [
+"Puasakan, akses IV, analgesik, antiemetik",
+"Bila hemodinamik tidak stabil (ruptur): resusitasi cairan, siapkan darah",
+"Curiga torsi = kegawatan bedah: laparoskopi segera untuk detorsi dan selamatkan ovarium"
+],
+"rj": "Konsul Sp.OG segera bila curiga torsi atau ruptur dengan perdarahan.",
+"ref": "MSD Manual Adnexal Torsion (Jul 2026)"
+},
+{
+"n": "Inversio uteri",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Fundus uteri terbalik masuk ke kavum uteri atau keluar melalui vagina, biasanya saat kala III. Penyebab tersering: tarikan tali pusat berlebihan, tekanan fundus, atonia uteri, plasenta akreta. Syok terjadi karena perdarahan dan refleks vagal (tarikan peritoneum/ligamen), sehingga bisa tampak tidak sebanding dengan perdarahan.",
+"px": [
+"Perdarahan pascapersalinan dan hipotensi/syok",
+"Fundus tidak teraba di abdomen atau lebih rendah dari seharusnya (cekungan)",
+"Massa merah di vagina/introitus, bisa dengan plasenta masih melekat"
+],
+"pj": "Klinis; tidak menunda tindakan. DL, golongan darah, koagulasi.",
+"pp": [
+"Panggil bantuan (Sp.OG, anestesi), 2 jalur IV besar, resusitasi cairan, siapkan transfusi",
+"HENTIKAN oksitosin sampai reposisi",
+"Reposisi manual SEGERA: dorong fundus ke atas melalui vagina; bila plasenta masih melekat, JANGAN lepas plasenta sebelum reposisi",
+"Relaksan uterus bila perlu: terbutalin 0,25 mg IV atau nitrogliserin 50 mcg IV; analgesik/sedasi/anestesi",
+"Setelah reposisi berhasil: uterotonika (infus oksitosin) dan pertahankan tangan di fundus; bila gagal → laparotomi"
+],
+"rj": "Konsul Sp.OG segera dan Sp.An; jangan tunda reposisi.",
+"ref": "MSD Manual Uterine Inversion (update Sep 2026)"
+},
+{
+"n": "Tension-type headache",
+"s": "Saraf",
+"k": "-",
+"k26": "T",
+"pato": "Nyeri kepala primer tersering. Mekanisme multifaktorial: nyeri tekan otot perikranial dan sensitisasi nosiseptor perifer pada tipe episodik; sensitisasi sentral berperan pada tipe kronik. Pemicu: stres, kurang tidur, postur.",
+"px": [
+"Nyeri bilateral, seperti diikat/ditekan, ringan–sedang, tidak berdenyut",
+"Tidak memberat dengan aktivitas rutin; tanpa mual-muntah (paling banyak salah satu: fotofobia atau fonofobia)",
+"Nyeri tekan otot perikranial",
+"Neurologis NORMAL; cek red flags seperti pada migren"
+],
+"pj": "Tidak perlu bila khas dan tanpa red flags.",
+"pp": [
+"Ibuprofen 400 mg atau parasetamol 1.000 mg oral (keduanya efektif; ibuprofen sedikit lebih unggul)",
+"Edukasi: batasi analgesik <10–15 hari/bulan untuk mencegah medication-overuse headache",
+"Atasi pemicu: tidur, stres, postur"
+],
+"rj": "Konsul Sp.N bila red flags, pola berubah, atau nyeri kronik/harian.",
+"ref": "Meta-analisis parasetamol vs ibuprofen TTH, Sci Rep 2023 (PMC10700436); Cochrane ibuprofen TTH 2015"
 }
 ]);

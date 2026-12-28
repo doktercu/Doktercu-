@@ -383,5 +383,49 @@ window.VER_ISI = {
 "Artritis septik": [
 "pato+px",
 "MSD Acute Infectious Arthritis (Okt 2026)"
+],
+"Migren (serangan akut)": [
+"pato+px",
+"MSD Manual Migraine; AAFP 2011"
+],
+"Bell's palsy": [
+"px+rj",
+"AAFP 2023"
+],
+"Herpes zoster": [
+"pato+px+rj",
+"MSD Manual Herpes Zoster"
+],
+"Varisela (cacar air)": [
+"pato+px",
+"MSD Manual Chickenpox"
+],
+"Campak (morbili)": [
+"pato+px",
+"MSD Manual Measles (2025)"
+],
+"Konjungtivitis akut": [
+"pato+px",
+"MSD Acute Bacterial Conjunctivitis (2025)"
+],
+"Otitis eksterna akut": [
+"pato+px",
+"MSD External Otitis (2026)"
+],
+"Sinusitis akut (rinosinusitis)": [
+"pato+px",
+"MSD Manual Sinusitis (2025)"
+],
+"Disentri (basiler & amuba)": [
+"pato+px",
+"MSD Manual Shigellosis (2024)"
+],
+"Torsi/ruptur kista ovarium (torsi adneksa)": [
+"pato+px+rj",
+"MSD Manual Adnexal Torsion (2026)"
+],
+"Inversio uteri": [
+"pato+px",
+"MSD Manual Uterine Inversion (2026)"
 ]
 };
