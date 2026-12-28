@@ -79,11 +79,18 @@ function regHTML(o, r, j) {
 }
 function verHTML(o) {
   const v = VERI[o.n], n = o.r.length, k = o.r.filter((r, j) => isVer(o, j)).length;
-  let t = k === n ? `<b>Semua dosis anak di kartu ini sudah dicocokkan</b> ke: ${esc(v.s)}.`
+  let t = k === n ? `<b>Semua regimen di atas sudah dicocokkan</b> ke: ${esc(v.s)}.`
     : k ? `<b>${k} dari ${n} regimen dicocokkan</b> ke: ${esc(v.s)}. Regimen bertanda oranye belum dicocokkan.`
     : `<b>Belum terverifikasi.</b> Dosis ditulis dari referensi asal di bawah tetapi belum dicocokkan langsung ke dokumennya. Cek ulang sebelum dipakai.`;
   if (v && v.n) t += ` <i>${esc(v.n)}</i>`;
-  return `<div class="ver${k === n ? ' ok' : ''}">${t} <span class="meta">(cek ${esc(window.VER_DATE || '')}; dosis dewasa belum dicocokkan)</span></div>`;
+  return `<div class="ver${k === n ? ' ok' : ''}">${t} <span class="meta">(cek ${esc(window.VER_DATE || '')}${dwText(o) ? (DWV[o.n] && DWV[o.n].s ? '; dosis dewasa dicocokkan terpisah, lihat baris Dewasa' : '; dosis dewasa belum dicocokkan') : ''})</span></div>`;
+}
+const DWV = (window.DW || {});
+function dwText(o) {const v = DWV[o.n]; return (v && v.d) || o.dw || ''}
+function dwHTML(o) {
+  const t = dwText(o); if (!t) return '';
+  const v = DWV[o.n], ok = !!(v && v.s);
+  return `<div class="reg${ok ? '' : ' uv'}"><div class="ind">Dewasa ${ok ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div><div class="freq">${esc(t)}</div>${ok ? `<div class="meta">Sumber dewasa: ${esc(v.s)}${v.n ? ' · ' + esc(v.n) : ''}</div>` : ''}</div>`;
 }
 function fnHTML(o) {
   const x = o._fn;
@@ -91,10 +98,14 @@ function fnHTML(o) {
   if (x.generic) return `<div class="fn"><span class="tag t-fn">Fornas 2026</span> ${esc(x.generic)}</div>`;
   return `<div class="fn"><span class="tag t-fn">Fornas 2026</span> ${x.forms.map(([l, tp]) => esc(l) + (tp ? ' (FKTP ✓)' : ' (FKRTL)')).join('; ')}${x.restr ? `<br><i>Restriksi: ${esc(x.restr)}</i>` : ''}</div>`;
 }
+const OB_IC = {'Analgetik-antipiretik':'💊','Antibiotik':'🦠','Antivirus-antiparasit':'🧫','Antihistamin-steroid':'🌿','Respirasi':'🫁','Gastrointestinal':'🍽️','Kardiovaskular':'❤️',
+  'Neurologi':'🧠','Sedasi-airway':'😴','Resusitasi':'⚡','Cairan-elektrolit':'💧','Endokrin':'🧪','Obstetri':'🤰','Antidotum':'🛡️'};
 function drugCard(o) {
-  return `<div class="card"><div class="cat">${esc(o.k)}</div><h3>${esc(o.n)}</h3>
+  const fav = store.get('favO', []).includes(o.n), dw = dwHTML(o);
+  return `<div class="card dcard"><div class="dch"><div><div class="cat">${OB_IC[o.k] || ''} ${esc(o.k)}</div><h3>${esc(o.n)}</h3></div><button class="star${fav ? ' on' : ''}" data-favo="${esc(o.n)}" aria-label="Favorit">${fav ? '★' : '☆'}</button></div>
+    <div class="dsec">Dosis per BB / per indikasi${kg() ? ` <span class="bbn">BB ${f(kg(), 1)} kg</span>` : ' <span class="meta">(isi BB di atas)</span>'}</div>
     ${o.r.map((r, j) => regHTML(o, r, j)).join('')}
-    ${o.dw ? `<div class="reg"><div class="ind">Dewasa</div><div class="freq">${esc(o.dw)}</div></div>` : ''}
+    ${dw ? `<div class="dsec dw">Dosis dewasa</div>${dw}` : ''}
     ${o.c ? `<div class="note">${esc(o.c)}</div>` : ''}${fnHTML(o)}${verHTML(o)}<div class="src">Referensi asal: ${esc(o.src || '-')}</div></div>`;
 }
 function fornasOnlyCard(x) {
@@ -114,6 +125,16 @@ function rObat() {
       const o = OBAT.find(o => o._fn && o._fn.forms && norm(x[2]).includes(norm(FN_KEY[o.n] || o.n.split(/[ (\/]/)[0])));
       return o ? drugCard(o) : fornasOnlyCard(x);
     }).join('') + (L.length > 120 ? '<div class="empty">Ketik nama untuk melihat sisanya.</div>' : '');
+    return;
+  }
+  if (!q && st.cat === 'Semua') {
+    const F = store.get('favO', []).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
+    const ks = [...new Set(OBAT.map(o => o.k))];
+    $('view').innerHTML = `${F.length ? `<h2 class="gh">⭐ Obat favorit</h2>${F.map(drugCard).join('')}` : ''}
+      <h2 class="gh">Golongan obat <small>${OBAT.length} obat berdosis</small></h2>
+      <div class="tiles">${ks.map(k => `<button class="tile" data-ocat="${esc(k)}"><span class="ti">${OB_IC[k] || '💊'}</span><span><b>${esc(k.replace('-', ' & '))}</b><small>${OBAT.filter(o => o.k === k).length} obat</small></span></button>`).join('')}
+      <button class="tile" data-ocat="Fornas lengkap"><span class="ti">📚</span><span><b>Fornas 2026 lengkap</b><small>${FORNAS.length} entri</small></span></button></div>
+      <div class="meta" style="margin-top:10px">Ketik nama obat di kotak cari, atau ketuk ☆ untuk menyimpan obat favorit.</div>`;
     return;
   }
   const L = OBAT.filter(o => (st.cat === 'Semua' || o.k === st.cat) && (!q || o._s.includes(q)));
@@ -188,8 +209,9 @@ function rInfus() {
    <div class="f"><div><label for="vO">Obat (mg) dalam spuit</label><input id="vO" inputmode="decimal" value="4"></div><div><label for="vV">Total volume (mL)</label><input id="vV" inputmode="decimal" value="50"></div>
    <div><label for="vD">Dosis (mcg/kg/menit)</label><input id="vD" inputmode="decimal" value="0,1"></div><div><label for="vR">atau kecepatan (mL/jam)</label><input id="vR" inputmode="decimal" value=""></div></div>
    <div id="vOut"></div></div>
-   <div class="card"><h3>Rehidrasi diare anak (WHO) & luka bakar (Parkland)</h3>
-   <div class="f"><div><label for="pT">% luas luka bakar (TBSA)</label><input id="pT" inputmode="decimal" value="20"></div></div><div id="rOut"></div></div>`;
+   ${R.hitung ? `<a class="tile" href="#hitung" style="text-decoration:none;color:inherit"><span class="ti">🧮</span><span><b>Rehidrasi diare & luka bakar (Parkland)</b><small>Pindah ke tab Hitung (derajat dehidrasi, rencana A/B/C, TBSA)</small></span><span class="chev">›</span></a>`
+   : `<div class="card"><h3>Rehidrasi diare anak (WHO) & luka bakar (Parkland)</h3>
+   <div class="f"><div><label for="pT">% luas luka bakar (TBSA)</label><input id="pT" inputmode="decimal" value="20"></div></div><div id="rOut"></div></div>`}`;
   infus();
 }
 function parseQuick(s) {
@@ -222,6 +244,7 @@ function infus() {
     if (!w) s += 'Isi BB untuk menghitung.'; else {if (d > 0) s += `${f(d, 3)} mcg/kg/menit = <b>${f(d * w * 60 / c, 2)} mL/jam</b><br>`; if (r > 0) s += `${f(r, 2)} mL/jam = <b>${f(r * c / 60 / w, 3)} mcg/kg/menit</b><br>`}
     s += '<span class="meta">Rentang lazim: norepinefrin 0,05–0,5 · epinefrin 0,05–0,5 · dobutamin 2–20 · dopamin 5–20 mcg/kg/menit.</span>'}
   $('vOut').innerHTML = `<div class="out">${s}</div>`;
+  if (!$('rOut')) return;
   const t = num($('pT').value);
   $('rOut').innerHTML = w ? `<div class="out"><b style="font-size:16px">Rencana B</b> oralit 75 mL/kg = <b>${f(w * 75, 0)} mL</b> dalam 3 jam<br>
     <b style="font-size:16px">Rencana C</b> RL 100 mL/kg = ${f(w * 100, 0)} mL: 30 mL/kg (<b>${f(w * 30, 0)} mL</b>) dalam 1 jam bila &lt;12 bulan / 30 menit bila ≥1 th, lalu 70 mL/kg (<b>${f(w * 70, 0)} mL</b>) dalam 5 jam / 2½ jam
@@ -253,31 +276,80 @@ const K26 = {'Reaksi anafilaktik':['T'],'Urtikaria akut & reaksi gigitan serangg
 PEN.forEach(p => {if (!p.k26) {const m = K26[p.n] || ['-']; p.k26 = m[0]; if (m[1]) p.kn = m[1]} if (p.k26 === 'T' && !p.kn) {} });
 const LV = {T: 'Tuntas oleh dokter', R: 'Tatalaksana awal & konsul spesialis', '-': 'Tidak tercantum eksplisit di SKD 2026'};
 const ORD = {T: 0, R: 1, '-': 2};
-function rPenyakit() {
-  $('q').placeholder = 'Cari penyakit, gejala, atau obat…';
+const SYS_IC = {'Kardiovaskular':'❤️','Respirasi':'🫁','Saraf':'🧠','Gastrointestinal':'🍽️','Ginjal-saluran kemih':'💧','Endokrin':'🧪','Hematologi-imunologi':'🩸','Imunologi':'🩸',
+  'Integumen':'🧴','Muskuloskeletal':'🦴','Mata':'👁️','THT':'👂','Reproduksi':'🤰','Psikiatri':'💭','Trauma':'🚑','Toksikologi':'☠️','Forensik-Medikolegal':'⚖️'};
+const NOT_GD = new Set(['Otitis media akut','Faringitis & tonsilitis akut (termasuk abses peritonsil)','Selulitis & erisipelas','Abses perianal/anorektal']);
+PEN.forEach((p, i) => {p._i = i; p._sys = p.s === 'Imunologi' ? 'Hematologi-imunologi' : p.s; p._gd = i < 96 && p.k26 === 'R' && !NOT_GD.has(p.n)});
+const GD = '__gd', FAVK = 'favP', RECK = 'recP';
+const favP = () => store.get(FAVK, []), recP = () => store.get(RECK, []);
+const SYS = [...new Set(PEN.map(p => p._sys))].sort((a, b) => a.localeCompare(b));
+const ksOf = p => (window.KONSUL || {})[p.n];
+function lvTag(p) {const KS = ksOf(p); return p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? `<span class="tag t-3B">Konsul ${esc(KS ? KS.sp.split(/[;(\/]/)[0].trim() : 'spesialis')}</span>` : '<span class="tag t-nf">—</span>'}
+const verOf = p => !!((window.VER_PEN || {})[p.n] || (window.VER_ISI || {})[p.n]);
+function rowHTML(p) {
+  return `<button class="row" data-pd="${esc(p.n)}"><span class="dot ${p._gd ? 'gd' : p.k26 === 'T' ? 'tt' : 'rr'}"></span><span class="rn"><b>${esc(p.n)}</b><small>${SYS_IC[p._sys] || ''} ${esc(p._sys)} · ${lvTag(p)} ${verOf(p) ? '<span class="tag t-ok">✓</span>' : '<span class="tag t-uv">belum</span>'}</small></span><span class="chev">›</span></button>`;
+}
+const sortP = L => L.sort((a, b) => (b._gd - a._gd) || (a._gd && b._gd ? a._i - b._i : 0) || (ORD[a.k26] ?? 9) - (ORD[b.k26] ?? 9) || a.n.localeCompare(b.n));
+function lvlChips(base) {
   const lv = [['Semua','Semua'],['T','Tuntas'],['R','Awal & konsul'],['-','Tidak eksplisit']];
   if (!lv.some(x => x[0] === st.lvl)) st.lvl = 'Semua';
-  $('chips').innerHTML = lv.map(([c, l]) => `<button class="chip${c === st.lvl ? ' on' : ''}" data-l="${c}">${l} (${c === 'Semua' ? PEN.length : PEN.filter(p => p.k26 === c).length})</button>`).join('');
-  const q = norm(st.q.trim());
-  const L = PEN.filter(p => (st.lvl === 'Semua' || p.k26 === st.lvl) && (!q || norm([p.n, p.s, p.pato, ...(p.px || []), ...(p.pp || [])].join(' ')).includes(q)))
-    .sort((a, b) => (ORD[a.k26] ?? 9) - (ORD[b.k26] ?? 9) || a.s.localeCompare(b.s) || a.n.localeCompare(b.n));
-  let last = '';
-  $('view').innerHTML = `<div class="meta" style="margin-bottom:8px"><b>Tampil ${L.length} dari total ${PEN.length} penyakit</b> · dikelompokkan menurut Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Tingkat SKDI 2012 ditampilkan sebagai pembanding.</div>` +
-    L.map(p => {const head = p.k26 !== last ? `<h3 style="margin:14px 2px 8px;font-size:15px">${esc(LV[p.k26])}</h3>` : ''; last = p.k26;
-      const KS = (window.KONSUL || {})[p.n];
-      const tg = p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? `<span class="tag t-3B">Konsul ${esc(KS ? KS.sp.split(/[;(\/]/)[0].trim() : 'spesialis')}</span>` : '<span class="tag t-nf">—</span>';
-      return head + `<details class="card"${q ? ' open' : ''}><summary><span><span class="cat">${esc(p.s)}</span><br><b style="font-size:16.5px">${esc(p.n)}</b> ${tg} ${((window.VER_PEN || {})[p.n] || (window.VER_ISI || {})[p.n]) ? '<span class="tag t-ok">✓ sebagian</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</span></summary>
-      <div class="meta">SKD 2026: ${esc(p.k26 === 'R' ? 'Tatalaksana awal dan rujuk (istilah resmi)' : LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div>
-      <div class="sec"><h4>Patomekanisme</h4><p>${esc(p.pato)}</p></div>
-      <div class="sec"><h4>Pemeriksaan fisik yang relevan</h4><ul>${p.px.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
-      ${p.pj ? `<div class="sec"><h4>Penunjang</h4><p>${esc(p.pj)}</p></div>` : ''}
-      <div class="sec"><h4>Pertolongan pertama & tatalaksana awal</h4><ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
-      <div class="sec"><h4>Konsul ke siapa & kapan</h4>${KS ? `<p><b>Konsul: ${esc(KS.sp)}</b></p><p>${esc(KS.ks)}</p>` : `<p>${esc(p.rj)}</p>`}<p class="meta">${/rj/.test(((window.VER_ISI||{})[p.n]||[""])[0]) ? "Kriteria konsul dicocokkan ke sumber di atas." : "Saran mengikuti kebiasaan IGD RS; belum dicocokkan ke sumber. Ikuti alur konsul RS Anda."} Bila spesialis atau fasilitas yang dibutuhkan tidak ada di RS ini, rujuk ke RS yang memilikinya.</p></div>
-      ${(w => w ? `<div class="ver ok"><span class="tag t-ok">✓ isi dicocokkan</span> Bagian <b>${esc(w[0].replace('pato', 'patomekanisme').replace('px', 'pemeriksaan fisik').replace('rj', 'kriteria konsul/rujuk'))}</b> sudah dicocokkan ke: ${esc(w[1])}.</div>` : '')((window.VER_ISI || {})[p.n])}
-      ${(v => v ? `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-ok">✓ sebagian dicocokkan</span> Bagian ${esc(v[0])} sudah dicocokkan ke: ${esc(v[1])}. <b>Bagian lain yang tidak disebut belum terverifikasi.</b></div>`
-        : `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-uv">belum terverifikasi</span> <b>Tatalaksana & dosis belum dicocokkan</b> satu per satu ke referensi di bawah${(window.VER_ISI || {})[p.n] ? '' : '; patomekanisme & PF juga belum'}. Cek dosis di tab Obat.</div>`)((window.VER_PEN || {})[p.n])}
-      <div class="src">Referensi asal: ${esc(p.ref)}</div></details>`}).join('') || '<div class="empty">Tidak ditemukan.</div>';
+  return lv.filter(([c]) => c === 'Semua' || base.some(p => p.k26 === c)).map(([c, l]) => `<button class="chip${c === st.lvl ? ' on' : ''}" data-l="${c}">${l} (${c === 'Semua' ? base.length : base.filter(p => p.k26 === c).length})</button>`).join('');
 }
+const bullets = t => {const a = String(t || '').split(/(?<=[.;])\s+(?=[A-Z0-9(])/).filter(Boolean); return a.length > 1 ? `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(t)}</p>`};
+function sx(icon, title, body, open, cls) {return `<details class="sx${cls ? ' ' + cls : ''}"${open ? ' open' : ''}><summary><span>${icon} ${title}</span></summary><div class="sxb">${body}</div></details>`}
+function rPenyakit() {
+  const q = norm(st.q.trim());
+  $('q').placeholder = 'Cari penyakit, gejala, atau obat…';
+  if (st.pd) {const p = PEN.find(x => x.n === st.pd); if (p) {$('chips').innerHTML = ''; $('view').innerHTML = detailHTML(p); return} st.pd = ''}
+  if (q) {
+    const base = PEN.filter(p => norm([p.n, p.s, p.pato, ...(p.px || []), ...(p.pp || [])].join(' ')).includes(q));
+    $('chips').innerHTML = lvlChips(base);
+    const L = sortP(base.filter(p => st.lvl === 'Semua' || p.k26 === st.lvl));
+    $('view').innerHTML = `<div class="meta" style="margin-bottom:6px">${L.length} hasil untuk "${esc(st.q.trim())}"</div><div class="list">${L.map(rowHTML).join('')}</div>` || '';
+    if (!L.length) $('view').innerHTML = '<div class="empty">Tidak ditemukan.</div>';
+    return;
+  }
+  if (st.sys) {
+    const base = PEN.filter(p => st.sys === GD ? p._gd : p._sys === st.sys);
+    $('chips').innerHTML = lvlChips(base);
+    const L = sortP(base.filter(p => st.lvl === 'Semua' || p.k26 === st.lvl));
+    const title = st.sys === GD ? '🚨 Gawat darurat IGD' : (SYS_IC[st.sys] || '') + ' ' + esc(st.sys);
+    $('view').innerHTML = `<button class="back" data-back="sys">‹ Semua golongan</button><h2 class="gh">${title} <small>${base.length} penyakit</small></h2>
+      ${st.sys === GD ? '<div class="meta" style="margin-bottom:8px">Kasus mengancam nyawa yang perlu tatalaksana awal di IGD lalu konsul spesialis.</div>' : '<div class="legend"><span><i class="dot gd"></i>gawat darurat</span><span><i class="dot rr"></i>awal & konsul</span><span><i class="dot tt"></i>tuntas</span></div>'}
+      <div class="list">${L.map(rowHTML).join('') || '<div class="empty">Tidak ada.</div>'}</div>`;
+    return;
+  }
+  $('chips').innerHTML = '';
+  const F = favP().map(n => PEN.find(p => p.n === n)).filter(Boolean), Rc = recP().map(n => PEN.find(p => p.n === n)).filter(Boolean).slice(0, 5);
+  const nGD = PEN.filter(p => p._gd).length;
+  $('view').innerHTML = `${F.length ? `<h2 class="gh">⭐ Favorit</h2><div class="list">${F.map(rowHTML).join('')}</div>` : ''}
+    ${Rc.length ? `<h2 class="gh">🕘 Terakhir dibuka</h2><div class="list">${Rc.map(rowHTML).join('')}</div>` : ''}
+    <button class="tile gdt" data-sys="${GD}"><span class="ti">🚨</span><span><b>Gawat darurat IGD</b><small>${nGD} kasus mengancam nyawa: henti jantung, syok, sepsis, SKA, stroke, KAD, perdarahan, trauma…</small></span><span class="chev">›</span></button>
+    <h2 class="gh">Golongan per sistem tubuh <small>${PEN.length} penyakit</small></h2>
+    <div class="tiles">${SYS.map(s => {const L = PEN.filter(p => p._sys === s); return `<button class="tile" data-sys="${esc(s)}"><span class="ti">${SYS_IC[s] || '•'}</span><span><b>${esc(s.replace('-', ' & '))}</b><small>${L.length} penyakit${L.some(p => p._gd) ? ` · ${L.filter(p => p._gd).length} gawat` : ''}</small></span></button>`}).join('')}</div>
+    <div class="meta" style="margin-top:10px">Kelompok kompetensi mengikuti Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026).</div>`;
+}
+function detailHTML(p) {
+  const KS = ksOf(p), fav = favP().includes(p.n), vi = (window.VER_ISI || {})[p.n], vp = (window.VER_PEN || {})[p.n];
+  const verBody = `${vi ? `<div class="ver ok"><span class="tag t-ok">✓ isi dicocokkan</span> Bagian <b>${esc(vi[0].replace('pato', 'patomekanisme').replace('px', 'pemeriksaan fisik').replace('rj', 'kriteria konsul/rujuk'))}</b> sudah dicocokkan ke: ${esc(vi[1])}.</div>` : ''}
+    ${vp ? `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-ok">✓ sebagian dicocokkan</span> Bagian ${esc(vp[0])} sudah dicocokkan ke: ${esc(vp[1])}. <b>Bagian lain yang tidak disebut belum terverifikasi.</b></div>`
+      : `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-uv">belum terverifikasi</span> <b>Tatalaksana & dosis belum dicocokkan</b> satu per satu ke referensi di bawah${vi ? '' : '; patomekanisme & PF juga belum'}. Cek dosis di tab Obat.</div>`}
+    <div class="src">Referensi asal: ${esc(p.ref)}</div>`;
+  const rjOk = /rj/.test((vi || [''])[0]);
+  return `<div class="dtop"><button class="back" data-back="pd">‹ Kembali</button><button class="star${fav ? ' on' : ''}" data-fav="${esc(p.n)}" aria-label="Favorit">${fav ? '★' : '☆'}</button></div>
+  <div class="card dhead"><div class="cat">${SYS_IC[p._sys] || ''} ${esc(p._sys)}${p._gd ? ' · <b style="color:var(--red)">gawat darurat</b>' : ''}</div><h2 class="dt">${esc(p.n)}</h2>
+   <div>${lvTag(p)} ${verOf(p) ? '<span class="tag t-ok">✓ sebagian dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div>
+   <div class="meta" style="margin-top:6px">SKD 2026: ${esc(p.k26 === 'R' ? 'Tatalaksana awal dan rujuk (istilah resmi)' : LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div></div>
+  ${sx('🚑', 'Pertolongan pertama & tatalaksana', `<ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol><div class="meta">Dosis lengkap per BB: lihat tab Obat.</div>`, true, 'pp')}
+  ${window.ekstraPenyakit ? window.ekstraPenyakit(p) : ''}
+  ${sx('📞', 'Konsul ke siapa & kapan', `${KS ? `<p><b>Konsul: ${esc(KS.sp)}</b></p><p>${esc(KS.ks)}</p>` : `<p>${esc(p.rj)}</p>`}<p class="meta">${rjOk ? 'Kriteria konsul dicocokkan ke sumber.' : 'Saran mengikuti kebiasaan IGD RS; belum dicocokkan ke sumber. Ikuti alur konsul RS Anda.'} Bila spesialis atau fasilitas tidak ada, rujuk ke RS yang memilikinya.</p>`, true)}
+  ${sx('🩺', 'Pemeriksaan fisik yang relevan', `<ul>${p.px.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`, false)}
+  ${p.pj ? sx('🧪', 'Penunjang', bullets(p.pj), false) : ''}
+  ${sx('🧬', 'Patomekanisme', bullets(p.pato), false)}
+  ${sx(verOf(p) ? '✅' : '⚠️', 'Status verifikasi & referensi', verBody, false)}`;
+}
+function openPd(n) {st.pd = n; store.set(RECK, [n, ...recP().filter(x => x !== n)].slice(0, 8)); render(); scrollTo(0, 0)}
+function toggleFav(key, n) {const a = store.get(key, []); store.set(key, a.includes(n) ? a.filter(x => x !== n) : [n, ...a])}
 
 /* ---------- Skor & kalkulator ---------- */
 const SKOR = [
@@ -312,6 +384,7 @@ function calc(h) {const v = {}; h.f.forEach(([id]) => {const e = $(id), n = num(
 
 /* ---------- Navigasi ---------- */
 const R = {obat: rObat, puyer: rPuyer, infus: rInfus, penyakit: rPenyakit, alat: rAlat};
+window.DOKTERCU = {R, render: () => render(), st, store, esc, $, kg, norm};
 function render() {
   store.set('ui', {t: st.t, cat: st.cat, lvl: st.lvl});
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === st.t));
@@ -320,9 +393,20 @@ function render() {
 function refresh() {
   if (st.t === 'puyer') puyer(); else if (st.t === 'infus') infus(); else if (st.t === 'obat') rObat();
 }
-document.querySelector('nav').onclick = e => {const b = e.target.closest('button'); if (!b) return; st.t = b.dataset.t; st.q = ''; $('q').value = ''; render(); scrollTo(0, 0)};
+document.querySelector('nav').onclick = e => {const b = e.target.closest('button'); if (!b) return; if (st.t === b.dataset.t || b.dataset.t !== 'penyakit') {st.pd = ''; st.sys = ''} if (st.t === b.dataset.t && b.dataset.t === 'obat') st.cat = 'Semua'; st.t = b.dataset.t; st.q = ''; $('q').value = ''; render(); scrollTo(0, 0)};
+$('view').addEventListener('click', e => {
+  const t = e.target.closest('[data-pd],[data-sys],[data-back],[data-fav],[data-favo],[data-ocat]'); if (!t) return;
+  const d = t.dataset;
+  if (d.fav) {toggleFav(FAVK, d.fav); render(); return}
+  if (d.favo) {toggleFav('favO', d.favo); render(); return}
+  if (d.ocat) {st.cat = d.ocat; render(); scrollTo(0, 0); return}
+  if (d.pd) {openPd(d.pd); return}
+  if (d.sys) {st.sys = d.sys; st.lvl = 'Semua'; render(); scrollTo(0, 0); return}
+  if (d.back === 'pd') {st.pd = ''; render(); return}
+  if (d.back === 'sys') {st.sys = ''; st.lvl = 'Semua'; render(); scrollTo(0, 0); return}
+});
 $('chips').onclick = e => {const b = e.target.closest('.chip'); if (!b) return; if (b.dataset.c) st.cat = b.dataset.c; if (b.dataset.l) st.lvl = b.dataset.l; render()};
-$('q').oninput = e => {st.q = e.target.value; if (st.t === 'infus') {parseQuick(st.q); infus()} else if (st.t === 'puyer') {rPuyer()} else render()};
+$('q').oninput = e => {st.q = e.target.value; if (st.t === 'penyakit' && st.q) st.pd = ''; if (st.t === 'infus') {parseQuick(st.q); infus()} else if (st.t === 'puyer') {rPuyer()} else render()};
 $('view').addEventListener('input', e => {
   if (st.t === 'puyer') puyer(); else if (st.t === 'infus') infus();
   const h = e.target.closest('[data-h]'); if (h) calc(HIT.find(x => x.id === h.dataset.h));

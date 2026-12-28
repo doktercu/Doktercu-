@@ -346,10 +346,10 @@ window.OBAT = [
 
 /* ===== NEUROLOGI ===== */
 {n:'Diazepam',k:'Neurologi',al:'valium stesolid rektal kejang',s:[{l:'Injeksi 5 mg/mL',c:5},{l:'Rektal tube 5 mg',t:5},{l:'Rektal tube 10 mg',t:10},{l:'Tablet 2 mg / 5 mg',t:2}],
- r:[{i:'IV (status/kejang)',mg:[0.15,0.2],x:'pelan ±2 mg/menit, boleh ulang 1x setelah 5 menit',max:10,h:'Pedoman Indonesia (IDAI 2016, kejang demam): 0,3–0,5 mg/kg IV pelan 1–2 mg/menit, maks 20 mg'},
-    {i:'Rektal',b:[[10,'5 mg (IDAI: BB <10 kg)'],[999,'10 mg (IDAI: BB ≥10 kg)']]},
+ r:[{i:'IV (status/kejang)',mg:[0.15,0.2],x:'pelan ±2 mg/menit, boleh ulang 1x setelah 5 menit',max:10,h:'Pedoman Indonesia (IDAI 2016, kejang demam): 0,2–0,5 mg/kg IV pelan 2 mg/menit atau dalam 3–5 menit, maks 10 mg'},
+    {i:'Rektal',b:[[11.99,'5 mg (IDAI 2016: BB <12 kg)'],[999,'10 mg (IDAI 2016: BB ≥12 kg)']],h:'atau 0,5–0,75 mg/kg; boleh ulang 1x setelah 5 menit'},
     {i:'Profilaksis intermiten kejang demam (oral)',mg:[0.3,0.3],x:'tiap 8 jam saat demam (maks 2 hari)',max:7.5}],
- dw:'IV 10 mg pelan, ulang 1x',c:'IDAI memakai IV 0,2–0,5 mg/kg pelan. Siapkan bantuan napas.',src:'AES 2016; IDAI Rekomendasi Kejang Demam 2016'},
+ dw:'IV 10 mg pelan, ulang 1x',c:'IDAI 2016: IV 0,2–0,5 mg/kg maks 10 mg (angka 0,3–0,5 maks 20 mg berasal dari konsensus IDAI 2006). Siapkan bantuan napas.',src:'AES 2016; IDAI Rekomendasi Kejang Demam 2016'},
 {n:'Midazolam',k:'Neurologi',al:'dormicum sedasi kejang',s:[{l:'Injeksi 5 mg/mL',c:5},{l:'Injeksi 1 mg/mL',c:1}],
  r:[{i:'Kejang – IM',b:[[13,'0,2 mg/kg IM'],[40,'5 mg IM'],[999,'10 mg IM']]},
     {i:'Kejang – intranasal',mg:[0.2,0.2],x:'dosis tunggal, boleh ulang 1x',max:10},
@@ -375,7 +375,7 @@ window.OBAT = [
 {n:'NaCl 3%',k:'Neurologi',al:'saline hipertonik hiponatremia tik',u:'mL',s:[{l:'NaCl 3% (513 mEq/L)',c:null}],
  r:[{i:'TIK meningkat',mg:[3,5],u:'mL',x:'IV dalam 10–20 menit',max:250},
     {i:'Hiponatremia berat simptomatik (kejang/koma)',mg:[3,3],u:'mL',x:'dalam 30 menit; ulang 1x bila masih bergejala & Na <125 (target naik ±6 mEq/L)',max:150}],
- c:'Koreksi Na maks 10 mEq/L/24 jam (8 bila risiko ODS).',src:'European Hyponatraemia Guideline 2014; BTF'},
+ c:'Koreksi Na maks 8 mEq/L dalam 24 jam pertama (MSD 2025; >14 mEq/L/8 jam berisiko ODS).',src:'European Hyponatraemia Guideline 2014; BTF'},
 {n:'Dimenhidrinat',k:'Neurologi',al:'dramamine antimo vertigo mabuk',s:[{l:'Tablet 50 mg',t:50}],
  r:[{i:'Anak',f:'<2 th: tidak dianjurkan · 2–5 th: 12,5–25 mg tiap 6–8 jam (maks 75 mg/hari) · 6–11 th: 25–50 mg tiap 6–8 jam (maks 150 mg/hari)'}],dw:'50–100 mg tiap 4–6 jam, maks 400 mg/hari',src:'FDA OTC label'},
 {n:'Betahistin',k:'Neurologi',al:'betahistine merislon',s:[{l:'Tablet 6 mg / 24 mg',t:6}],

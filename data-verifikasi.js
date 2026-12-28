@@ -75,7 +75,7 @@ window.VER = {
 'N-asetilsistein (overdosis parasetamol)': {r: 'all', s: 'RCH Paracetamol poisoning (Jul 2023), regimen 2 tahap'},
 'Pralidoksim': {r: 'all', s: 'MSD Manual organofosfat (Apr 2025)'},
 'Imunoglobulin rabies (HRIG)': {r: 'all', s: 'MSF Clinical guidelines – Rabies (HRIG 20 IU/kg; F(ab\')2 equine 40 IU/kg)'},
-'Diazepam': {r: 'all', s: 'AES 2016 (Glauser dkk.); Rekomendasi IDAI 2016 (via Alomedika); CDK-232 2015 "Penatalaksanaan Kejang Demam" (mengacu konsensus IDAI)'},
+'Diazepam': {r: 'all', s: 'AES 2016 (Glauser dkk.); Rekomendasi Penatalaksanaan Kejang Demam IDAI 2016 hlm. 8 & 10 (dokumen asli, dicek 28 Des 2026); CDK-232 2015 "Penatalaksanaan Kejang Demam" (mengacu konsensus IDAI)'},
 'Midazolam': {r: 'all', s: 'Label via Drugs.com (sedasi IV: 6 bln–5 th 0,05–0,1 mg/kg, total maks 0,6 mg/kg/6 mg; 6–12 th 0,025–0,05 mg/kg, total maks 0,4 mg/kg/10 mg); ' + 'AES 2016 (RAMPART: IM 5 mg BB 13–40 kg, 10 mg >40 kg); ' + QLD},
 'Asam valproat': {r: 'all', s: 'ESETT, Kapur dkk. NEJM 2019 (40 mg/kg, maks 3000 mg); label via Drugs.com (oral mulai 10–15 mg/kg/hari, naik 5–10 mg/kg/minggu, maks 60 mg/kg/hari)'},
 'Epinefrin (adrenalin)': {r: 'all', s: QLD + '; SOP anafilaksis anak (dimuat di WHO platform, 2017); AHA Neonatal Resuscitation 2025'},
