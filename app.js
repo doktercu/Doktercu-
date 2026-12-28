@@ -160,7 +160,7 @@ function rPuyer() {
     <div id="pList">${PUY.filter(p => !q || norm(p.n).includes(q)).map(p => `<label class="pr"><input type="checkbox" data-p="${p.id}" ${pState.on[p.id] ? 'checked' : ''}>
       <span style="flex:1"><b>${esc(p.n)}</b> ${p.fornas ? '<span class="tag t-fn">Fornas</span>' : '<span class="tag t-nf">non-Fornas</span>'}<br>
       <span class="meta">${p.d ? f(p.d, 2) + ' mg/kg/hari' : f(p.k, 2) + ' mg/kg/kali'} · tab ${p.tab.map(t => f(t, 2)).join('/')} mg${p.usia ? ' · usia ' + esc(p.usia) : ''}</span></span></label>`).join('')}</div>
-    <div id="pOut"></div></div><div id="pNotes"></div>`;
+    <div id="pOut"></div></div>${window.PUYER_EKSTRA.map(x => `<div class="card" id="px_${esc(x.id)}"></div>`).join('')}<div id="pNotes"></div>`;
   $('pNotes').innerHTML = `<div class="card"><h3>Catatan penting puyer batuk anak</h3><div class="sec"><ul>
     <li>Obat batuk-pilek bebas tidak dianjurkan untuk anak &lt;2 tahun (FDA); label produsen menulis jangan untuk &lt;4 tahun.</li>
     <li>Madu ½–1 sendok teh sebelum tidur (usia &gt;1 tahun) lebih efektif daripada obat batuk.</li>
@@ -172,6 +172,7 @@ function rPuyer() {
 }
 function puyer() {
   const o = $('pOut'); if (!o) return;
+  window.PUYER_EKSTRA.forEach(x => {const el = $('px_' + x.id); if (el) try {x.render(el, kg())} catch (e) {console.error('puyer', x.id, e)}});
   pState.n = Math.max(1, Math.round(num($('pN').value) || 10)); pState.fr = +$('pF').value;
   document.querySelectorAll('[data-p]').forEach(e => pState.on[e.dataset.p] = e.checked);
   store.set('puyer', pState);
@@ -329,6 +330,35 @@ function rPenyakit() {
     <div class="tiles">${SYS.map(s => {const L = PEN.filter(p => p._sys === s); return `<button class="tile" data-sys="${esc(s)}"><span class="ti">${SYS_IC[s] || '•'}</span><span><b>${esc(s.replace('-', ' & '))}</b><small>${L.length} penyakit${L.some(p => p._gd) ? ` · ${L.filter(p => p._gd).length} gawat` : ''}</small></span></button>`}).join('')}</div>
     <div class="meta" style="margin-top:10px">Kelompok kompetensi mengikuti Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026).</div>`;
 }
+/* ---------- Slot tambahan dari berkas lain (lihat FORMAT-TAMBAHAN.md) ---------- */
+window.KARTU_EKSTRA = window.KARTU_EKSTRA || [];
+window.PUYER_EKSTRA = window.PUYER_EKSTRA || [];
+function slot(nama, p) {
+  return window.KARTU_EKSTRA.filter(x => (x.slot || 'akhir') === nama).sort((a, b) => (a.urut || 50) - (b.urut || 50)).map(x => {
+    let h = ''; try {h = x.render(p) || ''} catch (e) {console.error('slot', x.id, e)}
+    if (!h) return '';
+    return x.mentah ? h : sx(x.ikon || '📎', esc(x.judul || x.id), h, !!x.buka, x.kelas || '');
+  }).join('');
+}
+/* Tatalaksana bertahap & penunjang segera/menyusul (window.LANGKAH dari data-langkah.js, bila ada) */
+function tlHTML(p) {
+  const L = (window.LANGKAH || {})[p.n];
+  if (!L || !L.tl) return `<ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+  let k = 0;
+  return L.tl.map((t, j) => `<div class="fase"><div class="fh">${j + 1}. ${esc(t.f.replace(/^\d+\.\s*/, ""))}</div><ol start="${k + 1}">${t.l.map(x => (k++, `<li>${esc(x)}</li>`)).join('')}</ol></div>`).join('');
+}
+function pjHTML(p) {
+  const L = (window.LANGKAH || {})[p.n];
+  if (!L || !L.pj) return p.pj ? bullets(p.pj) : '';
+  const tb = (a) => `<table class="pjt"><tbody>${a.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1] || '')}</td></tr>`).join('')}</tbody></table>`;
+  return `${L.pj.segera && L.pj.segera.length ? `<div class="fh">⏱️ Segera (saat datang)</div>${tb(L.pj.segera)}` : ''}
+    ${L.pj.menyusul && L.pj.menyusul.length ? `<div class="fh">🕑 Menyusul / sesuai indikasi</div>${tb(L.pj.menyusul)}` : ''}
+    ${L.pj.c ? `<div class="meta">${esc(L.pj.c)}</div>` : ''}`;
+}
+function langkahVer(p) {
+  const L = (window.LANGKAH || {})[p.n]; if (!L) return '';
+  return `<div class="meta" style="margin-top:6px">${L.v ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">urutan belum terverifikasi</span>'} Langkah disusun ulang dari isi kartu ini (isi & angka tidak diubah). ${esc(L.s || '')}</div>`;
+}
 function detailHTML(p) {
   const KS = ksOf(p), fav = favP().includes(p.n), vi = (window.VER_ISI || {})[p.n], vp = (window.VER_PEN || {})[p.n];
   const verBody = `${vi ? `<div class="ver ok"><span class="tag t-ok">✓ isi dicocokkan</span> Bagian <b>${esc(vi[0].replace('pato', 'patomekanisme').replace('px', 'pemeriksaan fisik').replace('rj', 'kriteria konsul/rujuk'))}</b> sudah dicocokkan ke: ${esc(vi[1])}.</div>` : ''}
@@ -340,12 +370,17 @@ function detailHTML(p) {
   <div class="card dhead"><div class="cat">${SYS_IC[p._sys] || ''} ${esc(p._sys)}${p._gd ? ' · <b style="color:var(--red)">gawat darurat</b>' : ''}</div><h2 class="dt">${esc(p.n)}</h2>
    <div>${lvTag(p)} ${verOf(p) ? '<span class="tag t-ok">✓ sebagian dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div>
    <div class="meta" style="margin-top:6px">SKD 2026: ${esc(p.k26 === 'R' ? 'Tatalaksana awal dan rujuk (istilah resmi)' : LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div></div>
-  ${sx('🚑', 'Pertolongan pertama & tatalaksana', `<ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol><div class="meta">Dosis lengkap per BB: lihat tab Obat.</div>`, true, 'pp')}
+  ${slot('atas', p)}
+  ${sx('🚑', 'Tatalaksana awal saat pasien datang', `${tlHTML(p)}${langkahVer(p)}<div class="meta">Dosis lengkap per BB: lihat tab Obat.</div>`, true, 'pp')}
+  ${slot('tatalaksana', p)}
+  ${(p.pj || ((window.LANGKAH || {})[p.n] || {}).pj) ? sx('🧪', 'Pemeriksaan penunjang', pjHTML(p), !!((window.LANGKAH || {})[p.n] || {}).pj) : ''}
+  ${slot('penunjang', p)}
   ${window.ekstraPenyakit ? window.ekstraPenyakit(p) : ''}
   ${sx('📞', 'Konsul ke siapa & kapan', `${KS ? `<p><b>Konsul: ${esc(KS.sp)}</b></p><p>${esc(KS.ks)}</p>` : `<p>${esc(p.rj)}</p>`}<p class="meta">${rjOk ? 'Kriteria konsul dicocokkan ke sumber.' : 'Saran mengikuti kebiasaan IGD RS; belum dicocokkan ke sumber. Ikuti alur konsul RS Anda.'} Bila spesialis atau fasilitas tidak ada, rujuk ke RS yang memilikinya.</p>`, true)}
+  ${slot('konsul', p)}
   ${sx('🩺', 'Pemeriksaan fisik yang relevan', `<ul>${p.px.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`, false)}
-  ${p.pj ? sx('🧪', 'Penunjang', bullets(p.pj), false) : ''}
   ${sx('🧬', 'Patomekanisme', bullets(p.pato), false)}
+  ${slot('akhir', p)}
   ${sx(verOf(p) ? '✅' : '⚠️', 'Status verifikasi & referensi', verBody, false)}`;
 }
 function openPd(n) {st.pd = n; store.set(RECK, [n, ...recP().filter(x => x !== n)].slice(0, 8)); render(); scrollTo(0, 0)}
@@ -374,7 +409,10 @@ function rAlat() {
   const q = norm(st.q.trim());
   const S = SKOR.map((s, i) => [s, i]).filter(([s]) => !q || norm(s.n).includes(q));
   const H = HIT.filter(h => !q || norm(h.n).includes(q));
-  $('view').innerHTML = S.map(([s, i]) => `<div class="card" data-s="${i}"><h3>${esc(s.n)}</h3><div class="sc">${s.i ? s.i.map(([l, p], j) => `<label><input type="checkbox" id="s${i}_${j}" data-pt="${p}"><span>${esc(l)}</span><span class="pts">${p > 0 ? '+' : ''}${f(p, 1)}</span></label>`).join('')
+  const TL = {hitung: ['🧮', 'Kalkulator klinis', 'transfusi, insulin, elektrolit, diet, luka bakar, dehidrasi'], komorbid: ['⚖️', 'Pasien dengan komorbid', 'penyesuaian terapi pada gagal jantung, CKD/dialisis, DM, dll.'], ekg: ['💓', 'Panduan baca EKG', 'langkah sistematis, SKA, aritmia']};
+  const X = Object.keys(R).filter(k => !CORE_T.includes(k));
+  const xt = !q && X.length ? `<h3 class="gh">Alat lain</h3><div class="tiles">${X.map(k => {const t = TL[k] || ['📎', k, '']; return `<a class="tile" href="#${esc(k)}" style="text-decoration:none;color:inherit"><span class="ti">${t[0]}</span><span><b>${esc(t[1])}</b><small>${esc(t[2])}</small></span></a>`}).join('')}</div><h3 class="gh">Skor klinis</h3>` : '';
+  $('view').innerHTML = xt + S.map(([s, i]) => `<div class="card" data-s="${i}"><h3>${esc(s.n)}</h3><div class="sc">${s.i ? s.i.map(([l, p], j) => `<label><input type="checkbox" id="s${i}_${j}" data-pt="${p}"><span>${esc(l)}</span><span class="pts">${p > 0 ? '+' : ''}${f(p, 1)}</span></label>`).join('')
     : s.g.map(([l, o], j) => `<div><label for="s${i}_${j}" class="meta" style="border:0;padding:4px 0 0">${esc(l)}</label><select id="s${i}_${j}">${o.map(([t, p]) => `<option value="${p}">${esc(t)}</option>`).join('')}</select></div>`).join('')}</div><div class="out" id="so${i}"></div><div class="src">${esc(s.src)}</div></div>`).join('')
    + H.map(h => `<div class="card" data-h="${h.id}"><h3>${esc(h.n)}</h3><div class="f">${h.f.map(([id, l, d]) => `<div><label for="${id}">${esc(l)}</label><input id="${id}" value="${esc(d)}"${typeof d === 'number' ? ' inputmode="decimal"' : ''}></div>`).join('')}</div><div class="out" id="ho${h.id}"></div></div>`).join('');
   S.forEach(([, i]) => score(i)); H.forEach(calc);
@@ -384,7 +422,8 @@ function calc(h) {const v = {}; h.f.forEach(([id]) => {const e = $(id), n = num(
 
 /* ---------- Navigasi ---------- */
 const R = {obat: rObat, puyer: rPuyer, infus: rInfus, penyakit: rPenyakit, alat: rAlat};
-window.DOKTERCU = {R, render: () => render(), st, store, esc, $, kg, norm};
+const CORE_T = Object.keys(R);
+window.DOKTERCU = {R, render: () => render(), st, store, esc, $, kg, norm, sx, bullets};
 function render() {
   store.set('ui', {t: st.t, cat: st.cat, lvl: st.lvl});
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t === st.t));

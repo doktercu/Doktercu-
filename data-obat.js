@@ -363,7 +363,7 @@ window.OBAT = [
 {n:'Fenobarbital',k:'Neurologi',al:'phenobarbital luminal',s:[{l:'Injeksi 50 mg/mL',c:50},{l:'Injeksi 100 mg/mL',c:100},{l:'Tablet 30 mg',t:30}],
  r:[{i:'Loading (kejang neonatus lini 1; anak lini 2)',mg:[20,20],x:'IV dalam 20 menit; neonatus boleh tambah 10 mg/kg',max:1000},
     {i:'Rumatan',mg:[2.5,2.5],x:'2x/hari (3–5 mg/kg/hari)',max:null}],
- c:'Depresi napas, hipotensi. Siapkan airway.',src:'AES 2016; WHO neonatal seizures 2011'},
+ c:'Depresi napas, hipotensi. Siapkan airway. AES 2016 memakai 15 mg/kg dosis tunggal; 20 mg/kg dari NCS 2012 & Queensland Paediatric.',src:'NCS 2012 (Brophy); Queensland Paediatric (maks 1 g); AES 2016 = 15 mg/kg; WHO neonatal seizures 2011'},
 {n:'Levetiracetam',k:'Neurologi',al:'keppra',s:[{l:'Injeksi 100 mg/mL (500 mg/5 mL)',c:100},{l:'Tablet 500 mg',t:500}],
  r:[{i:'Status epileptikus (lini 2)',mg:[60,60],x:'IV dalam 10–15 menit',max:4500},{i:'Rumatan',mg:[10,30],x:'2x/hari',max:1500}],
  src:'ESETT (Kapur dkk. NEJM 2019)'},
