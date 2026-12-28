@@ -265,14 +265,15 @@ function rPenyakit() {
   $('view').innerHTML = `<div class="meta" style="margin-bottom:8px">${L.length} penyakit · dikelompokkan menurut Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Tingkat SKDI 2012 ditampilkan sebagai pembanding.</div>` +
     L.map(p => {const head = p.k26 !== last ? `<h3 style="margin:14px 2px 8px;font-size:15px">${esc(LV[p.k26])}</h3>` : ''; last = p.k26;
       const tg = p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? '<span class="tag t-3B">Rujuk</span>' : '<span class="tag t-nf">—</span>';
-      return head + `<details class="card"${q ? ' open' : ''}><summary><span><span class="cat">${esc(p.s)}</span><br><b style="font-size:16.5px">${esc(p.n)}</b> ${tg}</span></summary>
+      return head + `<details class="card"${q ? ' open' : ''}><summary><span><span class="cat">${esc(p.s)}</span><br><b style="font-size:16.5px">${esc(p.n)}</b> ${tg} ${(window.VER_PEN || {})[p.n] ? '<span class="tag t-ok">✓ sebagian</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</span></summary>
       <div class="meta">SKD 2026: ${esc(LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div>
       <div class="sec"><h4>Patomekanisme</h4><p>${esc(p.pato)}</p></div>
       <div class="sec"><h4>Pemeriksaan fisik yang relevan</h4><ul>${p.px.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
       ${p.pj ? `<div class="sec"><h4>Penunjang</h4><p>${esc(p.pj)}</p></div>` : ''}
       <div class="sec"><h4>Pertolongan pertama & tatalaksana awal</h4><ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
       <div class="sec"><h4>Kapan rujuk</h4><p>${esc(p.rj)}</p></div>
-      <div class="ver"><b>Kelompok kompetensi</b> dicocokkan langsung ke dokumen SKD 2026. <b>Isi (patomekanisme, PF, tatalaksana, dosis) belum terverifikasi</b> satu per satu ke referensi di bawah. Cek dosis di tab Obat.</div>
+      ${(v => v ? `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-ok">✓ sebagian dicocokkan</span> Bagian ${esc(v[0])} sudah dicocokkan ke: ${esc(v[1])}. <b>Patomekanisme, pemeriksaan fisik & bagian lain belum terverifikasi.</b></div>`
+        : `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-uv">belum terverifikasi</span> <b>Isi (patomekanisme, PF, tatalaksana, dosis) belum dicocokkan</b> satu per satu ke referensi di bawah. Cek dosis di tab Obat.</div>`)((window.VER_PEN || {})[p.n])}
       <div class="src">Referensi asal: ${esc(p.ref)}</div></details>`}).join('') || '<div class="empty">Tidak ditemukan.</div>';
 }
 
