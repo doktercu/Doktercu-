@@ -555,5 +555,53 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Xeroftalmia (defisiensi vitamin A)": {
 "sp": "Sp.M + Sp.A",
 "ks": "Konsul Sp.M segera bila kornea terlibat; Sp.A untuk gizi."
+},
+"Neuralgia pascaherpetik": {
+"sp": "Sp.N",
+"ks": "Kontrol poli Sp.N/klinik nyeri (tidak gawat)."
+},
+"Folikulitis": {
+"sp": "Tidak perlu (Sp.DVE bila berulang)",
+"ks": "Tidak perlu konsul."
+},
+"Frambusia (yaws)": {
+"sp": "Tidak perlu (Sp.DVE bila ragu)",
+"ks": "Tidak perlu konsul; lapor program frambusia."
+},
+"Tinea kapitis & kerion celsi": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE (kerion: segera, jangan diinsisi)."
+},
+"Kuku tumbuh ke dalam (unguis inkarnatus)": {
+"sp": "Tidak perlu (Sp.B bila berulang)",
+"ks": "Tidak perlu konsul; Sp.B bila berulang/DM."
+},
+"Dermatitis dishidrotik (pomfoliks)": {
+"sp": "Tidak perlu (Sp.DVE bila berat)",
+"ks": "Tidak perlu konsul."
+},
+"Xerosis kutis (kulit kering)": {
+"sp": "Tidak perlu",
+"ks": "Tidak perlu konsul."
+},
+"Klavus & kalus": {
+"sp": "Tidak perlu",
+"ks": "Tidak perlu konsul."
+},
+"Rosasea": {
+"sp": "Tidak perlu (Sp.DVE bila berat)",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Vitiligo & alopesia areata": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Lipoma": {
+"sp": "Sp.B (elektif)",
+"ks": "Kontrol poli Sp.B (tidak gawat)."
+},
+"Limfadenitis": {
+"sp": "Tidak perlu (Sp.B bila abses/biopsi)",
+"ks": "Tidak perlu konsul; Sp.B bila abses atau curiga ganas."
 }
 });

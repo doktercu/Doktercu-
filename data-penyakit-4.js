@@ -3185,5 +3185,273 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.M SEGERA bila ada keterlibatan kornea (xerosis kornea, ulkus, keratomalasia); Sp.A untuk gizi buruk.",
 "ref": "MSD Manual Vitamin A Deficiency (Nov 2026)"
+},
+{
+"n": "Neuralgia pascaherpetik",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"pato": "Nyeri menetap >3 bulan setelah lesi herpes zoster berkrusta, di dermatom yang sama. Virus varisela-zoster yang reaktif merusak ganglion & saraf sensorik → letupan ektopik dan sensitisasi sentral. Risiko utama usia lanjut dan zoster berat/nyeri hebat di fase akut.",
+"px": [
+"Nyeri terbakar/tersetrum/menusuk di dermatom bekas zoster (sering torakal, oftalmik)",
+"Alodinia (sentuhan ringan/baju terasa nyeri), hipo/hiperestesi",
+"Bekas jaringan parut/hipopigmentasi",
+"Skrining depresi & gangguan tidur"
+],
+"pj": "Klinis.",
+"pp": [
+"Gabapentin atau pregabalin (titrasi; dosis lihat tab Obat bila ada)",
+"Antidepresan trisiklik dosis rendah malam (hati-hati lansia: antikolinergik, jatuh)",
+"Topikal: lidokain salep/patch, kapsaisin",
+"Opioid hanya bila perlu, jangka pendek",
+"Pencegahan: vaksin zoster rekombinan 2 dosis untuk ≥50 tahun",
+"(Dosis tidak tercantum di sumber)"
+],
+"rj": "Konsul Sp.N atau Sp.An (klinik nyeri) bila nyeri tidak terkontrol; Sp.M bila zoster oftalmikus.",
+"ref": "MSD Manual Herpes Zoster (Mei 2026)"
+},
+{
+"n": "Folikulitis",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi/inflamasi folikel rambut, tersering S. aureus; Pseudomonas setelah berendam di kolam/hot tub (6 jam–5 hari), jamur (Malassezia, dermatofita, Candida), Demodex; noninfeksi: pseudofolikulitis barbae (rambut tumbuh ke dalam setelah cukur). Diperberat keringat, gesekan, oklusi, cukur.",
+"px": [
+"Pustul kecil superfisial berpusat pada folikel rambut, gatal/nyeri ringan",
+"Lokasi: janggut, ketiak, bokong, paha, badan (Pseudomonas: area pakaian renang)",
+"Nodul dalam berfluktuasi → furunkel/abses (lihat kartu furunkel)"
+],
+"pj": "Klinis; kultur bila berulang/gagal terapi.",
+"pp": [
+"Mupirosin atau klindamisin topikal",
+"Alternatif: sabun benzoil peroksida 5% saat mandi 5–7 hari",
+"Luas: sefaleksin oral 5–10 hari",
+"Hot tub folliculitis: biasanya sembuh sendiri",
+"Hindari cukur/gesekan, jaga kebersihan"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.DVE bila berulang, luas, atau imunokompromais.",
+"ref": "MSD Manual Folliculitis (Mei 2026)"
+},
+{
+"n": "Frambusia (yaws)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Treponema pallidum subspesies pertenue, menular lewat kontak kulit (terutama anak, higiene buruk, kulit luka) di daerah tropis (Indonesia timur endemis). Primer: papul → papiloma/ulkus seperti stroberi kaya spiroketa; sekunder: erupsi luas, lesi telapak (crab yaws); tersier (±10% tak diobati, 5–10 tahun): periostitis tibia, gumma, destruksi hidung (gangosa).",
+"px": [
+"Papul/papiloma/ulkus berkrusta seperti stroberi di tungkai anak",
+"Lesi multipel, hiperkeratosis telapak kaki (berjalan jinjit)",
+"Nyeri tulang, tibia melengkung (saber shin) pada lanjut",
+"Kontak serumah/sekolah dengan lesi serupa"
+],
+"pj": "Klinis-epidemiologis; tes sifilis (RPR/TPHA) umumnya positif; tes cepat dual.",
+"pp": [
+"Azitromisin 30 mg/kg (maks 2 g) dosis tunggal oral (WHO)",
+"Alternatif: benzatin penisilin G IM 600.000 U (<10 tahun) atau 1,2 juta U (≥10 tahun)",
+"Alergi keduanya: doksisiklin 100 mg 2x/hari 14 hari (bukan anak <8 th/hamil)",
+"OBATI SEMUA KONTAK walau tanpa gejala; laporkan ke program",
+"Ulang tes nontreponemal 6 dan 12 bulan"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.DVE bila ragu diagnosis (bedakan sifilis) atau lesi tersier.",
+"ref": "MSD Manual Bejel, Pinta, and Yaws"
+},
+{
+"n": "Tinea kapitis & kerion celsi",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"pato": "Infeksi dermatofita (Trichophyton, Microsporum) pada batang rambut dan folikel kulit kepala, tersering anak. Kerion = reaksi inflamasi hebat terhadap jamur → plak basah, bengkak, berpustul, nyeri; dapat meninggalkan alopesia sikatrik permanen bila terlambat. Topikal tidak menembus folikel → perlu obat oral.",
+"px": [
+"Bercak bersisik dengan rambut patah (black dot), alopesia",
+"Kerion: massa bengkak lunak berpus di kulit kepala, sering dikira abses (JANGAN diinsisi)",
+"Limfadenopati oksipital/servikal",
+"Kontak (saudara, hewan peliharaan)"
+],
+"pj": "KOH rambut/kerokan, lampu Wood (Microsporum: fluoresensi hijau), kultur jamur.",
+"pp": [
+"Griseofulvin oral (anak ±20–25 mg/kg/hari microsize, 6–8 minggu, dengan makanan berlemak) atau terbinafin (dosis per BB) (sekunder)",
+"Sampo ketokonazol 2%/selenium sulfida 2–3x/minggu untuk mengurangi penularan",
+"Kerion: tetap antijamur oral; steroid oral singkat dapat dipertimbangkan Sp.DVE; antibiotik bila infeksi sekunder",
+"Periksa & obati kontak, jangan berbagi sisir/topi",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE untuk kerion, tidak respons terapi, atau diagnosis ragu.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Kuku tumbuh ke dalam (unguis inkarnatus)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Tepi lempeng kuku (tersering ibu jari kaki) menusuk lipatan kuku lateral akibat memotong kuku melengkung/terlalu pendek, sepatu sempit, trauma, keringat → inflamasi, jaringan granulasi, infeksi sekunder (paronikia).",
+"px": [
+"Nyeri, merah, bengkak di lipatan kuku lateral ibu jari kaki",
+"Jaringan granulasi, pus",
+"Pada DM/PAD: cek sensasi & nadi (risiko luka kaki)"
+],
+"pj": "Klinis; rontgen bila curiga osteomielitis.",
+"pp": [
+"Ringan: rendam air hangat 3x/hari, selipkan kapas/benang gigi di bawah tepi kuku, sepatu longgar",
+"Infeksi: antibiotik (sefaleksin) bila selulitis",
+"Sedang–berat/berulang: ekstraksi parsial kuku (wedge resection) dengan blok digital ± matriksektomi (fenol)",
+"Edukasi potong kuku lurus, jangan terlalu pendek",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.B bila berulang, perlu matriksektomi, atau pada DM dengan infeksi dalam.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Dermatitis dishidrotik (pomfoliks)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Eksim berulang di telapak tangan/kaki dan sisi jari berupa vesikel dalam ('sago'), dipicu stres, keringat, panas, alergi kontak (nikel), infeksi jamur di tempat lain (reaksi id), atopi.",
+"px": [
+"Vesikel kecil dalam, sangat gatal, di sisi jari, telapak tangan/kaki",
+"Deskuamasi saat menyembuh, fisura nyeri",
+"Cari tinea pedis (reaksi id), riwayat atopi/kontak"
+],
+"pj": "Klinis; KOH bila curiga jamur.",
+"pp": [
+"Kompres dingin/larutan Burow untuk vesikel basah",
+"Steroid topikal potensi kuat jangka pendek",
+"Emolien, hindari sabun keras & pemicu",
+"Antihistamin sedatif malam untuk gatal",
+"Obati tinea bila ada; antibiotik bila infeksi sekunder",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE bila berat, berulang, atau gagal terapi.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Xerosis kutis (kulit kering)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Lapisan lipid stratum korneum berkurang (usia lanjut, mandi air panas/sabun keras, udara kering/AC, atopi, hipotiroid, PGK, DM, obat diuretik/retinoid) → kehilangan air transepidermal → kulit kering, bersisik, gatal; garukan → eksim asteatotik (craquelé).",
+"px": [
+"Kulit kering, kasar, bersisik halus terutama tungkai",
+"Gatal (pruritus senilis), retak seperti pecahan porselen",
+"Cari penyebab sistemik: hipotiroid, PGK, DM, kolestasis"
+],
+"pj": "Sesuai curiga: GD, ureum-kreatinin, TSH, fungsi hati.",
+"pp": [
+"Mandi singkat air hangat (bukan panas), sabun lembut/syndet",
+"Emolien (urea 5–10%, petrolatum) segera setelah mandi 2x/hari",
+"Eksim asteatotik: steroid topikal potensi rendah–sedang singkat",
+"Antihistamin sedatif malam bila gatal mengganggu tidur",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.DVE bila berat/eritroderma; Sp.PD bila penyakit sistemik.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Klavus & kalus",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Hiperkeratosis reaktif akibat tekanan/gesekan berulang di atas tonjolan tulang (sepatu sempit, deformitas kaki, cara berjalan). Kalus: penebalan difus tidak nyeri. Klavus (mata ikan): inti keratin kerucut menekan ke dalam → nyeri saat ditekan.",
+"px": [
+"Kalus: plak kuning tebal di telapak/tumit",
+"Klavus: lesi kecil berinti, nyeri tekan langsung (bedakan veruka: nyeri saat dicubit lateral, titik hitam)",
+"DM/neuropati: risiko ulkus di bawah kalus → cek sensasi, nadi"
+],
+"pj": "Klinis.",
+"pp": [
+"Kurangi tekanan: sepatu longgar, bantalan/donat, ortotik",
+"Keratolitik: asam salisilat 10–40% (plester) atau urea 20–40%",
+"Pengikisan (paring) dengan skalpel setelah direndam",
+"Pada DM: perawatan kaki oleh tenaga terlatih, jangan pakai keratolitik kuat sendiri",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE/Sp.OT bila berulang dengan deformitas; pasien DM dengan ulkus → Sp.PD/Sp.B.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Rosasea",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Inflamasi kronik kulit wajah sentral: disregulasi imun bawaan, vaskular hiperreaktif, peran tungau Demodex. Pemicu: panas, matahari, alkohol, makanan pedas, minuman panas, stres, steroid topikal. Sering disertai blefaritis/mata kering (rosasea okular).",
+"px": [
+"Kemerahan persisten (pipi, hidung, dahi, dagu), flushing, telangiektasis",
+"Papul & pustul TANPA komedo (beda akne)",
+"Rinofima (hidung membesar) pada fase lanjut",
+"Mata: iritasi, blefaritis, kalazion berulang"
+],
+"pj": "Klinis.",
+"pp": [
+"Hindari pemicu, tabir surya, pembersih lembut",
+"JANGAN steroid topikal pada wajah (memperburuk/rosasea steroid)",
+"Papulopustular: metronidazol topikal, asam azelat, atau ivermektin krim; sedang–berat: doksisiklin oral dosis rendah (Sp.DVE)",
+"Okular: higiene kelopak, air mata buatan",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE bila sedang–berat atau rinofima; Sp.M bila keterlibatan mata/kornea.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Vitiligo & alopesia areata",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"kn": "SKD: vitiligo tatalaksana awal dan rujuk; alopesia areata tuntas",
+"pato": "Keduanya autoimun yang dimediasi sel T. Vitiligo: melanosit dihancurkan → makula depigmentasi. Alopesia areata: folikel rambut anagen diserang → rambut rontok berbatas tegas tanpa jaringan parut. Sering berkaitan penyakit autoimun lain (tiroid, DM1, anemia pernisiosa).",
+"px": [
+"Vitiligo: makula putih susu (depigmentasi total) batas tegas, simetris, lampu Wood menyala terang; Koebner",
+"Alopesia areata: bercak botak bulat licin tanpa sisik/radang, rambut 'tanda seru' di tepi; kuku pitting",
+"Bedakan: panu, kusta (vitiligo tidak mati rasa), tinea kapitis (bersisik), trikotilomania"
+],
+"pj": "Klinis; TSH bila ada gejala tiroid.",
+"pp": [
+"Vitiligo: steroid topikal potensi sedang–kuat atau inhibitor kalsineurin (wajah), tabir surya; fototerapi NB-UVB (Sp.DVE)",
+"Alopesia areata terbatas: steroid topikal potensi kuat atau injeksi intralesi (Sp.DVE); sering tumbuh kembali spontan",
+"Dukungan psikologis",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE (poli) untuk vitiligo luas/progresif dan alopesia luas (totalis/universalis).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Lipoma",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "T",
+"pato": "Tumor jinak jaringan lemak matur, berkapsul, tumbuh lambat di subkutan. Umumnya tidak berbahaya; tanda curiga liposarkoma: >5 cm, keras, terfiksir, tumbuh cepat, di bawah fasia, nyeri.",
+"px": [
+"Benjolan lunak, kenyal, mudah digerakkan, tidak nyeri, batas tegas",
+"Ukur diameter, konsistensi, mobilitas, kedalaman",
+"Tanda curiga ganas: >5 cm, keras, terfiksir, cepat membesar"
+],
+"pj": "Klinis; USG bila ragu; MRI bila curiga ganas/dalam.",
+"pp": [
+"Observasi bila kecil & tanpa keluhan",
+"Eksisi bila mengganggu, nyeri, kosmetik, atau ragu diagnosis",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.B (elektif) untuk eksisi; segera/onkologi bila tanda curiga liposarkoma.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Limfadenitis",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "T",
+"pato": "Peradangan kelenjar getah bening akibat infeksi di daerah drainasenya (faring, gigi, kulit) oleh bakteri (S. aureus, streptokokus) → kelenjar membesar nyeri, dapat abses. Kronik tidak nyeri: TB (skrofula), toksoplasma, HIV, keganasan (limfoma, metastasis).",
+"px": [
+"KGB membesar, nyeri tekan, hangat, kemerahan (bakteri akut); fluktuasi = abses",
+"Cari sumber infeksi di daerah drainase",
+"Tanda curiga TB/ganas: >2 cm, keras, terfiksir, tidak nyeri, >4–6 minggu, supraklavikula, demam-keringat malam-BB turun",
+"Hepatosplenomegali, limfadenopati generalisata"
+],
+"pj": "DL, LED/CRP; USG (abses); bila kronik: rontgen toraks, tes TB, HIV, biopsi/FNAB.",
+"pp": [
+"Akut bakteri: antibiotik anti-stafilokokus/streptokokus (amoksisilin-klavulanat atau sefaleksin; dosis lihat tab Obat) 10 hari, kompres hangat, analgetik",
+"Abses: insisi drainase/aspirasi",
+"Evaluasi ulang 2 minggu: tidak mengecil → biopsi",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.B bila abses atau perlu biopsi; Sp.A/Sp.PD bila curiga TB, keganasan, atau sistemik.",
+"ref": "Belum dicocokkan (sekunder)"
 }
 ]);

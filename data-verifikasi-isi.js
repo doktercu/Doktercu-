@@ -855,5 +855,17 @@ window.VER_ISI = {
 "Xeroftalmia (defisiensi vitamin A)": [
 "pato+px",
 "MSD Vitamin A Deficiency (2026)"
+],
+"Neuralgia pascaherpetik": [
+"px+rj",
+"MSD Herpes Zoster (2026)"
+],
+"Folikulitis": [
+"pato+px+rj",
+"MSD Folliculitis (2026)"
+],
+"Frambusia (yaws)": [
+"pato+px",
+"MSD Yaws"
 ]
 };

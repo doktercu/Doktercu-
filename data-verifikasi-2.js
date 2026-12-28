@@ -519,5 +519,17 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Xeroftalmia (defisiensi vitamin A)": [
 "dosis per usia hari 1, 2, 14 (dari regimen campak), batas 10.000 IU hamil",
 "MSD (2026)"
+],
+"Neuralgia pascaherpetik": [
+"gabapentin/pregabalin, TCA, kapsaisin/lidokain, opioid, vaksin; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Folikulitis": [
+"mupirosin/klindamisin topikal, BPO 5%, sefaleksin 5–10 hari",
+"MSD (2026)"
+],
+"Frambusia (yaws)": [
+"azitromisin 30 mg/kg maks 2 g, benzatin penisilin, doksisiklin, obati kontak",
+"MSD"
 ]
 });
