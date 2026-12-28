@@ -3776,5 +3776,222 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.KJ (poli; Sp.KJ anak/remaja bila tersedia); segera bila agresi berat atau ide bunuh diri.",
 "ref": "Belum dicocokkan (sekunder: ICD-11)"
+},
+{
+"n": "Strongiloidiasis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Larva Strongyloides stercoralis menembus kulit (tanah), ke paru, tertelan, dewasa di usus halus. AUTOINFEKSI membuat infeksi bertahan puluhan tahun tanpa gejala. Bila imun ditekan (KORTIKOSTEROID, biologik, transplantasi, HTLV-1) → hiperinfeksi/diseminasi: larva menembus usus dan membawa bakteri gram negatif → sepsis & meningitis gram negatif, sering fatal.",
+"px": [
+"Sering asimtomatik; nyeri perut, diare, batuk/mengi, urtikaria",
+"Larva currens: ruam linear bergerak cepat (sampai 10 cm/jam) mulai perianal",
+"Eosinofilia tanpa sebab jelas",
+"Pasien steroid/imunosupresi dengan sepsis gram negatif, meningitis, sesak + infiltrat paru → curiga hiperinfeksi"
+],
+"pj": "Feses berulang (3–7 sampel), serologi; DL (eosinofilia, sering HILANG saat hiperinfeksi); sputum/BAL pada hiperinfeksi.",
+"pp": [
+"Ivermektin = pilihan utama (albendazol alternatif); hiperinfeksi: ivermektin 200 mcg/kg 1x/hari sampai sputum & feses negatif 2 minggu",
+"Hiperinfeksi: + antibiotik spektrum luas untuk gram negatif, kurangi imunosupresi",
+"Skrining/terapi empiris sebelum steroid jangka panjang pada orang dari daerah endemis (termasuk Indonesia)",
+"Ulang feses 2–4 minggu pasca-terapi"
+],
+"rj": "Konsul Sp.PD-KPTI SEGERA bila curiga hiperinfeksi (ICU bila sepsis); kasus ringan tidak perlu konsul.",
+"ref": "MSD Manual Strongyloidiasis (Apr 2025)"
+},
+{
+"n": "Irritable bowel syndrome (IBS)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Gangguan interaksi otak-usus: hipersensitivitas viseral, motilitas berubah (lambat → konstipasi, cepat → diare), inflamasi mukosa ringan & perubahan mikrobiota; sebagian muncul setelah gastroenteritis (6–17%). FODMAP memicu gas & sekresi. Faktor psikososial memperberat.",
+"px": [
+"Nyeri perut ≥1 hari/minggu dalam 3 bulan + ≥2 dari: terkait BAB, perubahan frekuensi, perubahan konsistensi (kriteria Rome)",
+"Subtipe: IBS-C, IBS-D, campuran",
+"RED FLAG (perlu evaluasi lain): usia ≥50, BB turun, darah per rektum, anemia besi, diare malam, riwayat keluarga kanker kolon/IBD/celiac",
+"Di IGD: singkirkan abdomen akut, obstruksi, kolitis"
+],
+"pj": "DL, CRP, fungsi hati; IBS-D: kalprotektin feses; IBS-C: TSH, kalsium; kolonoskopi bila >45 tahun atau red flag.",
+"pp": [
+"Edukasi & reassurance; makan teratur porsi wajar, kurangi kafein & makanan pembentuk gas; diet rendah FODMAP",
+"Serat larut (psyllium); hindari serat berlebihan",
+"Nyeri: antispasmodik (hiosin, minyak peppermint)",
+"IBS-D: loperamid titrasi; IBS-C: PEG/laksatif osmotik",
+"TCA dosis sangat rendah (nortriptilin) untuk nyeri kronik; CBT"
+],
+"rj": "Konsul Sp.PD-KGEH bila red flag, tidak respons, atau perlu kolonoskopi.",
+"ref": "MSD Manual Irritable Bowel Syndrome (Agu 2026)"
+},
+{
+"n": "Miringitis bulosa",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Peradangan membran timpani dengan vesikel/bula, sering menyertai OMA; penyebab virus, bakteri (S. pneumoniae), atau mikoplasma.",
+"px": [
+"Nyeri telinga mendadak hebat 24–48 jam",
+"Otoskopi: bula/vesikel di MT, kadang hemoragik; efusi bila bersama OMA",
+"Gangguan dengar & demam → curiga bakteri"
+],
+"pj": "Klinis.",
+"pp": [
+"Tangani seperti OMA: antibiotik oral efektif untuk OMA (dosis lihat kartu OMA/tab Obat)",
+"Tetes telinga antibiotik + steroid (siprofloksasin-deksametason)",
+"Analgetik adekuat; nyeri berat menetap → bula dipecah (Sp.THT)",
+"Jaga telinga kering"
+],
+"rj": "Konsul Sp.THT-BKL bila nyeri berat menetap, tuli, atau vertigo.",
+"ref": "MSD Manual Myringitis (Jun 2026)"
+},
+{
+"n": "Otosklerosis & presbiakusis",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Otosklerosis: remodeling tulang abnormal di kapsul labirin yang memfiksasi stapes (familial, wanita muda, memburuk saat hamil) → tuli KONDUKTIF progresif. Presbiakusis: degenerasi sel rambut koklea & saraf akibat usia + paparan bising → tuli SENSORINEURAL bilateral simetris, frekuensi tinggi dulu, sulit memahami bicara di keramaian.",
+"px": [
+"Otosklerosis: tuli progresif usia 20–40, MT normal, Rinne negatif, Weber ke telinga sakit; tinitus",
+"Presbiakusis: lansia, bilateral simetris, Rinne positif, Weber di tengah",
+"Asimetris/mendadak → bukan presbiakusis (lihat tuli mendadak; curiga schwannoma)"
+],
+"pj": "Audiometri nada murni & timpanometri (poli THT).",
+"pp": [
+"Otosklerosis: alat bantu dengar atau stapedektomi (Sp.THT)",
+"Presbiakusis: alat bantu dengar, strategi komunikasi (bicara jelas di hadapan pasien, kurangi bising); implan koklea bila berat",
+"Lindungi dari bising; tinjau obat ototoksik",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.THT-BKL (poli) untuk audiometri & alat bantu dengar; segera bila mendadak/asimetris.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Rinitis vasomotor (rinitis nonalergi)",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Hiperreaktivitas saraf otonom mukosa hidung (dominasi parasimpatis) terhadap pemicu nonalergi: perubahan suhu/kelembapan, bau menyengat, asap, alkohol, makanan pedas (rinitis gustatori). Bentuk lain: rinitis medikamentosa (pemakaian dekongestan semprot >3–5 hari → rebound), hormonal (hamil), obat (antihipertensi).",
+"px": [
+"Hidung tersumbat bergantian, rinore encer, postnasal drip; bersin & gatal minimal",
+"Pemicu nonalergi; riwayat atopi negatif",
+"Mukosa konka edema/merah (medikamentosa: merah, hipertrofi)",
+"Tanyakan pemakaian dekongestan semprot"
+],
+"pj": "Klinis; tes alergi negatif (bila dilakukan).",
+"pp": [
+"Hindari pemicu; irigasi salin",
+"Kortikosteroid nasal dan/atau antihistamin nasal (azelastin)",
+"Rinore dominan: ipratropium nasal",
+"Rinitis medikamentosa: hentikan dekongestan semprot (ganti steroid nasal)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.THT-BKL bila gagal terapi, sumbatan unilateral menetap, atau curiga polip/tumor.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Vocal cord dysfunction akut (obstruksi laring induksi)",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Pita suara menutup paradoks saat INSPIRASI (bukan ekspirasi seperti asma) → obstruksi saluran napas atas fungsional; pemicu: olahraga, iritan, refluks, stres/cemas. Sering salah didiagnosis sebagai asma berat yang tidak respons bronkodilator.",
+"px": [
+"Sesak mendadak, stridor/mengi INSPIRASI terdengar di leher, rasa tercekik di tenggorok",
+"SpO2 biasanya normal, tidak sesuai beratnya keluhan",
+"Tidak respons bronkodilator/steroid",
+"Singkirkan dulu: anafilaksis/angioedema, benda asing, epiglotitis, asma berat"
+],
+"pj": "SpO2, AGD bila perlu; laringoskopi saat serangan (gerak paradoks) oleh Sp.THT; spirometri (loop inspirasi terpotong).",
+"pp": [
+"Singkirkan penyebab mengancam nyawa terlebih dahulu",
+"Tenangkan; teknik napas (napas lewat hidung/bibir mengerucut, 'panting')",
+"Heliox atau CPAP pada serangan berat (bila tersedia)",
+"Hindari intubasi/eskalasi terapi asma yang tidak perlu",
+"Obati pemicu (refluks, rinitis); terapi wicara",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.THT-BKL (laringoskopi) dan Sp.P bila diagnosis ragu dengan asma; segera bila tidak dapat menyingkirkan obstruksi organik.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Laserasi kelopak mata",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"pato": "Robekan kelopak akibat trauma tajam/tumpul atau gigitan. Struktur kritis: tepi kelopak (margin) dan kanalikuli lakrimal di medial (laserasi medial bisa memutus saluran air mata). Laserasi kelopak dapat menyertai trauma bola mata tersembunyi (ruptur/benda asing intraokular).",
+"px": [
+"PERIKSA BOLA MATA DULU: visus, pupil (bentuk tetes air mata), perdarahan, prolaps jaringan, Seidel (ruptur globe)",
+"Lokasi: melibatkan margin kelopak? medial (kanalikulus)? lemak orbita keluar (septum robek)? levator (ptosis)?",
+"Benda asing, gigitan, luka kotor"
+],
+"pj": "CT orbita bila curiga benda asing/fraktur/ruptur globe.",
+"pp": [
+"Curiga ruptur globe: JANGAN tekan mata, pasang pelindung (shield), puasa, antiemetik, konsul segera",
+"Laserasi superfisial kecil tanpa margin/kanalikulus: irigasi & jahit sederhana (benang halus) atau perekat",
+"Profilaksis tetanus; antibiotik bila gigitan/luka kotor",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.M bila melibatkan margin kelopak, kanalikulus lakrimal (medial), levator, lemak orbita, kehilangan jaringan, atau curiga trauma bola mata (segera).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Dakrioadenitis & dakriosistitis",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"pato": "Dakrioadenitis: radang kelenjar lakrimal (superolateral kelopak atas), akut oleh virus (mumps, EBV) atau bakteri (S. aureus). Dakriosistitis: infeksi kantong lakrimal (medial bawah) akibat sumbatan duktus nasolakrimal. Keduanya bisa meluas ke selulitis orbita.",
+"px": [
+"Dakrioadenitis: bengkak-nyeri sepertiga lateral kelopak atas (S-shaped ptosis), kemosis",
+"Dakriosistitis: bengkak merah nyeri di kantus medial bawah, pus keluar saat ditekan, epifora",
+"Tanda selulitis orbita (darurat): proptosis, nyeri gerak bola mata, oftalmoplegia, visus turun, demam"
+],
+"pj": "Klinis; CT orbita bila curiga selulitis orbita/abses.",
+"pp": [
+"Kompres hangat, analgetik",
+"Bakteri: antibiotik oral anti-stafilokokus (amoksisilin-klavulanat/sefaleksin; dosis lihat tab Obat)",
+"Virus: suportif",
+"Selulitis orbita: rawat, antibiotik IV, konsul segera",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.M; SEGERA bila tanda selulitis orbita atau abses; dakriosistitis berulang → Sp.M untuk DCR.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Presbiopia",
+"s": "Mata",
+"k": "-",
+"k26": "T",
+"pato": "Lensa mata makin kaku dan otot siliaris melemah seiring usia (mulai ±40 tahun) → daya akomodasi berkurang → sulit melihat dekat.",
+"px": [
+"Usia ≥40, sulit membaca dekat, menjauhkan bacaan, lelah mata saat membaca",
+"Visus jauh dapat normal",
+"Bedakan: penurunan visus mendadak/nyeri/merah → bukan presbiopia"
+],
+"pj": "Visus jauh & dekat (Jaeger), koreksi addisi.",
+"pp": [
+"Kacamata baca (addisi sesuai usia, ±+1,00 D pada 40 th hingga ±+3,00 D pada 60 th, sekunder)",
+"Pencahayaan cukup",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.M bila disertai penurunan visus jauh, katarak, glaukoma, atau DM (skrining retina).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Glositis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Radang lidah: atrofi papil akibat defisiensi besi, B12, folat, riboflavin, niasin; infeksi (kandida, sifilis), iritasi, alergi, xerostomia; glositis geografik (idiopatik, jinak). Lidah licin merah nyeri sering merupakan tanda penyakit sistemik.",
+"px": [
+"Lidah merah licin (atrofi papil), nyeri/panas",
+"Plak putih yang bisa dikerok (kandida), ulkus",
+"Anemia, keilitis angularis, neuropati (B12)"
+],
+"pj": "DL, besi/feritin, B12, folat; KOH bila curiga kandida.",
+"pp": [
+"Obati penyebab: suplemen besi/B12/folat, antijamur topikal (nistatin) bila kandida",
+"Hindari iritan (pedas, alkohol, rokok); kumur salin",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PM/Sp.PD bila ulkus >2 minggu (curiga keganasan), defisiensi berat, atau penyakit sistemik.",
+"ref": "Belum dicocokkan (sekunder)"
 }
 ]);

@@ -875,5 +875,17 @@ window.VER_ISI = {
 "Tremor (esensial vs Parkinson vs fisiologis)": [
 "pato+px+rj",
 "MSD Tremor (2026)"
+],
+"Strongiloidiasis": [
+"pato+px+rj",
+"MSD Strongyloidiasis (2025)"
+],
+"Irritable bowel syndrome (IBS)": [
+"pato+px+rj",
+"MSD IBS (2026)"
+],
+"Miringitis bulosa": [
+"pato+px+rj",
+"MSD Myringitis (2026)"
 ]
 };

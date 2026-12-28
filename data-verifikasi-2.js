@@ -539,5 +539,17 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Tremor (esensial vs Parkinson vs fisiologis)": [
 "propranolol/primidon lini pertama, topiramat/gabapentin; dosis tidak tercantum",
 "MSD (2026)"
+],
+"Strongiloidiasis": [
+"ivermektin pilihan, hiperinfeksi 200 mcg/kg/hari sampai negatif 2 minggu, skrining sebelum steroid",
+"MSD (2025)"
+],
+"Irritable bowel syndrome (IBS)": [
+"diet, serat, antispasmodik, loperamid, PEG, TCA dosis rendah",
+"MSD (2026)"
+],
+"Miringitis bulosa": [
+"antibiotik seperti OMA, tetes siprofloksasin-deksametason, pecah bula",
+"MSD (2026)"
 ]
 });

@@ -659,5 +659,45 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Adiksi game/internet": {
 "sp": "Sp.KJ",
 "ks": "Kontrol poli Sp.KJ (tidak gawat)."
+},
+"Strongiloidiasis": {
+"sp": "Tidak perlu (Sp.PD segera bila hiperinfeksi)",
+"ks": "Ringan: tidak perlu; hiperinfeksi: konsul Sp.PD segera/ICU."
+},
+"Irritable bowel syndrome (IBS)": {
+"sp": "Sp.PD (poli)",
+"ks": "Kontrol poli Sp.PD (tidak gawat)."
+},
+"Miringitis bulosa": {
+"sp": "Tidak perlu (Sp.THT bila berat)",
+"ks": "Tidak perlu konsul; poli Sp.THT bila berat."
+},
+"Otosklerosis & presbiakusis": {
+"sp": "Sp.THT-BKL (poli)",
+"ks": "Kontrol poli Sp.THT-BKL."
+},
+"Rinitis vasomotor (rinitis nonalergi)": {
+"sp": "Tidak perlu (Sp.THT bila gagal)",
+"ks": "Tidak perlu konsul."
+},
+"Vocal cord dysfunction akut (obstruksi laring induksi)": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul Sp.THT-BKL; segera bila ragu obstruksi organik."
+},
+"Laserasi kelopak mata": {
+"sp": "Sp.M",
+"ks": "Konsul Sp.M (segera bila curiga ruptur bola mata)."
+},
+"Dakrioadenitis & dakriosistitis": {
+"sp": "Sp.M",
+"ks": "Konsul Sp.M; segera bila selulitis orbita."
+},
+"Presbiopia": {
+"sp": "Tidak perlu",
+"ks": "Tidak perlu konsul."
+},
+"Glositis": {
+"sp": "Tidak perlu (Sp.PM bila ulkus menetap)",
+"ks": "Tidak perlu konsul."
 }
 });
