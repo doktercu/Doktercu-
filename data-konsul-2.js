@@ -355,5 +355,61 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Hipertiroid (tirotoksikosis tanpa krisis)": {
 "sp": "Sp.PD",
 "ks": "Konsul Sp.PD; segera bila krisis tiroid, FA dengan gagal jantung, hamil, atau oftalmopati aktif."
+},
+"Diabetes melitus tipe 2 (hiperglikemia tanpa krisis)": {
+"sp": "Sp.PD",
+"ks": "Konsul Sp.PD (rawat) bila krisis hiperglikemik, infeksi berat, atau hipoglikemia sulfonilurea; selain itu kontrol poli Sp.PD."
+},
+"Dislipidemia": {
+"sp": "Sp.PD",
+"ks": "Kontrol poli Sp.PD; rawat bila pankreatitis hipertrigliseridemia."
+},
+"Malnutrisi energi-protein / gizi buruk anak": {
+"sp": "Sp.A",
+"ks": "Konsul Sp.A (rawat) bila ada komplikasi/edema/anoreksia; segera bila syok, hipoglikemia, hipotermia."
+},
+"Osteoartritis": {
+"sp": "Sp.OT",
+"ks": "Kontrol poli Sp.OT/Sp.KFR bila derajat berat atau gagal terapi konservatif."
+},
+"Osteomielitis": {
+"sp": "Sp.OT",
+"ks": "Konsul Sp.OT + Sp.PD/Sp.A (rawat inap); segera bila defisit neurologis/sepsis."
+},
+"Ruptur ligamen lutut (ACL/MCL) & cedera meniskus": {
+"sp": "Sp.OT",
+"ks": "Konsul Sp.OT (rawat jalan/elektif) bila tidak stabil; segera + Sp.BTKV bila curiga cedera vaskular."
+},
+"Ulkus tungkai (vena/stasis)": {
+"sp": "Sp.BTKV / Sp.B",
+"ks": "Kontrol poli Sp.B/Sp.BTKV; rawat bila selulitis luas atau iskemia."
+},
+"Otitis media serosa (efusi)": {
+"sp": "Sp.THT-BKL",
+"ks": "Kontrol poli Sp.THT-BKL (tidak gawat)."
+},
+"Laringitis akut": {
+"sp": "Sp.THT-BKL",
+"ks": "Segera bila obstruksi jalan napas; kontrol poli bila serak menetap."
+},
+"Prolaps rektum": {
+"sp": "Sp.B",
+"ks": "Konsul Sp.B segera bila irreducible/iskemia; elektif bila dewasa."
+},
+"Divertikulitis": {
+"sp": "Sp.B",
+"ks": "Konsul Sp.B segera bila perforasi/peritonitis; rawat (Sp.PD/Sp.B) bila kompleks."
+},
+"Kolitis (kolitis ulseratif & kolitis berat)": {
+"sp": "Sp.PD",
+"ks": "Konsul Sp.PD (rawat) bila berat; segera Sp.B bila dilatasi toksik/perforasi/perdarahan masif."
+},
+"Refluks gastroesofagus (GERD)": {
+"sp": "Sp.PD",
+"ks": "Kontrol poli Sp.PD bila alarm/gagal terapi; segera bila perdarahan."
+},
+"Fimosis & parafimosis": {
+"sp": "Sp.U",
+"ks": "Konsul Sp.U segera bila parafimosis tidak tereduksi; elektif untuk sirkumsisi."
 }
 });

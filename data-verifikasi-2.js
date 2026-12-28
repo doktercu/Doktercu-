@@ -355,5 +355,53 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Hipertiroid (tirotoksikosis tanpa krisis)": [
 "dosis metimazol, PTU, beta-bloker, agranulositosis",
 "MSD (2026)"
+],
+"Diabetes melitus tipe 2 (hiperglikemia tanpa krisis)": [
+"kontraindikasi metformin, risiko hipoglikemia sulfonilurea, insulin U/kg, SGLT2i/GLP-1 RA; dosis awal metformin & insulin basal belum dicocokkan (sekunder)",
+"MSD (2026)"
+],
+"Dislipidemia": [
+"dosis statin intensitas tinggi/sedang, target LDL, ezetimib, efek samping",
+"MSD (2026)"
+],
+"Osteoartritis": [
+"urutan terapi: nonfarmakologi, OAINS topikal/oral, parasetamol, duloksetin, steroid intraartikular, hindari opioid",
+"MSD (2026)"
+],
+"Osteomielitis": [
+"antibiotik empiris dewasa akut & kronik, durasi 4–6 minggu, kultur sebelum antibiotik",
+"MSD (2026)"
+],
+"Ruptur ligamen lutut (ACL/MCL) & cedera meniskus": [
+"PRICE, imobilisasi sampai ortopedi, aspirasi efusi, Ottawa knee rules",
+"MSD (2026)"
+],
+"Ulkus tungkai (vena/stasis)": [
+"elevasi, kompresi, balutan, steroid topikal, antibiotik hanya bila selulitis; nilai ABI belum dicocokkan",
+"MSD (2025)"
+],
+"Otitis media serosa (efusi)": [
+"observasi, antibiotik/dekongestan tidak rutin, pipa ventilasi >3 bulan",
+"MSD"
+],
+"Prolaps rektum": [
+"anak konservatif, dewasa operasi; reduksi manual & pelunak feses belum dicocokkan (tidak disebut sumber)",
+"MSD (2025)"
+],
+"Divertikulitis": [
+"rawat jalan tanpa antibiotik rutin, pilihan antibiotik oral 7–10 hari, kriteria rawat, drainase abses >3–4 cm, kolonoskopi",
+"MSD (2026)"
+],
+"Kolitis (kolitis ulseratif & kolitis berat)": [
+"kriteria berat, hindari antidiare, tatalaksana fulminan & antibiotik, bedah bila gagal 24–48 jam; dosis steroid IV & mesalamin tidak tercantum",
+"MSD"
+],
+"Refluks gastroesofagus (GERD)": [
+"gaya hidup, dosis PPI 30 menit sebelum makan, H2RA, metoklopramid 10 mg; lama 8 minggu tidak tercantum",
+"MSD (2026)"
+],
+"Fimosis & parafimosis": [
+"betametason 0,05% 2–3x/hari 3 bulan, peregangan, sirkumsisi, reduksi manual & insisi dorsal",
+"MSD (2026)"
 ]
 });

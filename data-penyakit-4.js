@@ -2014,5 +2014,337 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.PD (KEMD) untuk penegakan & terapi definitif; segera bila krisis tiroid, FA dengan gagal jantung, hamil, atau oftalmopati aktif (bersama Sp.M).",
 "ref": "MSD Manual Hyperthyroidism (Jan 2026)"
+},
+{
+"n": "Diabetes melitus tipe 2 (hiperglikemia tanpa krisis)",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Resistensi insulin (otot, hati, jaringan lemak; terkait obesitas viseral) ditambah kegagalan progresif sel beta pankreas → produksi glukosa hati tidak tertekan dan ambilan glukosa perifer turun → hiperglikemia kronik. Glukosa >ambang ginjal (±180 mg/dL) → glukosuria, diuresis osmotik (poliuria, polidipsia), lalu dehidrasi. Hiperglikemia lama merusak mikrovaskular (retina, ginjal, saraf) dan makrovaskular (jantung, otak, perifer).",
+"px": [
+"Poliuria, polidipsia, polifagia, BB turun, lemas, infeksi berulang (ISK, kandidosis, luka lama sembuh)",
+"Cari tanda KRISIS dulu: dehidrasi berat, napas Kussmaul/bau keton (KAD), penurunan kesadaran & osmolalitas tinggi (HHS)",
+"Tanda vital, IMT, lingkar perut, kaki diabetik (ulkus, sensasi monofilamen, nadi dorsalis pedis)",
+"Diagnosis: GDP ≥126, GD2PP/TTGO ≥200, HbA1c ≥6,5%, atau GDS ≥200 + gejala klasik"
+],
+"pj": "GDS/GDP, HbA1c, keton urin/darah, elektrolit, ureum-kreatinin (eGFR), urinalisis; EKG bila usia/faktor risiko.",
+"pp": [
+"Singkirkan KAD/HHS (keton, pH, osmolalitas); bila ada → protokol krisis",
+"Hiperglikemia tanpa krisis dan pasien makan-minum baik: tidak perlu menurunkan gula cepat di IGD; hidrasi oral, obati pencetus (infeksi)",
+"Metformin lini pertama: mulai 500 mg 1–2x/hari bersama makan, naikkan bertahap (maks ±2000 mg/hari) (sekunder: label obat); JANGAN bila eGFR <30, hipoksia, dehidrasi, sepsis, sebelum kontras/operasi",
+"Sulfonilurea (glimepirid/gliklazid): risiko hipoglikemia berkepanjangan (berhari-hari) pada lansia >65 th, gangguan ginjal/hati; glibenklamid paling berisiko",
+"Insulin bila gejala katabolik berat, HbA1c sangat tinggi, atau gagal oral: basal mulai ±0,1–0,2 U/kg/hari (sekunder); kebutuhan sebagian DM2 bisa >2 U/kg/hari",
+"SGLT2i (dapagliflozin/empagliflozin) bermanfaat bila gagal jantung/PGK; GLP-1 RA bila ASCVD/obesitas",
+"Edukasi diet, aktivitas, tanda hipoglikemia; kontrol poli"
+],
+"rj": "Konsul Sp.PD bila curiga KAD/HHS, GDS >400–500 dengan dehidrasi, infeksi berat (kaki diabetik), hipoglikemia akibat sulfonilurea, atau gula tak terkendali yang perlu insulin; tanpa itu kontrol poli Sp.PD.",
+"ref": "MSD Manual: Medications for Diabetes Mellitus Treatment (2026); dosis metformin awal dari label obat (sekunder); PERKENI 2021"
+},
+{
+"n": "Dislipidemia",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Kenaikan LDL-C, trigliserida (TG), atau HDL-C rendah akibat genetik (mis. hiperkolesterolemia familial) atau sekunder (diet, obesitas, DM, hipotiroid, sindrom nefrotik, obat, alkohol). LDL masuk ke dinding arteri, teroksidasi, difagosit makrofag → sel busa → plak aterosklerosis → PJK, stroke, PAD. TG sangat tinggi (>500 mg/dL) dapat memicu pankreatitis akut.",
+"px": [
+"Sering tanpa gejala; ditemukan saat skrining",
+"Xantoma tendon, xantelasma, arkus kornea usia muda (curiga familial)",
+"Xantoma eruptif & nyeri perut (TG sangat tinggi → curiga pankreatitis)",
+"Nilai faktor risiko: TD, IMT, DM, merokok, riwayat keluarga PJK dini"
+],
+"pj": "Profil lipid (puasa bila TG tinggi), GD/HbA1c, TSH, fungsi hati, kreatinin, urinalisis (protein); lipase bila nyeri perut + TG tinggi.",
+"pp": [
+"Tidak gawat: bukan untuk dikejar di IGD kecuali TG sangat tinggi + pankreatitis",
+"Gaya hidup: diet rendah lemak jenuh, aktivitas, turun BB, stop rokok & alkohol",
+"Statin intensitas TINGGI (LDL turun ≥50%): atorvastatin 40–80 mg atau rosuvastatin 20–40 mg 1x/hari",
+"Statin intensitas SEDANG (turun 30–<50%): atorvastatin 10–20 mg, simvastatin 20–40 mg, rosuvastatin 5–10 mg 1x/hari",
+"Target LDL <70 mg/dL; <55 mg/dL bila risiko sangat tinggi/PGK ≥3",
+"Ezetimib bila target tak tercapai dengan statin maksimal atau intoleran statin",
+"Statin kontraindikasi hamil & menyusui; keluhan otot ±10% (risiko naik dengan makrolida, azol, gemfibrozil)"
+],
+"rj": "Konsul Sp.PD (atau Sp.JP bila ada PJK) bila TG sangat tinggi dengan pankreatitis, curiga hiperkolesterolemia familial, atau target tak tercapai; umumnya kontrol poli.",
+"ref": "MSD Manual Dyslipidemia (Okt 2026)"
+},
+{
+"n": "Malnutrisi energi-protein / gizi buruk anak",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Asupan energi dan protein kurang (± infeksi berulang, diare, kemiskinan) → tubuh memakai cadangan lemak lalu otot (marasmus: sangat kurus). Kwashiorkor: defisit protein relatif + stres oksidatif → albumin turun, edema, perlemakan hati, kulit/rambut berubah. Cadangan glikogen sedikit dan termoregulasi buruk → mudah HIPOGLIKEMIA dan HIPOTERMIA; imunitas turun → infeksi tanpa tanda khas; jantung lemah dan elektrolit kacau (K, Mg rendah) → mudah gagal jantung bila cairan/makanan terlalu cepat (refeeding).",
+"px": [
+"BB/TB (atau BB/PB) < -3 SD, LiLA <11,5 cm (6–59 bulan), atau edema bilateral pitting (mulai punggung kaki)",
+"Tanda bahaya: letargi, hipotermia (suhu aksila <35,5 °C), hipoglikemia, syok, dehidrasi, infeksi berat, anemia berat, tidak mau makan",
+"Marasmus: baggy pants, iga gambang, wajah tua; kwashiorkor: edema, moon face, rambut jagung mudah dicabut, crazy pavement dermatosis",
+"Cari infeksi (pneumonia, TB, ISK, diare), xeroftalmia (vit A)"
+],
+"pj": "GDS, DL, elektrolit, albumin, urinalisis, rontgen toraks/uji TB sesuai klinis, HIV sesuai risiko.",
+"pp": [
+"Pakai 10 langkah tatalaksana WHO/Kemenkes; komplikasi → rawat",
+"Hipoglikemia (GD <54 mg/dL): sadar → 50 mL glukosa/sukrosa 10% oral/NGT; tidak sadar → glukosa 10% 5 mL/kg IV, lalu makan tiap 2 jam siang-malam",
+"Hipotermia: hangatkan (kontak kulit/selimut), makan segera",
+"Dehidrasi tanpa syok: JANGAN infus rutin; ReSoMal 5 mL/kg tiap 30 menit selama 2 jam, lalu 5–10 mL/kg/jam (maks 12 jam); awasi napas & nadi (tanda overload)",
+"Syok: cairan IV pelan (sesuai protokol gizi buruk) + konsul segera",
+"Antibiotik rutin semua anak gizi buruk: tanpa komplikasi amoksisilin oral; dengan komplikasi ampisilin 50 mg/kg IV/IM tiap 6 jam ×2 hari lalu amoksisilin oral, + gentamisin 7,5 mg/kg/hari 1x (7 hari)",
+"Fase stabilisasi F-75 (±130 mL/kg/hari, 8–12x makan); lanjut F-100/RUTF bertahap; mikronutrien (vit A, asam folat, zinc, besi setelah fase stabilisasi)",
+"(Seluruh dosis di kartu ini belum dicocokkan ulang dengan pedoman: periksa Pedoman Gizi Buruk Kemenkes/WHO)"
+],
+"rj": "Konsul Sp.A (rawat) untuk semua gizi buruk dengan komplikasi medis, edema, atau tidak mau makan; segera bila syok, hipoglikemia, hipotermia, atau penurunan kesadaran.",
+"ref": "WHO Pocket Book of Hospital Care for Children 2013; Pedoman Pencegahan & Tatalaksana Gizi Buruk pada Balita, Kemenkes 2019 (belum dicocokkan ulang)"
+},
+{
+"n": "Osteoartritis",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "T",
+"kn": "SKD: derajat 1–2 tuntas; derajat 3–4 tatalaksana awal dan rujuk",
+"pato": "Kerusakan kartilago hialin sendi (avaskular, regenerasi buruk) dipicu beban mekanik (obesitas, cedera, malalignment), usia, dan mediator inflamasi sinovium. Kondrosit gagal memperbaiki matriks → kartilago menipis; tulang subkondral sklerosis dan kista, tepi sendi membentuk osteofit; sinovitis ringan → efusi. Nyeri berasal dari tulang subkondral, sinovium, kapsul (kartilago sendiri tidak bersaraf).",
+"px": [
+"Nyeri sendi menopang beban (lutut, panggul, tangan, tulang belakang), memburuk saat aktivitas, membaik saat istirahat",
+"Kaku pagi <30 menit (bedakan RA >1 jam), krepitasi, nyeri tekan garis sendi, efusi lutut, gerak terbatas",
+"Nodus Heberden (DIP) dan Bouchard (PIP)",
+"Sendi merah-panas-bengkak akut + demam → pikirkan artritis septik/gout, bukan OA"
+],
+"pj": "Rontgen sendi menahan beban: penyempitan celah sendi, osteofit, sklerosis & kista subkondral (derajat Kellgren-Lawrence); lab biasanya normal; aspirasi cairan sendi bila curiga septik/kristal.",
+"pp": [
+"Nonfarmakologi = inti: edukasi, turun BB, latihan penguatan otot paha & aerobik, alat bantu (tongkat)",
+"OAINS TOPIKAL lebih dipilih (lutut, tangan)",
+"OAINS oral (termasuk COX-2) untuk nyeri refrakter, durasi sesingkat mungkin + proteksi lambung bila risiko",
+"Parasetamol dapat dicoba, tetapi efek pada nyeri minimal",
+"Duloksetin bila OAINS gagal/kontraindikasi",
+"Injeksi steroid intraartikular: bantuan jangka pendek; jangan sering",
+"Opioid termasuk tramadol umumnya DIHINDARI (manfaat kecil, efek samping besar)"
+],
+"rj": "Konsul Sp.OT bila derajat 3–4 dengan nyeri/disabilitas berat yang gagal terapi (pertimbangan penggantian sendi), atau Sp.PD-KR bila curiga artritis inflamasi; konsul segera bila curiga artritis septik.",
+"ref": "MSD Manual Osteoarthritis (Mei 2026)"
+},
+{
+"n": "Osteomielitis",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"pato": "Infeksi tulang. Kontigu (±80%): dari luka/ulkus/fraktur terbuka, sering polimikroba, khas kaki diabetik dan ulkus dekubitus. Hematogen: anak → metafisis tulang panjang (tibia, femur, humerus) karena aliran lambat di kapiler metafisis; dewasa → vertebra. S. aureus pada ≥50%. Inflamasi menyumbat pembuluh lokal → tulang nekrosis (sekuester) → kuman terlindung dari antibiotik; pus menembus korteks → abses subperiosteal, sinus.",
+"px": [
+"Akut: demam, nyeri tulang terlokalisir, hangat, bengkak, eritema, nyeri tekan; anak tidak mau menggerakkan/menapak (pseudoparalisis)",
+"Vertebra: nyeri punggung menetap, sering tanpa demam; cek defisit neurologis (abses epidural)",
+"Kronik: nyeri hilang-timbul berbulan-bulan, sinus bernanah",
+"Kaki diabetik: luka yang dengan probe menyentuh tulang = sangat mendukung"
+],
+"pj": "DL (leukositosis), LED/CRP (bisa normal), kultur darah, kultur/biopsi tulang; rontgen baru abnormal setelah 2–4 minggu; MRI/CT bila rontgen normal tetapi curiga.",
+"pp": [
+"Ambil kultur darah (dan biopsi bila bisa) SEBELUM antibiotik, kecuali syok/defisit neurologis",
+"Akut empiris IV dewasa: oksasilin/nafsilin 1,5–2 g IV tiap 4 jam (atau vankomisin 1 g IV tiap 12 jam bila MRSA) + seftazidim 2 g IV tiap 8 jam atau sefepim 2 g IV tiap 8–12 jam",
+"Kronik kontigu/diabetik: ampisilin-sulbaktam 3 g IV tiap 6 jam atau piperasilin-tazobaktam 3,375 g IV tiap 6 jam (± vankomisin)",
+"Durasi umumnya 4–6 minggu; bisa beralih oral bioavailabilitas tinggi bila stabil",
+"Imobilisasi, analgetik; debridemen bila nekrosis/abses",
+"Anak: dosis per kg sesuai Sp.A (belum dicocokkan di kartu ini)"
+],
+"rj": "Konsul Sp.OT (debridemen/biopsi) dan Sp.PD (atau Sp.A pada anak) untuk rawat inap antibiotik IV; segera Sp.BS/Sp.OT spine bila vertebra dengan defisit neurologis.",
+"ref": "MSD Manual Osteomyelitis (Okt 2026)"
+},
+{
+"n": "Ruptur ligamen lutut (ACL/MCL) & cedera meniskus",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"pato": "Gaya valgus → MCL, lalu ACL, lalu meniskus medial; gaya varus → LCL/ACL; hiperekstensi atau gaya depan-belakang → ligamen krusiatum; rotasi dengan beban → meniskus. Robekan ACL sering disertai perdarahan intraartikular cepat (hemartrosis dalam jam pertama). Hemartrosis besar + sangat tidak stabil = curiga dislokasi lutut yang sudah tereduksi spontan → risiko cedera arteri poplitea.",
+"px": [
+"Bengkak dan spasme dalam beberapa jam; bunyi 'pop' tidak dapat diandalkan",
+"Lachman (fleksi 20°) = tes paling sensitif ACL akut; anterior/posterior drawer (fleksi 90°)",
+"Valgus/varus stress (MCL/LCL); McMurray/Apley (meniskus: klik nyeri, locking)",
+"Ballottement/patellar tap untuk efusi; tes ekstensi aktif (mekanisme ekstensor)",
+"Hemartrosis besar/instabilitas berat → nadi distal + ABI + CT angiografi (curiga cedera arteri poplitea)",
+"Tes stres bisa ditunda 2–3 hari bila nyeri/spasme berat (pemeriksaan ulang lebih sensitif)"
+],
+"pj": "Rontgen sesuai Ottawa knee rules: usia >55, nyeri tekan patela terisolasi, nyeri tekan kepala fibula, tak mampu fleksi 90°, atau tak mampu menapak 4 langkah; MRI tidak perlu di awal.",
+"pp": [
+"Ringan: PRICE (protection, rest, ice, compression, elevation) + mobilisasi dini",
+"Berat/tidak stabil: splint atau knee immobilizer sampai bertemu Sp.OT",
+"Analgetik (OAINS); aspirasi efusi besar mengurangi nyeri (jangan bila antikoagulan/selulitis)",
+"Latihan ROM dini/fisioterapi"
+],
+"rj": "Konsul Sp.OT bila lutut tidak stabil, curiga ruptur derajat 3, locking, fraktur, atau mekanisme ekstensor terganggu; SEGERA Sp.OT + Sp.BTKV bila curiga dislokasi lutut/cedera arteri poplitea.",
+"ref": "MSD Manual Knee Sprains and Meniscal Injuries (Sept 2026)"
+},
+{
+"n": "Ulkus tungkai (vena/stasis)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Edema kronik (insufisiensi vena, gagal jantung kanan, limfedema) → tekanan kapiler naik → endotel mikrovaskular rusak, fibrin bocor → fungsi barrier kulit terganggu → inflamasi (dermatitis stasis), hiperpigmentasi, indurasi; bila tidak diobati baik → ulkus. Bedakan ulkus arteri (iskemia: nyeri, dasar pucat, nadi lemah) dan neuropatik (diabetes, di tumpuan kaki).",
+"px": [
+"Ulkus dangkal, tepi tidak teratur, di tungkai bawah (sering sisi medial), dengan edema, hiperpigmentasi, varises, kulit menebal",
+"Nadi dorsalis pedis/tibialis posterior & ABI sebelum kompresi (curiga arteri: nyeri hebat, kaki dingin, ulkus 'punched-out')",
+"Tanda infeksi: selulitis meluas, demam, pus, bau",
+"Pada DM: periksa sensasi (neuropati) dan probe-to-bone (osteomielitis)"
+],
+"pj": "ABI/USG Doppler vena-arteri, GD, DL; kultur hanya bila infeksi klinis.",
+"pp": [
+"Elevasi tungkai, kompresi (setelah sirkulasi arteri dipastikan baik)",
+"Balutan noniritan (pasta zinc oksida, hidrokoloid); bersihkan luka",
+"Dermatitis stasis tanpa erosi: steroid topikal potensi sedang (mis. triamsinolon 0,1%)",
+"Antibiotik oral (sefalosporin/dikloksasilin) HANYA bila selulitis; topikal (mupirosin/silver sulfadiazin) bila erosi terinfeksi",
+"Hindari banyak obat topikal (kulit rentan dermatitis kontak)"
+],
+"rj": "Konsul Sp.BTKV/Sp.B bila insufisiensi arteri, ulkus luas/lama tak sembuh; Sp.DVE bila dermatitis berat; Sp.PD bila selulitis sistemik atau DM tak terkendali.",
+"ref": "MSD Manual Stasis Dermatitis (Apr 2025)"
+},
+{
+"n": "Otitis media serosa (efusi)",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Disfungsi tuba Eustachius (pasca-OMA/ISPA, rinitis alergi, adenoid besar, tumor nasofaring, pasca-radiasi) → telinga tengah tidak terventilasi → tekanan negatif → transudat/efusi steril tanpa infeksi akut → hantaran suara terganggu (tuli konduktif).",
+"px": [
+"Sering tanpa gejala; telinga penuh, pendengaran turun, nyeri jarang",
+"Otoskopi: MT retraksi, warna amber/abu-abu, refleks cahaya berubah, air-fluid level/gelembung; TIDAK bulging (beda OMA)",
+"Garpu tala: Rinne negatif, Weber lateralisasi ke sisi sakit",
+"DEWASA unilateral (terutama perokok) atau >8 minggu → periksa nasofaring (singkirkan karsinoma nasofaring)"
+],
+"pj": "Timpanometri (tipe B), audiometri; nasoendoskopi pada dewasa dengan efusi menetap/unilateral.",
+"pp": [
+"Observasi: kebanyakan sembuh 2–3 minggu, sebagian besar dalam 3 bulan",
+"Antibiotik, antihistamin, dekongestan TIDAK rutin",
+"Bila rinitis alergi: antihistamin + kortikosteroid nasal",
+"Valsalva/politzerisasi kadang membantu (tidak saat pilek)",
+"Menetap >3 bulan → miringotomi + pipa ventilasi (Sp.THT)"
+],
+"rj": "Konsul Sp.THT-BKL bila efusi >3 bulan, gangguan dengar/bicara pada anak, atau dewasa unilateral/menetap >8 minggu (nasofaring).",
+"ref": "MSD Manual Otitis Media (Serous)"
+},
+{
+"n": "Laringitis akut",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Peradangan laring, tersering virus (bersama ISPA) atau penggunaan suara berlebihan; juga refluks laringofaring, merokok, iritan. Edema pita suara → getaran tidak teratur → suara serak/hilang. Pada anak, laring sempit: edema subglotis menyebabkan stridor (croup, kartu terpisah).",
+"px": [
+"Suara serak/afonia, batuk kering, nyeri tenggorok ringan, ISPA",
+"Tanda bahaya: stridor, sesak, drooling, sulit menelan, posisi tripod (curiga epiglotitis/abses) → jangan periksa tenggorok paksa",
+"Serak >3–4 minggu (terutama perokok) → curiga keganasan, perlu laringoskopi"
+],
+"pj": "Klinis; laringoskopi (Sp.THT) bila serak menetap atau tanda bahaya.",
+"pp": [
+"Istirahat suara (jangan berbisik), hidrasi, uap hangat, berhenti merokok",
+"Analgetik/antipiretik (parasetamol)",
+"Antibiotik TIDAK diperlukan pada laringitis virus",
+"Bila curiga refluks: PPI uji coba",
+"(Rekomendasi kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.THT-BKL segera bila stridor/sesak/drooling (curiga epiglotitis/obstruksi); kontrol poli bila serak >3–4 minggu.",
+"ref": "Belum dicocokkan (sekunder: pengetahuan klinis umum)"
+},
+{
+"n": "Prolaps rektum",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Rektum keluar melalui anus. Bayi/anak: prolaps mukosa ringan dan sementara (sering karena mengedan, diare/konstipasi). Dewasa (terutama wanita >60 th): kelemahan dasar panggul & sfingter → prolaps mukosa menetap atau prosidensia (seluruh lapisan). Bila terjepit (inkarserasi) → edema → iskemia.",
+"px": [
+"Benjolan keluar dari anus saat mengedan/berdiri, bisa masuk sendiri; perdarahan, lendir, inkontinensia",
+"Periksa saat jongkok/mengedan; prosidensia = lipatan mukosa SIRKUMFERENSIAL (konsentris), hemoroid = lipatan radial/terpisah",
+"Tonus sfingter biasanya menurun",
+"Nyeri hebat, warna gelap/kebiruan, tidak bisa dimasukkan → curiga inkarserasi/strangulasi"
+],
+"pj": "Klinis; sigmoidoskopi/kolonoskopi (elektif) untuk mencari penyebab lain.",
+"pp": [
+"Anak: konservatif (atasi penyebab mengedan: konstipasi/diare), biasanya sembuh spontan",
+"Prolaps yang keluar: reduksi manual lembut dengan sarung tangan berpelumas (sekunder: praktik umum)",
+"Pelunak feses, serat, cairan, hindari mengedan lama",
+"Dewasa: umumnya perlu operasi (eksisi mukosa, rektopeksi, Delorme/Altemeier)"
+],
+"rj": "Konsul Sp.B/Sp.B-KBD segera bila tidak bisa direduksi, inkarserasi, atau tanda iskemia; elektif untuk dewasa (operasi); anak berulang → Sp.A.",
+"ref": "MSD Manual Rectal Prolapse and Procidentia (Jan 2025)"
+},
+{
+"n": "Divertikulitis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Divertikulum (kantong mukosa menonjol di titik lemah dinding kolon, terutama sigmoid) meradang dengan/tanpa infeksi, ±1–5% penyandang divertikulosis. Dapat berlanjut ke abses, fistula (kandung kemih/vagina), obstruksi, atau perforasi bebas → peritonitis.",
+"px": [
+"Nyeri perut kiri bawah menetap, nyeri tekan, massa sigmoid teraba; demam, mual, gejala kemih",
+"Tanda peritonitis (defans, nyeri lepas difus) → curiga perforasi",
+"Fekaluria/pneumaturia → fistula kolovesika"
+],
+"pj": "DL, CRP, urinalisis; CT abdomen-pelvis dengan kontras (pilihan, sensitivitas 95–99%); USG/MRI alternatif.",
+"pp": [
+"Tanpa komplikasi, imunokompeten, tanpa sepsis: rawat jalan, diet cair jernih 2–3 hari; antibiotik TIDAK selalu perlu",
+"Bila perlu antibiotik oral 7–10 hari: amoksisilin-klavulanat, atau metronidazol + siprofloksasin/sefaleksin/kotrimoksazol",
+"Rawat inap bila nyeri sedang–berat, demam, leukositosis berat, sepsis, pengguna steroid: puasa (kompleks), cairan IV, antibiotik IV",
+"Abses >3–4 cm → drainase perkutan",
+"Kolonoskopi 6–8 minggu setelah episode kompleks"
+],
+"rj": "Konsul Sp.B/Sp.B-KBD bila abses, perforasi, peritonitis, obstruksi, fistula, atau tidak membaik 3–5 hari; Sp.PD-KGEH untuk kasus tanpa komplikasi yang dirawat.",
+"ref": "MSD Manual Colonic Diverticulitis (Okt 2026)"
+},
+{
+"n": "Kolitis (kolitis ulseratif & kolitis berat)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Inflamasi mukosa kolon. Kolitis ulseratif: autoimun, mulai dari rektum meluas ke proksimal secara kontinu, terbatas mukosa-submukosa → ulkus, perdarahan, diare berdarah. Kolitis berat/fulminan dapat menyebabkan dilatasi toksik (kolon transversum >6 cm) dan perforasi. Bedakan kolitis infeksi (disentri, C. difficile pasca-antibiotik, amuba) dan iskemik (lansia, nyeri tiba-tiba).",
+"px": [
+"Diare berdarah-berlendir berulang, urgensi, tenesmus, kram perut bawah",
+"BERAT: >6 BAB berdarah/hari + demam, takikardia, anemia, LED/CRP naik",
+"Fulminan/dilatasi toksik: distensi, nyeri, tanda peritonitis, toksik, demam tinggi",
+"Ekstraintestinal: artritis, episkleritis/uveitis, eritema nodosum, pioderma gangrenosum"
+],
+"pj": "DL, CRP/LED, elektrolit, albumin, feses (kultur, C. difficile, amuba), rontgen abdomen (diameter kolon), kolonoskopi (bukan saat fulminan).",
+"pp": [
+"Singkirkan infeksi (C. difficile, CMV, disentri) sebelum menyimpulkan IBD",
+"JANGAN beri antidiare opioid/antikolinergik pada kolitis berat (memicu dilatasi toksik)",
+"Ringan: mesalamin (5-ASA) oral/rektal (konsul untuk dosis)",
+"Berat: rawat, cairan & elektrolit IV, transfusi bila perlu, steroid IV dosis tinggi, profilaksis DVT",
+"Fulminan: puasa, NGT dekompresi, + metronidazol 500 mg IV tiap 6–8 jam & siprofloksasin 500 mg IV tiap 12 jam; tak membaik 24–48 jam → bedah"
+],
+"rj": "Konsul Sp.PD-KGEH untuk kolitis berat/rawat; SEGERA Sp.B bila dilatasi toksik, perforasi, atau perdarahan masif.",
+"ref": "MSD Manual Ulcerative Colitis (2026)"
+},
+{
+"n": "Refluks gastroesofagus (GERD)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Sfingter esofagus bawah (LES) tidak kompeten: tonus rendah atau relaksasi transien yang tidak terkait menelan → asam lambung naik ke esofagus → iritasi mukosa (heartburn), esofagitis, striktur, Barrett. Diperberat obesitas, rokok, makanan berlemak, kafein, alkohol, minuman bersoda, obat (antikolinergik, CCB, nitrat, progesteron).",
+"px": [
+"Heartburn (rasa terbakar retrosternal) ± regurgitasi asam, memburuk setelah makan/berbaring",
+"Gejala ekstraesofagus: batuk kronik, serak, mengi",
+"Tanda alarm: disfagia progresif, odinofagia, perdarahan/melena, anemia defisiensi besi",
+"NYERI DADA: singkirkan SKA dulu (EKG, troponin sesuai risiko) sebelum menyebut GERD"
+],
+"pj": "EKG bila nyeri dada; endoskopi bila tanda alarm, gagal PPI, gejala lama, atau komplikasi.",
+"pp": [
+"Gaya hidup: jangan makan ≤4 jam sebelum tidur, tinggikan kepala tempat tidur ±15 cm, hindari makanan berlemak/porsi besar, kafein, alkohol, soda; turun BB, stop rokok",
+"PPI 30 menit sebelum makan: omeprazol 20 mg, lansoprazol 30 mg, pantoprazol 40 mg, atau esomeprazol 40 mg 1x/hari; respons parsial → 2x/hari",
+"H2RA untuk gejala ringan/nokturnal",
+"Metoklopramid 10 mg sebelum makan & tidur sebagai tambahan (hati-hati efek ekstrapiramidal)",
+"Antasida untuk gejala sesaat"
+],
+"rj": "Konsul Sp.PD-KGEH bila ada tanda alarm (disfagia, perdarahan, anemia), gagal PPI, atau perlu endoskopi.",
+"ref": "MSD Manual GERD (Feb 2026)"
+},
+{
+"n": "Fimosis & parafimosis",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "T",
+"kn": "SKD: fimosis tuntas; parafimosis juga tercantum",
+"pato": "Fimosis: prepusium tidak bisa ditarik ke belakang. Pada anak fisiologis (adhesi alami), umumnya membaik sampai usia ±5 tahun. Patologis: jaringan parut akibat balanopostitis/iritasi kronik. Parafimosis: prepusium yang ditarik ke belakang terjebak di sulkus koronarius (sering setelah pemasangan kateter/pemeriksaan) → cincin menjepit → edema → gangguan aliran darah → nekrosis glans (DARURAT).",
+"px": [
+"Fimosis: prepusium tidak dapat diretraksi, ballooning saat BAK, balanitis berulang, ISK",
+"Parafimosis: glans bengkak, nyeri, cincin prepusium ketat di belakang glans, warna glans (iskemia?)",
+"Pancaran urin, retensi urin"
+],
+"pj": "Klinis; urinalisis bila curiga ISK.",
+"pp": [
+"Fimosis fisiologis anak tanpa komplikasi: tidak perlu terapi; JANGAN retraksi paksa",
+"Fimosis dengan komplikasi (balanitis, ISK, obstruksi): betametason krim 0,05% 2–3x/hari di ujung prepusium selama ±3 bulan + peregangan lembut",
+"Gagal konservatif atau dewasa → sirkumsisi",
+"Parafimosis: kompres/penekanan sirkumferensial glans dengan tangan (± es, analgesia/blok penis) untuk mengurangi edema, lalu dorong glans sambil menarik prepusium ke depan",
+"Gagal reduksi → insisi dorsal dengan anestesi lokal (Sp.U); sirkumsisi setelah edema hilang",
+"Setiap selesai pasang kateter: kembalikan prepusium ke posisi semula"
+],
+"rj": "Konsul Sp.U SEGERA bila parafimosis gagal direduksi atau ada tanda iskemia glans; elektif (sirkumsisi) bila fimosis patologis/gagal steroid; retensi urin → pasang kateter/konsul.",
+"ref": "MSD Manual Phimosis and Paraphimosis (Sept 2026)"
 }
 ]);

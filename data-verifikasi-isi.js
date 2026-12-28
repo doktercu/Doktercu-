@@ -687,5 +687,53 @@ window.VER_ISI = {
 "Hipertiroid (tirotoksikosis tanpa krisis)": [
 "pato+px",
 "MSD Hyperthyroidism (2026)"
+],
+"Diabetes melitus tipe 2 (hiperglikemia tanpa krisis)": [
+"pato+rj",
+"MSD Medications for DM (2026)"
+],
+"Dislipidemia": [
+"pato+px",
+"MSD Dyslipidemia (2026)"
+],
+"Osteoartritis": [
+"pato+px+rj",
+"MSD Osteoarthritis (2026)"
+],
+"Osteomielitis": [
+"pato+px",
+"MSD Osteomyelitis (2026)"
+],
+"Ruptur ligamen lutut (ACL/MCL) & cedera meniskus": [
+"pato+px+rj",
+"MSD Knee Sprains (2026)"
+],
+"Ulkus tungkai (vena/stasis)": [
+"pato",
+"MSD Stasis Dermatitis (2025)"
+],
+"Otitis media serosa (efusi)": [
+"pato+px+rj",
+"MSD Otitis Media Serous"
+],
+"Prolaps rektum": [
+"pato+px+rj",
+"MSD Rectal Prolapse (2025)"
+],
+"Divertikulitis": [
+"pato+px+rj",
+"MSD Colonic Diverticulitis (2026)"
+],
+"Kolitis (kolitis ulseratif & kolitis berat)": [
+"pato+px+rj",
+"MSD Ulcerative Colitis"
+],
+"Refluks gastroesofagus (GERD)": [
+"pato+px+rj",
+"MSD GERD (2026)"
+],
+"Fimosis & parafimosis": [
+"pato+px+rj",
+"MSD Phimosis (2026)"
 ]
 };
