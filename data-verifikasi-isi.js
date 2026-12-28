@@ -671,5 +671,21 @@ window.VER_ISI = {
 "Gangguan depresi": [
 "px+rj",
 "MSD Depressive Disorders (2026)"
+],
+"Perikarditis akut": [
+"pato+px+rj",
+"MSD Pericarditis (2026)"
+],
+"Hipertensi derajat 1–2 (tanpa krisis)": [
+"pato+px",
+"MSD Hypertension (AHA/ACC 2025)"
+],
+"Tromboflebitis superfisial": [
+"pato+px+rj",
+"MSD Superficial Venous Thrombosis (2026)"
+],
+"Hipertiroid (tirotoksikosis tanpa krisis)": [
+"pato+px",
+"MSD Hyperthyroidism (2026)"
 ]
 };

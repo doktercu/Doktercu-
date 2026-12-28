@@ -339,5 +339,21 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Gangguan depresi": [
 "skrining bunuh diri, psikoterapi/SSRI, indikasi rawat",
 "MSD (2026)"
+],
+"Perikarditis akut": [
+"dosis aspirin/ibuprofen, kolkisin 3 bulan, steroid tidak rutin, kriteria rawat",
+"MSD (2026)"
+],
+"Hipertensi derajat 1–2 (tanpa krisis)": [
+"klasifikasi, kapan mulai obat, lini pertama, target",
+"MSD (AHA/ACC 2025)"
+],
+"Tromboflebitis superfisial": [
+"konservatif, fondaparinux 45 hari, antikoagulasi ≤3 cm dari SFJ (dosis belum dicocokkan)",
+"MSD (2026)"
+],
+"Hipertiroid (tirotoksikosis tanpa krisis)": [
+"dosis metimazol, PTU, beta-bloker, agranulositosis",
+"MSD (2026)"
 ]
 });

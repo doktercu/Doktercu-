@@ -339,5 +339,21 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Gangguan depresi": {
 "sp": "Sp.KJ",
 "ks": "Konsul Sp.KJ segera bila ide bunuh diri bermakna atau psikotik; rawat jalan untuk berat/tidak respons."
+},
+"Perikarditis akut": {
+"sp": "Sp.JP",
+"ks": "Konsul Sp.JP (rawat) bila efusi sedang–besar, tamponade, miopericarditis, faktor risiko tinggi, atau gagal NSAID; segera bila tamponade."
+},
+"Hipertensi derajat 1–2 (tanpa krisis)": {
+"sp": "Sp.PD / Sp.JP",
+"ks": "Tuntas; konsul bila resisten, curiga hipertensi sekunder, atau kerusakan organ target."
+},
+"Tromboflebitis superfisial": {
+"sp": "Sp.PD / Sp.BTKV",
+"ks": "Konsul bila dekat persambungan safenofemoral, ada DVT, berulang, atau supuratif."
+},
+"Hipertiroid (tirotoksikosis tanpa krisis)": {
+"sp": "Sp.PD",
+"ks": "Konsul Sp.PD; segera bila krisis tiroid, FA dengan gagal jantung, hamil, atau oftalmopati aktif."
 }
 });

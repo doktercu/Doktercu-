@@ -1922,5 +1922,97 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.KJ segera bila ide bunuh diri bermakna, psikotik, atau tidak makan-minum; rawat jalan Sp.KJ bila berat/tidak respons.",
 "ref": "MSD Manual Depressive Disorders (Jan 2026, update Okt 2026)"
+},
+{
+"n": "Perikarditis akut",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"pato": "Inflamasi perikardium: tersering idiopatik/virus; di daerah endemis TB sering tuberkulosis; juga pasca-infark, uremia, autoimun, kanker, trauma, obat. Gesekan lapisan perikard yang meradang → nyeri pleuritik; eksudat dapat menumpuk (efusi) dan bila cepat → tamponade (pengisian jantung terganggu).",
+"px": [
+"Nyeri dada tajam, pleuritik, membaik saat duduk condong ke depan, memburuk saat napas dalam/berbaring",
+"Friction rub perikard (bisa hilang-timbul), demam ringan",
+"EKG: elevasi ST cekung difus + depresi PR, tanpa Q patologis (bedakan STEMI: elevasi regional + resiprokal)",
+"TAMPONADE: hipotensi, takikardia, JVP meningkat, bunyi jantung menjauh, pulsus paradoksus >10 mmHg → perikardiosentesis segera"
+],
+"pj": "EKG, troponin (naik tinggi = miopericarditis), DL, CRP, ureum-kreatinin, rontgen toraks, ekokardiografi.",
+"pp": [
+"Aspirin 325–650 mg tiap 4–6 jam ATAU ibuprofen 600–800 mg tiap 6–8 jam (± PPI), lanjut sampai gejala & CRP membaik (±3–4 minggu)",
+"+ Kolkisin 0,5–0,6 mg 1–2x/hari selama 3 bulan (menurunkan kekambuhan)",
+"Steroid TIDAK rutin (meningkatkan kekambuhan); hanya bila NSAID kontraindikasi",
+"Hindari antikoagulan (risiko perdarahan perikard), kecuali indikasi kuat",
+"Batasi olahraga berat minimal 1 bulan"
+],
+"rj": "Konsul Sp.JP bila efusi sedang–besar, tamponade, troponin tinggi, demam tinggi, onset subakut, imunosupresi, trauma, pengguna antikoagulan, atau tidak respons NSAID.",
+"ref": "MSD Manual Pericarditis (Apr 2026)"
+},
+{
+"n": "Hipertensi derajat 1–2 (tanpa krisis)",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "T",
+"pato": "Peningkatan resistensi vaskular perifer dan/atau volume intravaskular akibat interaksi genetik, asupan garam tinggi, obesitas, aktivasi sistem renin-angiotensin-aldosteron dan saraf simpatis, serta kekakuan arteri. Lama-lama merusak organ target: jantung (LVH, gagal jantung, PJK), otak (stroke), ginjal, retina.",
+"px": [
+"Sering tanpa gejala; TD diukur benar: duduk >5 menit, manset sesuai, lengan setinggi jantung, tanpa kafein/rokok 30 menit, rata-rata 2–3 kali",
+"Klasifikasi AHA/ACC 2025: derajat 1 130–139/80–89; derajat 2 ≥140/90. Klasifikasi Indonesia (PERHI/ESH, sekunder): derajat 1 140–159/90–99; derajat 2 ≥160/100",
+"Cari kerusakan organ target: nyeri dada, sesak, defisit neurologis, edema paru, oliguria, gangguan visus → bila ada = hipertensi emergensi",
+"TD ≥180/120 tanpa kerusakan organ = urgensi (lihat kartu Hipertensi urgensi)"
+],
+"pj": "Di IGD tidak perlu lab rutin bila tanpa gejala. Rawat jalan: EKG, kreatinin/eGFR, elektrolit, urinalisis (albuminuria), gula darah, lipid.",
+"pp": [
+"TD tinggi tanpa gejala di IGD: TIDAK perlu diturunkan cepat; ukur ulang setelah istirahat, atasi nyeri/cemas, lanjutkan/mulai obat oral dan kontrol poli",
+"Gaya hidup: natrium <1.500 mg/hari, aktivitas fisik, turunkan BB, batasi alkohol, berhenti merokok",
+"Mulai obat bila rata-rata ≥140/90, atau ≥130/80 dengan PJK/stroke/gagal jantung/DM/PGK",
+"Lini pertama: ACEI atau ARB, CCB dihidropiridin (amlodipin), diuretik tiazid; derajat 2 (≥140/90): mulai 2 obat (ACEI/ARB + CCB atau diuretik); JANGAN gabung ACEI + ARB",
+"Target umumnya <130/80; evaluasi 1 bulan"
+],
+"rj": "Konsul Sp.PD/Sp.JP bila hipertensi resisten (≥3 obat), curiga sekunder (usia muda, hipokalemia), atau kerusakan organ target.",
+"ref": "MSD Manual Hypertension (pedoman AHA/ACC 2025); klasifikasi PERHI: sekunder"
+},
+{
+"n": "Tromboflebitis superfisial",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "T",
+"pato": "Trombus di vena superfisial disertai inflamasi dinding vena. Lengan: tersering akibat infus/kateter IV. Tungkai: varises, kehamilan, keganasan, obesitas, imobilisasi. Trombus dekat persambungan safenofemoral dapat meluas menjadi DVT/emboli paru. Tromboflebitis berpindah-pindah berulang → curigai keganasan (Trousseau).",
+"px": [
+"Kord keras nyeri sepanjang vena superfisial, kulit di atasnya merah dan hangat",
+"Lengan: di lokasi infus; lepas kanul",
+"Tungkai: tentukan lokasi & panjang; di atas lutut/dekat lipat paha → risiko DVT",
+"Bedakan selulitis dan DVT (bengkak seluruh tungkai)"
+],
+"pj": "USG Doppler bila di tungkai (terutama di atas lutut), panjang ≥5 cm, atau curiga DVT.",
+"pp": [
+"Lepas kanul IV bila penyebab",
+"Kompres hangat, elevasi, stoking kompresi, NSAID",
+"Tungkai, panjang ≥5 cm dan >3 cm dari persambungan safenofemoral: fondaparinux 45 hari (alternatif rivaroksaban atau enoksaparin dosis profilaksis); dosis belum dicocokkan",
+"≤3 cm dari persambungan safenofemoral: antikoagulan dosis terapeutik seperti DVT minimal 6 minggu",
+"Antibiotik hanya bila ada infeksi (flebitis supuratif)"
+],
+"rj": "Konsul Sp.PD/Sp.B(V) bila dekat persambungan safenofemoral, DVT, berulang/berpindah (cari keganasan), atau supuratif.",
+"ref": "MSD Manual Superficial Venous Thrombosis (Jan 2026, update Mei 2026)"
+},
+{
+"n": "Hipertiroid (tirotoksikosis tanpa krisis)",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Hormon tiroid berlebih meningkatkan laju metabolisme dan sensitivitas terhadap katekolamin. Penyebab: Graves (antibodi perangsang reseptor TSH), struma multinodular toksik, adenoma toksik, tiroiditis (pelepasan hormon tersimpan), obat (amiodaron, yodium, levotiroksin berlebih), mola.",
+"px": [
+"Berdebar, BB turun walau nafsu makan baik, tidak tahan panas, berkeringat, tremor halus, cemas, sulit tidur, diare",
+"Takikardia/fibrilasi atrium, struma, kulit hangat-lembap; Graves: eksoftalmus, miksedema pretibial",
+"Lansia bisa apatis (mirip depresi)",
+"Tanda KRISIS TIROID: demam tinggi, gelisah/delirium, takikardia berat, gagal jantung, muntah-diare → kartu Krisis tiroid (skor Burch-Wartofsky)"
+],
+"pj": "TSH (tersupresi) + FT4 (± T3); EKG; DL dasar sebelum obat antitiroid.",
+"pp": [
+"Beta-bloker untuk gejala adrenergik (propranolol; atau atenolol/metoprolol), kecuali kontraindikasi",
+"Metimazol (tiamazol) 5–20 mg 1–3x/hari awal, pemeliharaan 2,5–10 mg 1x/hari, minimal 1 tahun",
+"PTU 100–150 mg tiap 8 jam hanya bila hamil trimester 1 atau krisis tiroid",
+"Edukasi efek samping agranulositosis (±0,1%): demam/nyeri tenggorok → stop obat & cek leukosit (praktik umum)",
+"Tiroiditis: cukup beta-bloker (antitiroid tidak berguna)"
+],
+"rj": "Konsul Sp.PD (KEMD) untuk penegakan & terapi definitif; segera bila krisis tiroid, FA dengan gagal jantung, hamil, atau oftalmopati aktif (bersama Sp.M).",
+"ref": "MSD Manual Hyperthyroidism (Jan 2026)"
 }
 ]);
