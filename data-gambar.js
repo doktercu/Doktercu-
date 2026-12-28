@@ -61,11 +61,11 @@
     'ATLS 10th ed. (2018) bab Cedera Termal; NSW ACI ECAT Paediatric burns; StatPearls "Rule of Nines". Perhitungan cairan: pakai kalkulator luka bakar.');
 
   const lukaBakarDalam = () => box('Kedalaman luka bakar (penampang kulit)',
-    svg('0 0 330 132', 'Penampang kulit dengan empat tingkat kedalaman luka bakar',
+    svg('0 0 330 138', 'Penampang kulit dengan empat tingkat kedalaman luka bakar',
       `<rect x="10" y="22" width="230" height="12" class="gb-l1"/><rect x="10" y="34" width="230" height="22" class="gb-l2"/><rect x="10" y="56" width="230" height="34" class="gb-l3" style="fill:#f0c9a8"/><rect x="10" y="90" width="230" height="22" class="gb-l3"/>` +
       T(246, 31, 'epidermis', 'gb-sm', 'start') + T(246, 48, 'dermis papiler', 'gb-sm', 'start') + T(246, 76, 'dermis retikuler', 'gb-sm', 'start') + T(246, 104, 'subkutis', 'gb-sm', 'start') +
       [[38, 32, '1'], [95, 54, '2a'], [152, 88, '2b'], [209, 110, '3']].map(([x, d, n]) => `<line x1="${x}" y1="16" x2="${x}" y2="${d}" stroke="#c8164c" stroke-width="5" stroke-linecap="round"/>` + T(x, 12, n, 'gb-redt')).join('') +
-      T(38, 126, 'superfisial', 'gb-sm') + T(95, 126, 'partial superf.', 'gb-sm') + T(152, 126, 'partial dalam', 'gb-sm') + T(209, 126, 'full thickness', 'gb-sm')),
+      T(38, 124, 'superfisial', 'gb-sm') + T(95, 124, 'partial', 'gb-sm') + T(95, 134, 'superfisial', 'gb-sm') + T(152, 124, 'partial', 'gb-sm') + T(152, 134, 'dalam', 'gb-sm') + T(209, 124, 'full', 'gb-sm') + T(209, 134, 'thickness', 'gb-sm')),
     '<b>1 Superfisial</b>: merah, nyeri, tanpa bula. <b>2a Partial superfisial</b>: bula, dasar merah basah, sangat nyeri, pucat bila ditekan. <b>2b Partial dalam</b>: merah-putih belang, kering, nyeri berkurang, pucat lambat kembali. <b>3 Full thickness</b>: putih/kecokelatan/hitam, kaku seperti kulit, tidak nyeri. Garis merah = lapisan terdalam yang terkena. Derajat 1 tidak masuk hitungan % LPT. Konsul Sp.BP (bedah plastik) bila: full thickness berapa pun luasnya, partial thickness &gt;10% LPT, atau mengenai wajah, tangan, kaki, genital/perineum, sendi besar, melingkar, luka listrik/kimia, atau cedera inhalasi.',
     'ATLS 10th ed. (2018); StatPearls "Burn Evaluation and Management"; kriteria rujukan American Burn Association.');
 
@@ -119,7 +119,7 @@
 
   /* ---------- 4. Lucid interval hematoma epidural ---------- */
   const lucid = () => box('Perjalanan kesadaran klasik pada hematoma epidural',
-    svg('0 0 330 140', 'Grafik kesadaran terhadap waktu: pingsan, lucid interval, lalu menurun',
+    svg('0 -10 330 150', 'Grafik kesadaran terhadap waktu: pingsan, lucid interval, lalu menurun',
       `<line x1="40" y1="110" x2="320" y2="110" class="gb-ln"/><line x1="40" y1="110" x2="40" y2="14" class="gb-ln"/>` +
       T(180, 126, 'waktu sejak trauma (menit–jam)', 'gb-sm') + T(36, 27, '15', 'gb-sm', 'end') + T(36, 110, 'koma', 'gb-sm', 'end') + T(36, 16, 'GCS', 'gb-sm', 'end') +
       `<path d="M40 24 L70 24 L80 84 L95 30 L180 26 C210 28 230 50 250 80 S290 104 315 106" stroke="#c8164c" stroke-width="2.6" fill="none"/>` +
@@ -247,5 +247,7 @@
     return cache[p.n] || (cache[p.n] = f.map(g => g()).join('') + '<div class="meta">Gambar skematik buatan Doktercu (bukan skala anatomi sebenarnya). Hak cipta bebas dipakai di aplikasi ini.</div>');
   };
   window.GAMBAR_PENYAKIT = Object.keys(PETA);
+  // dipakai ulang oleh tab/kalkulator lain, mis. kalkulator luka bakar: el.innerHTML = GAMBAR_SVG.lukaBakarPeta()
+  window.GAMBAR_SVG = {lukaBakarPeta, lukaBakarDalam, dekompresi, pupil: pupilGb, lucid, dengue, mcburney, kiesselbach, rjp, syok};
   (window.KARTU_EKSTRA = window.KARTU_EKSTRA || []).push({id: 'gambar', slot: 'penunjang', urut: 80, ikon: '🖼️', judul: 'Gambar ilustrasi', buka: false, render});
 })();
