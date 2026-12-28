@@ -531,5 +531,13 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Frambusia (yaws)": [
 "azitromisin 30 mg/kg maks 2 g, benzatin penisilin, doksisiklin, obati kontak",
 "MSD"
+],
+"Botulisme": [
+"antitoksin segera (<72 jam), ventilasi, NGT, debridemen + penisilin/metronidazol",
+"MSD (2026)"
+],
+"Tremor (esensial vs Parkinson vs fisiologis)": [
+"propranolol/primidon lini pertama, topiramat/gabapentin; dosis tidak tercantum",
+"MSD (2026)"
 ]
 });

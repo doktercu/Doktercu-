@@ -867,5 +867,13 @@ window.VER_ISI = {
 "Frambusia (yaws)": [
 "pato+px",
 "MSD Yaws"
+],
+"Botulisme": [
+"pato+px+rj",
+"MSD Botulism (2026)"
+],
+"Tremor (esensial vs Parkinson vs fisiologis)": [
+"pato+px+rj",
+"MSD Tremor (2026)"
 ]
 };

@@ -623,5 +623,41 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Kematian mendadak & toksikologi forensik": {
 "sp": "Sp.FM",
 "ks": "Konsul Sp.FM dan lapor penyidik bila tidak wajar."
+},
+"Botulisme": {
+"sp": "Sp.N + ICU",
+"ks": "Konsul segera Sp.N dan ICU (risiko gagal napas)."
+},
+"Tremor (esensial vs Parkinson vs fisiologis)": {
+"sp": "Tidak perlu (Sp.N bila red flag)",
+"ks": "Kontrol poli Sp.N bila perlu."
+},
+"Penyakit Parkinson (masalah di IGD)": {
+"sp": "Sp.N",
+"ks": "Kontrol poli Sp.N; segera bila hiperpireksia/rigiditas berat."
+},
+"Poliomielitis & lumpuh layuh akut (AFP)": {
+"sp": "Sp.A / Sp.N",
+"ks": "Konsul segera; lapor surveilans AFP."
+},
+"Kandung kemih neurogenik": {
+"sp": "Sp.U",
+"ks": "Kontrol poli Sp.U; segera Sp.BS bila cauda equina."
+},
+"Ketergantungan nikotin (berhenti merokok)": {
+"sp": "Tidak perlu",
+"ks": "Tidak perlu konsul; rujuk layanan berhenti merokok."
+},
+"Fobia spesifik & gangguan obsesif-kompulsif (OCD)": {
+"sp": "Sp.KJ",
+"ks": "Kontrol poli Sp.KJ (tidak gawat)."
+},
+"Gangguan makan (anoreksia & bulimia nervosa)": {
+"sp": "Sp.KJ + Sp.PD/Sp.A",
+"ks": "Konsul Sp.KJ dan Sp.PD/Sp.A; rawat bila tidak stabil."
+},
+"Adiksi game/internet": {
+"sp": "Sp.KJ",
+"ks": "Kontrol poli Sp.KJ (tidak gawat)."
 }
 });

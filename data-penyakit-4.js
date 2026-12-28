@@ -3572,5 +3572,209 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.FM untuk kematian mendadak tidak jelas, curiga keracunan/pidana, atau identifikasi; Sp.PD/ICU untuk korban hidup.",
 "ref": "Belum dicocokkan (prinsip ilmu kedokteran forensik)"
+},
+{
+"n": "Botulisme",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Toksin Clostridium botulinum menghambat pelepasan asetilkolin di ujung saraf (taut neuromuskular & otonom) secara ireversibel → paralisis flaksid desenden; pulih hanya lewat tumbuhnya ujung saraf baru (minggu–bulan). Sumber: makanan kaleng/fermentasi rumahan asam rendah, madu pada bayi, luka (narkoba suntik), toksin kosmetik.",
+"px": [
+"Onset 18–36 jam setelah makan (4 jam–8 hari), sering didahului mual-muntah-diare",
+"Saraf kranial bilateral simetris dulu: diplopia, ptosis, disartria, disfagia, mulut kering, pupil lebar/refleks cahaya menurun",
+"Lalu kelemahan DESENDEN simetris, flaksid, sensorik normal, sadar penuh, TIDAK demam",
+"Pantau napas: kapasitas vital serial (paralisis menyamarkan tanda distres)",
+"Bayi: konstipasi, lemah menyusu, tangis lemah, floppy",
+"Beda GBS (asenden, sensorik, arefleks), miastenia, stroke batang otak"
+],
+"pj": "Klinis; serum, feses, sisa makanan untuk uji toksin (lab rujukan); AGD.",
+"pp": [
+"Rawat; ICU dan intubasi bila gangguan napas/kapasitas vital turun",
+"Antitoksin heptavalen SEGERA berdasarkan klinis (jangan menunggu lab); kurang bermanfaat >72 jam",
+"NGT untuk nutrisi, cegah aspirasi",
+"Luka: debridemen + penisilin/metronidazol",
+"Laporkan ke dinkes (potensi KLB); cari orang lain yang makan makanan sama"
+],
+"rj": "Konsul Sp.N + Sp.An/ICU SEGERA; Sp.A untuk bayi.",
+"ref": "MSD Manual Botulism (Jun 2026)"
+},
+{
+"n": "Tremor (esensial vs Parkinson vs fisiologis)",
+"s": "Saraf",
+"k": "-",
+"k26": "T",
+"kn": "SKD: tremor esensial tuntas",
+"pato": "Tremor esensial: osilasi sirkuit serebelo-talamo-kortikal, sering familial; tremor saat posisi/aksi. Parkinson: hilangnya neuron dopaminergik substansia nigra → tremor saat istirahat + bradikinesia + rigiditas. Fisiologis meningkat: simpatis naik (cemas, kafein, hipertiroid, putus alkohol/benzodiazepin, obat beta-agonis/steroid/valproat).",
+"px": [
+"Esensial: tremor tangan bilateral saat mengangkat/menulis/minum (4–12 Hz), kepala/suara, membaik dengan alkohol, riwayat keluarga",
+"Parkinson: tremor ISTIRAHAT pil-rolling unilateral (3–6 Hz), rigiditas roda gigi, bradikinesia, ayunan lengan berkurang, usia >60",
+"Fisiologis: halus cepat bilateral; cari takikardia, hipertiroid, putus alkohol, obat",
+"RED FLAG: onset mendadak, usia <50 tanpa riwayat keluarga, defisit neurologis lain, takikardia + agitasi (putus zat/tiroid)"
+],
+"pj": "TSH, GD, elektrolit sesuai klinis; CT/MRI bila onset akut atau tanda fokal.",
+"pp": [
+"Fisiologis: atasi penyebab (kafein, obat, tiroid, putus alkohol → protokol putus alkohol)",
+"Esensial: propranolol atau primidon lini pertama (dosis lihat tab Obat/titrasi; tidak tercantum di sumber); lini dua topiramat/gabapentin",
+"Hindari benzodiazepin jangka panjang",
+"Parkinson: lihat kartu Parkinson"
+],
+"rj": "Konsul Sp.N bila red flag, curiga Parkinson, atau tremor esensial tidak respons; segera bila onset mendadak dengan defisit lain.",
+"ref": "MSD Manual Tremor (Nov 2026)"
+},
+{
+"n": "Penyakit Parkinson (masalah di IGD)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Degenerasi neuron dopaminergik substansia nigra (badan Lewy) → dopamin striatum turun → bradikinesia, rigiditas, tremor istirahat, instabilitas postural; juga gejala nonmotorik (konstipasi, hipotensi ortostatik, depresi, halusinasi). Di IGD: jatuh, aspirasi, delirium, dan sindrom mirip NMS bila obat dopaminergik dihentikan mendadak (parkinsonism-hyperpyrexia).",
+"px": [
+"Bradikinesia + (tremor istirahat atau rigiditas)",
+"Jatuh, fraktur, aspirasi pneumonia, ISK, delirium, halusinasi",
+"Demam tinggi + rigiditas berat + penurunan kesadaran setelah obat dihentikan → kedaruratan",
+"Hipotensi ortostatik"
+],
+"pj": "Sesuai masalah: DL, elektrolit, CK, urinalisis, rontgen toraks.",
+"pp": [
+"JANGAN hentikan levodopa mendadak (puasa/operasi: beri lewat NGT tepat waktu)",
+"Hindari antagonis dopamin: haloperidol, metoklopramid, proklorperazin; antiemetik lebih aman: domperidon/ondansetron (sekunder)",
+"Psikosis/agitasi: konsul (quetiapin/klozapin pilihan Sp.N/Sp.KJ)",
+"Obati pencetus (infeksi, dehidrasi)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.N bila perburukan motorik akut, sindrom hiperpireksia, atau psikosis; Sp.PD untuk penyakit penyerta.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Poliomielitis & lumpuh layuh akut (AFP)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"pato": "Virus polio (termasuk virus polio turunan vaksin, cVDPV, yang masih ditemukan di Indonesia) masuk fekal-oral, bereplikasi di usus, lalu pada sebagian kecil menyerang sel kornu anterior medula spinalis → lumpuh layuh asimetris tanpa gangguan sensorik. Surveilans AFP: setiap anak <15 tahun dengan lumpuh layuh akut dianggap curiga polio sampai terbukti bukan.",
+"px": [
+"Demam, nyeri otot, lalu kelumpuhan LAYUH akut asimetris (sering tungkai), refleks menurun/hilang, sensorik NORMAL",
+"Bulbar: sulit menelan/bicara, gagal napas",
+"Status imunisasi polio, riwayat perjalanan/KLB",
+"Bedakan GBS (simetris asenden, sensorik), mielitis transversa (level sensorik), botulisme (desenden, kranial dulu)"
+],
+"pj": "2 spesimen feses selang ≥24 jam dalam 14 hari sejak lumpuh (dikirim dingin ke lab rujukan) (sekunder); LCS bila perlu.",
+"pp": [
+"Suportif: istirahat, analgetik, pantau napas & menelan (ventilasi bila perlu), cegah kontraktur",
+"LAPOR segera sebagai kasus AFP ke surveilans dinkes (sekunder)",
+"Isolasi kontak & higiene tinja; cek imunisasi kontak",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.A (anak) atau Sp.N SEGERA; ICU bila bulbar/gagal napas.",
+"ref": "Belum dicocokkan (sekunder: Pedoman Surveilans AFP Kemenkes)"
+},
+{
+"n": "Kandung kemih neurogenik",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "R",
+"pato": "Gangguan persarafan kandung kemih: lesi medula di atas sakral (cedera spinal, MS) → detrusor overaktif + disinergi sfingter (tekanan tinggi, refluks, kerusakan ginjal); lesi sakral/saraf tepi (DM, cauda equina, operasi panggul) → detrusor lemah → retensi, overflow. Komplikasi: ISK berulang, batu, hidronefrosis, gagal ginjal; pada cedera ≥T6 → disrefleksia otonom.",
+"px": [
+"Retensi, inkontinensia, overflow, residu urin tinggi (USG/kateter)",
+"Retensi akut + nyeri punggung + saddle anesthesia + kelemahan tungkai → CAUDA EQUINA (darurat)",
+"Cedera spinal ≥T6: hipertensi mendadak, sakit kepala, bradikardia, berkeringat di atas lesi (disrefleksia otonom: cari kandung kemih penuh/kateter tersumbat)",
+"Tanda ISK/urosepsis"
+],
+"pj": "Urinalisis & kultur, ureum-kreatinin, USG ginjal-kandung kemih (residu), MRI bila curiga kompresi.",
+"pp": [
+"Retensi: kateterisasi (intermiten bersih lebih baik daripada menetap jangka panjang)",
+"Disrefleksia otonom: dudukkan, longgarkan pakaian, kosongkan kandung kemih/ganti kateter, atasi pemicu; antihipertensi bila TD tetap tinggi",
+"ISK: kultur dulu, antibiotik sesuai",
+"Curiga cauda equina: MRI segera + konsul bedah saraf",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.U (urodinamik, tatalaksana jangka panjang); SEGERA Sp.BS/Sp.OT spine bila curiga cauda equina/kompresi.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Ketergantungan nikotin (berhenti merokok)",
+"s": "Psikiatri",
+"k": "-",
+"k26": "T",
+"pato": "Nikotin mengaktifkan reseptor asetilkolin nikotinik di sistem reward (dopamin mesolimbik) → penguatan; adaptasi reseptor → toleransi, dan putus nikotin (gelisah, iritabel, cemas, lapar, sulit konsentrasi) puncak 2–3 hari. Kebiasaan & pemicu memperkuat ketergantungan.",
+"px": [
+"Jumlah batang/hari, waktu rokok pertama setelah bangun (<30 menit = ketergantungan tinggi), Fagerström",
+"Kesiapan berhenti (tahap perubahan)",
+"Penyakit terkait: PPOK, PJK, hipertensi",
+"Vape/rokok elektrik juga dihitung"
+],
+"pj": "Tidak rutin.",
+"pp": [
+"Intervensi singkat 5A (Ask, Advise, Assess, Assist, Arrange) di setiap kunjungan IGD",
+"Terapi pengganti nikotin (patch/permen), varenisiklin, atau bupropion bila tersedia (dosis sesuai label)",
+"Rujuk Layanan Upaya Berhenti Merokok (UBM) / konseling",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Tidak perlu konsul; poli UBM/Sp.KJ/Sp.P bila gagal berulang.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Fobia spesifik & gangguan obsesif-kompulsif (OCD)",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"kn": "SKD: fobia spesifik tuntas; OCD tatalaksana awal dan rujuk",
+"pato": "Fobia: rasa takut berlebihan pada objek/situasi tertentu (darah-jarum, ketinggian, hewan) → penghindaran; respons rasa takut dikondisikan dan diperkuat penghindaran. Fobia darah-injeksi bisa menimbulkan sinkop vasovagal. OCD: obsesi (pikiran intrusif) dan kompulsi (ritual) yang menyita waktu; melibatkan sirkuit korteks orbitofrontal-striatum-talamus dan serotonin.",
+"px": [
+"Fobia: takut tidak proporsional, segera muncul saat terpapar, menghindar ≥6 bulan",
+"Pasien takut jarum/darah: baringkan saat tindakan (risiko pingsan)",
+"OCD: obsesi (kontaminasi, ragu, simetri, pikiran tabu) + kompulsi (cuci tangan, cek, hitung) >1 jam/hari",
+"Skrining depresi & ide bunuh diri"
+],
+"pj": "Klinis.",
+"pp": [
+"IGD: tenangkan, posisi berbaring untuk prosedur pada fobia darah-jarum, teknik napas",
+"Fobia: terapi paparan bertahap (CBT); benzodiazepin hanya sesekali untuk situasi tak terhindarkan",
+"OCD: CBT dengan exposure and response prevention + SSRI dosis cukup (oleh Sp.KJ)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.KJ (poli) untuk OCD dan fobia yang mengganggu fungsi; segera bila ide bunuh diri.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Gangguan makan (anoreksia & bulimia nervosa)",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Distorsi citra tubuh & ketakutan gemuk → pembatasan makan (anoreksia) atau makan berlebihan diikuti kompensasi (muntah, laksatif, diuretik: bulimia). Kelaparan → bradikardia, hipotensi, hipotermia, osteoporosis, amenore; muntah/laksatif → hipokalemia, alkalosis, aritmia. Mortalitas anoreksia termasuk yang tertinggi di psikiatri; risiko sindrom refeeding saat mulai makan (fosfat, K, Mg turun → gagal jantung, aritmia).",
+"px": [
+"IMT sangat rendah, BB turun cepat, amenore",
+"Bradikardia <50, hipotensi/ortostatik, hipotermia, QTc memanjang",
+"Tanda muntah: erosi enamel, pembesaran parotis, kalus punggung tangan (Russell)",
+"Ide bunuh diri"
+],
+"pj": "Elektrolit (K, Na, Mg, fosfat), GD, EKG, DL, fungsi hati & ginjal.",
+"pp": [
+"Rawat bila: HR <50, TD <90/45, suhu <35,5, elektrolit kacau, QTc panjang, sinkop, IMT sangat rendah, ide bunuh diri (kriteria sekunder)",
+"Koreksi elektrolit; refeeding pelan dengan pemantauan fosfat, K, Mg (cegah sindrom refeeding), tiamin",
+"Pendekatan empatik; libatkan keluarga",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.KJ + Sp.PD/Sp.A (rawat bila instabilitas medis); gizi klinik untuk refeeding.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Adiksi game/internet",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Pola bermain game/internet berulang dengan kendali terganggu, prioritas makin tinggi dibanding aktivitas lain, berlanjut meski ada dampak buruk (ICD-11: gaming disorder, ≥12 bulan). Melibatkan sistem reward dopamin; sering bersamaan dengan ADHD, depresi, cemas.",
+"px": [
+"Durasi & pola bermain, tidur terganggu, sekolah/kerja terbengkalai, menarik diri",
+"Agresi/marah bila dibatasi",
+"Skrining depresi, cemas, ADHD, ide bunuh diri",
+"Dampak fisik: kurang tidur, dehidrasi, nyeri leher/pergelangan"
+],
+"pj": "Klinis.",
+"pp": [
+"Psikoedukasi keluarga, batasan waktu layar terstruktur, aktivitas pengganti",
+"CBT; obati komorbid (ADHD, depresi) oleh Sp.KJ",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.KJ (poli; Sp.KJ anak/remaja bila tersedia); segera bila agresi berat atau ide bunuh diri.",
+"ref": "Belum dicocokkan (sekunder: ICD-11)"
 }
 ]);
