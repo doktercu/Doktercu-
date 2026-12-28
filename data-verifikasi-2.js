@@ -403,5 +403,45 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Fimosis & parafimosis": [
 "betametason 0,05% 2–3x/hari 3 bulan, peregangan, sirkumsisi, reduksi manual & insisi dorsal",
 "MSD (2026)"
+],
+"DRESS (reaksi obat dengan eosinofilia & gejala sistemik)": [
+"hentikan obat, larang rechallenge; dosis steroid tidak tercantum",
+"MSD (2026)"
+],
+"Pemfigus vulgaris": [
+"prednison 0,5–1 / 1–1,5 mg/kg, rituksimab, perawatan seperti luka bakar",
+"MSD (2024)"
+],
+"Psoriasis vulgaris": [
+"steroid topikal & penghemat steroid, terapi sistemik, larangan steroid sistemik",
+"MSD (2026)"
+],
+"Kusta (lepra) & reaksi kusta": [
+"MDT WHO PB 6 bln/MB 12 bln, prednison 40–60 mg reaksi tipe 1 & ENL",
+"MSD"
+],
+"Akne vulgaris": [
+"klasifikasi, terapi per derajat, doksisiklin 50–100 mg 2x, isotretinoin",
+"MSD (2026)"
+],
+"Kondiloma akuminata & veruka vulgaris": [
+"asam salisilat 17%/40%, krioterapi, imikuimod, podofilotoksin; TCA & larangan hamil sekunder",
+"MSD (2026)"
+],
+"Moluskum kontagiosum": [
+"sembuh spontan, kuretase/krioterapi, kantaridin",
+"MSD"
+],
+"Kandidosis kutis & dermatitis popok (napkin eczema)": [
+"imidazol 2x/hari, zinc oksida 10–40%, flukonazol mingguan 2–4 minggu",
+"MSD (2026)"
+],
+"Miliaria (biang keringat)": [
+"dinginkan, hindari oklusi, steroid topikal",
+"MSD (2026)"
+],
+"Filariasis limfatik": [
+"DEC 2 mg/kg 3x 12 hari atau 6 mg/kg tunggal, albendazol 400 mg, doksisiklin 200 mg 4–6 minggu",
+"MSD (2026)"
 ]
 });

@@ -735,5 +735,49 @@ window.VER_ISI = {
 "Fimosis & parafimosis": [
 "pato+px+rj",
 "MSD Phimosis (2026)"
+],
+"DRESS (reaksi obat dengan eosinofilia & gejala sistemik)": [
+"pato+px",
+"MSD Drug Eruptions (2026)"
+],
+"Eritroderma (dermatitis eksfoliatif)": [
+"pato",
+"MSD Drug Eruptions (2026)"
+],
+"Pemfigus vulgaris": [
+"pato+px+rj",
+"MSD Pemphigus Vulgaris (2024)"
+],
+"Psoriasis vulgaris": [
+"pato+px+rj",
+"MSD Psoriasis (2026)"
+],
+"Kusta (lepra) & reaksi kusta": [
+"pato+px",
+"MSD Leprosy"
+],
+"Akne vulgaris": [
+"pato+px+rj",
+"MSD Acne Vulgaris (2026)"
+],
+"Kondiloma akuminata & veruka vulgaris": [
+"pato+px",
+"MSD Warts (2026)"
+],
+"Moluskum kontagiosum": [
+"pato+px+rj",
+"MSD Molluscum Contagiosum"
+],
+"Kandidosis kutis & dermatitis popok (napkin eczema)": [
+"px+rj",
+"MSD Candidiasis Mucocutaneous (2026)"
+],
+"Miliaria (biang keringat)": [
+"pato+px",
+"MSD Miliaria (2026)"
+],
+"Filariasis limfatik": [
+"pato+px",
+"MSD Lymphatic Filariasis (2026)"
 ]
 };

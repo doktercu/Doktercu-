@@ -411,5 +411,49 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Fimosis & parafimosis": {
 "sp": "Sp.U",
 "ks": "Konsul Sp.U segera bila parafimosis tidak tereduksi; elektif untuk sirkumsisi."
+},
+"DRESS (reaksi obat dengan eosinofilia & gejala sistemik)": {
+"sp": "Sp.DVE + Sp.PD",
+"ks": "Konsul Sp.DVE + Sp.PD (rawat inap)."
+},
+"Eritroderma (dermatitis eksfoliatif)": {
+"sp": "Sp.DVE",
+"ks": "Konsul Sp.DVE (rawat inap); + Sp.PD bila hemodinamik terganggu."
+},
+"Pemfigus vulgaris": {
+"sp": "Sp.DVE",
+"ks": "Konsul Sp.DVE (rawat inap)."
+},
+"Psoriasis vulgaris": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE; rawat inap bila eritrodermik/pustular."
+},
+"Kusta (lepra) & reaksi kusta": {
+"sp": "Sp.DVE",
+"ks": "Konsul Sp.DVE bila reaksi berat/efek samping MDT; segera bila neuritis akut atau iritis."
+},
+"Akne vulgaris": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Kondiloma akuminata & veruka vulgaris": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Moluskum kontagiosum": {
+"sp": "Sp.DVE",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Kandidosis kutis & dermatitis popok (napkin eczema)": {
+"sp": "Tidak perlu (Sp.DVE/Sp.A bila gagal)",
+"ks": "Tidak perlu konsul; Sp.DVE/Sp.A bila gagal atau berulang."
+},
+"Miliaria (biang keringat)": {
+"sp": "Tidak perlu (Sp.DVE bila infeksi sekunder)",
+"ks": "Tidak perlu konsul."
+},
+"Filariasis limfatik": {
+"sp": "Sp.PD",
+"ks": "Kontrol poli Sp.PD; Sp.B/Sp.U untuk tindakan."
 }
 });

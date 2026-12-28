@@ -2346,5 +2346,252 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.U SEGERA bila parafimosis gagal direduksi atau ada tanda iskemia glans; elektif (sirkumsisi) bila fimosis patologis/gagal steroid; retensi urin → pasang kateter/konsul.",
 "ref": "MSD Manual Phimosis and Paraphimosis (Sept 2026)"
+},
+{
+"n": "DRESS (reaksi obat dengan eosinofilia & gejala sistemik)",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"pato": "Reaksi hipersensitivitas tipe lambat (sel T) terhadap obat, sering disertai reaktivasi virus herpes (HHV-6). Muncul 2–6 minggu setelah obat dimulai (lebih lama dari erupsi obat biasa). Sel T dan eosinofil menginfiltrasi kulit dan organ dalam → hepatitis, nefritis, pneumonitis, miokarditis; tiroiditis bisa muncul belakangan.",
+"px": [
+"Riwayat obat baru 2–6 minggu: antikonvulsan (karbamazepin, fenitoin, fenobarbital, lamotrigin), alopurinol, sulfonamida/kotrimoksazol, minosiklin, vankomisin, OAT",
+"Demam, ruam morbiliformis luas, EDEMA WAJAH, limfadenopati",
+"Tanda organ: ikterus/hepatomegali, sesak, oliguria, aritmia",
+"Cari tanda SJS/TEN (lepuh, Nikolsky, mukosa) sebagai pembeda"
+],
+"pj": "DL + hitung jenis (eosinofilia, limfosit atipik), SGOT/SGPT, bilirubin, ureum-kreatinin, urinalisis, EKG/troponin bila curiga miokarditis, rontgen toraks.",
+"pp": [
+"HENTIKAN semua obat tersangka segera; catat sebagai alergi obat (jangan provokasi ulang)",
+"Suportif: cairan, antipiretik, emolien, steroid topikal untuk kulit",
+"Steroid sistemik dapat berperan pada keterlibatan organ (dosis sesuai Sp.DVE/Sp.PD; belum dicocokkan di kartu ini)",
+"Pantau fungsi hati, ginjal, jantung; ulang lab berkala"
+],
+"rj": "Konsul Sp.DVE dan Sp.PD (rawat) untuk semua curiga DRESS; segera bila keterlibatan organ (hepatitis, gagal ginjal, miokarditis).",
+"ref": "MSD Manual Drug Eruptions and Reactions (Sept 2026)"
+},
+{
+"n": "Eritroderma (dermatitis eksfoliatif)",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"pato": "Eritema dan skuama di hampir seluruh permukaan kulit (umumnya >90%) akibat perluasan penyakit kulit (psoriasis, dermatitis atopik/seboroik), reaksi obat, limfoma kulit, atau idiopatik. Kulit kehilangan fungsi barier: penguapan cairan & protein, hilang panas (hipotermia), vasodilatasi luas (gagal jantung curah tinggi), dan mudah sepsis. Dapat fatal.",
+"px": [
+"Eritema + skuama generalisata, gatal, menggigil",
+"Tanda vital: suhu (hipo/hipertermia), takikardia, hipotensi, dehidrasi",
+"Edema tungkai (hipoalbumin), limfadenopati",
+"Riwayat obat baru, psoriasis/eksim sebelumnya"
+],
+"pj": "DL, albumin, elektrolit, ureum-kreatinin, GD, kultur bila demam; biopsi kulit (Sp.DVE).",
+"pp": [
+"Hentikan obat tersangka",
+"Rawat: jaga suhu ruang hangat, cairan & elektrolit, nutrisi tinggi protein",
+"Emolien berlimpah, kompres basah, steroid topikal potensi rendah–sedang",
+"Antihistamin sedatif untuk gatal; antibiotik bila infeksi sekunder",
+"JANGAN steroid sistemik pada eritroderma akibat psoriasis (memicu psoriasis pustular) (sekunder)",
+"(Rincian tatalaksana belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE (rawat inap) untuk semua eritroderma; Sp.PD bila gangguan hemodinamik, elektrolit, atau sepsis.",
+"ref": "MSD Manual Drug Eruptions (2026, sebagian); tatalaksana belum dicocokkan"
+},
+{
+"n": "Pemfigus vulgaris",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"pato": "Autoimun: antibodi IgG terhadap desmoglein 3 (± desmoglein 1), protein perekat antar-keratinosit → sel epidermis lepas satu sama lain (akantolisis) → bula INTRAepidermal yang kendur dan mudah pecah → erosi luas seperti luka bakar (risiko kehilangan cairan, infeksi, sepsis). Tanpa terapi sering fatal dalam 5 tahun.",
+"px": [
+"Erosi mulut nyeri (sering muncul lebih dulu, separuh pasien hanya oral); sulit makan",
+"Bula KENDUR di kulit tampak normal, mudah pecah → erosi basah berkrusta, nyeri (tidak gatal)",
+"Nikolsky (+), Asboe-Hansen (+)",
+"Bedakan pemfigoid bulosa: lansia, gatal, bula TEGANG (subepidermal), mukosa jarang",
+"Nilai luas erosi, dehidrasi, tanda infeksi"
+],
+"pj": "Biopsi + imunofluoresensi (Sp.DVE), ELISA desmoglein; DL, elektrolit, albumin, GD (sebelum steroid).",
+"pp": [
+"Rawat inap awal untuk sebagian besar kasus",
+"Steroid sistemik = pilar: ringan prednison ±0,5–1 mg/kg/hari; sedang–berat ±1–1,5 mg/kg/hari (± azatioprin/mikofenolat, rituksimab) sesuai Sp.DVE",
+"Perawatan luka seperti luka bakar parsial-tebal (hidrokoloid/silver sulfadiazin), cairan, nutrisi",
+"Analgetik, obat kumur/anestesi lokal untuk mulut",
+"Cegah dan obati infeksi sekunder"
+],
+"rj": "Konsul Sp.DVE (rawat inap) untuk semua curiga pemfigus; Sp.PD bila erosi luas dengan gangguan cairan/sepsis.",
+"ref": "MSD Manual Pemphigus Vulgaris (Feb 2024)"
+},
+{
+"n": "Psoriasis vulgaris",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"kn": "SKD: ringan tuntas; sedang–berat tatalaksana awal dan rujuk",
+"pato": "Penyakit inflamasi imun kronik dengan dasar genetik: sel dendritik → IL-12/IL-23 → sel Th17 (IL-17, IL-22) → keratinosit berproliferasi cepat (siklus 3–5 hari, normal ±28 hari) → plak tebal bersisik. Pemicu: trauma (Koebner), infeksi streptokokus (gutata), obat (beta-bloker, litium, klorokuin, ACE-i), alkohol, rokok, obesitas, penghentian steroid sistemik.",
+"px": [
+"Plak eritematosa batas tegas >1 cm dengan skuama putih keperakan di siku, lutut, kulit kepala, sakrum",
+"Kuku: pitting, onikolisis; nyeri sendi (artritis psoriatik ±30%)",
+"GAWAT: eritrodermik (75–90% permukaan tubuh) atau pustular generalisata (demam, pustul luas) → rawat",
+"Hitung luas lesi (BSA) untuk derajat"
+],
+"pj": "Klinis; biopsi bila ragu; lab dasar sebelum terapi sistemik (Sp.DVE).",
+"pp": [
+"Ringan: emolien + steroid topikal 2x/hari (setelah 2–3 minggu ganti/tambah penghemat steroid) ± kalsipotriol, asam salisilat, tar",
+"Sedang–berat: fototerapi NB-UVB atau sistemik (metotreksat, siklosporin, asitretin, biologik) oleh Sp.DVE",
+"JANGAN steroid sistemik untuk psoriasis (memicu kambuh/psoriasis pustular)",
+"Hindari pemicu (obat, alkohol, rokok), turun BB"
+],
+"rj": "Konsul Sp.DVE bila sedang–berat, perlu terapi sistemik, atau eritrodermik/pustular generalisata (rawat inap segera).",
+"ref": "MSD Manual Psoriasis (Feb 2026)"
+},
+{
+"n": "Kusta (lepra) & reaksi kusta",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi kronik Mycobacterium leprae (tumbuh sangat lambat, inkubasi bulan–20 tahun), menyerang saraf tepi, kulit, mukosa napas atas. Respons imun seluler menentukan tipe: kuat → tuberkuloid (lesi sedikit, kuman sedikit); lemah → lepromatosa (lesi banyak, kuman banyak). Kerusakan saraf → mati rasa, kelemahan otot, luka & deformitas. Reaksi kusta (tipe 1 reversal, tipe 2/ENL) = peradangan akut yang dapat merusak saraf dengan cepat → kedaruratan kusta.",
+"px": [
+"Tanda kardinal: lesi hipopigmentasi/eritem dengan MATI RASA, penebalan saraf tepi (aurikularis magnus, ulnaris, peroneus) + gangguan fungsi, BTA (+)",
+"PB: ≤5 lesi & BTA (-); MB: ≥6 lesi atau BTA (+)",
+"Periksa fungsi saraf: sensoris (kapas/monofilamen), motorik (VMT), mata lagoftalmus",
+"Reaksi tipe 1: lesi lama memerah-bengkak, nyeri saraf, demam; ENL: nodul merah nyeri, demam, malaise, bisa iritis/orkitis/neuritis"
+],
+"pj": "Kerokan jaringan kulit (BTA), biopsi bila perlu.",
+"pp": [
+"MDT WHO dewasa: rifampisin 600 mg + klofazimin 300 mg sebulan sekali (diawasi) + dapson 100 mg & klofazimin 50 mg tiap hari; PB 6 bulan, MB 12 bulan (Program P2 Kusta Kemenkes)",
+"Reaksi tipe 1 dengan neuritis: prednison 40–60 mg/hari lalu diturunkan bertahap (total ±6 bulan)",
+"ENL ringan: aspirin/analgetik; berat: prednison 40–60 mg/hari + lanjutkan MDT",
+"MDT tetap dilanjutkan selama reaksi",
+"Perawatan diri: lindungi tangan-kaki mati rasa, rawat luka, mata (lagoftalmus)",
+"Laporkan & periksa kontak serumah"
+],
+"rj": "Konsul Sp.DVE bila reaksi berat (neuritis, ENL berat, iritis, orkitis), efek samping MDT (anemia hemolitik dapson, hepatitis), atau diagnosis ragu.",
+"ref": "MSD Manual Leprosy (2026); WHO MDT; Program Kusta Kemenkes"
+},
+{
+"n": "Akne vulgaris",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Empat faktor: produksi sebum meningkat (androgen), sumbatan folikel oleh keratinosit & sebum (komedo), kolonisasi Cutibacterium acnes, dan pelepasan mediator inflamasi → papul, pustul, nodul/kista; inflamasi dalam meninggalkan jaringan parut.",
+"px": [
+"Komedo terbuka/tertutup, papul, pustul, nodul/kista di wajah, dada, punggung",
+"Derajat: ringan (<20 komedo / <15 inflamasi / <30 total), sedang (20–100 komedo / 15–50 inflamasi / 30–125 total), berat (>5 kista, >100 komedo, >50 inflamasi, >125 total)",
+"Wanita: hirsutisme, haid tidak teratur → curiga hiperandrogen (PCOS)",
+"Dampak psikologis"
+],
+"pj": "Klinis; evaluasi hormonal bila curiga hiperandrogen.",
+"pp": [
+"Komedonal: retinoid topikal (tretinoin)",
+"Ringan inflamasi: retinoid topikal + benzoil peroksida ± antibiotik topikal (JANGAN antibiotik topikal tunggal)",
+"Sedang: + doksisiklin 50–100 mg 2x/hari (nilai respons 12 minggu, lalu turunkan) + topikal",
+"Berat/kistik: isotretinoin (Sp.DVE; teratogenik: tes hamil & 2 kontrasepsi); triamsinolon intralesi untuk kista",
+"Doksisiklin dihindari pada hamil dan anak <8 tahun (sekunder)"
+],
+"rj": "Konsul Sp.DVE bila berat/nodulokistik, gagal terapi, perlu isotretinoin, atau jaringan parut.",
+"ref": "MSD Manual Acne Vulgaris (Sept 2026)"
+},
+{
+"n": "Kondiloma akuminata & veruka vulgaris",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"kn": "SKD: veruka vulgaris tuntas; kondiloma akuminata tatalaksana awal dan rujuk",
+"pato": "Infeksi HPV pada keratinosit (masuk lewat luka kecil) → proliferasi epidermis. Veruka vulgaris: HPV 1, 2, 4, 7 (kulit). Kondiloma akuminata: HPV 6/11 (risiko rendah) lewat kontak seksual; HPV risiko tinggi (16, 18, dll.) dapat menyertai dan berkaitan dengan kanker serviks/anus.",
+"px": [
+"Veruka: papul/nodul keras kasar 2–10 mm (tangan, jari, telapak kaki), titik hitam (kapiler trombosis)",
+"Kondiloma: papul datar hingga bertangkai seperti kembang kol di genital, perianal, perineum",
+"Periksa IMS lain (sifilis, HIV), pasangan seksual; wanita: skrining serviks"
+],
+"pj": "Klinis; serologi sifilis & HIV untuk kondiloma; IVA/Pap smear.",
+"pp": [
+"Veruka: sering hilang sendiri dalam 2–4 tahun; asam salisilat 17% (jari) atau 40% plester (telapak) malam hari; krioterapi/elektrokauter",
+"Kondiloma: imikuimod 5% krim, podofilotoksin (TIDAK untuk hamil, sekunder), krioterapi, bedah/elektrokauter, TCA 80–90% (sekunder)",
+"Edukasi kondom, terapi/pemeriksaan pasangan, vaksin HPV (9–26 tahun)"
+],
+"rj": "Konsul Sp.DVE bila kondiloma luas, pada kehamilan, anak (curiga kekerasan seksual → protokol forensik), imunokompromais, atau tidak respons.",
+"ref": "MSD Manual Warts (Agu 2026)"
+},
+{
+"n": "Moluskum kontagiosum",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi poxvirus pada epidermis, menular lewat kontak kulit langsung, handuk/spons, air mandi; pada dewasa di genital lewat hubungan seksual. Virus menyebabkan proliferasi keratinosit berisi badan moluskum.",
+"px": [
+"Papul kubah 2–5 mm, berkilau seperti mutiara, UMBILIKASI sentral, berkelompok, tidak gatal",
+"Dewasa di pubis/genital → periksa IMS lain",
+"Lesi luas/raksasa (10–15 mm) → curiga imunodefisiensi (HIV)"
+],
+"pj": "Klinis; HIV bila lesi luas/raksasa pada dewasa.",
+"pp": [
+"Sembuh spontan 6 bulan–2 tahun (bisa 2–3 tahun); terapi untuk kosmetik/mencegah penyebaran",
+"Kuretase atau krioterapi (setelah anestesi topikal 40–60 menit), kantaridin (bukan wajah)",
+"Jangan digaruk; tidak perlu dikeluarkan dari sekolah, lesi ditutup"
+],
+"rj": "Konsul Sp.DVE bila lesi luas, di mata/kelopak, imunokompromais, atau dewasa genital (IMS).",
+"ref": "MSD Manual Molluscum Contagiosum"
+},
+{
+"n": "Kandidosis kutis & dermatitis popok (napkin eczema)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Candida (flora normal) berkembang berlebihan di kulit yang lembap, hangat, dan tertutup (lipatan, area popok). Pada dermatitis popok, kulit teriritasi urin-feses dan gesekan (dermatitis kontak iritan) lalu mudah terinfeksi Candida. Faktor risiko: DM, obesitas, antibiotik, steroid, imunosupresi, kehamilan, jarang ganti popok.",
+"px": [
+"Kandidosis intertriginosa: makula merah basah, gatal, dengan papul/pustul SATELIT di tepi",
+"Dermatitis popok iritan: eritema di area cembung yang kontak popok, lipatan kulit relatif bebas",
+"Dermatitis popok kandida: mengenai lipatan + lesi satelit; cari oral thrush (plak putih, berdarah bila dikerok)"
+],
+"pj": "Klinis; KOH 10% (pseudohifa) bila ragu; GD bila dewasa berulang.",
+"pp": [
+"Jaga kering: ganti popok sering, popok sekali pakai superabsorben, biarkan terbuka sejenak",
+"Pasta/krim zinc oksida 10–40% sebagai pelindung",
+"Krim imidazol (mikonazol/klotrimazol) 2x/hari (kandida); intertriginosa 2–3 minggu",
+"Lesi basah: kompres 15–20 menit; luas pada dewasa: flukonazol oral seminggu sekali 2–4 minggu",
+"Oral thrush: nistatin suspensi oral (dosis lihat tab Obat)"
+],
+"rj": "Konsul Sp.DVE/Sp.A bila tidak respons, luas, berulang (curiga DM/imunodefisiensi), atau infeksi bakteri sekunder.",
+"ref": "MSD Manual Candidiasis (Mucocutaneous) (Jan 2026)"
+},
+{
+"n": "Miliaria (biang keringat)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Saluran kelenjar keringat ekrin tersumbat (panas, lembap, pakaian/salep oklusif, demam) → keringat bocor ke kulit. Kedalaman sumbatan menentukan jenis: kristalina (paling superfisial), rubra (epidermis tengah, inflamasi), profunda (dermo-epidermal).",
+"px": [
+"Kristalina: vesikel jernih 1–2 mm mudah pecah, tanpa radang (sering neonatus)",
+"Rubra: papul merah kecil gatal/menyengat di area tertutup (leher, dada, punggung, lipatan)",
+"Pustulosa/profunda: pustul atau papul lebih dalam; cari demam/infeksi penyerta"
+],
+"pj": "Klinis.",
+"pp": [
+"Dinginkan dan keringkan kulit, ruangan sejuk/AC, pakaian tipis tidak oklusif",
+"Hindari salep tebal/bedak menggumpal di lipatan",
+"Rubra gatal: steroid topikal ringan (± mentol) singkat",
+"Obati demam bila ada"
+],
+"rj": "Umumnya tidak perlu konsul; Sp.DVE/Sp.A bila pustular luas atau infeksi sekunder.",
+"ref": "MSD Manual Miliaria (Jun 2026)"
+},
+{
+"n": "Filariasis limfatik",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Cacing Wuchereria bancrofti/Brugia malayi/timori ditularkan nyamuk. Cacing dewasa hidup di saluran limfe → inflamasi & kerusakan limfatik; infeksi bakteri sekunder berulang → limfedema kronik, elefantiasis, hidrokel. Mikrofilaria beredar di darah terutama malam hari. Hipersensitivitas terhadap mikrofilaria di paru → tropical pulmonary eosinophilia (batuk/mengi malam, eosinofilia).",
+"px": [
+"Akut: demam berulang 4–7 hari, limfadenitis/limfangitis, epididimitis-funikulitis",
+"Kronik: limfedema tungkai/lengan, elefantiasis, hidrokel, kiluria",
+"Batuk/mengi malam + eosinofilia tinggi (TPE)",
+"Asal daerah endemis"
+],
+"pj": "Sediaan darah tebal malam hari (mikrofilaria), tes antigen cepat; DL (eosinofilia).",
+"pp": [
+"DEC 6 mg/kg dosis tunggal ATAU 2 mg/kg 3x/hari selama 12 hari (TPE: 14–21 hari)",
+"Albendazol 400 mg dosis tunggal (kombinasi program POPM Kemenkes: DEC + albendazol ± ivermektin)",
+"Doksisiklin 200 mg/hari selama 4–6 minggu (membunuh cacing dewasa, mengurangi limfedema)",
+"Serangan akut: istirahat, elevasi, analgetik, antibiotik bila infeksi bakteri",
+"Limfedema: higiene kulit, perawatan luka, balut elastis, elevasi; hidrokel besar → operasi"
+],
+"rj": "Konsul Sp.PD (atau Sp.A) bila TPE/serangan berat; Sp.B/Sp.U untuk hidrokel atau elefantiasis berat.",
+"ref": "MSD Manual Lymphatic Filariasis (Agu 2026)"
 }
 ]);
