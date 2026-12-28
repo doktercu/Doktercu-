@@ -316,7 +316,20 @@ const PANEL = {
      ['Thrombin', 'Darah tidak membeku: uji bekuan, fibrinogen; pikirkan solusio, HELLP, emboli air ketuban; transfusi komponen']
    ])}
    ${src('WHOPPH', 'ok')}
-   <div class="src">${tag('uv')} PNPK Perdarahan Pascasalin (KMK HK.01.07/MENKES/91/2017, lampiran IV) belum terbaca: dokumen lebih panjang dari batas baca dan situs keslan.kemkes.go.id belum diizinkan di lingkungan ini. Sampai dicocokkan, acuan utama = WHO 2025.</div>`
+   <div class="fh">WHO 2025 vs PNPK Indonesia 2017 (tampil keduanya)</div>
+   ${tbl([
+     ['', '<b>WHO/FIGO/ICM 2025</b>', '<b>PNPK KMK 91/2017</b>'],
+     ['Definisi', '≥500 mL, atau ≥300 mL dengan tanda vital abnormal', '>500 mL pervaginam atau >1000 mL pada SC; minor 500–1000, mayor >1000 (sedang 1000–2000, berat >2000)'],
+     ['Langkah', 'Paket MOTIVE (masase, oksitosik, asam traneksamat, cairan IV, periksa jalan lahir, eskalasi)', 'HAEMOSTASIS: minta bantuan, nilai & resusitasi (RIMOT, abocath 14–16G 2 jalur), tentukan etiologi, masase, oksitosin, ke OK, tamponade, jahitan kompresi, devaskularisasi, histerektomi'],
+     ['Oksitosin', '10 IU IV pelan/IM lalu infus (lihat kartu)', 'Infus 40 unit dalam 500 mL NaCl 0,9% 125 mL/jam; awasi kelebihan cairan (efek mirip ADH)'],
+     ['Ergometrin', 'Lihat tab Obat', '0,2 mg IM/IV pelan, ulang 0,2 mg setelah 15 menit, lalu tiap 2–4 jam bila perlu; maks 1 mg (5 dosis)/hari; KI preeklampsia, penyakit jantung, hipertensi'],
+     ['Misoprostol', '800 mcg sublingual', '800–1000 mcg per rektal bila masih berdarah'],
+     ['Asam traneksamat', '1 g IV dalam 10 menit ≤3 jam, ulang 1 g setelah 30 menit', 'Disebut sebagai pilihan, tanpa dosis'],
+     ['Transfusi', '—', 'FFP 15 mL/kg (±1 L) tiap 6 unit darah; trombosit dipertahankan >50.000; kriopresipitat bila fibrinogen <1 g/L (DIC)'],
+     ['Tamponade', 'Tampon balon', 'Bakri atau kondom kateter (metode Sayeba), isi 300–400 mL']
+   ])}
+   <div class="src">${tag('ok')} PNPK Tata Laksana Komplikasi Kehamilan, KMK HK.01.07/MENKES/91/2017, Lampiran IV Perdarahan Pascasalin (tatalaksana hal. 131–135)</div>
+   <div class="meta">PNPK 2017 lebih lama dari WHO 2025; untuk definisi dan asam traneksamat, WHO 2025 lebih baru. Teks PNPK menulis fibrinogen "<1 gr/dl (10 gr/L)"; angka 1 g/L yang dipakai di sini sesuai kebiasaan, cocokkan dengan protokol RS.</div>`
 };
 EK.push({id: 'obgin-pedoman', slot: 'tatalaksana', urut: 40, ikon: '📘', judul: 'Menurut pedoman terbaru (PNPK/WHO) & tabel bantu', buka: false,
   render: p => PANEL[p.n] ? PANEL[p.n]() : ''});
