@@ -3993,5 +3993,392 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.PM/Sp.PD bila ulkus >2 minggu (curiga keganasan), defisiensi berat, atau penyakit sistemik.",
 "ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Lupus eritematosus sistemik (SLE) & lupus kulit",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "T",
+"kn": "SKD: SLE ringan/remisi tuntas (rujuk balik); lupus kulit tatalaksana awal dan rujuk",
+"pato": "Autoimun sistemik pada orang dengan predisposisi genetik + pemicu lingkungan (UV, infeksi, hormon): autoantibodi (ANA, anti-dsDNA, anti-Sm) membentuk kompleks imun yang mengendap → inflamasi di kulit, sendi, serosa, ginjal, darah, otak. Wanita usia subur ±10x lebih sering, lebih berat pada orang Asia.",
+"px": [
+"Ruam malar (butterfly), fotosensitif, ulkus mulut, alopesia; lupus kulit diskoid (plak bersisik meninggalkan parut)",
+"Artritis nonerosif (±90%), serositis (pleuritis, perikarditis)",
+"Ginjal: edema, hipertensi, proteinuria/hematuria (nefritis)",
+"Neuro: kejang, psikosis, stroke; hemato: anemia hemolitik, trombositopenia, leukopenia",
+"KEDARURATAN: nefritis berat, lupus SSP, sitopenia berat, perdarahan alveolar, serositis masif, INFEKSI pada pasien imunosupresi (bisa meniru flare)"
+],
+"pj": "DL, urinalisis + sedimen, ureum-kreatinin, ANA (titer ≥1:80), anti-dsDNA, C3/C4, LED/CRP, protein urin; kultur bila demam.",
+"pp": [
+"Semua pasien: hidroksiklorokuin 5 mg/kg BB/hari (maks 400 mg), skrining mata",
+"Flare/induksi: prednison 0,5–1 mg/kg/hari (umumnya 40–60 mg), lalu turunkan; pemeliharaan ≤7,5 mg/hari",
+"Sitopenia autoimun berat: prednison 1 mg/kg/hari (maks 80 mg) ± IVIG",
+"Berat organ (nefritis, SSP): metilprednisolon 1 g IV/hari 3 hari + imunosupresan (siklofosfamid/MMF) oleh Sp.PD-KR",
+"Demam pada pasien imunosupresi: cari & obati infeksi dulu",
+"Tabir surya SPF >50; kalsium-vit D bila steroid lama"
+],
+"rj": "Konsul Sp.PD-KR (Sp.A untuk anak) untuk diagnosis baru, flare sedang–berat, atau keterlibatan organ; SEGERA bila nefritis berat, lupus SSP, sitopenia berat, atau sepsis.",
+"ref": "MSD Manual Systemic Lupus Erythematosus (Feb 2025)"
+},
+{
+"n": "Toksoplasmosis",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"pato": "Toxoplasma gondii dari ookista feses kucing (tanah, sayur, air) atau kista dalam daging mentah/kurang matang. Imunokompeten: umumnya asimtomatik/limfadenopati lalu laten seumur hidup. Imunokompromais (HIV CD4 <100, terutama <50): reaktivasi → ensefalitis/abses otak. Infeksi PRIMER saat hamil → transplasenta (risiko naik dengan usia kehamilan: ±2% di 6 minggu, 23% di 18 minggu, 56% di 30 minggu; makin awal makin berat).",
+"px": [
+"Imunokompeten: limfadenopati leher/aksila tidak nyeri, mirip mononukleosis",
+"HIV: sakit kepala, demam, defisit fokal, kejang, penurunan kesadaran",
+"Okular: retinokoroiditis (penglihatan kabur, floaters)",
+"Kongenital: korioretinitis, kalsifikasi serebral, hidrosefalus/mikrosefali, keterlambatan psikomotor"
+],
+"pj": "Serologi IgG/IgM (avidity IgG saat hamil); HIV & CD4; CT/MRI kontras (lesi ring-enhancing multipel); PCR cairan amnion.",
+"pp": [
+"Imunokompeten ringan: tidak perlu terapi",
+"Berat/imunokompromais: pirimetamin + sulfadiazin + leukovorin (atau kotrimoksazol bila pirimetamin tidak ada); ensefalitis HIV: respons klinis diharapkan 7–14 hari",
+"Hamil infeksi akut ≤18 minggu: spiramisin (oleh Sp.OG); janin terinfeksi/>18 minggu: pirimetamin + sulfadiazin + leukovorin (pirimetamin teratogenik di awal kehamilan)",
+"Profilaksis primer HIV (IgG +, CD4 <100): kotrimoksazol",
+"(Dosis mg tidak tercantum di sumber)"
+],
+"rj": "Konsul Sp.PD-KPTI (ensefalitis HIV: segera), Sp.OG (kehamilan), Sp.M (okular), Sp.A (kongenital).",
+"ref": "MSD Manual Toxoplasmosis (Sept 2026)"
+},
+{
+"n": "Obesitas",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Asupan energi kronik melebihi pengeluaran (genetik, pola makan, inaktivitas, tidur kurang, obat: steroid, antipsikotik, insulin) → jaringan lemak bertambah; lemak viseral memicu resistensi insulin, inflamasi kronik → DM2, hipertensi, dislipidemia, perlemakan hati, OSA, OA, penyakit jantung, kanker. Penyebab sekunder jarang: hipotiroid, Cushing.",
+"px": [
+"IMT (Asia-Pasifik: ≥23 berat badan lebih, ≥25 obesitas) (sekunder); lingkar perut (pria ≥90 cm, wanita ≥80 cm Asia) (sekunder)",
+"TD, akantosis nigrikans, striae ungu (Cushing), tanda hipotiroid",
+"Komorbid: OSA, OA, GERD",
+"Di IGD: akses IV/intubasi sulit, dosis obat (BB ideal vs aktual), manset TD ukuran besar"
+],
+"pj": "GD/HbA1c, profil lipid, fungsi hati, TSH; kortisol bila curiga Cushing.",
+"pp": [
+"Target turun BB 5–10% dalam 6 bulan: defisit kalori ±500 kkal/hari, aktivitas ≥150 menit/minggu, tidur cukup",
+"Terapi perilaku; obati komorbid",
+"Farmakoterapi (mis. agonis GLP-1) atau bedah bariatrik untuk obesitas berat (Sp.PD/Sp.GK)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PD/Sp.GK (poli) bila obesitas dengan komorbid atau curiga penyebab endokrin; Sp.A untuk anak.",
+"ref": "Belum dicocokkan (sekunder: kriteria WHO Asia-Pasifik)"
+},
+{
+"n": "Hiperurisemia asimtomatik",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"pato": "Asam urat serum tinggi (>6,8 mg/dL = ambang kristalisasi) karena ekskresi ginjal kurang (tersering; diuretik, PGK, aspirin dosis rendah) atau produksi berlebih (diet purin, alkohol, fruktosa, sel cepat berganti/kemoterapi). Sebagian besar tidak pernah gout; kristal bisa memicu gout, batu asam urat, nefropati.",
+"px": [
+"Tanpa gejala sendi (bila ada artritis akut → lihat kartu Gout)",
+"Tofus, riwayat batu ginjal",
+"Faktor: obesitas, alkohol, diuretik, PGK, sindrom metabolik"
+],
+"pj": "Asam urat, kreatinin, GD, profil lipid, urinalisis.",
+"pp": [
+"Umumnya TIDAK diberi obat penurun asam urat bila tanpa gejala (sekunder)",
+"Gaya hidup: kurangi alkohol (terutama bir), minuman manis/fruktosa, jeroan & seafood; turun BB; hidrasi",
+"Tinjau obat (diuretik tiazid/loop)",
+"Pengecualian (terapi): sindrom lisis tumor/kemoterapi, kadar sangat tinggi dengan batu berulang (oleh Sp.PD)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Tidak perlu konsul; Sp.PD bila gout berulang, tofus, batu, PGK, atau risiko sindrom lisis tumor.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Struma/goiter & rujuk balik penyakit tiroid",
+"s": "Endokrin",
+"k": "-",
+"k26": "T",
+"kn": "SKD: rujuk balik hipertiroid & goiter tuntas",
+"pato": "Pembesaran tiroid karena defisiensi yodium (endemik), nodul (koloid, adenoma, kanker), autoimun (Graves → hipertiroid; Hashimoto → hipotiroid), atau tiroiditis. Bisa eutiroid, hiper, atau hipo. Struma besar/retrosternal dapat menekan trakea/esofagus.",
+"px": [
+"Benjolan leher bergerak saat menelan; difus vs nodular; konsistensi, nyeri",
+"Tanda hipertiroid (takikardia, tremor, BB turun) atau hipotiroid (lambat, BB naik, kulit kering)",
+"RED FLAG: stridor/sesak, disfagia, suara serak (paralisis N. rekuren), nodul keras terfiksir, pembesaran cepat, KGB leher → curiga keganasan/kompresi",
+"Pasien rujuk balik: kepatuhan obat, efek samping PTU/metimazol (agranulositosis: demam + nyeri tenggorok → cek leukosit)"
+],
+"pj": "TSH, FT4; USG tiroid; FNAB untuk nodul curiga (poli).",
+"pp": [
+"Rujuk balik stabil: lanjutkan obat sesuai resep Sp.PD, cek TSH/FT4 berkala",
+"Pasien obat antitiroid dengan demam + nyeri tenggorok: STOP obat, cek DL segera (agranulositosis)",
+"Hipertiroid simtomatik: propranolol (lihat kartu hipertiroid)",
+"Kompresi jalan napas: amankan jalan napas, konsul segera",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PD-KEMD bila TSH/FT4 tidak terkontrol, nodul curiga, efek samping obat; Sp.B-Onk/Sp.THT-KL bila kompresi atau curiga ganas (segera bila stridor).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Stunting / perawakan pendek",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"pato": "Panjang/tinggi badan menurut umur < -2 SD (sangat pendek < -3 SD) akibat kekurangan gizi kronik dan infeksi berulang sejak kehamilan sampai usia 2 tahun (1000 HPK); juga penyebab lain: penyakit kronik, endokrin (hipotiroid, defisiensi GH), sindrom genetik, familial/constitutional delay.",
+"px": [
+"Ukur PB/TB dengan benar, plot di kurva WHO (TB/U), BB/TB (wasting?), lingkar kepala",
+"Riwayat BBLR, ASI/MP-ASI, infeksi/diare berulang, TB, cacingan, sanitasi",
+"Tinggi orang tua (potensi genetik), tanda dismorfik, tanda hipotiroid",
+"Kecepatan pertumbuhan (perlu data berulang)"
+],
+"pj": "DL, urinalisis, feses; TSH; skrining TB sesuai; usia tulang (rontgen tangan) oleh Sp.A.",
+"pp": [
+"Perbaikan gizi: ASI, MP-ASI kaya protein hewani, obati infeksi & cacing",
+"Pantau pertumbuhan rutin (posyandu/poli)",
+"Tata laksana wasting/gizi buruk bila ada (lihat kartu gizi buruk)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.A (poli) untuk semua stunting, terutama sangat pendek, dismorfik, atau curiga penyebab endokrin/penyakit kronik.",
+"ref": "Belum dicocokkan (sekunder: standar WHO/Permenkes antropometri)"
+},
+{
+"n": "Lesi prakanker serviks & skrining (IVA/Pap/HPV)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi persisten HPV risiko tinggi (16, 18, dll.) di zona transformasi serviks → displasia (NIS/CIN 1–3) → bertahun-tahun → kanker serviks. Lesi prakanker dapat dideteksi & diobati (krioterapi/termal ablasi/LEEP) sebelum menjadi kanker.",
+"px": [
+"Biasanya tanpa gejala; perdarahan pascakoitus/kontak, keputihan berbau → curiga lanjut",
+"Inspekulo: serviks, zona transformasi",
+"IVA: bercak putih (acetowhite) tegas setelah asam asetat 3–5% (1 menit) = IVA positif",
+"Massa/ulkus rapuh mudah berdarah → curiga kanker, bukan lesi prakanker"
+],
+"pj": "IVA, Pap smear, tes HPV DNA (program nasional), kolposkopi/biopsi.",
+"pp": [
+"Skrining wanita yang sudah berhubungan seksual sesuai program (HPV DNA/IVA)",
+"IVA positif lesi kecil memenuhi syarat: krioterapi/termal ablasi (see and treat) oleh tenaga terlatih",
+"Lesi luas, curiga kanker, atau tidak memenuhi syarat ablasi: rujuk kolposkopi/LEEP",
+"Vaksin HPV (program anak 9–14 tahun)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OG untuk IVA/HPV positif yang tidak memenuhi syarat ablasi, Pap abnormal, atau curiga kanker.",
+"ref": "Belum dicocokkan (sekunder: program deteksi dini kanker serviks Kemenkes)"
+},
+{
+"n": "Antenatal care terpadu & KB pascapersalinan",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "ANC terpadu bertujuan mendeteksi dini komplikasi (anemia, preeklamsia, DM gestasional, infeksi: HIV, sifilis, hepatitis B, malpresentasi) dan menyiapkan persalinan aman sesuai buku KIA. KB pascapersalinan mencegah jarak kehamilan terlalu dekat (<2 tahun) yang meningkatkan risiko ibu & bayi.",
+"px": [
+"ANC minimal 6 kali (2 di trimester 1, 1 di trimester 2, 3 di trimester 3) dengan USG oleh dokter (sekunder: Kemenkes 2020)",
+"Tiap kunjungan: BB, TD, TFU, DJJ, presentasi, edema, LiLA (KEK <23,5 cm)",
+"Lab: Hb, golongan darah, protein urin, GD, triple eliminasi (HIV, sifilis, HBsAg)",
+"Tanda bahaya (buku KIA): perdarahan, keluar air, gerak janin berkurang, sakit kepala hebat/pandangan kabur, kejang, demam, bengkak wajah-tangan"
+],
+"pj": "Sesuai jadwal ANC.",
+"pp": [
+"Tablet tambah darah (minimal 90 tablet), imunisasi Td sesuai status",
+"Edukasi gizi, tanda bahaya, rencana persalinan (P4K)",
+"KB pascapersalinan: AKDR pascaplasenta/≤48 jam, implan, suntik progestin, pil progestin (aman menyusui), MAL; kontrasepsi kombinasi estrogen ditunda (umumnya ≥6 minggu bila menyusui) (sekunder)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OG bila ada faktor risiko/tanda bahaya (preeklamsia, perdarahan, KPD, anemia berat, malpresentasi, DM, penyakit jantung).",
+"ref": "Belum dicocokkan (sekunder: Buku KIA, Pedoman ANC Terpadu Kemenkes)"
+},
+{
+"n": "Vulvitis & vulvovaginitis (termasuk anak)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"pato": "Radang vulva ± vagina: kandida (gatal, keputihan putih seperti keju), bakterial vaginosis, trikomonas, iritan/kontak (sabun, pembalut, cairan pembersih), atrofi (pascamenopause). Pada anak prapubertas: mukosa tipis tanpa estrogen + higiene (cebok belakang-ke-depan) → vulvovaginitis nonspesifik; pertimbangkan oksiuriasis, benda asing, dan kekerasan seksual.",
+"px": [
+"Gatal, panas, nyeri BAK eksternal, kemerahan vulva, keputihan",
+"Karakter duh (lihat kartu duh vagina)",
+"Anak: duh berbau/berdarah → curiga benda asing; IMS pada anak → curiga kekerasan seksual (protokol)"
+],
+"pj": "Klinis; KOH/salin/pH duh; tes selotip (oksiuris) pada anak; kultur bila menetap.",
+"pp": [
+"Kandida: azol topikal (mikonazol/klotrimazol) atau flukonazol 150 mg dosis tunggal (dewasa, tidak hamil) (sekunder)",
+"Iritan: hentikan pemicu, rendam duduk air hangat, emolien/zinc",
+"Anak: higiene (cebok depan-ke-belakang, celana katun, hindari sabun busa), obati oksiuris bila ada",
+"Atrofi: estrogen topikal (Sp.OG)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OG/Sp.A bila berulang, benda asing, perdarahan, curiga kekerasan seksual (protokol forensik), atau lesi tidak khas (curiga neoplasia vulva).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Infertilitas (wanita dan pria)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"pato": "Tidak hamil setelah 12 bulan hubungan teratur tanpa kontrasepsi (6 bulan bila wanita ≥35 tahun). Faktor wanita: gangguan ovulasi (PCOS, tiroid, prolaktin, obesitas/BB kurang), tuba (pasca-IMS/PID, endometriosis), uterus (mioma, polip), usia. Faktor pria (±40%): gangguan sperma (varikokel, infeksi, rokok, alkohol, panas, obat).",
+"px": [
+"Riwayat haid (keteraturan), IMS/PID, operasi pelvis, frekuensi senggama",
+"IMT, hirsutisme/akne (PCOS), galaktorea, tanda tiroid",
+"Pria: varikokel, ukuran testis, riwayat orkitis/mumps"
+],
+"pj": "Poli: analisis sperma, uji ovulasi (progesteron hari 21), TSH, prolaktin, USG transvaginal, HSG.",
+"pp": [
+"Pemeriksaan pasangan BERSAMA; edukasi masa subur, hubungan 2–3x/minggu",
+"Optimalkan BB, stop rokok & alkohol, asam folat",
+"Obati IMS bila ada",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OG (KFER) dan Sp.U/Sp.And untuk pria setelah 12 bulan (6 bulan bila ≥35 th) atau lebih awal bila haid tidak teratur/riwayat IMS.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Skistosomiasis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Cacing Schistosoma japonicum (endemis Sulawesi Tengah: Lindu, Napu, Bada) dengan hospes keong; serkaria menembus kulit saat kontak air → cacing dewasa di vena mesenterika, bertelur → telur tersangkut di hati & usus → granuloma, fibrosis periportal → hipertensi portal (splenomegali, varises, asites).",
+"px": [
+"Akut (demam Katayama): demam, urtikaria, batuk, eosinofilia beberapa minggu setelah kontak air",
+"Kronik: diare berdarah, hepatosplenomegali, asites, hematemesis (varises)",
+"Riwayat tinggal/bepergian ke daerah endemis"
+],
+"pj": "Feses (telur; kato-katz), DL (eosinofilia), USG hati (fibrosis periportal).",
+"pp": [
+"Prazikuantel (program pengobatan massal daerah endemis; dosis untuk S. japonicum 60 mg/kg dibagi 2–3 dosis dalam 1 hari, sekunder)",
+"Perdarahan varises: tatalaksana seperti hematemesis (lihat kartu)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PD bila hipertensi portal, perdarahan varises, atau komplikasi; kasus tanpa komplikasi diobati program.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Rujuk balik hepatitis C & TB resistan obat (MDR/RR-TB)",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"kn": "SKD: rujuk balik hepatitis C dan MDR TB tuntas",
+"pato": "Pasien yang sudah didiagnosis & dimulai terapi oleh fasilitas rujukan, dilanjutkan pemantauannya oleh dokter umum. Hepatitis C: virus HCV → hepatitis kronik → sirosis/kanker hati; kini sembuh dengan DAA (sofosbuvir-based) 12 minggu. TB RO: kuman resistan rifampisin ± INH → paduan jangka pendek/BPaL(M) dengan efek samping khusus.",
+"px": [
+"Kepatuhan minum obat, efek samping",
+"TB RO: QT memanjang (bedakuilin, moksifloksasin, klofazimin: palpitasi, sinkop), neuropati & anemia/trombositopenia (linezolid), gangguan penglihatan, hepatotoksik, gangguan psikiatri",
+"Hepatitis C: tanda dekompensasi (ikterus, asites, ensefalopati, perdarahan varises)",
+"Interaksi obat (DAA dengan amiodaron → bradikardia berat)"
+],
+"pj": "Sesuai jadwal program: EKG (QTc), DL, fungsi hati & ginjal, elektrolit (K, Mg), sputum/kultur (TB), HCV RNA (SVR12).",
+"pp": [
+"Lanjutkan paduan dari fasilitas rujukan; jangan ubah/hentikan sendiri kecuali efek samping berat",
+"QTc >500 ms, sinkop: hentikan obat pemanjang QT sementara, koreksi K/Mg, konsul segera",
+"Laporkan efek samping ke tim klinis TB RO/program",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.P/tim TB RO (atau Sp.PD-KGEH untuk HCV) bila efek samping berat, gagal terapi, atau dekompensasi; segera bila QTc >500 ms/aritmia.",
+"ref": "Belum dicocokkan (sekunder: Juknis TB RO & Program Hepatitis Kemenkes)"
+},
+{
+"n": "Polip/adenoma kolorektal & proktitis",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"pato": "Polip adenomatosa adalah prekursor kanker kolorektal (adenoma–karsinoma). Proktitis: radang rektum akibat IMS (gonore, klamidia, sifilis, HSV pada hubungan anal), kolitis ulseratif, radiasi, atau infeksi.",
+"px": [
+"Polip: sering tanpa gejala; darah segar/samar per rektum, anemia defisiensi besi",
+"Proktitis: nyeri anorektal, tenesmus, duh mukopurulen, darah",
+"Colok dubur & anoskopi; tanda alarm kanker: usia >45, BB turun, perubahan pola BAB, anemia"
+],
+"pj": "DL, darah samar feses; kolonoskopi; proktitis: swab IMS (NAAT GO/klamidia), serologi sifilis & HIV.",
+"pp": [
+"Polip: kolonoskopi + polipektomi (Sp.PD-KGEH/Sp.B-KBD)",
+"Proktitis IMS (empiris): seftriakson + doksisiklin (lihat kartu gonore/IMS), obati pasangan",
+"Proktitis UC: mesalamin rektal (Sp.PD)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PD-KGEH/Sp.B-KBD untuk kolonoskopi bila perdarahan rektum, anemia, atau tanda alarm; Sp.DVE untuk proktitis IMS bila perlu.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Kegawatdaruratan onkologi (pasien kanker di IGD)",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "SKD: keganasan/kanker",
+"pato": "Pasien kanker datang ke IGD karena komplikasi penyakit atau terapi: neutropenia febris (kemoterapi → neutrofil <500), sindrom lisis tumor (sel tumor pecah → K, fosfat, asam urat naik, Ca turun → aritmia, gagal ginjal), hiperkalsemia maligna, kompresi medula spinalis metastatik, sindrom vena kava superior, efusi perikard/tamponade, perdarahan, nyeri hebat.",
+"px": [
+"Demam ≥38 °C pasca-kemoterapi (biasanya 7–14 hari) = neutropenia febris sampai terbukti bukan",
+"Nyeri punggung baru + kelemahan tungkai/retensi urin → kompresi medula",
+"Bengkak wajah-leher-lengan, vena dada melebar → SVC syndrome",
+"Lemah, bingung, poliuria, konstipasi → hiperkalsemia",
+"Aritmia, oliguria setelah kemoterapi → lisis tumor"
+],
+"pj": "DL + hitung jenis (ANC), kultur darah 2 set, elektrolit (K, Ca, fosfat), asam urat, kreatinin, EKG; MRI spinal (kompresi).",
+"pp": [
+"Neutropenia febris: kultur lalu antibiotik IV spektrum luas anti-Pseudomonas (sefepim/piperasilin-tazobaktam/meropenem) dalam 1 jam (sekunder)",
+"Kompresi medula: deksametason IV dosis tinggi + MRI segera + konsul (sekunder)",
+"Hiperkalsemia: NaCl 0,9% agresif, lalu bisfosfonat (Sp.PD)",
+"Lisis tumor: hidrasi agresif, atasi hiperkalemia, alopurinol/rasburikase",
+"Nyeri: analgetik bertahap hingga opioid",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.PD-KHOM (atau Sp.A onkologi) segera untuk kegawatan onkologi; Sp.BS/Sp.Onk.Rad untuk kompresi medula; Sp.BTKV/Sp.JP untuk tamponade.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Melasma, lentigo, albinisme & akne scar",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"kn": "SKD: melasma, lentigo, akne scar tuntas; albino tatalaksana awal dan rujuk",
+"pato": "Melasma: hiperpigmentasi wajah simetris dipicu UV, hormon (hamil, kontrasepsi), genetik. Lentigo: makula cokelat karena melanosit bertambah (solaris akibat sinar matahari). Albinisme: kelainan genetik sintesis melanin → kulit, rambut, mata pucat, risiko kanker kulit & gangguan penglihatan. Akne scar: kerusakan kolagen dermis akibat akne inflamasi dalam.",
+"px": [
+"Melasma: makula cokelat simetris pipi, dahi, bibir atas",
+"Lentigo: makula cokelat batas tegas di area terpapar matahari; ABCDE bila curiga melanoma",
+"Albino: kulit-rambut putih, nistagmus, fotofobia, visus turun; lesi curiga kanker kulit",
+"Akne scar: ice pick, boxcar, rolling, hipertrofik"
+],
+"pj": "Klinis; biopsi bila lesi berpigmen curiga.",
+"pp": [
+"Semua: tabir surya spektrum luas SPF ≥30 tiap hari, perlindungan fisik",
+"Melasma: hidrokuinon 4% / krim triple (Sp.DVE), hentikan pemicu hormonal bila mungkin",
+"Lentigo: kosmetik (krioterapi/laser oleh Sp.DVE); waspada melanoma",
+"Albino: proteksi matahari ketat, skrining kulit & mata rutin",
+"Akne scar: kendalikan akne aktif dulu; tindakan (chemical peel, subsisi, laser) oleh Sp.DVE",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE (poli) untuk terapi tindakan, lesi pigmen curiga, dan albinisme (+ Sp.M untuk mata).",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Eritrasma, skrofuloderma & telogen effluvium",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"kn": "SKD: eritrasma, skrofuloderma tuntas; telogen effluvium tatalaksana awal dan rujuk",
+"pato": "Eritrasma: infeksi superfisial Corynebacterium minutissimum di lipatan (lembap, DM, obesitas). Skrofuloderma: TB kulit akibat perluasan langsung dari KGB/tulang yang terinfeksi TB → nodul, abses dingin, sinus, parut. Telogen effluvium: rontok rambut difus 2–3 bulan setelah stres fisik/psikis (demam tinggi, melahirkan, operasi, diet ketat, obat, tiroid, defisiensi besi) karena banyak folikel serentak masuk fase telogen.",
+"px": [
+"Eritrasma: makula cokelat kemerahan berbatas tegas di lipatan paha/aksila/sela jari kaki; lampu Wood: merah bata (coral red)",
+"Skrofuloderma: nodul subkutan di leher/aksila → abses dingin, sinus dengan tepi bergaung, jaringan parut tidak teratur",
+"Telogen effluvium: rontok difus, pull test positif, tanpa bercak botak/radang, riwayat pemicu 2–3 bulan sebelumnya"
+],
+"pj": "Wood lamp (eritrasma); skrofuloderma: rontgen toraks, tes TB, biopsi/kultur; telogen: DL, feritin, TSH.",
+"pp": [
+"Eritrasma: eritromisin/klindamisin topikal atau eritromisin oral bila luas (sekunder); jaga kering",
+"Skrofuloderma: OAT standar seperti TB (lihat kartu TB); lapor program",
+"Telogen effluvium: edukasi (umumnya pulih 3–6 bulan), atasi pemicu (besi, tiroid, gizi)",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.DVE bila diagnosis ragu atau tidak respons; Sp.P/Sp.PD untuk TB dengan keterlibatan organ lain.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma",
+"s": "Forensik-Medikolegal",
+"k": "-",
+"k26": "R",
+"kn": "SKD: pengguguran kandungan, pembunuhan anak sendiri, barotrauma",
+"pato": "Aborsi tidak aman/provokatus kriminalis: komplikasi perdarahan, perforasi uterus, sepsis, emboli udara, keracunan bahan abortif. Pembunuhan anak sendiri (infantisida): kematian bayi baru lahir oleh ibu, pemeriksaan menentukan apakah bayi lahir hidup (uji apung paru), cukup bulan, dan tanda kekerasan. Barotrauma: perubahan tekanan (menyelam, penerbangan, ledakan) → barotrauma telinga/sinus, paru (pneumotoraks, emboli gas arteri), dan penyakit dekompresi.",
+"px": [
+"Aborsi: perdarahan, demam, nyeri perut, syok, peritonitis; benda asing/luka serviks; riwayat obat/jamu/tindakan",
+"Bayi meninggal/ditemukan: tanda lahir hidup, maturitas, tali pusat dipotong/tidak, kekerasan (jeratan, bekap, cekik)",
+"Barotrauma: nyeri telinga/perdarahan setelah menyelam/terbang; sesak, nyeri dada, defisit neurologis atau nyeri sendi setelah menyelam (dekompresi/emboli gas)"
+],
+"pj": "Aborsi: DL, golongan darah, β-hCG, USG, kultur; barotrauma: rontgen toraks, otoskopi.",
+"pp": [
+"Aborsi dengan komplikasi: tatalaksana medis DULU (resusitasi, antibiotik IV, evakuasi) tanpa menghakimi; rahasia medis dijaga; kewajiban pelaporan sesuai SPO RS & hukum (sekunder)",
+"Bayi meninggal curiga infantisida: lapor penyidik, jangan bersihkan jenazah, konsul Sp.FM",
+"Penyelam dengan gejala dekompresi/emboli gas: oksigen 100% (NRM), posisi berbaring, cairan, JANGAN terbang; rujuk terapi oksigen hiperbarik",
+"Barotrauma telinga: analgetik, dekongestan, hindari menyelam/terbang sampai sembuh",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OG segera (aborsi berkomplikasi); Sp.FM (infantisida/kasus pidana); Sp.KL/hiperbarik & Sp.P/Sp.N (dekompresi/emboli gas), Sp.THT-BKL (barotrauma telinga).",
+"ref": "Belum dicocokkan (sekunder: prinsip ilmu kedokteran forensik & kedokteran penyelaman)"
 }
 ]);

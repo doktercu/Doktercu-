@@ -699,5 +699,73 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Glositis": {
 "sp": "Tidak perlu (Sp.PM bila ulkus menetap)",
 "ks": "Tidak perlu konsul."
+},
+"Lupus eritematosus sistemik (SLE) & lupus kulit": {
+"sp": "Sp.PD (KR)",
+"ks": "Konsul Sp.PD-KR; segera bila keterlibatan organ berat/infeksi."
+},
+"Toksoplasmosis": {
+"sp": "Sp.PD / Sp.OG",
+"ks": "Konsul sesuai kelompok; segera bila ensefalitis."
+},
+"Obesitas": {
+"sp": "Tidak perlu (Sp.PD/Sp.GK poli)",
+"ks": "Kontrol poli (tidak gawat)."
+},
+"Hiperurisemia asimtomatik": {
+"sp": "Tidak perlu",
+"ks": "Tidak perlu konsul."
+},
+"Struma/goiter & rujuk balik penyakit tiroid": {
+"sp": "Sp.PD (poli)",
+"ks": "Kontrol poli Sp.PD; segera bila kompresi jalan napas/agranulositosis."
+},
+"Stunting / perawakan pendek": {
+"sp": "Sp.A (poli)",
+"ks": "Kontrol poli Sp.A (tidak gawat)."
+},
+"Lesi prakanker serviks & skrining (IVA/Pap/HPV)": {
+"sp": "Sp.OG (poli)",
+"ks": "Kontrol poli Sp.OG."
+},
+"Antenatal care terpadu & KB pascapersalinan": {
+"sp": "Tidak perlu (Sp.OG bila risiko)",
+"ks": "Tidak perlu konsul bila normal."
+},
+"Vulvitis & vulvovaginitis (termasuk anak)": {
+"sp": "Tidak perlu (Sp.OG/Sp.A bila berulang)",
+"ks": "Tidak perlu konsul."
+},
+"Infertilitas (wanita dan pria)": {
+"sp": "Sp.OG / Sp.And (poli)",
+"ks": "Kontrol poli (tidak gawat)."
+},
+"Skistosomiasis": {
+"sp": "Tidak perlu (Sp.PD bila komplikasi)",
+"ks": "Tidak perlu konsul tanpa komplikasi."
+},
+"Rujuk balik hepatitis C & TB resistan obat (MDR/RR-TB)": {
+"sp": "Sp.P / Sp.PD (rujukan)",
+"ks": "Lanjut program; konsul bila efek samping berat."
+},
+"Polip/adenoma kolorektal & proktitis": {
+"sp": "Sp.PD / Sp.B (poli)",
+"ks": "Kontrol poli; segera bila perdarahan masif."
+},
+"Kegawatdaruratan onkologi (pasien kanker di IGD)": {
+"sp": "Sp.PD-KHOM",
+"ks": "Konsul segera Sp.PD-KHOM sesuai kegawatan."
+},
+"Melasma, lentigo, albinisme & akne scar": {
+"sp": "Tidak perlu (Sp.DVE poli)",
+"ks": "Kontrol poli Sp.DVE (tidak gawat)."
+},
+"Eritrasma, skrofuloderma & telogen effluvium": {
+"sp": "Tidak perlu (Sp.DVE bila ragu)",
+"ks": "Tidak perlu konsul."
+},
+"Kasus medikolegal: aborsi, pembunuhan anak sendiri, barotrauma": {
+"sp": "Sp.OG / Sp.FM",
+"ks": "Konsul segera sesuai kasus; lapor penyidik bila pidana."
 }
 });

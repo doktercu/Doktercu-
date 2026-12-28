@@ -887,5 +887,13 @@ window.VER_ISI = {
 "Miringitis bulosa": [
 "pato+px+rj",
 "MSD Myringitis (2026)"
+],
+"Lupus eritematosus sistemik (SLE) & lupus kulit": [
+"px+rj",
+"MSD SLE (2025)"
+],
+"Toksoplasmosis": [
+"pato+px+rj",
+"MSD Toxoplasmosis (2026)"
 ]
 };

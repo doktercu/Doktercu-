@@ -551,5 +551,13 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Miringitis bulosa": [
 "antibiotik seperti OMA, tetes siprofloksasin-deksametason, pecah bula",
 "MSD (2026)"
+],
+"Lupus eritematosus sistemik (SLE) & lupus kulit": [
+"HCQ 5 mg/kg maks 400, prednison 0,5–1 mg/kg, pulse 1 g x3, IVIG, imunosupresan",
+"MSD (2025)"
+],
+"Toksoplasmosis": [
+"regimen pirimetamin-sulfadiazin-leukovorin, kotrimoksazol, spiramisin hamil, profilaksis CD4 <100; dosis tidak tercantum",
+"MSD (2026)"
 ]
 });
