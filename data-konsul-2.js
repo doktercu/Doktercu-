@@ -771,5 +771,45 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Leishmaniasis & tripanosomiasis (penyakit impor)": {
 "sp": "Sp.PD-KPTI / Sp.A",
 "ks": "Konsul segera bila riwayat perjalanan endemis + demam & splenomegali/pansitopenia atau gejala neurologis."
+},
+"Pertolongan persalinan normal di IGD (partus spontan)": {
+"sp": "Sp.OG; Sp.A",
+"ks": "Kabari Sp.OG/kamar bersalin segera; Sp.A bila bayi prematur atau butuh resusitasi."
+},
+"Robekan jalan lahir: ruptur perineum, laserasi vagina/serviks, hematoma vulva": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG untuk derajat 3–4, laserasi serviks, hematoma besar; perbaikan di OK."
+},
+"Perdarahan uterus abnormal (PUA) akut berat": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG; segera bila syok/Hb turun. Curiga koagulopati: Sp.PD."
+},
+"Henti jantung pada kehamilan": {
+"sp": "Sp.OG; Sp.An; Sp.A",
+"ks": "Kode biru maternal: Sp.OG, Sp.An, Sp.A hadir segera; SC perimortem di tempat."
+},
+"Trauma pada kehamilan": {
+"sp": "Sp.OG; Sp.B",
+"ks": "Konsul Sp.OG (pemantauan janin minimal 4 jam bila >20 minggu) dan bedah sesuai cedera."
+},
+"Infeksi intra-amnion (korioamnionitis) & endometritis pascasalin": {
+"sp": "Sp.OG; Sp.A; Sp.An (sepsis)",
+"ks": "Konsul Sp.OG; bayi: Sp.A; syok sepsis: Sp.An/ICU."
+},
+"Penyakit radang panggul (PID) & abses tubo-ovarium": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG bila abses tubo-ovarium, hamil, peritonitis, atau gagal terapi oral 72 jam."
+},
+"Ruptur uteri": {
+"sp": "Sp.OG; Sp.An; Sp.A",
+"ks": "Cito: Sp.OG + Sp.An ke OK; Sp.A untuk bayi."
+},
+"Emboli air ketuban": {
+"sp": "Sp.An; Sp.OG; ICU",
+"ks": "Cito Sp.An + Sp.OG; transfusi masif; ICU."
+},
+"Hipertensi gestasional & preeklampsia tanpa gejala berat": {
+"sp": "Sp.OG",
+"ks": "Konsul Sp.OG; segera bila TD ≥160/110 atau ada gejala berat."
 }
 });

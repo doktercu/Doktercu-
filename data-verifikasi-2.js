@@ -755,5 +755,45 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Leishmaniasis & tripanosomiasis (penyakit impor)": [
 "pilihan obat (amfoterisin B liposomal, miltefosin, fexinidazol, NECT); dosis tidak tercantum",
 "MSD (2025–2026)"
+],
+"Pertolongan persalinan normal di IGD (partus spontan)": [
+"dorongan terkendali, tali pusat leher, jepit 30–60 detik, oksitosin bukan bolus IV, plasenta 45–60 menit, pemantauan 15/30 menit",
+"MSD (Nov 2026)"
+],
+"Robekan jalan lahir: ruptur perineum, laserasi vagina/serviks, hematoma vulva": [
+"perbaikan derajat 3–4 di OK, laksatif, analgesik",
+"NHS GGC (2022); tatalaksana hematoma belum dicocokkan"
+],
+"Perdarahan uterus abnormal (PUA) akut berat": [
+"estrogen konjugasi 25 mg IV, PKK 35 mcg 3x/hari 7 hari, MPA 20 mg 3x/hari 7 hari, asam traneksamat, tamponade Foley 30–60 mL",
+"MSD (Jun 2026)"
+],
+"Henti jantung pada kehamilan": [
+"tim, pergeseran uterus, airway, IV di atas diafragma, lepas monitor janin, hentikan Mg + kalsium, transfusi masif, target lahir 5 menit",
+"AHA 2025; dosis kalsium glukonas 10–30 mL belum dicocokkan"
+],
+"Trauma pada kehamilan": [
+"miring 25–30°, pemantauan 4/24 jam, Doppler vs kontinu, Kleihauer-Betke, anti-D, SC perimortem 4–5 menit, skrining KDRT",
+"AAFP 2014 (tanggal lama); dosis anti-D tidak disebut sumber"
+],
+"Infeksi intra-amnion (korioamnionitis) & endometritis pascasalin": [
+"regimen korioamnionitis & endometritis, aturan dosis pascasalin, lama terapi",
+"MSD/ACOG CO 712 (2017, reaff. 2022); MSD (Apr 2024)"
+],
+"Penyakit radang panggul (PID) & abses tubo-ovarium": [
+"regimen IM/oral dan parenteral, evaluasi 72 jam, seftriakson 1 g bila >150 kg",
+"CDC 2021 via tabel MSD"
+],
+"Ruptur uteri": [
+"laparotomi + SC ± histerektomi",
+"MSD (2024/2025); resusitasi mengikuti kartu HPP"
+],
+"Emboli air ketuban": [
+"RJP + SC perimortem 4/5 menit, ventilasi, vasopresor, kriopresipitat, uterotonika & TXA",
+"MSD (Nov 2026)"
+],
+"Hipertensi gestasional & preeklampsia tanpa gejala berat": [
+"antihipertensi oral, MgSO4 hanya gejala berat, steroid <34 minggu, lahir ≥37 minggu",
+"PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026) hal. 31–48"
 ]
 });

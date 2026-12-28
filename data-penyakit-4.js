@@ -1734,13 +1734,13 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pj": "Tidak perlu MRI pada awal tanpa red flags. MRI segera bila red flags/defisit progresif.",
 "pp": [
 "Tetap aktif ringan, hindari angkat berat; tirah baring lama & traksi TIDAK dianjurkan",
-"Parasetamol/NSAID; steroid oral (mis. metilprednisolon 24 mg turun 4 mg/hari dalam 6 hari) manfaat kecil & sementara",
-"Nyeri neuropatik refrakter: gabapentin/amitriptilin pada pasien terpilih",
+"Parasetamol/NSAID. Steroid oral: MSD menyebut manfaat kecil & sementara (mis. metilprednisolon 24 mg turun 4 mg/hari dalam 6 hari), sedangkan NICE NG59 (2020) TIDAK menganjurkan kortikosteroid oral untuk iskialgia",
+"Gabapentinoid (gabapentin/pregabalin) & antiepilepsi lain TIDAK dianjurkan untuk iskialgia (NICE NG59 2020; uji PRECISE NEJM 2017: pregabalin tidak lebih baik dari plasebo); benzodiazepin juga tidak",
 "Fisioterapi; ±85% membaik tanpa operasi dalam 6 minggu",
 "Red flags kauda ekuina: MRI segera + konsul bedah segera"
 ],
 "rj": "Konsul Sp.BS/Sp.OT segera bila kauda ekuina atau defisit progresif; Sp.N bila nyeri refrakter >6 minggu.",
-"ref": "MSD Manual Lumbar Disc Herniation (Okt 2026); Cauda Equina Syndrome (Mar 2025)"
+"ref": "MSD Manual Lumbar Disc Herniation (Okt 2026); Cauda Equina Syndrome (Mar 2025); NICE NG59 Low back pain and sciatica (2016, revisi 2020) rek. 1.2.16–1.2.17; Mathieson dkk. NEJM 2017 (PRECISE)"
 },
 {
 "n": "Cluster headache",
@@ -4397,5 +4397,254 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.PD-KPTI (dewasa) atau Sp.A (anak) untuk konfirmasi & obat khusus; rujuk ke RS dengan layanan penyakit tropik bila tidak tersedia.",
 "ref": "MSD Manual Leishmaniasis (Okt 2026); MSD Manual African Trypanosomiasis (Sep 2025)"
+},
+{
+"n": "Pertolongan persalinan normal di IGD (partus spontan)",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"kn": "SKD 2026: Pertolongan persalinan normal = Tuntas",
+"pato": "Persalinan kala I (pembukaan serviks sampai lengkap), kala II (pembukaan lengkap sampai bayi lahir), kala III (bayi lahir sampai plasenta lahir), dan kala IV (±1–4 jam pertama pascasalin, masa paling rawan perdarahan). Di IGD, persalinan terjadi tiba-tiba (partus presipitatus, multipara, prematur, ibu tidak sempat ke kamar bersalin). Bahaya utama: perdarahan pascasalin (atonia), robekan jalan lahir, distosia bahu, tali pusat melilit, dan bayi hipotermia/asfiksia.",
+"px": [
+"Tanda vital ibu, kontraksi (frekuensi, durasi), DJJ",
+"Usia kehamilan (HPHT/USG), presentasi (Leopold): kepala atau bukan",
+"Inspeksi perineum: kepala tampak/crowning, ketuban, perdarahan, tali pusat menumbung",
+"Pemeriksaan dalam bila tidak ada perdarahan antepartum (singkirkan plasenta previa dahulu)",
+"Setelah lahir: kontraksi uterus, kelengkapan plasenta, robekan jalan lahir, perdarahan"
+],
+"pj": "Umumnya tidak menunda pertolongan. Bila sempat: DJJ/CTG, Hb, golongan darah, HBsAg/HIV/sifilis bila belum diperiksa saat ANC.",
+"pp": [
+"Panggil bantuan (bidan/Sp.OG), siapkan partus set, resusitasi neonatus, dan oksitosin 10 IU; bila tidak ada tanda bahaya dan kepala sudah tampak, pimpin persalinan di tempat",
+"Lahirkan kepala dengan dorongan terkendali (ibu mengejan dan berhenti bergantian) sambil menahan perineum",
+"Raba tali pusat di leher: bila longgar, lepaskan lewat kepala; bila ketat dan tidak bisa dilepas, boleh dijepit dan dipotong",
+"Lahirkan bahu depan di bawah simfisis, lalu angkat kepala agar bahu belakang lahir (bila bahu macet: lihat kartu Distosia bahu)",
+"Keringkan dan hangatkan bayi, kontak kulit ke kulit; nilai napas. Bayi tidak bernapas: resusitasi neonatus",
+"Jepit tali pusat tertunda 30–60 detik setelah lahir (bila bayi tidak perlu resusitasi)",
+"Kala III: oksitosin 10 IU IM segera setelah bayi lahir (bukan bolus IV), lalu tarikan tali pusat terkendali; plasenta belum lahir 45–60 menit: plasenta manual (lihat kartu HPP)",
+"Periksa kelengkapan plasenta dan seluruh jalan lahir (serviks, vagina, perineum); jahit robekan",
+"Pantau ibu dan bayi tiap 15 menit pada jam pertama, lalu tiap 30 menit sampai 4 jam pascasalin (kontraksi, perdarahan, TD, nadi)"
+],
+"rj": "Konsul Sp.OG bila ada tanda bahaya (perdarahan, preeklampsia, malpresentasi, prematur, gawat janin, distosia bahu, retensio plasenta, robekan derajat 3–4). Konsul Sp.A bila bayi prematur, asfiksia, atau perlu resusitasi.",
+"ref": "MSD Manual Management of Spontaneous Vaginal Delivery (Nov 2026)"
+},
+{
+"n": "Robekan jalan lahir: ruptur perineum, laserasi vagina/serviks, hematoma vulva",
+"s": "Reproduksi",
+"k": "-",
+"k26": "T",
+"kn": "SKD 2026: ruptur perineum derajat 1–2 = Tuntas; derajat 3–4, laserasi vagina/serviks, hematoma vulva, vulnus vulva/vagina = Tatalaksana awal & rujuk",
+"pato": "Regangan perineum dan jalan lahir saat kepala/bahu lahir (janin besar, persalinan cepat, tindakan vakum/forsep, distosia bahu) merobek mukosa, otot, sampai sfingter ani. Robekan pembuluh di bawah mukosa tanpa luka kulit menimbulkan hematoma vulva/vagina yang dapat membesar diam-diam dan menyebabkan syok. Trauma (jatuh mengangkang, kekerasan seksual) juga menyebabkan vulnus vulva/vagina. Perdarahan dengan uterus berkontraksi baik umumnya berasal dari robekan (Trauma pada 4T HPP).",
+"px": [
+"Klasifikasi robekan perineum: derajat 1 = mukosa vagina/kulit perineum saja; 2 = otot perineum, sfingter ani utuh; 3a = sfingter ani eksterna robek <50% tebal; 3b = >50% (komplet) eksterna; 3c = eksterna + interna; 4 = derajat 3 + mukosa anus/rektum",
+"Colok dubur untuk menilai sfingter dan mukosa rektum pada setiap robekan perineum",
+"Inspekulo: laserasi vagina dan serviks (perdarahan dengan uterus keras)",
+"Hematoma: benjolan kebiruan, nyeri hebat vulva/perineum/rektum, retensi urin, tanda syok tidak sebanding perdarahan tampak",
+"Pada vulnus pada anak/tanpa riwayat persalinan: pikirkan kekerasan seksual (lihat kartu medikolegal)"
+],
+"pj": "Hb, golongan darah & crossmatch bila perdarahan banyak/hematoma besar; faal hemostasis bila perdarahan terus.",
+"pp": [
+"Pastikan uterus berkontraksi baik dan plasenta lengkap; tekan robekan yang berdarah dengan kasa",
+"Robekan derajat 1–2: jahit dengan anestesi lokal (lidokain), benang yang dapat diserap",
+"Robekan derajat 3–4: tampon/tekan, jangan dijahit di IGD; perbaikan di kamar operasi dengan anestesi regional/umum oleh operator kompeten",
+"Setelah perbaikan derajat 3–4 (NHS GGC 2022): antibiotik profilaksis (sesuai protokol RS), laksatif makrogol 3x/hari 14 hari, parasetamol 1 g 4x/hari + diklofenak 50 mg 3x/hari, tanpa obat per rektal",
+"Laserasi serviks/vagina yang berdarah: konsul Sp.OG untuk penjahitan dengan pencahayaan dan paparan yang baik",
+"Hematoma vulva kecil dan tidak membesar: kompres dingin, analgesik, observasi; hematoma besar/membesar atau syok: resusitasi dan konsul Sp.OG untuk evakuasi"
+],
+"rj": "Konsul Sp.OG untuk robekan derajat 3–4, laserasi serviks, robekan vagina tinggi, hematoma besar/membesar, atau perdarahan tidak terkontrol.",
+"ref": "NHS GGC/Right Decisions: Third and Fourth Degree Tears (rev. Jun 2022); MSD Spontaneous Vaginal Delivery (Nov 2026)"
+},
+{
+"n": "Perdarahan uterus abnormal (PUA) akut berat",
+"s": "Reproduksi",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026: Perdarahan uterus abnormal berat = Tatalaksana awal & rujuk",
+"pato": "Perdarahan dari uterus yang tidak hamil, cukup banyak sehingga perlu tindakan segera. Penyebab dikelompokkan PALM-COEIN: struktural (Polip, Adenomiosis, Leiomioma, Malignansi/hiperplasia) dan nonstruktural (Koagulopati seperti von Willebrand atau antikoagulan, gangguan Ovulasi, Endometrial, Iatrogenik, belum diklasifikasikan). Pada remaja, gangguan ovulasi dan koagulopati sering; pada perimenopause, pikirkan keganasan.",
+"px": [
+"Tanda vital, tanda syok, konjungtiva anemis",
+"Inspekulo: sumber perdarahan (uterus vs serviks/vagina), banyaknya, bekuan, massa serviks",
+"Bimanual: besar uterus (mioma), nyeri",
+"Tanda koagulopati: memar, perdarahan gusi, riwayat perdarahan sejak menarche"
+],
+"pj": "Tes kehamilan (urin, lalu β-hCG serum bila negatif tetapi curiga) WAJIB pertama; darah lengkap, ferritin; PT, aPTT, trombosit (fibrinogen opsional); golongan darah & crossmatch; USG transvaginal/abdominal. Perdarahan masif: periksa DIC.",
+"pp": [
+"Singkirkan kehamilan dahulu (abortus, KET, mola)",
+"Stabilkan: akses IV besar, kristaloid, transfusi bila perlu",
+"Estrogen konjugasi 25 mg IV tiap 4–6 jam (total 4 dosis), bila tersedia",
+"Atau pil KB kombinasi monofasik (etinil estradiol 35 mcg) 3x1 tablet selama 7 hari",
+"Atau medroksiprogesteron asetat 20 mg oral 3x/hari selama 7 hari (bila estrogen kontraindikasi)",
+"Asam traneksamat 1,3 g oral 3x/hari selama 5 hari (MSD juga menulis IV 10 mg/kg, maks 600 mg, 3x/hari: cocokkan dengan formularium RS)",
+"Gagal medikamentosa atau tidak stabil: tamponade kateter Foley intrauterin (balon 30–60 mL), D&C, embolisasi, atau histerektomi oleh Sp.OG"
+],
+"rj": "Konsul Sp.OG untuk semua PUA akut berat; segera bila hemodinamik tidak stabil atau Hb turun. Konsul Sp.PD-KHOM bila curiga koagulopati.",
+"ref": "MSD Manual Abnormal Uterine Bleeding (Jun 2026); ACOG Committee Opinion 557"
+},
+{
+"n": "Henti jantung pada kehamilan",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"pato": "Uterus hamil ≥20 minggu (fundus setinggi atau di atas pusar) menekan vena kava inferior dan aorta saat ibu telentang, sehingga aliran balik vena dan curah jantung RJP turun drastis. Kebutuhan oksigen ibu tinggi dan kapasitas residu fungsional rendah, sehingga cepat hipoksia; jalan napas sulit (edema, aspirasi). Penyebab (A–H AHA): komplikasi Anestesi, perdarahan (Bleeding), Kardiovaskular, obat (Drugs, termasuk toksisitas MgSO4), Emboli (air ketuban, paru), Fever/sepsis, General (H&T), Hipertensi/preeklampsia.",
+"px": [
+"Tidak responsif, tidak bernapas normal, nadi karotis tidak teraba",
+"Tinggi fundus: setinggi/di atas pusar = perlu pergeseran uterus ke kiri dan persiapan persalinan resusitatif",
+"Cari penyebab: perdarahan, kejang/preeklampsia, infus MgSO4 terpasang, tanda emboli"
+],
+"pj": "Jangan menunda RJP. Gula darah, AGD/elektrolit, Hb, golongan darah, USG point-of-care bila tidak mengganggu kompresi.",
+"pp": [
+"Aktifkan tim henti jantung maternal (dokter jaga, Sp.OG, Sp.An, Sp.A/neonatus) dan catat waktu henti jantung",
+"RJP berkualitas tinggi + pergeseran uterus ke kiri secara manual terus-menerus (bila fundus setinggi/di atas pusar); defibrilasi dan obat sama seperti ACLS dewasa",
+"Jalan napas oleh operator paling berpengalaman sedini mungkin (jalan napas sulit sering terjadi)",
+"Akses IV di atas diafragma; lepas monitor janin",
+"Bila sedang mendapat MgSO4 IV: hentikan dan beri kalsium (kalsium glukonas 10% 10–30 mL IV)",
+"Curiga emboli air ketuban atau perdarahan: aktifkan protokol transfusi masif",
+"Fundus setinggi/di atas pusar dan belum ROSC: siapkan persalinan resusitatif (histerotomi/SC perimortem) di tempat, target bayi lahir dalam 5 menit",
+"Bayi lahir: resusitasi neonatus oleh tim terpisah"
+],
+"rj": "Panggil Sp.OG, Sp.An, dan Sp.A SEGERA saat henti jantung dikenali; jangan memindahkan pasien untuk SC perimortem.",
+"ref": "AHA 2025 Algorithm: Cardiac Arrest in Pregnancy (ACLS); AHA 2025 Part 10 Special Circumstances; AAFP Trauma in Pregnancy 2014 (SC perimortem 4–5 menit)"
+},
+{
+"n": "Trauma pada kehamilan",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"pato": "Trauma (kecelakaan lalu lintas, jatuh, KDRT) adalah penyebab kematian ibu nonobstetri utama. Volume darah ibu naik ±50% sehingga ibu bisa kehilangan banyak darah sebelum takikardia/hipotensi muncul, sementara aliran uteroplasenta sudah turun lebih dulu: janin menjadi \"tanda vital pertama\". Gaya geser pada trauma tumpul dapat melepas plasenta (solusio) walau ibu tampak baik, merobek uterus, atau menyebabkan perdarahan fetomaternal (sensitisasi Rh).",
+"px": [
+"Primary survey ABCDE seperti biasa; usia kehamilan >20 minggu: miringkan seluruh tubuh 25–30° ke kiri atau geser uterus secara manual",
+"Uterus: nyeri tekan, tegang, kontraksi, perdarahan pervaginam, cairan ketuban",
+"DJJ (Doppler) dan tinggi fundus",
+"Cari tanda KDRT: cedera tidak sesuai cerita, kunjungan berulang"
+],
+"pj": "Darah lengkap, golongan darah & Rh, crossmatch, faal hemostasis/fibrinogen; Kleihauer-Betke setelah trauma mayor (berapa pun Rh-nya); USG (spesifik tetapi tidak sensitif untuk solusio); pencitraan yang perlu untuk ibu jangan ditunda.",
+"pp": [
+"Tatalaksana ibu dahulu sesuai ATLS: resusitasi ibu = resusitasi janin",
+"Usia kehamilan >20 minggu: posisi miring kiri 25–30° atau pergeseran uterus manual",
+"Usia kehamilan >20 minggu: pemantauan kontraksi (tokodinamometri)/CTG minimal 4 jam; perpanjang 24 jam bila ≥6 kontraksi per jam dalam 4 jam pertama atau mekanisme berisiko tinggi",
+"Sebelum viabel (±23–24 minggu): DJJ Doppler intermiten; setelah viabel: pemantauan kontinu",
+"Rh negatif: beri imunoglobulin anti-D kecuali cedera jauh dari uterus (misalnya hanya ekstremitas distal)",
+"Henti jantung tanpa ROSC dalam 4–5 menit: SC perimortem (lihat kartu Henti jantung pada kehamilan)",
+"Skrining dan catat KDRT pada semua perempuan usia subur"
+],
+"rj": "Konsul Sp.OG untuk semua trauma dengan usia kehamilan >20 minggu (pemantauan janin) dan Sp.B/Sp.BTKV/Sp.OT sesuai cedera; solusio, perdarahan, atau gawat janin: segera.",
+"ref": "AAFP Trauma in Pregnancy (Mendez-Figueroa, 2014); ATLS"
+},
+{
+"n": "Infeksi intra-amnion (korioamnionitis) & endometritis pascasalin",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"pato": "Bakteri vagina/usus naik ke rongga amnion (terutama setelah ketuban pecah lama, persalinan lama, pemeriksaan dalam berulang) atau ke endometrium setelah persalinan (risiko utama: seksio sesarea, terutama yang tidak terencana; juga sisa plasenta, HPP, kolonisasi GBS/E. coli, vaginosis bakterialis). Infeksi umumnya polimikroba. Bisa berlanjut menjadi sepsis maternal, abses pelvis, atau tromboflebitis pelvis septik.",
+"px": [
+"Demam ibu ≥38 °C, takikardia ibu dan janin",
+"Korioamnionitis: nyeri tekan uterus, cairan ketuban keruh/berbau",
+"Endometritis (umumnya 24–72 jam pascasalin): nyeri perut bawah, uterus besar, lunak, nyeri tekan; lokia berbau atau berkurang",
+"Tanda sepsis: hipotensi, penurunan kesadaran, RR tinggi, oliguria",
+"Singkirkan sumber lain: ISK/pielonefritis, mastitis, luka operasi, tromboemboli"
+],
+"pj": "Darah lengkap, laktat, kultur darah (bila curiga sepsis, refrakter, atau imunokompromais), urinalisis & kultur urin; USG/CT bila demam menetap >48–72 jam (abses).",
+"pp": [
+"Curiga sepsis: jalankan bundel sepsis (kultur, laktat, antibiotik dalam 1 jam, cairan) (lihat kartu Sepsis)",
+"Korioamnionitis (ACOG 712 via MSD): ampisilin 2 g IV tiap 6 jam + gentamisin 2 mg/kg IV lalu 1,5 mg/kg tiap 8 jam (atau 5 mg/kg tiap 24 jam); alergi ringan: sefazolin 2 g IV tiap 8 jam + gentamisin; alergi berat: klindamisin 900 mg IV tiap 8 jam atau vankomisin 1 g IV tiap 12 jam + gentamisin",
+"Korioamnionitis: percepat persalinan bersama Sp.OG; setelah SC tambahkan satu dosis lagi + klindamisin 900 mg IV atau metronidazol 500 mg IV; setelah persalinan pervaginam antibiotik boleh dihentikan",
+"Endometritis pascasalin: klindamisin 900 mg IV tiap 8 jam + gentamisin 1,5 mg/kg IV tiap 8 jam (atau 5 mg/kg sekali sehari); tambah ampisilin 1 g tiap 6 jam bila curiga enterokokus atau tidak membaik 48 jam",
+"Lanjutkan antibiotik IV sampai bebas demam 48 jam, tanpa perlu lanjutan oral",
+"Demam menetap >48–72 jam: cari abses pelvis (CT) atau tromboflebitis pelvis septik (uji heparin) bersama Sp.OG"
+],
+"rj": "Konsul Sp.OG untuk semua kasus; korioamnionitis memerlukan percepatan persalinan. Syok sepsis: Sp.An/ICU. Bayi dari ibu korioamnionitis: Sp.A.",
+"ref": "MSD Manual Postpartum Endometritis (Apr 2024); MSD tabel antibiotik infeksi intra-amnion (ACOG CO 712, 2017, reaffirmed 2022)"
+},
+{
+"n": "Penyakit radang panggul (PID) & abses tubo-ovarium",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"kn": "Tidak tertulis tersendiri di daftar SKD 2026 (terkait servisitis/duh genital)",
+"pato": "Infeksi naik dari serviks (N. gonorrhoeae, C. trachomatis, flora vagina/anaerob, M. genitalium) ke endometrium, tuba, ovarium, dan peritoneum pelvis. Peradangan tuba dapat membentuk abses tubo-ovarium, perlekatan, dan kerusakan tuba (risiko kehamilan ektopik, infertilitas, nyeri pelvis kronik). Perihepatitis (Fitz-Hugh-Curtis) menyebabkan nyeri kanan atas.",
+"px": [
+"Nyeri perut bawah, nyeri goyang serviks, nyeri tekan uterus atau adneksa (kriteria minimal CDC)",
+"Demam, duh serviks mukopurulen",
+"Massa adneksa nyeri (abses tubo-ovarium), tanda peritonitis",
+"Tanda vital/sepsis"
+],
+"pj": "Tes kehamilan WAJIB (singkirkan KET); darah lengkap, CRP; mikroskopis duh vagina, NAAT/kultur gonore-klamidia bila ada; HIV/sifilis; USG transvaginal (abses tubo-ovarium).",
+"pp": [
+"Singkirkan KET, apendisitis, torsi adneksa",
+"Rawat jalan (ringan–sedang, CDC 2021): seftriakson 500 mg IM dosis tunggal + doksisiklin 100 mg oral 2x/hari 14 hari + metronidazol 500 mg oral 2x/hari 14 hari (seftriakson 1 g bila BB >150 kg)",
+"Rawat inap/parenteral (CDC 2021): seftriakson 1 g IV tiap 24 jam + doksisiklin 100 mg tiap 12 jam + metronidazol 500 mg tiap 12 jam (oral/IV); alternatif klindamisin 900 mg IV tiap 8 jam + gentamisin 2 mg/kg lalu 1,5 mg/kg tiap 8 jam",
+"Rawat inap bila: hamil, abses tubo-ovarium, sakit berat/muntah, tidak bisa minum obat oral, kegawatan bedah belum disingkirkan, atau tidak membaik 72 jam dengan terapi oral (indikasi menurut CDC 2021; daftar belum dicocokkan langsung)",
+"Evaluasi 72 jam; tidak membaik: tinjau ulang diagnosis dan beri terapi IV",
+"Obati pasangan seksual dan tawarkan tes HIV/sifilis; pantang hubungan seksual sampai pengobatan selesai"
+],
+"rj": "Konsul Sp.OG bila abses tubo-ovarium, hamil, peritonitis, tidak membaik 72 jam, atau diagnosis meragukan (konsul Sp.B bila curiga apendisitis).",
+"ref": "CDC STI Treatment Guidelines 2021 (MMWR 70(4)) via tabel MSD Regimens for PID"
+},
+{
+"n": "Ruptur uteri",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"pato": "Robeknya dinding uterus saat hamil/persalinan, paling sering pada bekas luka SC atau miomektomi. Pemicu lain: uterus terlalu teregang (gemeli, polihidramnion), versi, trauma, perforasi iatrogenik, uterotonika berlebihan (oksitosin, prostaglandin pada bekas SC), dan partus macet dengan kontraksi kuat melawan cincin retraksi (Bandl). Janin dan darah dapat keluar ke rongga peritoneum.",
+"px": [
+"DJJ: bradikardia, deselerasi variabel (tanda paling sering)",
+"Nyeri perut hebat atau menetap, kontraksi tiba-tiba berhenti",
+"Bagian terendah janin naik (hilangnya station), bagian janin teraba di bawah kulit perut",
+"Tanda hipovolemia/syok, perdarahan pervaginam dapat sedikit",
+"Riwayat SC/operasi uterus, partus macet, cincin Bandl"
+],
+"pj": "Jangan menunda operasi. Darah lengkap, golongan darah & crossmatch (siapkan darah banyak), faal hemostasis.",
+"pp": [
+"Hentikan oksitosin, panggil Sp.OG dan Sp.An SEGERA",
+"Resusitasi syok: 2 akses IV besar, kristaloid, darah, asam traneksamat (seperti HPP)",
+"Laparotomi segera dengan SC, dan histerektomi bila perlu, oleh Sp.OG"
+],
+"rj": "Konsul Sp.OG dan Sp.An SEGERA (cito) untuk laparotomi; Sp.A untuk bayi.",
+"ref": "MSD Manual Uterine Rupture (Jan 2024, upd. Feb 2025)"
+},
+{
+"n": "Emboli air ketuban",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"pato": "Masuknya komponen cairan amnion/janin ke sirkulasi ibu saat persalinan (atau segera setelahnya, juga pada abortus terinduksi) memicu reaksi mirip anafilaksis: vasokonstriksi paru → gagal jantung kanan akut, hipoksia, syok, lalu koagulopati konsumtif (DIC) dengan perdarahan masif. Sangat jarang tetapi mematikan.",
+"px": [
+"Trias mendadak saat persalinan atau segera pascasalin: hipoksia (sesak, sianosis, SpO2 turun), hipotensi/syok, koagulopati (perdarahan dari tempat infus, HPP tidak membeku)",
+"Sering didahului gelisah, rasa akan mati, kejang",
+"Henti jantung"
+],
+"pj": "Diagnosis klinis (eksklusi): darah lengkap, PT/aPTT, fibrinogen, D-dimer, AGD, EKG, ekokardiografi bila ada; jangan menunda resusitasi.",
+"pp": [
+"Henti jantung: RJP dengan pergeseran uterus ke kiri; SC perimortem bila belum ROSC dalam 4 menit, bayi lahir dalam 5 menit",
+"Oksigen, intubasi dan ventilasi bila gagal napas",
+"Vasopresor bila hipotensi; hindari kelebihan cairan",
+"Koagulopati: transfusi PRC dan kriopresipitat (lebih dipilih daripada FFP karena volume lebih kecil); faktor VIIa rekombinan bukan rutin",
+"Cegah dan atasi HPP: uterotonika profilaksis dan asam traneksamat"
+],
+"rj": "Panggil Sp.An dan Sp.OG SEGERA; rawat ICU.",
+"ref": "MSD Manual Amniotic Fluid Embolism (Nov 2026); AHA 2025 Cardiac Arrest in Pregnancy"
+},
+{
+"n": "Hipertensi gestasional & preeklampsia tanpa gejala berat",
+"s": "Reproduksi",
+"k": "-",
+"k26": "-",
+"kn": "Tidak tertulis tersendiri di SKD 2026; eklampsia & HELLP = Tatalaksana awal & rujuk",
+"pato": "Hipertensi gestasional: hipertensi baru setelah 20 minggu tanpa proteinuria/tanda organ. Preeklampsia: hipertensi + proteinuria, atau tanpa proteinuria tetapi ada tanda gangguan organ. Dasarnya plasentasi abnormal (lihat kartu Preeklampsia berat). Sebagian hipertensi gestasional berkembang menjadi preeklampsia, sehingga perlu pemantauan ketat.",
+"px": [
+"TD ≥140/90 setelah 20 minggu (dua kali pengukuran)",
+"Gejala berat (bila ada = preeklampsia dengan gejala berat): TD ≥160/110, nyeri kepala, gangguan visus, nyeri epigastrium/kanan atas, sesak, oliguria",
+"Edema paru, refleks, DJJ"
+],
+"pj": "Proteinuria (dipstik/rasio protein-kreatinin), trombosit, kreatinin, SGOT/SGPT, LDH; USG janin. Tanda organ PNPK 2026: trombosit <100.000/µL, kreatinin >1,1 mg/dL atau naik 2x, SGOT/SGPT >40 IU/L, edema paru, gejala neurologis.",
+"pp": [
+"Tentukan ada tidaknya gejala berat; bila ada, tatalaksana sesuai kartu Preeklampsia berat (MgSO4, antihipertensi akut)",
+"Antihipertensi oral (PNPK 2026): nifedipin 10 mg (mulai 30 mg/hari), metildopa 250 mg 2x/hari (maks 3 g/hari); lini dua amlodipin 5–10 mg/hari",
+"MgSO4 hanya diberikan pada preeklampsia dengan gejala berat atau impending eklampsia (PNPK 2026), bukan pada preeklampsia tanpa gejala berat",
+"Kehamilan <34 minggu dengan rencana lahir dalam 7 hari: kortikosteroid pematangan paru (deksametason 2×6 mg/hari selama 48 jam atau betametason 12 mg 1x/hari selama 48 jam)",
+"Preeklampsia tanpa gejala berat: persalinan direkomendasikan pada usia kehamilan ≥37 minggu (PNPK 2026)",
+"Edukasi tanda bahaya: nyeri kepala hebat, mata kabur, nyeri ulu hati, sesak, gerak janin berkurang"
+],
+"rj": "Konsul Sp.OG untuk semua hipertensi dalam kehamilan (rawat atau kontrol ketat); segera bila ada gejala berat.",
+"ref": "PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026)"
 }
 ]);

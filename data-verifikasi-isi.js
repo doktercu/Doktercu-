@@ -1091,5 +1091,45 @@ window.VER_ISI = {
 "Leishmaniasis & tripanosomiasis (penyakit impor)": [
 "pato+px",
 "MSD Leishmaniasis (Okt 2026); MSD African Trypanosomiasis (Sep 2025)"
+],
+"Pertolongan persalinan normal di IGD (partus spontan)": [
+"pato+px+rj",
+"MSD Spontaneous Vaginal Delivery (Nov 2026); kala IV 1–4 jam dari MSD"
+],
+"Robekan jalan lahir: ruptur perineum, laserasi vagina/serviks, hematoma vulva": [
+"px (klasifikasi derajat 1–4)",
+"NHS GGC Third and Fourth Degree Tears (rev. 30 Jun 2022)"
+],
+"Perdarahan uterus abnormal (PUA) akut berat": [
+"pj+pp",
+"MSD Abnormal Uterine Bleeding (Jun 2026)"
+],
+"Henti jantung pada kehamilan": [
+"pato+px+rj",
+"AHA 2025 Algorithm Cardiac Arrest in Pregnancy"
+],
+"Trauma pada kehamilan": [
+"px+pj",
+"AAFP Trauma in Pregnancy 2014"
+],
+"Infeksi intra-amnion (korioamnionitis) & endometritis pascasalin": [
+"pato+px+pj",
+"MSD Postpartum Endometritis (Apr 2024)"
+],
+"Penyakit radang panggul (PID) & abses tubo-ovarium": [
+"px",
+"CDC 2021 via MSD (kriteria minimal); pato belum dicocokkan"
+],
+"Ruptur uteri": [
+"pato+px",
+"MSD Uterine Rupture (2024/2025)"
+],
+"Emboli air ketuban": [
+"pato+px",
+"MSD Amniotic Fluid Embolism (Nov 2026)"
+],
+"Hipertensi gestasional & preeklampsia tanpa gejala berat": [
+"px+pj+rj",
+"PNPK Tata Laksana Hipertensi dalam Kehamilan (KMK HK.01.07/MENKES/701/2026) hal. 9–10"
 ]
 };

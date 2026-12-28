@@ -258,6 +258,12 @@ function secLukaBakar(P) {
     <tr><td><b>Deep partial thickness (derajat 2 dalam)</b></td><td>Dasar merah gelap/bercak putih, kurang pucat bila ditekan, nyeri berkurang. Sering perlu graft.</td></tr>
     <tr><td><b>Full thickness (derajat 3)</b></td><td>Putih/cokelat/hitam, kering seperti kulit samak, tidak nyeri, tidak pucat bila ditekan.</td></tr></tbody></table>
     ${V(0, 'Deskripsi kedalaman mengikuti ABLS (belum dicocokkan ke naskah)')}`;
+  const G = window.GAMBAR_SVG;
+  if (G && (G.lukaBakarPeta || G.lukaBakarDalam)) {
+    let g = '';
+    try {g = (G.lukaBakarDalam ? G.lukaBakarDalam() : '') + (G.lukaBakarPeta ? G.lukaBakarPeta() : '')} catch (e) {g = ''}
+    if (g) h += `<details style="margin:8px 0"><summary style="cursor:pointer;font-weight:700">🖼️ Gambar kedalaman & peta Rule of Nines</summary>${g}</details>`;
+  }
   const col = C.ok(P.th) ? C.lbCol(P.th) : (P.anak ? null : 5);
   h += `<div class="fh">Luas (%TBSA) — Lund & Browder</div>`;
   if (col == null) h += warn('Isi <b>usia</b> di atas: persentase kepala dan tungkai anak berubah menurut usia.');
@@ -594,19 +600,19 @@ function secGizi(P) {
 
 /* ================= RENDER TAB ================= */
 const SEC = [
-  ['infus', '💧', 'Tetesan infus dari BB', 'rumatan · dehidrasi · syok · makro & mikro', secInfus],
-  ['dehidrasi', '🥤', 'Dehidrasi / GEA', 'penilaian + Rencana A/B/C anak & dewasa', secDehidrasi],
-  ['lukabakar', '🔥', 'Luka bakar', 'derajat · %TBSA Lund-Browder · cairan', secLukaBakar],
-  ['transfusi', '🩸', 'Transfusi', 'PRC · trombosit · FFP · kriopresipitat', secTransfusi],
-  ['insulin', '💉', 'Insulin', 'KAD/HHS · hiperkalemia · subkutan', secInsulin],
-  ['elektrolit', '⚗️', 'Koreksi elektrolit', 'K (oral vs infus) · Na · Ca · Mg', secElektrolit],
-  ['gizi', '🍽️', 'Gizi & jenis diet', 'kalori · protein · cairan · diet RS', secGizi]
+  ['infus', '💧', 'Tetesan infus dari BB', 'rumatan · dehidrasi · syok · makro & mikro', secInfus, 'tetes tpm cairan rumatan holliday segar makro mikro syok bolus'],
+  ['dehidrasi', '🥤', 'Dehidrasi / GEA', 'penilaian + Rencana A/B/C anak & dewasa', secDehidrasi, 'diare muntah gea oralit zinc rencana a b c rehidrasi'],
+  ['lukabakar', '🔥', 'Luka bakar', 'derajat · %TBSA Lund-Browder · cairan', secLukaBakar, 'luka bakar combustio parkland tbsa rule of nines lund browder'],
+  ['transfusi', '🩸', 'Transfusi', 'PRC · trombosit · FFP · kriopresipitat', secTransfusi, 'darah prc trombosit tc ffp kriopresipitat hb'],
+  ['insulin', '💉', 'Insulin', 'KAD/HHS · hiperkalemia · subkutan', secInsulin, 'kad hhs ketoasidosis diabetes gula drip sliding scale hiperkalemia'],
+  ['elektrolit', '⚗️', 'Koreksi elektrolit', 'K (oral vs infus) · Na · Ca · Mg', secElektrolit, 'kalium kcl ksr hipokalemia hiperkalemia natrium hiponatremia hipernatremia kalsium magnesium mgso4'],
+  ['gizi', '🍽️', 'Gizi & jenis diet', 'kalori · protein · cairan · diet RS', secGizi, 'diet kalori protein nutrisi bbi perkeni ginjal jantung garam']
 ];
 function rHitung() {
   $('chips').innerHTML = '';
   $('q').placeholder = 'Cari kalkulator, mis. "kalium"';
   const q = D.norm(D.st.q || '').trim();
-  const list = SEC.filter(s => !q || D.norm(s[2] + ' ' + s[3]).includes(q));
+  const list = SEC.filter(s => !q || D.norm(s[2] + ' ' + s[3] + ' ' + s[5]).includes(q));
   const cur = S._sec && SEC.some(s => s[0] === S._sec) ? S._sec : 'infus';
   $('view').innerHTML = `<div class="tiles" id="hcTiles">${list.map(s => `<button class="tile" data-hsec="${s[0]}"${s[0] === cur ? ' style="border-color:var(--teal);box-shadow:0 0 0 2px var(--teal) inset"' : ''}><span class="ti">${s[1]}</span><span><b>${esc(s[2])}</b><small>${esc(s[3])}</small></span></button>`).join('')}</div>
    <div class="card" style="margin-top:10px"><div class="f">
@@ -639,7 +645,9 @@ view.addEventListener('input', e => {
 });
 view.addEventListener('change', e => {
   if (!isHitung() || !e.target.dataset.hc) return;
-  const el = e.target; S[el.id] = el.type === 'checkbox' ? el.checked : el.value; save(); hitungUlang();
+  const el = e.target; S[el.id] = el.type === 'checkbox' ? el.checked : el.value; save();
+  /* isian teks sudah dihitung saat 'input'; jangan render ulang saat 'change' (terjadi ketika pindah ke kolom lain → ketukan ke kolom baru hilang) */
+  if (el.tagName === 'SELECT' || el.type === 'checkbox') hitungUlang();
 });
 view.addEventListener('click', e => {
   if (!isHitung()) return;

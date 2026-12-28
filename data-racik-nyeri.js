@@ -50,7 +50,7 @@ const S = {
 /* ---------- Obat ---------- */
 const O = {
   pct: {n: 'Parasetamol', tab: 500, sat: 'tab', fn: 1, maxD: 4000, catatan: 'maks 4 g/hari; 2–3 g bila gangguan hati, alkoholik, BB <50 kg (tab Obat)'},
-  ibu: {n: 'Ibuprofen', tab: 400, tabs: [200, 400], sat: 'tab', fn: 1, maxD: 1200, catatan: 'maks 1,2 g/hari (resep s/d 2,4 g) (tab Obat)'},
+  ibu: {n: 'Ibuprofen', tab: 400, tabs: [200, 400], sat: 'tab', fn: 1, maxD: 2400, catatan: 'maks 1,2 g/hari (resep s/d 2,4 g) (tab Obat)'},
   meto: {n: 'Metoklopramid', tab: 10, tabs: [5, 10], sat: 'tab', fn: 1, maxD: 30, catatan: '10 mg s/d 3x/hari, maks 5 hari (EMA 2013, tab Obat)'},
   dom: {n: 'Domperidon', tab: 10, sat: 'tab', fn: 1, maxD: 30, catatan: '10 mg maks 3x/hari, maks 7 hari (EMA 2014, tab Obat)'},
   ami: {n: 'Amitriptilin', tab: 25, sat: 'tab', fn: 1, maxD: 75, catatan: 'mulai 10–25 mg malam; dosis tunggal >75 mg tidak dianjurkan (SmPC)'},
@@ -244,12 +244,22 @@ function hitung(r, st, bb) {
     } else {
       mg = (st.mg && st.mg[i]) || c.mg;
     }
-    const tabs = c.tabs || o.tabs || [o.tab];
-    const tb = r.u === 'a' ? (tabs.find(t => mg * N / t >= 1 && t <= Math.max(mg, tabs[0])) || tabs[0]) : (o.tabs ? (o.tabs.slice().reverse().find(t => mg % t === 0) || o.tabs[0]) : o.tab);
-    const total = Math.ceil(mg * N / tb * 4 - 1e-9) / 4, real = total * tb / N;
-    const daily = mg * (r.fr || 1);
+    const tabs = (c.tabs || o.tabs || [o.tab]).slice().sort((a, b) => a - b);
+    let tb, total, real, exact = mg * N / (tabs[0] || 1);
+    if (r.u === 'a') {
+      tb = tabs.slice().reverse().find(t => t <= mg) || tabs[0];
+      total = Math.round(mg * N / tb * 4) / 4;
+      const capD = Math.min(c.maxKgD * bb, o.maxD || 1e9);
+      if (total * tb / N * r.fr > capD + 1e-9) total = Math.floor(mg * N / tb * 4) / 4;
+      if (total < 0.25) total = 0.25;
+      real = total * tb / N; exact = total;
+    } else {
+      tb = o.tabs ? (o.tabs.slice().reverse().find(t => mg % t === 0) || o.tabs[0]) : o.tab;
+      exact = mg * N / tb; total = Math.ceil(exact - 1e-9); real = mg;
+    }
+    const daily = (r.u === 'a' ? real : mg) * (r.fr || 1);
     const over = o.maxD && daily > o.maxD + 1e-9;
-    return {c, o, mg, tb, total, real, cap, ket, daily, over};
+    return {c, o, mg, tb, total, exact, real, cap, ket, daily, over};
   });
   return {N, rows};
 }
@@ -264,7 +274,8 @@ function rxText(r, h) {
   }
   const lines = h.rows.map(x => {
     const per = x.real / x.tb, q = Math.abs(per * 4 - Math.round(per * 4)) < 1e-6;
-    return `${x.o.n} ${f(x.real, 2)} mg${q ? `  (${frac(per)} ${x.o.sat} ${f(x.tb, 1)} mg)` : ''}`;
+    const tq = Math.abs(x.exact * 4 - Math.round(x.exact * 4)) < 1e-6;
+    return `${x.o.n} ${f(x.real, 1)} mg${q ? `  (${frac(per)} ${x.o.sat} ${f(x.tb, 1)} mg)` : `  (total ${tq ? frac(x.exact) : f(x.exact, 2)} ${x.o.sat} ${f(x.tb, 1)} mg dibagi ${h.N})`}`;
   });
   return `R/ ${lines.join('\n   ')}\n   m.f. ${bentuk} dtd no. ${roman(h.N)} (${h.N})\n   S ${r.S}`;
 }
@@ -312,7 +323,7 @@ function out(el, bb) {
       const tbl = `<table class="pt"><thead><tr><th>Obat</th><th>Per ${r.b === 'caps' ? 'kapsul' : r.b === 'utuh' ? 'dosis' : 'bungkus'}</th><th>Total ${h.N}</th></tr></thead><tbody>
         ${h.rows.map(x => `<tr><td><b>${esc(x.o.n)}</b> ${x.o.fn ? '<span class="tag t-fn">Fornas</span>' : '<span class="tag t-nf">non-Fornas</span>'}${x.cap ? '<span class="tag t-max">maks</span>' : ''}${x.over ? '<span class="tag" style="background:var(--red)">melebihi maks harian</span>' : ''}<br><span class="meta">${esc(x.o.sat)} ${f(x.tb, 1)} mg · ${esc(x.o.catatan)}</span></td>
          <td>${f(x.real, 2)} mg${r.u === 'a' ? `<br><span class="meta">hitung ${f(x.mg, 1)} mg${x.ket ? ' (' + esc(x.ket) + ')' : ''}</span>` : ''}</td>
-         <td><b style="font-size:18px;color:var(--teal)">${frac(x.total)} ${esc(x.o.sat)}</b>${Math.abs(x.total * 4 - Math.round(x.total * 4)) > 1e-6 ? '' : ''}</td></tr>`).join('')}</tbody></table>
+         <td>${Math.abs(x.exact * 4 - Math.round(x.exact * 4)) < 1e-6 ? `<b style="font-size:18px;color:var(--teal)">${frac(x.exact)} ${esc(x.o.sat)}</b>` : `<b style="font-size:18px;color:var(--teal)">${f(x.exact, 2)} ${esc(x.o.sat)}</b><br><span class="meta">siapkan ${x.total} ${esc(x.o.sat)}, apotek membagi rata</span>`}</td></tr>`).join('')}</tbody></table>
         <div class="meta">Dosis harian bila ${r.fr}x: ${h.rows.map(x => `${esc(x.o.n)} ${f(x.daily, 1)} mg`).join(' · ')}</div>`;
       const rx = rxText(r, h);
       calc = ctl + (r.N ? tbl : '') + (rx && r.N ? `<div class="rx" id="rnRx">${esc(rx)}</div>` + (r.st === 'k' ? '<div class="meta" style="color:var(--red)">Komposisi ditampilkan untuk dikenali, bukan untuk disalin.</div>' : '<button class="btn" id="rnCpy" style="margin-top:8px">Salin resep</button>') : '');

@@ -190,7 +190,7 @@ function puyer() {
    <table class="pt"><thead><tr><th>Obat</th><th>Per bungkus</th><th>Untuk ${N} bks</th></tr></thead><tbody>
    ${rows.map(r => `<tr><td><b>${esc(r.p.n)}</b>${r.cap ? '<span class="tag t-max">maks</span>' : ''}${(window.VER_PUY || {})[r.p.id] ? '' : '<span class="tag t-uv">belum terverifikasi</span>'}<br><span class="meta">tab ${f(r.t, 2)} mg</span></td>
      <td>${f(r.per, 2)} mg<br><span class="meta">nyata ${f(r.real, 2)} mg</span></td><td><b style="font-size:18px;color:var(--teal)">${fr(r.tabs)} tab</b></td></tr>`).join('')}</tbody></table>
-   <div class="rx" id="rx">R/ ${rows.map(r => `${r.p.n} ${f(r.t, 2)} mg  ${fr(r.tabs)} tab`).join('\n    ')}\n    m.f. pulv. dtd no. ${N}\n    S ${F} dd pulv I</div>
+   <div class="rx" id="rx">R/ ${rows.map(r => `${r.p.n} ${f(r.t, 2)} mg  ${fr(r.tabs)} tab`).join('\n    ')}\n    m.f. pulv. no. ${N} (jumlah tablet di atas = TOTAL, bagi rata dalam ${N} bungkus; bukan dtd)\n    S ${F} dd pulv I</div>
    <button class="btn" id="cpy" style="margin-top:8px">Salin resep</button>`;
 }
 
