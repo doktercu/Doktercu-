@@ -323,5 +323,21 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Carpal tunnel syndrome": {
 "sp": "Sp.N / Sp.OT",
 "ks": "Konsul bila atrofi tenar, kelemahan, atau gagal terapi konservatif."
+},
+"Serangan panik & gangguan panik": {
+"sp": "Sp.KJ",
+"ks": "Konsul Sp.KJ (rawat jalan) bila berulang; segera bila ada ide bunuh diri."
+},
+"Episode manik (gangguan afektif bipolar)": {
+"sp": "Sp.KJ",
+"ks": "Konsul Sp.KJ segera; rawat bila membahayakan diri/orang lain."
+},
+"Gangguan psikotik akut & skizofrenia (eksaserbasi)": {
+"sp": "Sp.KJ",
+"ks": "Konsul Sp.KJ segera; Sp.N/Sp.PD bila curiga organik."
+},
+"Gangguan depresi": {
+"sp": "Sp.KJ",
+"ks": "Konsul Sp.KJ segera bila ide bunuh diri bermakna atau psikotik; rawat jalan untuk berat/tidak respons."
 }
 });

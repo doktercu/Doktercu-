@@ -323,5 +323,21 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Carpal tunnel syndrome": [
 "bidai netral malam, injeksi steroid, operasi bila atrofi",
 "MSD (2025)"
+],
+"Serangan panik & gangguan panik": [
+"reassurance, SSRI/SNRI, CBT, benzodiazepin jangka pendek",
+"MSD (2026)"
+],
+"Episode manik (gangguan afektif bipolar)": [
+"pilihan lini pertama mania, hindari antidepresan tunggal, indikasi rawat",
+"MSD"
+],
+"Gangguan psikotik akut & skizofrenia (eksaserbasi)": [
+"pilihan obat agitasi & kewaspadaan (dosis belum dicocokkan)",
+"MSD tabel agitasi"
+],
+"Gangguan depresi": [
+"skrining bunuh diri, psikoterapi/SSRI, indikasi rawat",
+"MSD (2026)"
 ]
 });

@@ -655,5 +655,21 @@ window.VER_ISI = {
 "Carpal tunnel syndrome": [
 "px",
 "MSD Carpal Tunnel Syndrome (2025)"
+],
+"Serangan panik & gangguan panik": [
+"px",
+"MSD Panic Disorder (2026)"
+],
+"Episode manik (gangguan afektif bipolar)": [
+"px+rj",
+"MSD Bipolar Disorders"
+],
+"Gangguan psikotik akut & skizofrenia (eksaserbasi)": [
+"pato+px",
+"MSD Schizophrenia (2026)"
+],
+"Gangguan depresi": [
+"px+rj",
+"MSD Depressive Disorders (2026)"
 ]
 };

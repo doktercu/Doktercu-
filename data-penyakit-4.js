@@ -1832,5 +1832,95 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.N (konduksi saraf) atau Sp.OT/Sp.BP-RE untuk operasi bila atrofi, kelemahan, atau gagal konservatif.",
 "ref": "MSD Manual Carpal Tunnel Syndrome (Mei 2024, update Sep 2025)"
+},
+{
+"n": "Serangan panik & gangguan panik",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Respons takut 'alarm palsu': aktivasi berlebihan sirkuit amigdala dan sistem saraf simpatis tanpa ancaman nyata → takikardia, sesak, hiperventilasi (alkalosis respiratorik → kesemutan, kram, pusing), yang lalu ditafsirkan sebagai bahaya sehingga memperkuat panik. Gangguan panik = serangan berulang tak terduga + khawatir ≥1 bulan akan serangan berikutnya.",
+"px": [
+"Onset mendadak takut intens dengan ≥4 gejala: berdebar, berkeringat, gemetar, sesak, tercekik, nyeri dada, mual, pusing, menggigil/panas, kesemutan, derealisasi, takut kehilangan kendali, takut mati; berlangsung menit sampai 1 jam",
+"WAJIB singkirkan penyebab medis: SKA, aritmia, emboli paru, asma/PPOK, hipertiroid, hipoglikemia, intoksikasi/putus zat (kafein, stimulan, alkohol)",
+"Faktor risiko organik: usia >45 th onset baru, nyeri dada tipikal, faktor risiko kardiovaskular, SpO2 turun"
+],
+"pj": "EKG, GDS, SpO2; troponin/D-dimer/TSH sesuai kecurigaan klinis.",
+"pp": [
+"Tempat tenang, reassurance dan edukasi setelah penyebab medis disingkirkan",
+"Atur napas lambat (bukan napas ke kantong kertas bila belum pasti bukan hipoksia)",
+"Bila sangat berat: benzodiazepin dosis kecil jangka pendek (mis. lorazepam/alprazolam oral; dosis belum dicocokkan)",
+"Jangka panjang (rawat jalan): SSRI/SNRI dan CBT; benzodiazepin hanya awal lalu tapering",
+"Rujuk poli jiwa untuk gangguan panik"
+],
+"rj": "Konsul Sp.KJ bila serangan berulang, disertai depresi/ide bunuh diri, atau penyalahgunaan zat.",
+"ref": "MSD Manual Panic Attacks and Panic Disorder (Apr 2026)"
+},
+{
+"n": "Episode manik (gangguan afektif bipolar)",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Gangguan regulasi mood dengan komponen genetik kuat; disregulasi sistem dopamin & monoamin serta ritme sirkadian. Pemicu: kurang tidur, stres, zat (stimulan), kortikosteroid, antidepresan tanpa penstabil mood.",
+"px": [
+"Mood meningkat/ekspansif atau iritabel + energi meningkat ≥1 minggu (atau lebih singkat bila perlu rawat), dengan ≥3 gejala: grandiositas, kebutuhan tidur turun, banyak bicara, pikiran berpacu, distraktibel, agitasi, perilaku berisiko (belanja, seksual)",
+"Hipomania: ≥4 hari, lebih ringan, tanpa psikosis",
+"Bisa disertai psikosis; risiko bunuh diri tinggi (15–20% meninggal karena bunuh diri)",
+"Singkirkan: hipertiroid, stimulan (amfetamin), steroid, tumor/ensefalitis"
+],
+"pj": "DL, elektrolit, fungsi ginjal-hati, TSH/T4, toksikologi urin bila ada; kadar litium/valproat bila sudah minum.",
+"pp": [
+"Amankan pasien & petugas; nilai risiko bunuh diri dan kekerasan",
+"Agitasi berat: antipsikotik generasi 2 sedatif ± benzodiazepin (lorazepam) atau haloperidol (dosis sesuai pedoman RS; belum dicocokkan)",
+"Penstabil mood oleh spesialis: litium (efek 4–10 hari), valproat, kuetiapin, aripiprazol",
+"JANGAN beri antidepresan tunggal",
+"Rawat bila membahayakan diri/orang lain atau psikotik"
+],
+"rj": "Konsul Sp.KJ segera.",
+"ref": "MSD Manual Bipolar Disorders"
+},
+{
+"n": "Gangguan psikotik akut & skizofrenia (eksaserbasi)",
+"s": "Psikiatri",
+"k": "-",
+"k26": "R",
+"pato": "Hiperaktivitas dopamin jalur mesolimbik (gejala positif) dan hipofungsi mesokortikal (gejala negatif/kognitif), dengan peran glutamat; heritabilitas 60–80%. Relaps sering karena putus obat (65–80% kambuh dalam 12 bulan tanpa antipsikotik).",
+"px": [
+"Gejala positif: waham, halusinasi (terutama auditorik), bicara & perilaku kacau, katatonia",
+"Gejala negatif: afek datar, alogia, avolisi, menarik diri",
+"Skizofrenia: gejala ≥1 bulan aktif & tanda menetap ≥6 bulan; psikotik pertama → wajib singkirkan organik",
+"Tanda organik/delirium: kesadaran berfluktuasi, disorientasi, halusinasi visual, demam, onset akut usia tua, defisit neurologis → kartu Delirium",
+"Nilai risiko bunuh diri (4–10% meninggal karena bunuh diri) dan kekerasan"
+],
+"pj": "Psikosis pertama: GDS, DL, elektrolit, fungsi ginjal-hati, TSH, toksikologi, HIV/sifilis; CT kepala bila tanda neurologis atau atipik.",
+"pp": [
+"Amankan lingkungan, de-eskalasi verbal dulu",
+"Agitasi berat: haloperidol atau olanzapin ± benzodiazepin (lorazepam/midazolam) sesuai pedoman RS; pantau napas (benzodiazepin) & EKG/QT (antipsikotik); dosis belum dicocokkan",
+"Distonia akut akibat antipsikotik: antikolinergik (difenhidramin/triheksifenidil; sekunder)",
+"Waspada NMS: demam, rigiditas, kesadaran turun, CK tinggi → hentikan antipsikotik, rawat",
+"Lanjutkan antipsikotik rutin; rawat bila membahayakan atau tidak bisa merawat diri"
+],
+"rj": "Konsul Sp.KJ segera; Sp.N/Sp.PD bila curiga penyebab organik.",
+"ref": "MSD Manual Schizophrenia (Jul 2025, update Jan 2026); MSD tabel obat pasien agitasi"
+},
+{
+"n": "Gangguan depresi",
+"s": "Psikiatri",
+"k": "-",
+"k26": "T",
+"pato": "Interaksi kerentanan genetik, stres psikososial, dan perubahan neurobiologis (disregulasi serotonin-noradrenalin-dopamin, aksis HPA/kortisol, neuroplastisitas). Bisa sekunder akibat penyakit (hipotiroid, stroke, Parkinson, kanker) atau obat (kortikosteroid, beta-bloker tertentu, interferon).",
+"px": [
+"≥5 gejala hampir tiap hari ≥2 minggu, minimal 1 berupa mood depresi atau hilang minat: gangguan tidur, nafsu makan/BB berubah, lelah, rasa bersalah/tidak berharga, sulit konsentrasi, psikomotor lambat/agitasi, pikiran mati/bunuh diri",
+"TANYAKAN LANGSUNG ide/rencana bunuh diri dan percobaan sebelumnya (bertanya tidak meningkatkan risiko)",
+"Gejala psikotik atau tidak makan-minum = berat"
+],
+"pj": "DL, elektrolit, TSH, B12/folat sesuai klinis; tinjau obat.",
+"pp": [
+"Nilai risiko bunuh diri; bila tinggi: jangan tinggalkan sendiri, jauhkan alat berbahaya, konsul segera (lihat kartu Ide/percobaan bunuh diri)",
+"Ringan–sedang: psikoterapi (CBT, aktivasi perilaku) dan/atau SSRI (rawat jalan); efek mulai 1–4 minggu",
+"Edukasi: jangan hentikan obat tiba-tiba; kontrol dalam 1–2 minggu",
+"Atasi penyebab medis"
+],
+"rj": "Konsul Sp.KJ segera bila ide bunuh diri bermakna, psikotik, atau tidak makan-minum; rawat jalan Sp.KJ bila berat/tidak respons.",
+"ref": "MSD Manual Depressive Disorders (Jan 2026, update Okt 2026)"
 }
 ]);
