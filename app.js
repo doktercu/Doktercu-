@@ -1,4 +1,4 @@
-/* Doktercu Saku IGD — logika aplikasi */
+/* Doktercu Jaga IGD — logika aplikasi */
 (() => {
 const OBAT = window.OBAT || [], PUY = window.PUYER || [], PEN = window.PENYAKIT || [], FORNAS = window.FORNAS || [];
 const $ = id => document.getElementById(id);
@@ -251,11 +251,11 @@ const K26 = {'Reaksi anafilaktik':['T'],'Urtikaria akut & reaksi gigitan serangg
  'Cedera kepala':['R','SKD 2026: hematom epidural/subdural, fraktur basis kranii, amnesia pasca trauma = rujuk'],
  'Guillain-Barré syndrome & krisis miastenia':['R'],'Kompresi medula spinalis akut':['R'],'Rabies':['R']};
 PEN.forEach(p => {if (!p.k26) {const m = K26[p.n] || ['-']; p.k26 = m[0]; if (m[1]) p.kn = m[1]} if (p.k26 === 'T' && !p.kn) {} });
-const LV = {T: 'Tuntas oleh dokter', R: 'Tatalaksana awal & rujuk', '-': 'Tidak tercantum eksplisit di SKD 2026'};
+const LV = {T: 'Tuntas oleh dokter', R: 'Tatalaksana awal & konsul spesialis', '-': 'Tidak tercantum eksplisit di SKD 2026'};
 const ORD = {T: 0, R: 1, '-': 2};
 function rPenyakit() {
   $('q').placeholder = 'Cari penyakit, gejala, atau obat…';
-  const lv = [['Semua','Semua'],['T','Tuntas'],['R','Awal & rujuk'],['-','Tidak eksplisit']];
+  const lv = [['Semua','Semua'],['T','Tuntas'],['R','Awal & konsul'],['-','Tidak eksplisit']];
   if (!lv.some(x => x[0] === st.lvl)) st.lvl = 'Semua';
   $('chips').innerHTML = lv.map(([c, l]) => `<button class="chip${c === st.lvl ? ' on' : ''}" data-l="${c}">${l}</button>`).join('');
   const q = norm(st.q.trim());
@@ -264,15 +264,16 @@ function rPenyakit() {
   let last = '';
   $('view').innerHTML = `<div class="meta" style="margin-bottom:8px">${L.length} penyakit · dikelompokkan menurut Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Tingkat SKDI 2012 ditampilkan sebagai pembanding.</div>` +
     L.map(p => {const head = p.k26 !== last ? `<h3 style="margin:14px 2px 8px;font-size:15px">${esc(LV[p.k26])}</h3>` : ''; last = p.k26;
-      const tg = p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? '<span class="tag t-3B">Rujuk</span>' : '<span class="tag t-nf">—</span>';
+      const KS = (window.KONSUL || {})[p.n];
+      const tg = p.k26 === 'T' ? '<span class="tag t-4A">Tuntas</span>' : p.k26 === 'R' ? `<span class="tag t-3B">Konsul ${esc(KS ? KS.sp.split(/[;(\/]/)[0].trim() : 'spesialis')}</span>` : '<span class="tag t-nf">—</span>';
       return head + `<details class="card"${q ? ' open' : ''}><summary><span><span class="cat">${esc(p.s)}</span><br><b style="font-size:16.5px">${esc(p.n)}</b> ${tg} ${((window.VER_PEN || {})[p.n] || (window.VER_ISI || {})[p.n]) ? '<span class="tag t-ok">✓ sebagian</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</span></summary>
-      <div class="meta">SKD 2026: ${esc(LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div>
+      <div class="meta">SKD 2026: ${esc(p.k26 === 'R' ? 'Tatalaksana awal dan rujuk (istilah resmi)' : LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div>
       <div class="sec"><h4>Patomekanisme</h4><p>${esc(p.pato)}</p></div>
       <div class="sec"><h4>Pemeriksaan fisik yang relevan</h4><ul>${p.px.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
       ${p.pj ? `<div class="sec"><h4>Penunjang</h4><p>${esc(p.pj)}</p></div>` : ''}
       <div class="sec"><h4>Pertolongan pertama & tatalaksana awal</h4><ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
-      <div class="sec"><h4>Kapan rujuk</h4><p>${esc(p.rj)}</p></div>
-      ${(w => w ? `<div class="ver ok"><span class="tag t-ok">✓ isi dicocokkan</span> Bagian <b>${esc(w[0].replace('pato', 'patomekanisme').replace('px', 'pemeriksaan fisik').replace('rj', 'kriteria rujuk'))}</b> sudah dicocokkan ke: ${esc(w[1])}.</div>` : '')((window.VER_ISI || {})[p.n])}
+      <div class="sec"><h4>Konsul ke siapa & kapan</h4>${KS ? `<p><b>Konsul: ${esc(KS.sp)}</b></p><p>${esc(KS.ks)}</p>` : `<p>${esc(p.rj)}</p>`}<p class="meta">Bila spesialis atau fasilitas yang dibutuhkan tidak ada di RS ini, rujuk ke RS yang memilikinya.</p></div>
+      ${(w => w ? `<div class="ver ok"><span class="tag t-ok">✓ isi dicocokkan</span> Bagian <b>${esc(w[0].replace('pato', 'patomekanisme').replace('px', 'pemeriksaan fisik').replace('rj', 'kriteria konsul/rujuk'))}</b> sudah dicocokkan ke: ${esc(w[1])}.</div>` : '')((window.VER_ISI || {})[p.n])}
       ${(v => v ? `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-ok">✓ sebagian dicocokkan</span> Bagian ${esc(v[0])} sudah dicocokkan ke: ${esc(v[1])}. <b>Bagian lain yang tidak disebut belum terverifikasi.</b></div>`
         : `<div class="ver"><b>Kelompok kompetensi</b> dicocokkan ke dokumen SKD 2026. <span class="tag t-uv">belum terverifikasi</span> <b>Tatalaksana & dosis belum dicocokkan</b> satu per satu ke referensi di bawah${(window.VER_ISI || {})[p.n] ? '' : '; patomekanisme & PF juga belum'}. Cek dosis di tab Obat.</div>`)((window.VER_PEN || {})[p.n])}
       <div class="src">Referensi asal: ${esc(p.ref)}</div></details>`}).join('') || '<div class="empty">Tidak ditemukan.</div>';

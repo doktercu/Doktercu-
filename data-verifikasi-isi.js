@@ -13,12 +13,12 @@ window.VER_ISI = {
 "StatPearls Status Asthmaticus (2024)"
 ],
 "Stroke akut (infark serebral, perdarahan intraserebral, perdarahan subarakhnoid) & TIA": [
-"px+rj",
-"PPK FKTP, KMK HK.01.07/MENKES/1936/2022"
+"pato+px+rj",
+"PPK FKTP KMK 1936/2022; pato: StatPearls Acute Stroke (Sep 2026)"
 ],
 "Sindrom koroner akut (angina tidak stabil, NSTEMI, STEMI)": [
-"px+rj",
-"PPK FKTP, KMK 1936/2022"
+"pato+px+rj",
+"PPK FKTP, KMK 1936/2022; pato: StatPearls ACS (Jul 2026)"
 ],
 "Gagal jantung akut & edema paru": [
 "px+rj",
@@ -59,5 +59,57 @@ window.VER_ISI = {
 "Status epileptikus": [
 "pato",
 "Alshehri dkk. Int J Mol Sci 2025 (Pathophysiology of SE Revisited)"
+],
+"Syok (hipovolemik, distributif, kardiogenik, obstruktif)": [
+"pato+px",
+"StatPearls Shock (Jul 2023); hipotensi = tanda lambat pada anak: AHA PALS"
+],
+"Luka bakar derajat 1 & 2 (ringan)": [
+"pato+px",
+"StatPearls Thermal Burn (Mei 2023); ambang resusitasi ABA/EMSB"
+],
+"Luka bakar berat, luka listrik & luka kimia": [
+"px",
+"StatPearls Thermal Burn (Mei 2023)"
+],
+"Henti jantung (cardiorespiratory arrest)": [
+"px",
+"StatPearls Cardiopulmonary Arrest in Adults (Jul 2023); cek nadi ≤10 detik: AHA BLS"
+],
+"Bronkiolitis akut": [
+"pato+px",
+"StatPearls Pediatric Bronchiolitis (Jan 2025); AAP 2014"
+],
+"Pneumotoraks & pneumotoraks ventil (tension)": [
+"pato+px",
+"StatPearls Tension Pneumothorax (Jul 2025); ATLS 10"
+],
+"Apendisitis akut & abses apendiks": [
+"pato+px",
+"StatPearls Appendicitis (Feb 2024)"
+],
+"Kehamilan ektopik terganggu (KET)": [
+"pato+px",
+"StatPearls Ectopic Pregnancy (Mar 2025)"
+],
+"Intususepsi (invaginasi)": [
+"pato+px",
+"StatPearls Child Intussusception (Apr 2023)"
+],
+"Hiperglikemia hiperosmolar (HHS)": [
+"pato+px",
+"StatPearls HHS (Agu 2023); ADA hyperglycemic crises consensus"
+],
+"Hipertensi urgensi": [
+"pato+px+rj",
+"StatPearls Hypertensive Crisis (Jun 2026); PPK FKTP KMK 1936/2022"
+],
+"Krisis hipertensi emergensi & ensefalopati hipertensi": [
+"pato+px",
+"StatPearls Hypertensive Crisis (Jun 2026)"
+],
+"Tetanus": [
+"pato",
+"CDC Pink Book bab 21 (Apr 2024), sebagian; mekanisme molekuler (sinaptobrevin) dari buku teks, belum dicek ke sumber primer"
 ]
 };

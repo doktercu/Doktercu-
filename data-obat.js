@@ -308,18 +308,18 @@ window.OBAT = [
 
 /* ===== KARDIOVASKULAR ===== */
 {n:'Aspirin (asam asetilsalisilat)',k:'Kardiovaskular',al:'aspilet asetosal',s:[{l:'Tablet 80 mg',t:80},{l:'Tablet 100 mg',t:100}],
- r:[{i:'SKA (dewasa)',f:'Loading 150–300 mg oral dikunyah (75–250 mg IV bila tak bisa oral), lalu 75–100 mg 1x/hari'}],c:'Tidak untuk anak (sindrom Reye), kecuali Kawasaki atas instruksi spesialis.',src:'ESC ACS 2023; PERKI 2024'},
+ r:[{i:'SKA (dewasa)',f:'Loading 160–320 mg dikunyah, lalu 80–100 mg 1x/hari (PNPK SKA Kemenkes 2026). ESC 2023: 150–300 mg oral (75–250 mg IV), lalu 75–100 mg'}],c:'Tidak untuk anak (sindrom Reye), kecuali Kawasaki atas instruksi spesialis.',src:'PNPK SKA, KMK HK.01.07/MENKES/876/2026; ESC ACS 2023'},
 {n:'Klopidogrel',k:'Kardiovaskular',al:'clopidogrel plavix',s:[{l:'Tablet 75 mg',t:75}],
- r:[{i:'SKA',f:'Loading 300–600 mg (STEMI dengan fibrinolisis: 300 mg; usia >75 th: 75 mg), lalu 75 mg/hari'}],src:'ESC ACS 2023'},
+ r:[{i:'SKA',f:'Loading 300 mg (PNPK 2026 di FKTP; 600 mg bila direncanakan IKP/PCI; usia ≥75 th: 75 mg), lalu 75 mg/hari'}],src:'PNPK SKA KMK 876/2026; ESC ACS 2023'},
 {n:'Tikagrelor',k:'Kardiovaskular',al:'ticagrelor brilinta',s:[{l:'Tablet 90 mg',t:90}],
  r:[{i:'SKA',f:'Loading 180 mg, lalu 90 mg 2x/hari'}],c:'Tidak dengan fibrinolisis.',src:'ESC ACS 2023'},
 {n:'Isosorbid dinitrat (ISDN)',k:'Kardiovaskular',al:'nitrat isdn nitrogliserin',s:[{l:'Tablet sublingual 5 mg',t:5}],
- r:[{i:'Angina/SKA',f:'5 mg sublingual, ulang tiap 5 menit, maks 3x, bila TD sistolik >90'}],
+ r:[{i:'Angina/SKA',f:'5 mg sublingual, ulang tiap 5 menit, maks 3x, bila TD sistolik >90 (PNPK 2026: nitrat SL boleh diulang sampai 3x dengan pantau TD; dosis tidak disebut)'}],
  c:'Kontraindikasi: infark ventrikel kanan, sildenafil/tadalafil 24–48 jam terakhir, hipotensi. Label ISDN (Drugs.com 2026): 2,5–5 mg SL dan bukan pilihan utama untuk menghentikan serangan akut karena onsetnya lebih lambat dari nitrogliserin SL.',src:'ESC ACS 2023'},
 {n:'Kaptopril',k:'Kardiovaskular',al:'captopril ace inhibitor',s:[{l:'Tablet 12,5 mg',t:12.5},{l:'Tablet 25 mg',t:25}],
  r:[{i:'Hipertensi urgensi (dewasa)',f:'12,5–25 mg oral, nilai ulang 30–60 menit'}],c:'Hindari pada kehamilan, angioedema, hiperkalemia, stenosis arteri renalis bilateral. Label kaptopril: hipertensi 25 mg 2–3x/hari; label tidak memuat regimen hipertensi urgensi.',src:'ISH 2020; PERHI 2021'},
 {n:'Amlodipin',k:'Kardiovaskular',al:'amlodipine norvask',s:[{l:'Tablet 5 mg',t:5},{l:'Tablet 10 mg',t:10}],
- r:[{i:'Dewasa',f:'5–10 mg 1x/hari'},{i:'Anak (hipertensi)',mg:[0.1,0.1],x:'1x/hari, maks 0,6 mg/kg/hari',max:10}],src:'ESH 2023; AAP 2017'},
+ r:[{i:'Dewasa',f:'5–10 mg 1x/hari'},{i:'Anak (hipertensi)',mg:[0.1,0.1],x:'1x/hari; dosis awal maks 5 mg, dosis maksimal 10 mg/hari (label FDA 6–17 th: 2,5–5 mg/hari)',max:5}],src:'ESH 2023; AAP 2017'},
 {n:'Nifedipin',k:'Kardiovaskular',al:'nifedipine adalat obstetri tokolitik',s:[{l:'Tablet 10 mg',t:10}],
  r:[{i:'Hipertensi berat pada kehamilan/nifas (TD ≥160/110 menetap ≥15 menit)',f:'Nifedipin kerja cepat 10 mg oral → cek TD 20 menit; bila masih berat 20 mg oral → cek 20 menit; bila masih berat: labetalol 20 mg IV (atau 20 mg nifedipin lagi) & konsultasi spesialis'},
     {i:'Tokolisis',f:'20 mg oral loading, lalu 10–20 mg tiap 6–8 jam'}],c:'Jangan sublingual (hipotensi mendadak). Tidak untuk hipertensi urgensi non-hamil (kapsul kerja cepat).',src:'ACOG 2020; POGI 2016'},
@@ -331,7 +331,7 @@ window.OBAT = [
 {n:'Digoksin',k:'Kardiovaskular',al:'digoxin lanoxin',s:[{l:'Tablet 0,25 mg',t:0.25},{l:'Injeksi 0,25 mg/mL',c:0.25}],
  r:[{i:'AF respons cepat + gagal jantung (dewasa)',f:'Loading total 8–12 mcg/kg IV: ½ dosis dulu, lalu ¼ dosis tiap 6–8 jam sebanyak 2x (IV ≥5 menit). Rumatan 2,4–3,6 mcg/kg 1x/hari; sesuaikan fungsi ginjal'}],c:'Kurangi pada gangguan ginjal, lansia, hipokalemia meningkatkan toksisitas.',src:'ESC AF 2024'},
 {n:'Bisoprolol',k:'Kardiovaskular',al:'bisoprolol concor beta bloker',s:[{l:'Tablet 2,5 mg',t:2.5},{l:'Tablet 5 mg',t:5}],
- r:[{i:'Kontrol laju AF (dewasa)',f:'1,25–10 mg 1x/hari'}],c:'Hindari pada gagal jantung akut dekompensasi, asma berat, blok AV.',src:'ESC AF 2024'},
+ r:[{i:'Kontrol laju AF (dewasa)',f:'2,5–10 mg 1x/hari (ACC/AHA/HRS 2023); mulai 1,25–2,5 mg bila TD/fungsi jantung terbatas'}],c:'Hindari pada gagal jantung akut dekompensasi, asma berat, blok AV.',src:'ESC AF 2024'},
 {n:'Heparin (UFH)',k:'Kardiovaskular',al:'heparin antikoagulan',u:'unit',s:[{l:'Injeksi 5000 IU/mL',c:5000}],
  r:[{i:'SKA – bolus',mg:[60,60],u:'unit',x:'IV bolus',max:4000},{i:'SKA – infus',mg:[12,12],u:'unit',x:'per JAM (target aPTT 1,5–2x)',max:1000}],
  dw:'Emboli paru/DVT: bolus 80 IU/kg lalu 18 IU/kg/jam',src:'ESC ACS 2023; ACCP'},
@@ -381,7 +381,7 @@ window.OBAT = [
 {n:'Betahistin',k:'Neurologi',al:'betahistine merislon',s:[{l:'Tablet 6 mg / 24 mg',t:6}],
  r:[{i:'Dewasa',f:'8–16 mg 3x/hari'}],c:'Indikasi penyakit Ménière; bukan untuk vertigo akut/BPPV.',src:'BNF; AAO-HNS BPPV 2017'},
 {n:'Haloperidol',k:'Neurologi',al:'haldol agitasi delirium',s:[{l:'Injeksi 5 mg/mL',c:5},{l:'Tablet 0,5 mg / 1,5 mg / 5 mg',t:0.5}],
- r:[{i:'Agitasi akut (dewasa)',f:'2,5–5 mg IM, ulang tiap 30–60 menit sesuai respons (lansia 0,5–1 mg)'}],c:'EPS, QT panjang. Bisa dikombinasi midazolam/lorazepam.',src:'NICE NG10 2015; BNF'},
+ r:[{i:'Agitasi akut (dewasa)',f:'2–5 mg IM; boleh diulang sesuai respons, paling sering tiap 1 jam; maks 20 mg/hari (label). Lansia/debil: mulai dosis lebih rendah (mis. 0,5–1 mg)'}],c:'EPS, QT panjang. Bisa dikombinasi midazolam/lorazepam.',src:'NICE NG10 2015; BNF'},
 
 /* ===== SEDASI & AIRWAY ===== */
 {n:'Ketamin',k:'Sedasi-airway',al:'ketamine ketalar',s:[{l:'Injeksi 10 mg/mL',c:10},{l:'Injeksi 50 mg/mL',c:50}],
@@ -434,7 +434,7 @@ window.OBAT = [
 
 /* ===== ELEKTROLIT & CAIRAN ===== */
 {n:'Kristaloid (NaCl 0,9% / RL)',k:'Cairan-elektrolit',al:'ringer laktat infus bolus',u:'mL',s:[{l:'NaCl 0,9% / Ringer Laktat',c:null}],
- r:[{i:'Bolus syok anak',mg:[10,20],u:'mL',x:'cepat, nilai ulang tiap bolus',max:1000},{i:'Syok sepsis dewasa',mg:[30,30],u:'mL',x:'dalam 3 jam pertama',max:null}],
+ r:[{i:'Bolus syok anak',mg:[10,20],u:'mL',x:'cepat, nilai ulang tiap bolus',max:1000},{i:'Syok sepsis dewasa',mg:[30,30],u:'mL',x:'dalam 3 jam pertama (SSC 2021: saran lemah; nilai ulang responsivitas cairan)',max:null}],
  c:'Hentikan bila ronki, hepatomegali, atau tanda kelebihan cairan.',src:'SSC 2021; WHO Pocket Book'},
 {n:'Kalium klorida (KCl)',k:'Cairan-elektrolit',al:'kcl kalium hipokalemia',u:'mEq',s:[{l:'KCl 7,46% = 1 mEq/mL',c:1}],
  r:[{i:'Koreksi hipokalemia IV – bangsal',mg:[0.2,0.2],u:'mEq',x:'per JAM selama 3 jam, WAJIB diencerkan',max:10,h:'ICU: 0,4 mEq/kg/jam selama 1–2 jam (maks 20 mEq/jam). Perifer kadar ≤40 mEq/L; >60 mEq/L wajib vena sentral'},{i:'Oral (akut)',mg:[1,2],u:'mEq',x:'per dosis, ulang sesuai kadar K',max:20,h:'maks 5 mEq/kg/hari (≤50 mEq/hari)'}],

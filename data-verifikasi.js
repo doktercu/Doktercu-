@@ -47,7 +47,7 @@ window.VER = {
 'Natrium bikarbonat 8,4%': {r: 'all', s: QLD},
 'Dekstrosa': {r: [0], s: QLD},
 'Flumazenil': {r: 'all', s: QLD},
-'Kristaloid (NaCl 0,9% / RL)': {r: [0], s: QLD},
+'Kristaloid (NaCl 0,9% / RL)': {r: 'all', s: QLD + '; Surviving Sepsis Campaign 2021 (via AAFP 2022)'},
 'Kalium klorida (KCl)': {r: 'all', s: 'RCH Hypokalaemia (Okt 2024)'},
 'Insulin reguler': {r: 'all', s: 'RCH Diabetic ketoacidosis (Jul 2025): 0,1 unit/kg/jam; 0,05 bila <5 th, transfer, atau GD awal <15 mmol/L; tanpa bolus'},
 'Manitol 20%': {r: 'all', s: QLD + '; RCH DKA (Jul 2025)'},
@@ -85,8 +85,8 @@ window.VER = {
 'Difenhidramin': {r: 'all', s: 'Drugs.com/Micromedex (Okt 2025)'},
 'Metoklopramid': {r: 'all', s: 'EMA 2013 / MHRA Drug Safety Update'},
 'Furosemid': {r: 'all', s: 'Drugs.com/Micromedex (Des 2025)'},
-'Aspirin (asam asetilsalisilat)': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis; tabel asli belum terbaca)'},
-'Klopidogrel': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis)'},
+'Aspirin (asam asetilsalisilat)': {r: 'all', s: 'PNPK Tata Laksana SKA, KMK HK.01.07/MENKES/876/2026; ESC ACS 2023 (sekunder)'},
+'Klopidogrel': {r: 'all', s: 'PNPK SKA KMK 876/2026 (Tabel 10 & 14); ESC ACS 2023 (sekunder)'},
 'Tikagrelor': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis)'},
 'Enoksaparin': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis); CrCl <30: 1 mg/kg 1x/hari'},
 'Fondaparinuks': {r: 'all', s: 'ESC ACS 2023 (dikutip dari ringkasan tabel dosis); hindari bila CrCl <20'},
@@ -107,6 +107,15 @@ window.VER = {
 'Loratadin': {r: 'all', s: 'Drugs.com (Sep 2026)'},
 'Glukagon': {r: 'all', s: 'Drugs.com (Jun 2026)'},
 'Hidrokortison': {r: 'all', s: QAS + '; ' + QLD + '; RCH Adrenal crisis (Okt 2024)'},
+'Amlodipin': {r: 'all', s: 'Label via Drugs.com; Nationwide Children\'s pediatric hypertension tool (AAP 2017)'},
+'Haloperidol': {r: 'all', s: 'Label haloperidol laktat via Drugs.com'},
+'Karbon aktif': {r: 'all', s: 'Drugs.com; RCH Activated charcoal (2017)', n: 'Drugs.com: <1 th 1 g/kg; 1–12 th 25–50 g; ≥12 th 50–100 g. Paling berguna ≤1–2 jam; kontraindikasi jalan napas tidak terlindungi, korosif, hidrokarbon, logam/besi, litium, alkohol.'},
+'Bisoprolol': {r: 'all', s: 'ACC/AHA/ACCP/HRS AF 2023, Tabel 21 (JACC 2024;83:109)'},
+'Lidokain 2% (anestesi lokal)': {r: 'all', s: 'Label Xylocaine via Drugs.com: tanpa epinefrin 4,5 mg/kg maks 300 mg; dengan epinefrin 7 mg/kg maks 500 mg'},
+'Isosorbid dinitrat (ISDN)': {r: [], s: '', n: 'Label (Drugs.com): ISDN SL 2,5–5 mg hanya untuk pencegahan; untuk serangan akut obat pilihan adalah nitrogliserin SL. Regimen 5 mg SL ulang tiap 5 menit mengikuti kebiasaan pedoman nasional, belum dicocokkan ke PNPK.'},
+'Heparin (UFH)': {r: 'all', s: 'PNPK SKA KMK 876/2026 (target aPTT 50–70 detik); UCSF Hospital Handbook (NSTE-ACS); ACC/AHA (Hassan dkk. 2001, PubMed 11382373)'},
+'Metilergometrin': {r: 'all', s: 'Label via Drugs.com', n: 'Label: 0,2 mg IM ulang tiap 2–4 jam tanpa batas total; batas 5 dosis (1 mg) dari WHO MCPC. Kontraindikasi hipertensi/preeklampsia.'},
+'Anti tetanus (HTIG)': {r: [0], s: 'Label TIG via Drugs.com', n: 'Label: 250 IU IM (anak <7 th boleh 4 IU/kg, 250 IU tetap dianjurkan). 500 IU untuk luka >24 jam belum dicocokkan. Dosis terapi: label hanya "sesuai beratnya"; 3.000–6.000 IU belum dicocokkan.'},
 };
 /* Komponen puyer */
 window.VER_PUY = {
@@ -116,6 +125,7 @@ cet: 'Label cetirizine (rev. 08/2025)', ctm: 'NHS; FDA OTC', brm: 'HealthHub Sin
 })();
 /* Penyakit: bagian yang sudah dicocokkan ke sumber (patomekanisme & PF belum dicek per butir) */
 window.VER_PEN = {
+'Krisis hipertensi emergensi & ensefalopati hipertensi': ['target penurunan TD bertahap & pengecualian (diseksi, eklampsia, stroke)', 'StatPearls Hypertensive Crisis (Jun 2026)'],
 'Reaksi anafilaktik': ['epinefrin IM, infus epinefrin, peran antihistamin/steroid, lama observasi', 'RCH Anaphylaxis (Des 2026); SOP anafilaksis anak 2017 (WHO platform)'],
 'Kejang demam': ['dosis diazepam rektal/IV & profilaksis intermiten', 'Rekomendasi IDAI 2016 (via Alomedika); CDK-232 2015; AES 2016'],
 'Gastroenteritis akut dengan dehidrasi': ['Rencana A/B/C, zinc, ondansetron', 'Rencana rehidrasi WHO (MSF 2026); MTBS Kemenkes 2022 (sekunder); RCH Gastroenteritis (Agu 2025)'],
