@@ -1,12 +1,12 @@
 /* Dibuat otomatis dari verif-penyakit.json. Kunci: nama penyakit -> [bagian yang dicocokkan, sumber] */
 window.VER_ISI = {
 "Kejang demam": [
-"pato",
-"StatPearls Febrile Seizure (Sep 2026)"
+"pato+px",
+"StatPearls Febrile Seizure (Sep 2026); PF: MSD Febrile Seizures (Sep 2025)"
 ],
 "Hipoglikemia ringan": [
-"pato",
-"StatPearls Hypoglycemia (Des 2022)"
+"pato+px",
+"StatPearls Hypoglycemia (Des 2022); PF: MSD Hypoglycemia (Des 2025); topeng beta bloker dari literatur lain (sekunder)"
 ],
 "Status asmatikus (asma akut berat)": [
 "pato+px",
@@ -21,36 +21,36 @@ window.VER_ISI = {
 "PPK FKTP, KMK 1936/2022; pato: StatPearls ACS (Jul 2026)"
 ],
 "Gagal jantung akut & edema paru": [
-"px+rj",
-"PPK FKTP, KMK 1936/2022"
+"pato+px+rj",
+"PPK FKTP, KMK 1936/2022; Pato: MSD Acute HF (Jul 2026) sebagian; urutan tekanan & SCAPE dari ESC 2021/teks fisiologi (sekunder)"
 ],
 "PPOK eksaserbasi akut": [
-"px+rj",
-"PPK FKTP, KMK 1936/2022"
+"pato+px+rj",
+"PPK FKTP, KMK 1936/2022; Pato: MSD COPD Exacerbation (Okt 2026) + fisiologi hiperkapnia akibat O2 (sekunder)"
 ],
 "Sepsis & syok sepsis": [
 "pato+px",
 "Sepsis-3, Singer dkk. JAMA 2016"
 ],
 "Demam dengue & demam berdarah dengue (tanpa syok)": [
-"pato",
-"Tejo dkk. J Intensive Med 2023 (Severe dengue in the ICU)"
+"pato+px",
+"Tejo dkk. J Intensive Med 2023 (Severe dengue in the ICU); PF: MSD Dengue sebagian (Sep 2026); tekanan nadi, uji tourniquet & tanda bahaya dari WHO/PAHO (sekunder)"
 ],
 "Pneumonia & bronkopneumonia": [
-"pato",
-"StatPearls Community-Acquired Pneumonia (2026)"
+"pato+px",
+"StatPearls Community-Acquired Pneumonia (2026); PF dewasa & CURB-65: MSD CAP (Sep 2026); napas cepat anak dari WHO/MTBS (sekunder)"
 ],
 "Gastroenteritis akut dengan dehidrasi": [
 "px",
 "StatPearls Pediatric Dehydration (Jun 2024)"
 ],
 "Reaksi anafilaktik": [
-"pato (sebagian)",
-"StatPearls Distributive Shock (Okt 2026)"
+"pato+px",
+"Pato (sebagian): StatPearls Distributive Shock (Okt 2026); PF: MSD Anaphylaxis (Sep 2026)"
 ],
 "Ketoasidosis diabetik (KAD)": [
-"pato",
-"StatPearls Adult DKA (Jul 2023)"
+"pato+px",
+"StatPearls Adult DKA (Jul 2023); PF: MSD Acute Complications of DM (Mei 2026)"
 ],
 "Sindroma croup (laringotrakeobronkitis)": [
 "pato+px",
@@ -69,12 +69,12 @@ window.VER_ISI = {
 "StatPearls Thermal Burn (Mei 2023); ambang resusitasi ABA/EMSB"
 ],
 "Luka bakar berat, luka listrik & luka kimia": [
-"px",
-"StatPearls Thermal Burn (Mei 2023)"
+"pato+px",
+"StatPearls Thermal Burn (Mei 2023); Pato: MSD Burns (Sep 2024)"
 ],
 "Henti jantung (cardiorespiratory arrest)": [
-"px",
-"StatPearls Cardiopulmonary Arrest in Adults (Jul 2023); cek nadi ≤10 detik: AHA BLS"
+"pato+px",
+"StatPearls Cardiopulmonary Arrest in Adults (Jul 2023); cek nadi ≤10 detik: AHA BLS; Pato: MSD Cardiac Arrest (Okt 2025) sebagian; batas 4–6 menit, curah jantung RJP & mekanisme epinefrin dari AHA/ERC (sekunder)"
 ],
 "Bronkiolitis akut": [
 "pato+px",
@@ -129,20 +129,20 @@ window.VER_ISI = {
 "StatPearls Postpartum Hemorrhage (Jul 2024); definisi WHO 2025"
 ],
 "Preeklampsia berat, eklampsia & sindrom HELLP": [
-"pato",
-"Int J Mol Sci 2024 (Narrative review pathophysiology of preeclampsia), sebagian: mekanisme plasenta & endotel; manifestasi organ belum dicocokkan"
+"pato+px",
+"Int J Mol Sci 2024 (Narrative review pathophysiology of preeclampsia), sebagian: mekanisme plasenta & endotel; manifestasi organ belum dicocokkan; PF: MSD Preeclampsia (Sep 2026)"
 ],
 "Ileus obstruksi & hernia inkarserata/strangulata": [
 "pato+px",
 "StatPearls Small Bowel Obstruction (Jan 2025)"
 ],
 "Peritonitis & perforasi usus": [
-"px",
-"StatPearls Bowel Perforation (sebagian; third space & pekak hati dari buku teks)"
+"pato+px",
+"StatPearls Bowel Perforation (sebagian; third space & pekak hati dari buku teks); Pato: MSD Acute GI Perforation (Jul 2024)"
 ],
 "Kolesistitis akut & pankreatitis akut": [
-"pato",
-"StatPearls Acute Pancreatitis (Agu 2025), bagian pankreatitis saja"
+"pato+px",
+"StatPearls Acute Pancreatitis (Agu 2025), bagian pankreatitis saja; PF kolesistitis: MSD Acute Cholecystitis (Okt 2025); pankreatitis PF belum dicek di bagian ini"
 ],
 "Koma & penurunan kesadaran": [
 "pato",
@@ -161,8 +161,8 @@ window.VER_ISI = {
 "MSD Manual Addison disease (Sep 2026)"
 ],
 "Acute kidney injury (AKI)": [
-"pato+rj",
-"MSD Manual AKI (Okt 2026): kriteria KDIGO & indikasi dialisis"
+"pato+px+rj",
+"MSD Manual AKI (Okt 2026): kriteria KDIGO & indikasi dialisis; PF uremia: MSD AKI (Okt 2026)"
 ],
 "Takiaritmia (SVT, VT, fibrilasi atrium/flutter)": [
 "pato",
@@ -181,12 +181,12 @@ window.VER_ISI = {
 "MSD Manual GBS (Okt 2026), bagian GBS"
 ],
 "Rabies": [
-"pato",
-"MSD Manual Rabies (Sep 2026)"
+"pato+px",
+"MSD Manual Rabies (Sep 2026); PF: MSD Rabies (Sep 2026) sebagian; kategori luka dari WHO 2018 (sekunder)"
 ],
 "Demam tifoid": [
-"pato",
-"MSD Manual Typhoid fever (Nov 2024), sebagian (mekanisme sel M/plak Peyer dari buku teks)"
+"pato+px",
+"MSD Manual Typhoid fever (Nov 2024), sebagian (mekanisme sel M/plak Peyer dari buku teks); PF: MSD Typhoid (Nov 2024)"
 ],
 "Glaukoma akut sudut tertutup": [
 "pato+px",
@@ -197,8 +197,8 @@ window.VER_ISI = {
 "MSD Manual SJS/TEN (Sep 2026)"
 ],
 "Keracunan insektisida (organofosfat/karbamat)": [
-"pato",
-"MSD Manual Organophosphate & carbamate poisoning (Apr 2025)"
+"pato+px",
+"MSD Manual Organophosphate & carbamate poisoning (Apr 2025); PF: MSD Organophosphate (Apr 2025)"
 ],
 "Leptospirosis": [
 "pato+px",
@@ -237,8 +237,8 @@ window.VER_ISI = {
 "MSD Manual Spinal Cord Compression (Mar 2025)"
 ],
 "Efusi pleura masif & hematotoraks": [
-"px",
-"MSD Manual Hemothorax (Mei 2026)"
+"pato+px",
+"MSD Manual Hemothorax (Mei 2026); Pato: MSD Hemothorax (Mei 2026)"
 ],
 "Perdarahan antepartum (plasenta previa, solusio plasenta)": [
 "pato+px",
@@ -285,20 +285,20 @@ window.VER_ISI = {
 "Hanya bagian sianida: MSD Manual Specific Poisons (Apr 2025). Jengkol, jamur, ular belum dicek di bagian ini"
 ],
 "Parafimosis": [
-"pato",
-"MSD Manual Penile Anomalies (Sep 2024)"
+"pato+px",
+"MSD Manual Penile Anomalies (Sep 2024); PF: MSD Penile Anomalies (Sep 2024)"
 ],
 "Trauma saluran kemih (ruptur ginjal, kandung kemih, uretra) & priapismus": [
-"pato",
-"Hanya priapismus: MSD Manual Priapism (Sep 2024). Ruptur ginjal/kandung kemih/uretra belum dicek"
+"pato+px",
+"Hanya priapismus: MSD Manual Priapism (Sep 2024). Ruptur ginjal/kandung kemih/uretra belum dicek; PF uretra: MSD Urethral Trauma (Jan 2025)"
 ],
 "Trauma kimia mata & benda asing kornea": [
 "pato+px",
 "MSD Manual Ocular Burns (Sep 2026)"
 ],
 "Intoksikasi zat psikoaktif & alcohol withdrawal": [
-"px",
-"Hanya putus alkohol: MSD Manual Alcohol Toxicity and Withdrawal; opioid & stimulan belum dicek"
+"pato+px",
+"Hanya putus alkohol: MSD Manual Alcohol Toxicity and Withdrawal; opioid & stimulan belum dicek; Pato putus alkohol: MSD Alcohol Withdrawal; opioid/stimulan belum dicek"
 ],
 "Delirium": [
 "pato+px",
@@ -315,5 +315,21 @@ window.VER_ISI = {
 "Ide/percobaan bunuh diri & self-harm": [
 "pato+px",
 "MSD Manual Suicidal Behavior (Jan 2026); parasetamol & 'serotonergik' dari literatur lain (sekunder)"
+],
+"Asma bronkial (serangan ringan–sedang)": [
+"pato+px",
+"MSD Asthma (Mei 2026); Th2/IL dari GINA (sekunder)"
+],
+"Malaria (tanpa komplikasi)": [
+"pato+px",
+"MSD Malaria (Okt 2026)"
+],
+"Meningitis & ensefalitis": [
+"pato+px",
+"MSD Acute Bacterial Meningitis (Sep 2026); Kernig/Brudzinski & angka trias dari van de Beek (sekunder)"
+],
+"Hipoglikemia berat": [
+"pato+px",
+"MSD Hypoglycemia (Des 2025)"
 ]
 };
