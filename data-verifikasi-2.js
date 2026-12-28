@@ -443,5 +443,29 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Filariasis limfatik": [
 "DEC 2 mg/kg 3x 12 hari atau 6 mg/kg tunggal, albendazol 400 mg, doksisiklin 200 mg 4–6 minggu",
 "MSD (2026)"
+],
+"Blue child / tet spell (serangan hipersianotik)": [
+"knee-chest, O2, morfin 0,1 mg/kg, bikarbonat 1 mEq/kg, fenilefrin, propranolol, ketamin, PGE1; volume bolus belum dicocokkan",
+"MSD (2023)"
+],
+"Miokarditis": [
+"suportif HF, hindari OAINS bila EF turun, olahraga dibatasi 3–6 bulan",
+"MSD (2026)"
+],
+"Pneumonia nosokomial (HAP)": [
+"pilihan antibiotik empiris per risiko, evaluasi 2–3 hari; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Trakeitis bakterial": [
+"jalan napas, vankomisin + seftriakson, lama ≥10 hari; dosis tidak tercantum",
+"MSD (2026)"
+],
+"Flu burung (avian influenza H5N1/H7N9)": [
+"oseltamivir/zanamivir/baloxavir, resisten amantadin, wajib lapor; dosis/isolasi tidak tercantum",
+"MSD (2026)"
+],
+"Tuli mendadak (sensorineural)": [
+"prednison 60 mg 7–14 hari + tapering, intratimpani, antivirus tidak bermanfaat",
+"MSD"
 ]
 });

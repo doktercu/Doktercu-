@@ -455,5 +455,45 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Filariasis limfatik": {
 "sp": "Sp.PD",
 "ks": "Kontrol poli Sp.PD; Sp.B/Sp.U untuk tindakan."
+},
+"Blue child / tet spell (serangan hipersianotik)": {
+"sp": "Sp.A (kardiologi anak)",
+"ks": "Konsul Sp.A segera (PICU); Sp.BTKV untuk operasi."
+},
+"Miokarditis": {
+"sp": "Sp.JP / Sp.A",
+"ks": "Konsul Sp.JP/Sp.A (rawat, monitor EKG); ICU bila syok/aritmia."
+},
+"Pneumonia nosokomial (HAP)": {
+"sp": "Sp.P / Sp.PD",
+"ks": "Konsul DPJP Sp.P/Sp.PD; ICU bila syok/gagal napas."
+},
+"Trakeitis bakterial": {
+"sp": "Sp.A + Sp.An",
+"ks": "Konsul segera Sp.A + Sp.An (PICU), Sp.THT-BKL."
+},
+"Flu burung (avian influenza H5N1/H7N9)": {
+"sp": "Sp.P / Sp.PD",
+"ks": "Konsul segera, rawat isolasi; ICU bila ARDS."
+},
+"Tuli mendadak (sensorineural)": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul Sp.THT-BKL segera (jangan ditunda >2 minggu)."
+},
+"Infeksi TB laten (TPT)": {
+"sp": "Tidak perlu (Sp.P/Sp.A bila ragu)",
+"ks": "Tidak perlu konsul; program TB puskesmas/poli DOTS RS."
+},
+"Obstructive sleep apnea (OSA)": {
+"sp": "Sp.P / Sp.THT-BKL",
+"ks": "Kontrol poli (tidak gawat)."
+},
+"Labirintitis": {
+"sp": "Sp.THT-BKL",
+"ks": "Konsul Sp.THT-BKL; Sp.N segera bila tanda sentral."
+},
+"Tortikolis akut": {
+"sp": "Tidak perlu (Sp.OT/Sp.THT bila curiga trauma/abses)",
+"ks": "Umumnya tidak perlu konsul; segera bila trauma, abses, atau defisit neurologis."
 }
 });

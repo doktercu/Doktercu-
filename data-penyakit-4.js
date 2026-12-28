@@ -2593,5 +2593,235 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.PD (atau Sp.A) bila TPE/serangan berat; Sp.B/Sp.U untuk hidrokel atau elefantiasis berat.",
 "ref": "MSD Manual Lymphatic Filariasis (Agu 2026)"
+},
+{
+"n": "Blue child / tet spell (serangan hipersianotik)",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"pato": "Tetralogi Fallot: VSD besar, obstruksi jalan keluar ventrikel kanan (stenosis pulmonal), hipertrofi ventrikel kanan, aorta overriding. Bila obstruksi infundibulum bertambah (menangis, BAB, takikardia, hipovolemia) atau resistensi sistemik turun → darah vena lebih banyak dipirau kanan-ke-kiri ke aorta → sianosis memburuk, hipoksia → asidosis → makin memperberat pirau (lingkaran setan). Puncak usia 2–4 bulan. Sianosis karena pirau TIDAK membaik dengan oksigen saja.",
+"px": [
+"Bayi tiba-tiba makin biru, gelisah lalu lemas, napas cepat-dalam (hiperpnea), bisa kejang/penurunan kesadaran",
+"Murmur sistolik kasar di sela iga kiri atas MELEMAH/hilang saat spell (aliran pulmonal makin sedikit)",
+"SpO2 turun tajam; jari tabuh pada anak lebih besar; anak lebih besar suka jongkok (squatting)",
+"Rontgen: boot-shaped heart; EKG: hipertrofi ventrikel kanan, aksis kanan"
+],
+"pj": "SpO2, AGD (asidosis), GD, DL (polisitemia/anemia), ekokardiografi (pasti).",
+"pp": [
+"Tenangkan bayi (digendong ibu), posisi KNEE-CHEST (lutut ke dada) → naikkan resistensi sistemik",
+"Oksigen",
+"Cairan IV bolus untuk ekspansi volume (volume per kg tidak tercantum di sumber; praktik umum 10–20 mL/kg kristaloid, sekunder)",
+"Morfin 0,1 mg/kg IV/IM/SC (mengurangi hiperpnea & spasme infundibulum)",
+"Asidosis: natrium bikarbonat 1 mEq/kg IV",
+"Menetap: fenilefrin 5–20 mcg/kg IV tiap 10–15 menit (maks bolus 500 mcg) atau propranolol IV 0,015–0,02 mg/kg (maks 0,1–0,2 mg/kg); ketamin 0,5–2 mg/kg IV bila perlu",
+"Gagal → intubasi + anestesi, operasi darurat",
+"Neonatus sianosis berat (duktus-dependen): PGE1 0,05–0,1 mcg/kg/menit"
+],
+"rj": "Konsul Sp.A (Sp.A-K kardiologi) SEGERA untuk setiap tet spell; satu spell bermakna = indikasi operasi segera (Sp.BTKV). Propranolol oral 0,25–1 mg/kg tiap 6 jam sampai operasi (dari Sp.A).",
+"ref": "MSD Manual Tetralogy of Fallot (Apr 2023)"
+},
+{
+"n": "Miokarditis",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"pato": "Peradangan otot jantung dengan nekrosis miosit akibat virus (enterovirus, adenovirus, parvovirus B19, influenza, SARS-CoV-2), reaksi autoimun/hipersensitivitas obat, toksin (alkohol, kokain), atau sangat jarang pasca-vaksin mRNA. Miosit rusak → fungsi pompa turun (gagal jantung), jaringan meradang → aritmia, blok, kematian mendadak; dapat meluas ke perikardium (miopericarditis).",
+"px": [
+"Gejala 1–4 minggu setelah ISPA/demam virus: lelah, sesak, nyeri dada, palpitasi, sinkop",
+"Tanda gagal jantung: takikardia tak sebanding demam, gallop S3, ronki, JVP naik, hepatomegali, edema",
+"Aritmia/blok pada EKG; syok kardiogenik (fulminan)",
+"Anak: takikardia, lemas, muntah, sesak tanpa sebab paru jelas"
+],
+"pj": "Troponin (hs), EKG (ST-T nonspesifik, aritmia, blok), rontgen toraks, ekokardiografi, DL (eosinofilia → hipersensitivitas), MRI jantung (pasti).",
+"pp": [
+"Stabilkan hemodinamik; monitor EKG",
+"Gagal jantung & aritmia ditatalaksana sesuai pedoman standar",
+"OAINS DIHINDARI bila fraksi ejeksi sangat turun (boleh untuk nyeri perikard bila fungsi baik)",
+"Hentikan obat tersangka (miokarditis hipersensitivitas)",
+"Fulminan/syok kardiogenik: inotropik, ICU, dukungan mekanik",
+"Batasi olahraga berat 3–6 bulan"
+],
+"rj": "Konsul Sp.JP (dewasa) atau Sp.A (anak) untuk SEMUA curiga miokarditis (rawat dengan monitor); ICU bila gagal jantung, aritmia, atau syok.",
+"ref": "MSD Manual Myocarditis (Okt 2026)"
+},
+{
+"n": "Pneumonia nosokomial (HAP)",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"pato": "Pneumonia yang muncul ≥48 jam setelah dirawat (tanpa ventilator). Pasien rawat mengalami kolonisasi orofaring oleh kuman rumah sakit lalu mikroaspirasi (posisi baring, penurunan kesadaran, NGT, pascaoperasi). Kuman tersering S. aureus (sering MRSA) dan Pseudomonas aeruginosa, juga Klebsiella, Enterobacter, E. coli, Acinetobacter: lebih sering resisten obat. Mortalitas ±22%.",
+"px": [
+"Pasien rawat ≥48 jam dengan demam baru, batuk/sputum purulen, sesak, SpO2 turun",
+"Ronki/bronkial pada area baru",
+"Nilai sepsis (qSOFA), kebutuhan oksigen/ventilator",
+"Faktor risiko MDR: antibiotik IV dalam 90 hari, kolonisasi MDR, antibiogram setempat"
+],
+"pj": "Rontgen toraks (infiltrat baru), DL, CRP/PCT, kultur sputum & darah SEBELUM antibiotik, AGD, laktat.",
+"pp": [
+"Tanpa syok/ventilator/risiko MDR: piperasilin-tazobaktam ATAU sefepim (sesuai antibiogram)",
+"Kolonisasi MDR non-karbapenem-resisten: meropenem/imipenem",
+"Syok septik, perlu ventilator, atau antibiotik IV 90 hari: meropenem/imipenem + vankomisin/linezolid (anti-MRSA)",
+"Evaluasi 2–3 hari, de-eskalasi sesuai kultur",
+"(Dosis & lama tidak tercantum di sumber; ikuti PPRA/antibiogram RS)"
+],
+"rj": "Konsul Sp.P/Sp.PD (DPJP rawat) dan tim PPRA; ICU bila syok/gagal napas.",
+"ref": "MSD Manual Hospital-Acquired Pneumonia (Sept 2026)"
+},
+{
+"n": "Trakeitis bakterial",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"pato": "Infeksi bakteri trakea (S. aureus termasuk MRSA, Streptokokus grup A) yang menumpang setelah infeksi virus (terutama influenza) atau croup. Peradangan subglotis + sekret purulen kental dan membran → sumbatan jalan napas yang memburuk cepat.",
+"px": [
+"Anak dengan gejala virus 1–3 hari lalu memburuk: demam TINGGI, tampak toksik, stridor, batuk, sekret purulen banyak",
+"TIDAK membaik dengan nebul epinefrin (beda croup)",
+"Drooling lebih jarang dari epiglotitis",
+"Distres napas progresif"
+],
+"pj": "Foto leher lateral: penyempitan subglotis ireguler (croup: steeple sign simetris); laringoskopi langsung hanya di tempat siap intubasi.",
+"pp": [
+"Prioritas JALAN NAPAS: oksigen, posisi nyaman, jangan memprovokasi tangis",
+"Intubasi di lingkungan terkontrol oleh operator jalan napas anak paling terampil",
+"Antibiotik IV empiris anti-S. aureus (termasuk MRSA) + streptokokus: vankomisin + seftriakson (dosis per kg lihat tab Obat/Sp.A)",
+"Monitor kardiorespirasi 2–3 hari; antibiotik total ±10–14 hari"
+],
+"rj": "Konsul SEGERA Sp.A + Sp.An (jalan napas) dan Sp.THT-BKL; rawat PICU.",
+"ref": "MSD Manual Bacterial Tracheitis (Okt 2026)"
+},
+{
+"n": "Flu burung (avian influenza H5N1/H7N9)",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"pato": "Virus influenza A unggas (H5N1, H7N9, H5N6) menular dari unggas sakit/mati (inhalasi, kontak sekret/feses), pasar unggas hidup, atau sapi perah terinfeksi; penularan antarmanusia terbatas. Virus menyerang saluran napas bawah → pneumonia virus berat, ARDS, gagal multiorgan; mortalitas tinggi (H7N9 ±⅓, H5N6 >50%).",
+"px": [
+"Gejala seperti influenza + riwayat kontak unggas sakit/mati, pasar unggas, atau kasus terkonfirmasi",
+"Konjungtivitis (kemosis, sekret) bisa menonjol",
+"Pneumonia cepat memburuk: sesak, SpO2 turun, ARDS"
+],
+"pj": "RT-PCR swab nasofaring/orofaring/konjungtiva (sputum/aspirat bila pneumonia); rontgen toraks, AGD, DL; LAPOR ke dinkes (wajib).",
+"pp": [
+"Isolasi (APD: masker N95, sarung tangan, gaun, pelindung mata), ruang isolasi",
+"Oseltamivir segera tanpa menunggu hasil lab (dosis lihat tab Obat/kartu Influenza; dosis & lama khusus flu burung belum dicocokkan)",
+"Oksigen, tatalaksana ARDS/sepsis",
+"Laporkan kasus suspek ke surveilans (Kemenkes)"
+],
+"rj": "Konsul Sp.P/Sp.PD (Sp.A untuk anak) segera; rawat isolasi; RS rujukan flu burung bila fasilitas isolasi tidak ada.",
+"ref": "MSD Manual Avian Influenza (Sept 2026)"
+},
+{
+"n": "Tuli mendadak (sensorineural)",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"kn": "SKD: sensorineural hearing loss",
+"pato": "Gangguan pendengaran sensorineural sedang–berat yang muncul dalam ≤72 jam, biasanya satu telinga. Sebagian besar idiopatik (dugaan virus, autoimun, gangguan mikrovaskular koklea). Penyebab jelas: trauma/fraktur temporal, barotrauma/fistula perilimfe, obat ototoksik (aminoglikosida, loop diuretik, aspirin, kemoterapi), meningitis, mumps; jarang schwannoma vestibular, stroke serebelum.",
+"px": [
+"Pendengaran satu telinga turun mendadak/saat bangun tidur, ± tinitus, telinga penuh, vertigo",
+"Otoskopi normal (singkirkan serumen, OMA, efusi)",
+"Garpu tala: Weber lateralisasi ke telinga SEHAT, Rinne positif (sensorineural)",
+"Defisit neurologis lain (curiga stroke/tumor)"
+],
+"pj": "Audiometri (semua pasien), MRI dengan kontras bila unilateral (Sp.THT), lab sesuai kecurigaan.",
+"pp": [
+"Kasus mendesak: makin cepat makin baik (efektif bila dimulai <2 minggu)",
+"Steroid: prednison 60 mg oral 1x/hari selama 7–14 hari lalu tapering 5 hari (bukti terbatas; cek kontraindikasi DM/ulkus)",
+"Steroid intratimpani (Sp.THT) sebagai alternatif/tambahan",
+"Hentikan obat ototoksik; antivirus tidak bermanfaat",
+"Pulih spontan 32–65%, biasanya dalam 10–14 hari"
+],
+"rj": "Konsul Sp.THT-BKL segera (hari yang sama/berikutnya) untuk audiometri & steroid; Sp.N bila ada defisit neurologis.",
+"ref": "MSD Manual Sudden Hearing Loss"
+},
+{
+"n": "Infeksi TB laten (TPT)",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "Kuman M. tuberculosis terkendali oleh imunitas seluler (granuloma) tanpa penyakit aktif dan tidak menular. Risiko berkembang menjadi TB aktif ±5–10% seumur hidup, lebih tinggi pada HIV, anak <5 tahun kontak serumah, diabetes, steroid/imunosupresan, pasien dialisis. Terapi pencegahan (TPT) mematikan kuman dorman.",
+"px": [
+"Tanpa gejala TB (batuk, demam, keringat malam, BB turun) dan pemeriksaan fisik normal",
+"Kontak serumah pasien TB paru, ODHIV, imunokompromais",
+"WAJIB singkirkan TB aktif sebelum TPT"
+],
+"pj": "Tes tuberkulin (TST) atau IGRA; rontgen toraks untuk menyingkirkan TB aktif; fungsi hati bila risiko.",
+"pp": [
+"Pilihan TPT program nasional: 3HP (isoniazid + rifapentin seminggu sekali 12 dosis), 3HR (isoniazid + rifampisin harian 3 bulan), atau 6H (isoniazid harian 6 bulan) + vitamin B6",
+"Edukasi gejala hepatitis (mual, ikterus) → hentikan & periksa",
+"(Regimen & dosis belum dicocokkan dengan Juknis TPT Kemenkes)"
+],
+"rj": "Konsul Sp.P/Sp.A bila ragu TB aktif, efek samping hepatotoksik, atau kontak TB resistan obat.",
+"ref": "Belum dicocokkan: Petunjuk Teknis Penanganan Infeksi Laten TB, Kemenkes (sekunder)"
+},
+{
+"n": "Obstructive sleep apnea (OSA)",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"pato": "Saat tidur tonus otot faring menurun → saluran napas atas kolaps berulang (diperberat obesitas, leher besar, tonsil/adenoid besar, retrognatia, alkohol, sedatif) → apnea/hipopnea → desaturasi dan terbangun berulang → tidur tidak efektif, aktivasi simpatis → hipertensi, aritmia, gagal jantung, stroke, kecelakaan.",
+"px": [
+"Mendengkur keras, henti napas saat tidur disaksikan, terbangun tercekik",
+"Kantuk siang berlebihan, sakit kepala pagi, sulit konsentrasi",
+"Obesitas, lingkar leher besar, hipertensi resisten",
+"Anak: tonsil-adenoid besar, ngorok, gangguan perilaku",
+"PERHATIAN IGD: risiko obstruksi jalan napas saat sedasi/opioid"
+],
+"pj": "Skrining STOP-BANG; polisomnografi (baku emas).",
+"pp": [
+"Turun BB, hindari alkohol & sedatif sebelum tidur, tidur miring",
+"CPAP terapi utama OSA sedang–berat",
+"Anak dengan hipertrofi adenotonsil: adenotonsilektomi",
+"Di IGD: hati-hati benzodiazepin/opioid, siapkan jalan napas",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.P/Sp.THT-BKL (poli) untuk polisomnografi & CPAP; anak → Sp.THT/Sp.A.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Labirintitis",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"pato": "Peradangan labirin telinga dalam (koklea + vestibular), umumnya virus pasca-ISPA, atau bakteri dari otitis media/kolesteatoma/meningitis. Berbeda dengan neuritis vestibularis (hanya saraf vestibular, pendengaran normal): pada labirintitis terdapat VERTIGO + TULI sensorineural.",
+"px": [
+"Vertigo berputar mendadak berlangsung hari, mual-muntah, ± tinitus",
+"Pendengaran turun (sensorineural) di sisi sakit",
+"Nistagmus horizontal-torsional unidireksional, head impulse test abnormal",
+"Cari OMA/OMSK, demam tinggi, kaku kuduk (labirintitis supuratif/meningitis)",
+"Tanda sentral (HINTS: nistagmus berubah arah, skew deviation, ataksia berat) → curiga stroke"
+],
+"pj": "Otoskopi, audiometri; CT/MRI bila curiga supuratif, kolesteatoma, atau sentral.",
+"pp": [
+"Simtomatik singkat (≤3 hari): antiemetik, antihistamin vestibular (dimenhidrinat/betahistin) atau benzodiazepin singkat",
+"Cairan bila muntah",
+"Bakteri (dengan OMA/OMSK): antibiotik + konsul THT",
+"Rehabilitasi vestibular dini",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.THT-BKL bila tuli, supuratif, atau OMSK; Sp.N segera bila tanda sentral.",
+"ref": "Belum dicocokkan (sekunder)"
+},
+{
+"n": "Tortikolis akut",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"pato": "Kepala miring/terputar karena kontraksi otot leher (sternokleidomastoideus). Dewasa tersering spasme otot akibat posisi tidur. Pada IGD, penyebab penting: distonia akut obat (metoklopramid, haloperidol, proklorperazin) akibat blokade dopamin, abses retrofaring/peritonsil, subluksasi atlantoaksial (anak pasca-ISPA = sindrom Grisel), trauma servikal.",
+"px": [
+"Leher kaku dan nyeri, kepala miring, rotasi terbatas",
+"Riwayat obat antidopamin baru (distonia: juga okulogirik, trismus)",
+"Demam, disfagia, drooling, pembengkakan faring → abses retrofaring/peritonsil",
+"Trauma leher atau defisit neurologis → imobilisasi servikal & pencitraan"
+],
+"pj": "Sesuai curiga: rontgen/CT servikal (trauma), CT leher (abses).",
+"pp": [
+"Spasme otot: analgetik/OAINS, kompres hangat, peregangan lembut",
+"Distonia akut obat: difenhidramin 1 mg/kg IV/IM (dewasa 25–50 mg) atau sulfas atropin/antikolinergik; hentikan obat pencetus (dosis sekunder)",
+"Trauma: kolar servikal, jangan dimanipulasi",
+"(Kartu ini belum dicocokkan dengan sumber primer)"
+],
+"rj": "Konsul Sp.OT/Sp.BS bila trauma atau defisit neurologis; Sp.THT-BKL bila abses leher dalam; Sp.N bila distonia menetap.",
+"ref": "Belum dicocokkan (sekunder)"
 }
 ]);

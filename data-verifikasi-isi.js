@@ -779,5 +779,29 @@ window.VER_ISI = {
 "Filariasis limfatik": [
 "pato+px",
 "MSD Lymphatic Filariasis (2026)"
+],
+"Blue child / tet spell (serangan hipersianotik)": [
+"pato+px+rj",
+"MSD Tetralogy of Fallot (2023)"
+],
+"Miokarditis": [
+"pato+px+rj",
+"MSD Myocarditis (2026)"
+],
+"Pneumonia nosokomial (HAP)": [
+"pato+px",
+"MSD Hospital-Acquired Pneumonia (2026)"
+],
+"Trakeitis bakterial": [
+"pato+px+rj",
+"MSD Bacterial Tracheitis (2026)"
+],
+"Flu burung (avian influenza H5N1/H7N9)": [
+"pato+px",
+"MSD Avian Influenza (2026)"
+],
+"Tuli mendadak (sensorineural)": [
+"pato+px+rj",
+"MSD Sudden Hearing Loss"
 ]
 };
