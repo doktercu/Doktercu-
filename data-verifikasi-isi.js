@@ -147,5 +147,57 @@ window.VER_ISI = {
 "Koma & penurunan kesadaran": [
 "pato",
 "StatPearls Unconscious Patient (Okt 2023); PX tambahan (pupil pin-point, asteriksis) dari buku teks, belum dicocokkan"
+],
+"Krisis tiroid (tirotoksikosis berat)": [
+"pato+px",
+"MSD Manual Professional, Hyperthyroidism (Jan 2026); skor Burch-Wartofsky ≥45 dari literatur asli (belum dibuka)"
+],
+"Gangguan elektrolit (hiperkalemia, hipokalemia, hiponatremia)": [
+"pato",
+"MSD Manual Hyperkalemia (Jun 2025), bagian hiperkalemia"
+],
+"Krisis adrenal": [
+"pato+px",
+"MSD Manual Addison disease (Sep 2026)"
+],
+"Acute kidney injury (AKI)": [
+"pato+rj",
+"MSD Manual AKI (Okt 2026): kriteria KDIGO & indikasi dialisis"
+],
+"Takiaritmia (SVT, VT, fibrilasi atrium/flutter)": [
+"pato",
+"MSD Manual Reentrant SVT (Nov 2026), bagian SVT"
+],
+"Bradiaritmia & blok AV": [
+"pato+rj",
+"MSD Manual Atrioventricular block (Sep 2024)"
+],
+"Difteri": [
+"pato+px",
+"MSD Manual Diphtheria (Sep 2026)"
+],
+"Guillain-Barré syndrome & krisis miastenia": [
+"pato+px",
+"MSD Manual GBS (Okt 2026), bagian GBS"
+],
+"Rabies": [
+"pato",
+"MSD Manual Rabies (Sep 2026)"
+],
+"Demam tifoid": [
+"pato",
+"MSD Manual Typhoid fever (Nov 2024), sebagian (mekanisme sel M/plak Peyer dari buku teks)"
+],
+"Glaukoma akut sudut tertutup": [
+"pato+px",
+"MSD Manual Angle-closure glaucoma (Mar 2025)"
+],
+"Sindrom Stevens-Johnson & TEN": [
+"pato+px",
+"MSD Manual SJS/TEN (Sep 2026)"
+],
+"Keracunan insektisida (organofosfat/karbamat)": [
+"pato",
+"MSD Manual Organophosphate & carbamate poisoning (Apr 2025)"
 ]
 };
