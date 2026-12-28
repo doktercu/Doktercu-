@@ -139,5 +139,33 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Dislokasi bahu": [
 "teknik reposisi, imobilisasi 5–7 hari >40 th",
 "MSD"
+],
+"Influenza (flu musiman)": [
+"indikasi & dosis oseltamivir per BB, penyesuaian ginjal",
+"CDC (Des 2026)"
+],
+"Common cold (rinitis akut / ISPA atas)": [
+"simtomatik, tanpa antibiotik, batas usia obat batuk-pilek",
+"MSD (2026)"
+],
+"Bronkitis akut": [
+"simtomatik, salbutamol bila mengi, tanpa antibiotik",
+"MSD (2025)"
+],
+"Pertusis (batuk rejan)": [
+"kapan diobati, azitromisin per usia, profilaksis kontak",
+"CDC 2026; CDC 2005 (AAFP 2006)"
+],
+"Hand, foot and mouth disease (HFMD/flu Singapura)": [
+"suportif, hidrasi, higiene",
+"MSD (2025)"
+],
+"Hepatitis A": [
+"suportif, hindari hepatotoksik, profilaksis kontak",
+"MSD (2026)"
+],
+"Kecacingan (askariasis, cacing tambang, trikuriasis)": [
+"dosis albendazol/mebendazol per jenis cacing, kehamilan",
+"CDC STH (2024); MSD (2026)"
 ]
 });

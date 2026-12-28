@@ -804,5 +804,163 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Konsul Sp.OT bila fraktur-dislokasi, gagal reposisi, defisit neurovaskular, posterior/inferior, atau dislokasi berulang.",
 "ref": "MSD Manual Shoulder Dislocations & reduction techniques"
+},
+{
+"n": "Influenza (flu musiman)",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "Virus influenza A/B: hemaglutinin mengikat asam sialat epitel napas, neuraminidase melepas virion baru. Replikasi merusak epitel bersilia → gejala sistemik akibat sitokin (demam, mialgia). Kerusakan epitel memudahkan pneumonia bakteri sekunder (S. aureus, pneumokokus). Drift antigenik → epidemi musiman; shift → pandemi.",
+"px": [
+"Onset mendadak: demam, menggigil, mialgia (punggung, tungkai), nyeri kepala, lemas, batuk kering, nyeri tenggorok",
+"Bayi dapat tampak seperti sepsis; anak bisa kejang demam",
+"Tanda bahaya: sesak/takipnea, SpO2 turun, nyeri dada, penurunan kesadaran, demam kambuh setelah membaik (curiga pneumonia bakteri), dehidrasi",
+"Risiko tinggi: <5 th (terutama <2 th), >65 th, hamil, penyakit kronik (jantung, paru, DM, ginjal, imunokompromais)"
+],
+"pj": "Klinis. Rapid test/PCR bila mengubah tatalaksana. Rontgen toraks bila curiga pneumonia.",
+"pp": [
+"Suportif: antipiretik (parasetamol/ibuprofen), cairan; HINDARI aspirin pada usia ≤18 th (sindrom Reye)",
+"Oseltamivir sesegera mungkin (jangan tunggu lab) bila rawat inap, berat/progresif, atau risiko tinggi; tetap bermanfaat >48 jam pada pasien rawat/berat",
+"Dosis oseltamivir 2x/hari selama 5 hari: dewasa 75 mg; anak ≥1 th: ≤15 kg 30 mg, >15–23 kg 45 mg, >23–40 kg 60 mg, >40 kg 75 mg; bayi <1 th 3 mg/kg",
+"Ginjal: CrCl 31–60 → 30 mg 2x/hari; 11–30 → 30 mg 1x/hari",
+"Catatan: oseltamivir tidak tercantum di Fornas 2026"
+],
+"rj": "Konsul Sp.P/Sp.PD/Sp.A bila pneumonia, hipoksia, gagal napas, atau risiko tinggi dengan perburukan.",
+"ref": "MSD Manual Influenza (Jul 2026); CDC Antiviral Summary for Clinicians (update Des 2026)"
+},
+{
+"n": "Common cold (rinitis akut / ISPA atas)",
+"s": "THT",
+"k": "-",
+"k26": "T",
+"pato": "Infeksi virus saluran napas atas, ±50% rhinovirus (juga coronavirus, RSV, adenovirus, parainfluenza). Penularan lewat aerosol dan tangan/permukaan. Inflamasi mukosa hidung → rinorea, kongesti, bersin. Sekret mukopurulen BUKAN tanda infeksi bakteri.",
+"px": [
+"Inkubasi 24–72 jam: tenggorok gatal/nyeri, bersin, pilek, hidung tersumbat, malaise; suhu biasanya normal/subfebris",
+"Membaik ±10 hari; batuk bisa sampai minggu ke-2",
+"Cari komplikasi: otitis media, sinusitis bakteri (≥10 hari/double sickening), eksaserbasi asma, pneumonia (takipnea, retraksi pada anak)"
+],
+"pj": "Klinis. Tidak perlu lab rutin.",
+"pp": [
+"Suportif: istirahat, cairan, parasetamol/ibuprofen untuk demam & nyeri",
+"Cuci hidung salin; dekongestan topikal maks 3–5 hari (rebound)",
+"Antibiotik TIDAK berguna kecuali terbukti infeksi bakteri sekunder",
+"Antihistamin & dekongestan TIDAK dianjurkan untuk anak <4 tahun; obat batuk/ekspektoran tidak dianjurkan rutin",
+"Madu untuk batuk anak >1 tahun (JANGAN <1 tahun: botulisme)"
+],
+"rj": "Umumnya tidak perlu konsul. Konsul Sp.A/Sp.THT-BKL bila komplikasi.",
+"ref": "MSD Manual Common Cold (Jul 2026)"
+},
+{
+"n": "Bronkitis akut",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "Inflamasi saluran napas besar (trakea-bronkus), >95% oleh virus. Kerusakan epitel dan hiperreaktivitas bronkus sementara menyebabkan batuk yang dapat bertahan berminggu-minggu walau infeksi sudah sembuh. Dahak purulen terjadi karena sel radang, bukan berarti bakteri.",
+"px": [
+"Batuk (± dahak) sebagai gejala utama, ± demam ringan; batuk membaik ≤2 minggu pada 80%, bisa sampai 8 minggu",
+"Bisa mengi/ronki kasar yang hilang setelah batuk",
+"Curiga PNEUMONIA (perlu rontgen) bila: tampak sakit berat, demam tinggi, takipnea, takikardia, hipoksemia, ronki fokal, perubahan status mental; ambang lebih rendah pada lansia",
+"Batuk paroksismal + muntah/whoop → pikirkan pertusis"
+],
+"pj": "Klinis. Rontgen toraks bila tanda pneumonia.",
+"pp": [
+"Simtomatik: parasetamol, hidrasi",
+"Salbutamol inhalasi beberapa hari bila mengi",
+"Antitusif/mukolitik hanya bila batuk sangat mengganggu tidur",
+"Antibiotik TIDAK dianjurkan (warna dahak tidak menentukan); kecuali pertusis atau wabah mikoplasma → makrolid"
+],
+"rj": "Tidak perlu konsul. Konsul Sp.P/Sp.PD bila pneumonia, hipoksia, atau batuk >8 minggu.",
+"ref": "MSD Manual Acute Bronchitis (Apr 2025)"
+},
+{
+"n": "Pertusis (batuk rejan)",
+"s": "Respirasi",
+"k": "-",
+"k26": "T",
+"pato": "Bordetella pertussis melekat pada epitel bersilia saluran napas dan mengeluarkan toksin (toksin pertusis, sitotoksin trakea) → silia lumpuh, sekret kental menumpuk, batuk paroksismal. Toksin pertusis menyebabkan limfositosis. Bayi muda (terutama <6 bulan) berisiko apnea, pneumonia, kejang, ensefalopati, hipertensi pulmonal.",
+"px": [
+"Fase kataral 1–2 minggu (seperti selesma) → paroksismal: batuk beruntun ≥5 kali lalu tarikan napas 'whoop', muntah setelah batuk, wajah merah/sianosis → konvalesen berminggu-minggu (total 6–10 minggu)",
+"Bayi muda: whoop sering TIDAK ada; yang tampak tersedak, apnea, sianosis, kejang",
+"Di antara serangan anak bisa tampak sehat",
+"Leukositosis 15.000–20.000 dengan limfosit 60–80%; limfositosis berat pada bayi <6 bln = prognosis buruk"
+],
+"pj": "PCR swab nasofaring (pilihan); DL. Rontgen bila curiga pneumonia.",
+"pp": [
+"Beri antibiotik sebelum hasil lab bila klinis kuat: dalam 3 minggu sejak batuk (bayi <1 th & hamil: dalam 6 minggu)",
+"Azitromisin 5 hari: bayi <6 bln 10 mg/kg/hari 1x; ≥6 bln & anak 10 mg/kg hari-1 lalu 5 mg/kg hari 2–5 (maks 500 mg/hari); dewasa 500 mg hari-1 lalu 250 mg hari 2–5",
+"Alternatif ≥2 bulan: kotrimoksazol TMP 8 mg/kg/hari dibagi 2, 14 hari",
+"Bayi sakit berat: rawat, isolasi droplet sampai 5 hari antibiotik, suction, oksigen, monitor apnea",
+"Profilaksis kontak serumah dalam 21 hari sejak batuk kasus (regimen sama)"
+],
+"rj": "Konsul Sp.A segera untuk bayi <6 bulan, apnea, sianosis, pneumonia, atau kejang.",
+"ref": "MSD Manual Pertussis (Jun 2024, update Sep 2026); CDC Treatment of Pertussis (2026); dosis: CDC 2005 via AAFP 2006"
+},
+{
+"n": "Hand, foot and mouth disease (HFMD/flu Singapura)",
+"s": "Integumen",
+"k": "-",
+"k26": "T",
+"pato": "Enterovirus (coxsackievirus A16/A6, enterovirus A71) menular fekal-oral, droplet, dan cairan vesikel. Replikasi di faring dan usus → viremia → lesi kulit-mukosa. EV-A71 bersifat neurotropik: meningitis aseptik, ensefalitis (batang otak), acute flaccid myelitis.",
+"px": [
+"Demam, nyeri mulut/tenggorok, anak menolak makan-minum",
+"Vesikel/ulkus nyeri di mukosa mulut; vesikel di telapak tangan, telapak kaki, bokong/area popok",
+"Tanda bahaya (curiga keterlibatan saraf, terutama EV-A71): demam tinggi menetap, letargi, mioklonus (tersentak saat tidur), muntah berulang, ataksia, kelemahan anggota gerak, takikardia/sesak",
+"Nilai dehidrasi"
+],
+"pj": "Klinis. Pemeriksaan lain bila ada tanda neurologis.",
+"pp": [
+"Suportif: analgesik-antipiretik (parasetamol/ibuprofen), cairan dingin, makanan lunak",
+"Rehidrasi bila menolak minum",
+"Cuci tangan (terutama ganti popok), hindari kontak dengan lesi & air liur; anak di rumah sampai demam turun dan lesi mengering",
+"Edukasi: kuku bisa lepas (onikomadesis) beberapa minggu kemudian, jinak"
+],
+"rj": "Konsul Sp.A bila dehidrasi, tanda neurologis (letargi, mioklonus, kelemahan), atau gangguan napas/sirkulasi.",
+"ref": "MSD Manual HFMD (Sep 2024, update Apr 2025)"
+},
+{
+"n": "Hepatitis A",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Virus hepatitis A menular fekal-oral (makanan/air tercemar). Virus bereplikasi di hepatosit; kerusakan hati terutama akibat respons imun (sel T) terhadap hepatosit terinfeksi, bukan sitopatik langsung. Tidak menjadi kronik. Virus sudah dikeluarkan lewat feses sebelum gejala muncul.",
+"px": [
+"Anak <6 th: 70–90% tanpa gejala; anak besar & dewasa: demam, anoreksia, mual-muntah, malaise, nyeri kanan atas, lalu ikterus (>70%), urin gelap, feses pucat",
+"Hepatomegali nyeri tekan",
+"Tanda bahaya (gagal hati akut, jarang): penurunan kesadaran/ensefalopati, perdarahan, INR memanjang, ikterus makin dalam, hipoglikemia",
+"Risiko lebih berat: penyakit hati kronik, usia lanjut"
+],
+"pj": "IgM anti-HAV (diagnostik), SGOT/SGPT, bilirubin, PT/INR, albumin, gula darah bila lemas.",
+"pp": [
+"Suportif; tidak ada terapi spesifik",
+"Hindari alkohol & obat hepatotoksik (batasi parasetamol); pembatasan diet/tirah baring tidak perlu",
+"Rawat bila dehidrasi/muntah terus atau tanda gagal hati",
+"Kontak belum divaksin dalam 2 minggu: vaksin HepA (≥1 th); risiko tinggi (>40 th, imunokompromais, penyakit hati) vaksin + imunoglobulin",
+"Wajib lapor (KLB)"
+],
+"rj": "Konsul Sp.PD (KGEH)/Sp.A bila INR memanjang, ensefalopati, hipoglikemia, atau ikterus makin berat.",
+"ref": "MSD Manual Hepatitis A (update Sep 2026)"
+},
+{
+"n": "Kecacingan (askariasis, cacing tambang, trikuriasis)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "T",
+"pato": "Soil-transmitted helminth. Askaris: telur tertelan → larva menembus usus → hati → paru (batuk, infiltrat + eosinofilia = sindrom Löffler) → tertelan → dewasa di usus halus; massa cacing dapat menyumbat usus atau saluran empedu/pankreas. Cacing tambang: larva menembus kulit, dewasa mengisap darah → anemia defisiensi besi. Trikuris: di kolon → disentri kronik, prolaps rekti.",
+"px": [
+"Sering tanpa gejala; nyeri perut, mual, nafsu makan turun, gizi kurang",
+"Cacing keluar dari anus/mulut/hidung",
+"Anemia (pucat) pada cacing tambang; prolaps rekti pada trikuriasis berat",
+"Komplikasi askaris: obstruksi usus (kolik, muntah, distensi, massa), kolik bilier, pankreatitis, terutama setelah demam/obat cacing"
+],
+"pj": "Pemeriksaan feses (telur). DL (anemia, eosinofilia). Foto/USG abdomen bila curiga obstruksi.",
+"pp": [
+"Askariasis & cacing tambang: albendazol 400 mg dosis tunggal (perut kosong) ATAU mebendazol 500 mg dosis tunggal / 100 mg 2x/hari 3 hari",
+"Trikuriasis: albendazol 400 mg 1x/hari 3 hari atau mebendazol 100 mg 2x/hari 3 hari",
+"Hamil: pirantel pamoat (benzimidazol hanya setelah menimbang risiko)",
+"Atasi anemia (zat besi); obstruksi usus → puasa, NGT, konsul bedah",
+"Higiene: cuci tangan, alas kaki, potong kuku"
+],
+"rj": "Konsul Sp.B/Sp.BA bila obstruksi usus, kolik bilier/pankreatitis akibat cacing; Sp.A bila anemia berat/gizi buruk.",
+"ref": "MSD Manual Ascariasis (update Jul 2026); CDC Clinical Care of STH (2024)"
 }
 ]);

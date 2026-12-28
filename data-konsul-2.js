@@ -139,5 +139,33 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Dislokasi bahu": {
 "sp": "Sp.OT",
 "ks": "Konsul Sp.OT bila fraktur-dislokasi, gagal reposisi, defisit neurovaskular, atau berulang."
+},
+"Influenza (flu musiman)": {
+"sp": "Sp.PD / Sp.P / Sp.A",
+"ks": "Konsul bila pneumonia, hipoksia, atau risiko tinggi dengan perburukan."
+},
+"Common cold (rinitis akut / ISPA atas)": {
+"sp": "Tidak perlu (Sp.A/Sp.THT-BKL bila komplikasi)",
+"ks": "Umumnya tuntas di IGD/rawat jalan; konsul Sp.A/Sp.THT-BKL bila komplikasi."
+},
+"Bronkitis akut": {
+"sp": "Tidak perlu (Sp.P/Sp.PD bila pneumonia)",
+"ks": "Tuntas; konsul Sp.P/Sp.PD bila pneumonia, hipoksia, atau batuk >8 minggu."
+},
+"Pertusis (batuk rejan)": {
+"sp": "Sp.A",
+"ks": "Konsul Sp.A segera bila bayi <6 bulan, apnea, sianosis, pneumonia, atau kejang."
+},
+"Hand, foot and mouth disease (HFMD/flu Singapura)": {
+"sp": "Sp.A",
+"ks": "Konsul Sp.A bila dehidrasi atau tanda neurologis/kardiorespirasi."
+},
+"Hepatitis A": {
+"sp": "Sp.PD / Sp.A",
+"ks": "Konsul bila tanda gagal hati (INR memanjang, ensefalopati) atau tidak bisa minum."
+},
+"Kecacingan (askariasis, cacing tambang, trikuriasis)": {
+"sp": "Sp.A / Sp.B",
+"ks": "Konsul Sp.B bila obstruksi usus atau komplikasi bilier; Sp.A bila anemia berat atau gizi buruk."
 }
 });

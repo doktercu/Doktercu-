@@ -471,5 +471,33 @@ window.VER_ISI = {
 "Dislokasi bahu": [
 "pato+px",
 "MSD Manual Shoulder Dislocations"
+],
+"Influenza (flu musiman)": [
+"pato+px",
+"MSD Influenza (2026)"
+],
+"Common cold (rinitis akut / ISPA atas)": [
+"pato+px",
+"MSD Common Cold (2026)"
+],
+"Bronkitis akut": [
+"pato+px",
+"MSD Acute Bronchitis (2025)"
+],
+"Pertusis (batuk rejan)": [
+"px",
+"MSD Pertussis (2026)"
+],
+"Hand, foot and mouth disease (HFMD/flu Singapura)": [
+"pato+px",
+"MSD HFMD (2025)"
+],
+"Hepatitis A": [
+"pato+px",
+"MSD Hepatitis A (2026)"
+],
+"Kecacingan (askariasis, cacing tambang, trikuriasis)": [
+"pato+px",
+"MSD Ascariasis (2026)"
 ]
 };
