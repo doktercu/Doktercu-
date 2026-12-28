@@ -199,5 +199,121 @@ window.VER_ISI = {
 "Keracunan insektisida (organofosfat/karbamat)": [
 "pato",
 "MSD Manual Organophosphate & carbamate poisoning (Apr 2025)"
+],
+"Leptospirosis": [
+"pato+px",
+"MSD Manual Leptospirosis (Sep 2026); 'nyeri betis' & miokarditis dari literatur lain, tidak disebut MSD"
+],
+"Vertigo (BPPV)": [
+"pato+px",
+"MSD Manual BPPV (Okt 2025); persentase kanal posterior & arah upbeat dari pedoman AAO-HNS 2017 (sekunder)"
+],
+"Epistaksis": [
+"pato+px",
+"MSD Manual Epistaxis (Mei 2025)"
+],
+"Angioedema": [
+"pato+px",
+"MSD Manual Angioedema (Sep 2026)"
+],
+"Torsio testis": [
+"px",
+"MSD Manual Scrotal Pain (Sep 2024); angka 90%/<6 jam & detorsi 'buka buku' dari literatur urologi lain, belum dicek sumber primer"
+],
+"Sinkop vasovagal": [
+"pato+px",
+"MSD Manual Syncope (Agu 2024); refleks Bezold-Jarisch dari literatur ESC (sekunder)"
+],
+"Urtikaria akut & reaksi gigitan serangga": [
+"pato+px",
+"MSD Manual Urticaria (Okt 2026) & Insect Stings (Sep 2025)"
+],
+"Tenggelam": [
+"pato+px",
+"MSD Manual Drowning (Agu 2026)"
+],
+"Kompresi medula spinalis akut": [
+"pato+px",
+"MSD Manual Spinal Cord Compression (Mar 2025)"
+],
+"Efusi pleura masif & hematotoraks": [
+"px",
+"MSD Manual Hemothorax (Mei 2026)"
+],
+"Perdarahan antepartum (plasenta previa, solusio plasenta)": [
+"pato+px",
+"MSD Manual Placenta Previa & Placental Abruption (Mar 2024)"
+],
+"Prolaps tali pusat & gawat janin": [
+"pato+px",
+"MSD Manual Umbilical Cord Prolapse (Nov 2026); pengisian kandung kemih dari RCOG GTG 50 (sekunder)"
+],
+"Abortus (iminens, insipiens, inkomplit, komplit)": [
+"pato+px",
+"MSD Manual Spontaneous Abortion (Jul 2026)"
+],
+"Hiperemesis gravidarum": [
+"pato+px",
+"MSD Manual Hyperemesis Gravidarum (Jul 2026); GDF15 dari Fejzo dkk. Nature 2024 (tidak disebut MSD)"
+],
+"Trauma multipel (primary survey ATLS)": [
+"px",
+"MSD Manual Approach to the Trauma Patient (Apr 2026); trimodal & lethal triad tidak disebut MSD (dari ATLS, sekunder)"
+],
+"Fraktur terbuka & tertutup": [
+"pato+px",
+"MSD Manual Overview of Fractures (Sep 2026); volume perdarahan femur/pelvis dari ATLS (sekunder)"
+],
+"Gastritis & dispepsia": [
+"pato",
+"MSD Manual Overview of Gastritis (Jan 2025), hanya penyebab utama; dosis PPI belum dicek"
+],
+"Infeksi saluran kemih & pielonefritis tanpa komplikasi": [
+"pato",
+"MSD Manual Bacterial UTI (Okt 2026)"
+],
+"Keracunan makanan": [
+"pato",
+"MSD Manual Staphylococcal Food Poisoning (Mei 2025)"
+],
+"Lesi korosif esofagus (tertelan asam/basa)": [
+"pato",
+"MSD Manual Caustic Ingestion (Apr 2025)"
+],
+"Keracunan racun alam (jengkol, jamur, singkong/sianida, bisa ular)": [
+"pato",
+"Hanya bagian sianida: MSD Manual Specific Poisons (Apr 2025). Jengkol, jamur, ular belum dicek di bagian ini"
+],
+"Parafimosis": [
+"pato",
+"MSD Manual Penile Anomalies (Sep 2024)"
+],
+"Trauma saluran kemih (ruptur ginjal, kandung kemih, uretra) & priapismus": [
+"pato",
+"Hanya priapismus: MSD Manual Priapism (Sep 2024). Ruptur ginjal/kandung kemih/uretra belum dicek"
+],
+"Trauma kimia mata & benda asing kornea": [
+"pato+px",
+"MSD Manual Ocular Burns (Sep 2026)"
+],
+"Intoksikasi zat psikoaktif & alcohol withdrawal": [
+"px",
+"Hanya putus alkohol: MSD Manual Alcohol Toxicity and Withdrawal; opioid & stimulan belum dicek"
+],
+"Delirium": [
+"pato+px",
+"MSD Manual Delirium (Nov 2026)"
+],
+"Vulnus laseratum & punctum": [
+"px",
+"MSD Manual Skin Lacerations (Sep 2026)"
+],
+"Benda asing di hidung & telinga": [
+"px",
+"MSD Manual Nasal Foreign Bodies (Jun 2025), External Ear Obstructions (Okt 2026)"
+],
+"Ide/percobaan bunuh diri & self-harm": [
+"pato+px",
+"MSD Manual Suicidal Behavior (Jan 2026); parasetamol & 'serotonergik' dari literatur lain (sekunder)"
 ]
 };
