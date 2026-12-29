@@ -38,6 +38,11 @@ const SRC = {
   AABB23: 'Carson dkk. Red blood cell transfusion: 2023 AABB International Guidelines. JAMA 2023;330(19):1892–1902',
   AABB25: 'Platelet transfusion: 2025 AABB & ICTMG International Guidelines, JAMA 2025 (ringkasan resmi AABB 29 Mei 2025)',
   LIFEB: 'Australian Red Cross Lifeblood: Use of red cells',
+  SNBTS: 'SNBTS/NHS Scotland Single unit transfusion guidance: 4 mL/kg sel darah merah menaikkan Hb ±10 g/L',
+  NHSBTA: 'NHSBT Blood component administration guide: PRC 90–120 menit/unit, trombosit 1 dosis dewasa 30–60 menit, plasma 10–20 mL/kg/jam',
+  ISBTP: 'ISBT Educational modules on clinical use of blood: Platelet transfusion (1 unit/10 kg, naik 5.000–10.000/µL per unit)',
+  MSDBP: 'MSD Manual Professional: Blood Products',
+  RCHPL: 'RCH Melbourne: Platelet dose, storage and administration (2018)',
   LB: 'Lund & Browder chart (University of South Alabama Burn Center; JTS Pediatric Lund-Browder)',
   ABA: 'American Burn Association guideline resusitasi luka bakar (ringkasan Am Fam Physician 2025;112(2):219–220)',
   VUMC: 'Vanderbilt Burn Center, Pediatric Burn Fluid Resuscitation protocol 3.2025 (berbasis ABLS/ABA)',
@@ -306,31 +311,54 @@ function secLukaBakar(P) {
 
 /* ================= 4. TRANSFUSI ================= */
 function secTransfusi(P) {
-  let h = `<div class="f">${inp('tHb', 'Hb sekarang (g/dL)', '', 'mis. 6')}${inp('tHt', 'Hb target (g/dL)', '', 'mis. 8')}${inp('tPl', 'Trombosit (×10³/µL)', '', 'mis. 15')}</div>`;
+  let h = `<div class="f">${inp('tHb', 'Hb sekarang (g/dL)', '', 'mis. 6')}${inp('tHt', 'Hb target (g/dL)', '', 'mis. 8')}${inp('tPl', 'Trombosit (×10³/µL)', '', 'mis. 15')}
+    ${inp('tVp', 'Isi 1 kantong PRC (mL, lihat label)', '250', 'mis. 250')}${inp('tVt', 'Isi 1 kantong TC (mL, lihat label)', '50', 'mis. 50')}
+    ${sel('tSet', 'Set transfusi (tetes/mL)', [['15', '15 tetes/mL'], ['20', '20 tetes/mL'], ['10', '10 tetes/mL']], '15')}</div>
+    <div class="sc">${chk('tTaco', 'Risiko kelebihan cairan (gagal jantung, gagal ginjal, lansia, BB kecil, hipoalbumin)')}</div>`;
   const bb = bbCek(P); if (bb) return h + bb;
   const w = P.w, hb = n('tHb'), ht = n('tHt'), pl = n('tPl');
+  const vp = C.ok(n('tVp')) && n('tVp') > 20 ? n('tVp') : 250, vt = C.ok(n('tVt')) && n('tVt') > 10 ? n('tVt') : 50, fs = +val('tSet', 15);
+  const tp = mlj => `${f0(mlj)} mL/jam ≈ <b>${f0(C.tpm(mlj, fs))} tpm</b> (set ${fs} tetes/mL)`;
   const satuanSalah = x => C.ok(x) && x > 25;
-  h += `<div class="fh">PRC (packed red cells)</div>`;
+  const anakKecil = P.anak && w < 40;
+
+  /* ---------- PRC ---------- */
+  h += `<div class="fh">🩸 PRC (packed red cells)</div>`;
+  h += info(`<b>Rumus (semua usia):</b> Volume PRC (mL) = <b>BB (kg) × 4 × (Hb target − Hb sekarang)</b><br>Artinya 4 mL/kg PRC menaikkan Hb ±1 g/dL. RCH (anak) memakai faktor 5. Pada dewasa, 1 kantong menaikkan Hb ±1 g/dL (pasien ±70 kg).`) + V(1, 'SNBTS', 'BSHB', 'RCHBP', 'MSDBP');
   if (satuanSalah(hb) || satuanSalah(ht)) h += warn('Hb di atas 25: sepertinya dalam g/L. Isi dalam <b>g/dL</b> (mis. 70 g/L = 7 g/dL).');
   else if (C.ok(hb) && C.ok(ht) && ht <= hb) h += warn('Hb target harus lebih tinggi dari Hb sekarang.');
   else if (C.ok(hb) && C.ok(ht) && hb > 0) {
     const dh = ht - hb;
-    if (P.anak && w < 20) {
-      const dPakai = Math.min(dh, 2);
-      const v5 = C.prcAnak(w, hb, hb + dPakai, 5), v4 = C.prcAnak(w, hb, hb + dPakai, 4);
-      h += out(`Kenaikan dipakai <b>${f(dPakai, 1)} g/dL</b>${dh > 2 ? ` (diminta ${f(dh, 1)}; maks 2 g/dL per transfusi)` : ''}<br>
-        RCH: ${f(w, 1)} × 5 × ${f(dPakai, 1)} = <b>${f0(v5)} mL</b> · BSH: × 4 = <b>${f0(v4)} mL</b><br>
-        Laju 5 mL/kg/jam = <b>${f0(Math.min(5 * w, 150))} mL/jam</b> (maks ±150 mL/jam), separuh laju 15 menit pertama; habis ≤4 jam sejak keluar bank darah.`)
-        + (v5 > 20 * w ? warn('Volume >20 mL/kg: periksa ulang target.') : '') + V(1, 'RCHBP', 'BSHB');
-    } else {
-      h += out(`${P.anak ? 'Anak ≥20 kg' : 'Dewasa'}: berikan <b>1 unit</b>, lalu nilai ulang klinis (dan Hb bila perlu). 1 unit menaikkan Hb ±1 g/dL pada pasien 70 kg${w ? ` (BB ${f(w, 0)} kg: ±${f(70 / w, 1)} g/dL)` : ''}. Selisih yang diminta ${f(dh, 1)} g/dL ≈ ${f0(Math.ceil(dh * w / 70))} unit bila perdarahan sudah berhenti.`) + V(1, 'LIFEB', 'RCHBP') + V(2, 'Perkiraan kenaikan per BB = turunan dari 1 g/dL per 70 kg');
-    }
-  }
+    const dPakai = anakKecil ? Math.min(dh, 2) : dh;
+    const v4 = C.prcAnak(w, hb, hb + dPakai, 4), v5 = C.prcAnak(w, hb, hb + dPakai, 5);
+    let vol = v4, batas = '';
+    if (anakKecil && v4 > 20 * w) {vol = 20 * w; batas = `<br><b>Dibatasi 20 mL/kg = ${f0(vol)} mL</b> per transfusi.`}
+    const kt = vol / vp;
+    h += out(`<b>Hitungan:</b> ${f(w, 1)} kg × 4 × (${f(hb + dPakai, 1)} − ${f(hb, 1)}) = <b>${f0(v4)} mL PRC</b>${anakKecil ? ` (RCH ×5 = ${f0(v5)} mL)` : ''}${anakKecil && dh > 2 ? `<br>Kenaikan dipakai 2 g/dL (diminta ${f(dh, 1)}): anak maks naik ±2 g/dL per transfusi, lalu cek ulang.` : ''}${batas}<br>
+      <b>Jumlah kantong</b> (isi ${f0(vp)} mL): ${f0(vol)} ÷ ${f0(vp)} = ${f(kt, 1)} → ${anakKecil ? `<b>minta ${f0(Math.max(1, Math.ceil(kt)))} kantong</b>, berikan <b>${f0(vol)} mL</b> saja (sisa jangan dimasukkan)` : `<b>±${f0(Math.max(1, Math.round(kt)))} kantong</b>`}.`) + V(1, 'SNBTS', 'BSHB', 'RCHBP');
+    if (!anakKecil) h += out(`<b>Cara memberi (dewasa):</b> pasien stabil tanpa perdarahan: <b>1 kantong dulu</b>, lalu nilai klinis & cek Hb sebelum kantong berikutnya (single unit). BB kecil (&lt;50 kg) atau risiko kelebihan cairan: pakai volume hasil rumus, bukan per kantong.`) + V(1, 'SNBTS', 'AABB23');
+    const laju = anakKecil ? Math.min(5 * w, 150) : (on('tTaco') ? null : vp / 1.5);
+    h += out(`<b>Kecepatan:</b> ${anakKecil ? `5 mL/kg/jam = ${tp(laju)}, maks ±150 mL/jam. Lama ±${f(vol / laju, 1)} jam.` : on('tTaco') ? `risiko kelebihan cairan: <b>lebih pelan</b>, 1 kantong selama ±3–4 jam = ${tp(vp / 3.5)}; nilai sesak/ronki tiap jam (diuretik bila perlu, sesuai DPJP).` : `1 kantong dalam <b>90–120 menit</b> = ${tp(vp / 2)} sampai ${tp(vp / 1.5)}.`}<br>
+      15 menit pertama: pelan (±separuh laju) dan pasien diawasi. Satu kantong harus <b>habis ≤4 jam</b> sejak keluar bank darah. Perdarahan masif/syok: boleh secepat mungkin (dorong), jangan menunggu rumus.`) + V(1, anakKecil ? 'RCHBP' : 'NHSBTA') + (on('tTaco') && !anakKecil ? V(0, 'Laju 3–4 jam/kantong pada risiko TACO (NHSBT hanya menyebut "lebih pelan")') : '');
+  } else h += info('Isi <b>Hb sekarang</b> dan <b>Hb target</b> untuk menghitung volume, jumlah kantong, dan tetesan.');
   h += info(`<b>Kapan PRC:</b> dewasa stabil Hb &lt;7 g/dL; bedah jantung 7,5; bedah ortopedi atau penyakit kardiovaskular 8. Anak stabil (tanpa sianosis/hemoglobinopati) &lt;7 g/dL; PJB: 7 (repair biventrikel), 9 (paliasi ventrikel tunggal), 7–9 (belum dikoreksi). Perdarahan aktif/syok: jangan menunggu angka Hb.`) + V(1, 'AABB23');
-  h += `<div class="fh">Trombosit (TC)</div>`;
+
+  /* ---------- TC ---------- */
+  h += `<div class="fh">🟡 Trombosit (TC)</div>`;
   if (C.ok(pl) && pl > 1500) h += warn('Trombosit di atas 1.500: isi dalam ribuan (×10³/µL), mis. 15.000/µL ditulis 15.');
-  h += out(P.anak && w < 15 ? `Anak &lt;15 kg: <b>10 mL/kg = ${f0(10 * w)} mL</b> (BSH: 10–20 mL/kg = ${f0(10 * w)}–${f0(20 * w)} mL), laju 10–20 mL/kg/jam, jangan lebih cepat dari 30 menit.` : `${P.anak ? 'Anak ≥15 kg' : 'Dewasa'}: <b>1 dosis dewasa</b> (1 kantong apheresis ±210 mL atau 1 pool ±270 mL), lalu cek ulang. Di RS yang memakai TC dari darah lengkap (±50 mL/kantong), banyak protokol memakai 1 kantong per 10 kg BB = ±${f0(w / 10)} kantong.`)
-    + V(1, 'RCHBP', 'BSHB') + (P.anak && w < 15 ? '' : V(0, '1 kantong TC per 10 kg BB (kebiasaan di Indonesia)'));
+  if (P.anak && w < 30) {
+    const vol = 10 * w, kt = vol / vt;
+    h += info(`<b>Rumus anak &lt;30 kg:</b> Volume TC = <b>10 mL/kg</b> (BSH: 10–20 mL/kg).`) + V(1, 'RCHPL', 'BSHB');
+    h += out(`<b>Hitungan:</b> ${f(w, 1)} kg × 10 = <b>${f0(vol)} mL</b> (BSH sampai 20 mL/kg = ${f0(20 * w)} mL)<br>
+      <b>Jumlah kantong</b> TC darah lengkap (isi ${f0(vt)} mL): ${f0(vol)} ÷ ${f0(vt)} = ${f(kt, 1)} → <b>±${f0(Math.max(1, Math.round(kt)))} kantong</b>.<br>
+      <b>Kecepatan:</b> dalam 30–60 menit (10–20 mL/kg/jam) = ${tp(vol)} sampai ${tp(vol * 2)}; RCH: boleh 1–2 jam. Habis ≤4 jam. Perkiraan naik ±20.000/µL (anak 18 kg per 1 pedipak).`) + V(1, 'RCHPL', 'BSHB');
+  } else {
+    const kt = w / 10, ktB = Math.max(1, Math.round(kt));
+    h += info(`<b>Rumus ${P.anak ? 'anak ≥30 kg' : 'dewasa'} (TC dari darah lengkap):</b> Jumlah kantong = <b>BB (kg) ÷ 10</b> (1 kantong per 10 kg BB). Tiap kantong menaikkan ±5.000–10.000/µL. Dewasa 70 kg = 4–6 kantong dikumpulkan (pooled) = <b>1 dosis dewasa</b>, naik ±20.000–40.000/µL. TC apheresis: 1 kantong = 1 dosis dewasa.`) + V(1, 'ISBTP', 'MSDBP', 'RCHPL');
+    h += out(`<b>Hitungan:</b> ${f(w, 1)} kg ÷ 10 = ${f(kt, 1)} → <b>${ktB} kantong TC</b> (± ${f0(ktB * vt)} mL bila isi ${f0(vt)} mL/kantong)${P.anak && w < 40 ? '<br>Anak 30–39 kg (RCH): sampai 1 dosis dewasa.' : ''}<br>
+      <b>Kecepatan:</b> 1 dosis dewasa dalam <b>30–60 menit</b> = ${tp(ktB * vt)} sampai ${tp(ktB * vt * 2)}. Habis ≤4 jam. Pakai filter baru (jangan bekas PRC).<br>
+      Cek trombosit 10–60 menit setelah transfusi bila perlu menilai kenaikan.`) + V(1, 'NHSBTA', 'ISBTP', 'RCHPL') + V(2, 'Cek trombosit pasca-transfusi 10–60 menit (praktik umum)');
+  }
   let tr = `<b>Ambang trombosit:</b> profilaksis tanpa perdarahan &lt;10 (kemoterapi, sakit kritis); CVC situs dapat ditekan &lt;10; pungsi lumbal &lt;20; bedah mayor &lt;50; neonatus konsumtif &lt;25. <b>Dengue tanpa perdarahan mayor: TIDAK dianjurkan transfusi trombosit</b>. ITP/TTP/HIT: hanya bila perdarahan mengancam nyawa. Perdarahan berat &lt;50–75; intrakranial &lt;100.`;
   if (C.ok(pl) && pl <= 1500) tr += `<br>Trombosit pasien <b>${f0(pl)}×10³/µL</b>: ${pl < 10 ? 'di bawah ambang profilaksis 10.' : pl < 20 ? 'di bawah 20: transfusi sebelum pungsi lumbal; profilaksis hanya bila ada faktor risiko perdarahan.' : pl < 50 ? 'di bawah 50: transfusi bila perdarahan aktif atau sebelum bedah mayor.' : pl < 100 ? 'transfusi hanya untuk perdarahan berat/intrakranial atau bedah risiko tinggi.' : 'di atas 100: umumnya tidak perlu transfusi.'}`;
   h += info(tr) + V(1, 'AABB25', 'RCHBP');
