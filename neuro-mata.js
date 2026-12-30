@@ -20,6 +20,9 @@
    [AVL]  MSD Manual Professional, Acute Vision Loss (review Okt 2025, diperbarui Sep 2026)
    [AHA]  AHA Scientific Statement: Management of Central Retinal Artery Occlusion (Mac Grory dkk., Stroke 2021)
    [PPP]  AAO Preferred Practice Pattern: Retinal and Ophthalmic Artery Occlusions (2019)
+   [SPC]  StatPearls, Chaddock Reflex (edisi 2026): Gordon & Schaeffer
+   [GAIT] MSD Manual Professional, How To Assess Gait, Stance, and Coordination (review Agu 2025)
+   [LEM]  Lempert manoeuvre, figur dari Bhattacharyya 2017 (AAO-HNS) diadaptasi dari Fife 2008 (richtlijnendatabase.nl)
    [BSR]  BSR Guideline on Diagnosis and Treatment of Giant Cell Arteritis (Mackie dkk., Rheumatology 2020)
 */
 (function () {
@@ -80,9 +83,9 @@ ${fh('UMN atau LMN?')}
 ${tb(['', 'UMN (otak, batang otak, medula spinalis)', 'LMN (kornu anterior, radiks, saraf tepi)'], [['Tonus', 'Spastik', 'Lemas'], ['Refleks fisiologis', 'Meningkat / klonus', 'Menurun / hilang'], ['Refleks patologis', 'Positif (Babinski dll.)', 'Negatif'], ['Atrofi & fasikulasi', 'Tidak khas (atrofi ringan karena tidak dipakai)', 'Atrofi jelas, fasikulasi']])}
 ${OK('spastik=UMN, fasikulasi=LMN (MSD); refleks meningkat=jaras desenden, menurun=lengkung refleks (Clinical Methods); patologis=UMN (MSD)')}
 ${fh('Koordinasi (serebelum)')}
-${ol(['Telunjuk–hidung: pasien menyentuh hidungnya lalu jari pemeriksa bergantian.', 'Tumit–lutut–kering: tumit digeser dari lutut ke pergelangan kaki sisi lain.', 'Gerakan bolak-balik cepat (telapak–punggung tangan).', 'Jalan: lihat apakah bisa jalan sendiri.'])}
+${ol(['Telunjuk–hidung: pasien menunjuk hidungnya sendiri lalu jari pemeriksa, bergantian.', 'Tumit–lutut–kering: tumit digeser dari lutut sisi lain turun sepanjang tulang kering.', 'Gerakan cepat bergantian: ketuk telunjuk ke ibu jari cepat; pronasi–supinasi tangan makin cepat.', 'Tremor intensi (bergoyang ke samping makin dekat target) saat telunjuk–hidung atau tumit–lutut = disfungsi serebelum. Kelemahan kortikospinal juga bisa membuat uji ini abnormal.', 'Jalan: ataksia serebelar = jalan dengan kaki lebar; steppage = foot drop; waddling = kelemahan otot panggul; spastik = gunting/sirkumduksi; gangguan propriosepsi = harus terus melihat kaki.'])}
 <div class="meta">Pada vertigo akut: tidak bisa berdiri tanpa bantuan (derajat 3) = 100% stroke pada studi Carmona; derajat 2 (sangat tidak seimbang / perlu pegangan) 28% (GRACE-3).</div>
-${UV('teknik koordinasi = teknik baku buku ajar, belum dicocokkan sumber di atas')} ${OK('derajat gait: GRACE-3')}
+${OK('koordinasi & pola jalan: MSD How To Assess Gait, Stance, and Coordination (Agu 2025); derajat gait: GRACE-3')}
 ${src('MSD Manual Professional, How To Assess Muscle Strength & How To Assess the Motor System (review Agu 2025); Walker HK, Clinical Methods (NBK396); GRACE-3 2023 Tabel 3 (Carmona dkk.).')}`;
 
   /* ============ 3. REFLEKS FISIOLOGIS ============ */
@@ -114,18 +117,18 @@ ${tb(['Refleks', 'Cara (step by step)', 'Positif bila'], [
     ['<b>Babinski</b>', ol(['Pasien berbaring, tungkai lurus rileks.', 'Gores KUAT telapak kaki sisi LATERAL dari tumit ke arah pangkal jari (bola kaki).', 'Jangan terlalu ke medial (bisa memicu refleks genggam).']), 'Ibu jari kaki ekstensi (ke atas) lambat + jari lain mengembang, sering disertai fleksi lutut-panggul. Normal: ibu jari fleksi. Menarik kaki sukarela bisa menutupi respons.'],
     ['<b>Chaddock</b>', ol(['Gores sisi lateral kaki dari bawah maleolus lateral ke arah jari kelingking dengan benda tumpul.']), 'Sama dengan Babinski'],
     ['<b>Oppenheim</b>', ol(['Urut kuat tulang kering (tibia anterior) dengan buku jari dari bawah lutut ke kaki.', 'Bisa digabung dengan Babinski/Chaddock untuk mengurangi kaki ditarik.']), 'Sama dengan Babinski'],
-    ['<b>Gordon</b>', ol(['Remas kuat otot betis.']), 'Sama dengan Babinski ' + UV('tidak ada di MSD; teknik buku ajar')],
-    ['<b>Schaeffer</b>', ol(['Cubit/remas kuat tendon Achilles.']), 'Sama dengan Babinski ' + UV('tidak ada di MSD; teknik buku ajar')],
+    ['<b>Gordon</b>', ol(['Remas kuat otot betis.']), 'Sama dengan Babinski'],
+    ['<b>Schaeffer</b>', ol(['Remas kuat tendon Achilles.']), 'Sama dengan Babinski'],
     ['<b>Hoffmann</b>', ol(['Pegang jari tengah (atau jari manis) pasien, pergelangan sedikit ekstensi.', 'Jentikkan kuku jari itu ke bawah.']), 'Ujung ibu jari & telunjuk fleksi tanpa disengaja'],
     ['<b>Trömner</b>', ol(['Seperti Hoffmann, tetapi ujung jari tengah dijentik dari bawah ke atas (sisi telapak).']), 'Ibu jari & telunjuk fleksi'],
     ['<b>Klonus</b>', ol(['Lutut sedikit fleksi, disangga.', 'Dorsofleksikan kaki dengan cepat dan tahan.']), 'Kontraksi–relaksasi berirama. Klonus yang menetap (sustained) = gangguan UMN.']
   ])}
-${OK('Babinski, Chaddock, Oppenheim, Hoffmann, Trömner, klonus: MSD 2025')}
+${OK('Babinski, Chaddock, Oppenheim, Hoffmann, Trömner, klonus: MSD 2025; Gordon & Schaeffer: StatPearls Chaddock Reflex 2026')}
 ${fh('Refleks primitif (pelepasan frontal) pada dewasa')}
 ${ol(['<b>Snout</b>: ketuk spatula melintang di bibir → bibir mencucu.', '<b>Rooting</b>: gores bibir atas lateral → mulut bergerak ke arah rangsang.', '<b>Genggam (grasp)</b>: gores telapak tangan → jari menggenggam jari pemeriksa.', '<b>Palmomental</b>: gores telapak tangan → otot dagu (mentalis) sisi sama berkontraksi.', '<b>Glabela</b>: ketuk dahi berulang → normalnya kedip berhenti setelah ±5 ketukan; terus berkedip = disfungsi otak difus.'])}
 ${OK('MSD 2025')}
 ${red('Babinski/klonus baru + kelemahan/kebas mendadak = curiga stroke atau kompresi medula spinalis: ikuti kartu Stroke akut / Kompresi medula spinalis akut. Konsul Sp.N (Sp.BS bila kompresi/trauma).')}
-${src('MSD Manual Professional, How To Assess Reflexes (review Agu 2025, diperbarui Sep 2026). Gordon & Schaeffer: teknik baku buku ajar neurologi, belum dicocokkan sumber primer.')}`;
+${src('MSD Manual Professional, How To Assess Reflexes (review Agu 2025, diperbarui Sep 2026). Gordon & Schaeffer: StatPearls, Chaddock Reflex (edisi 2026).')}`;
 
   /* ============ 5. PASIEN TIDAK SADAR ============ */
   const KOMA = `
@@ -144,7 +147,7 @@ ${src('MSD Manual Professional, Overview of Coma and Impaired Consciousness (rev
   const NIS = `
 ${fh('Cek nistagmus step by step')}
 ${ol([
-    '<b>Posisi primer</b>: pasien menatap lurus ke depan (jari/benda 50–60 cm) selama beberapa detik → ada nistagmus spontan?',
+    '<b>Posisi primer</b>: pasien menatap lurus ke depan (jari/benda di depan wajah) selama beberapa detik → ada nistagmus spontan?',
     '<b>Lirikan</b>: minta melirik ke kanan, kiri, atas, bawah; tahan beberapa detik di tiap arah (jangan di ujung paling ekstrem).',
     '<b>Tentukan arah</b>: arah nistagmus = arah <b>fase cepat</b> (fase lambat = sinyal vestibular, fase cepat = koreksi).',
     '<b>Tentukan jenis</b>: horizontal, vertikal (ke atas/bawah), atau torsional (berputar).',
@@ -153,7 +156,7 @@ ${ol([
     '<b>Posisional</b> bila vertigo dipicu perubahan posisi: Dix-Hallpike (kanal posterior) lalu supine roll test (kanal horizontal), lihat bagian Epley.'
   ])}
 <div class="meta">Normal: nistagmus halus, singkat, hanya di ujung lirikan lateral, tidak menetap. Nistagmus lirikan yang MENETAP dianggap patologis.</div>
-${OK('MSD 2025; GRACE-3 2023')} ${UV('jarak 50–60 cm = kebiasaan praktis')}
+${OK('MSD 2025; GRACE-3 2023')}
 ${fh('Perifer atau sentral?')}
 ${tb(['Pola nistagmus', 'Arah ke'], [
     ['Satu arah, horizontal, tidak berubah saat melirik, makin kuat saat melirik ke arah fase cepat (hukum Alexander)', 'PERIFER (neuritis vestibularis), tapi stroke juga bisa'],
@@ -222,7 +225,8 @@ ${OK('AAO-HNS 2017; MSD BPPV 2025; StatPearls 2024')}
 ${fh('D. Alternatif & kanal lain')}
 ${ul([
     '<b>Semont</b> (contoh kanan): duduk di tengah brankar, kepala menoleh ke telinga SEHAT dan dipertahankan → jatuhkan cepat ke sisi telinga sakit (hidung ke atas), tahan ≥30 detik → ayun cepat melewati posisi duduk ke sisi sebaliknya (hidung ke bawah), tahan ≥30 detik → duduk perlahan, luruskan kepala. ' + OK('MSD 2025'),
-    '<b>BPPV kanal horizontal</b> (supine roll positif): manuver Lempert (barbecue roll) atau Gufoni. GRACE-3 menyebut namanya tetapi tidak membuat rekomendasi formal → Konsul Sp.THT/Sp.N bila tidak terlatih. ' + UV('langkah belum dicantumkan')
+    '<b>BPPV kanal horizontal tipe geotropik</b> (supine roll: nistagmus horizontal ke arah telinga yang di bawah; sisi dengan nistagmus LEBIH KUAT = sisi sakit) → <b>manuver Lempert (barbecue roll)</b>, contoh sisi KANAN sakit:' + ol(['Pasien terlentang, kepala lurus.', 'Putar kepala (atau seluruh badan) 90° ke sisi SEHAT (kiri). Tahan 15–30 detik atau sampai nistagmus berhenti.', 'Lanjut berguling ke arah yang sama 90° lagi sampai tengkurap/hidung menghadap ke bawah. Tahan 15–30 detik.', 'Lanjut 90° lagi (total 270°). Sebagian ahli berhenti di sini lalu duduk.', 'Versi asli: lanjut 90° terakhir (total 360°, kembali terlentang), lalu duduk.']) + OK('Bhattacharyya 2017 (AAO-HNS) / Fife 2008, figur Lempert'),
+    'Tipe apogeotropik (nistagmus menjauhi telinga yang di bawah) atau tidak membaik → Konsul Sp.THT/Sp.N; ingat apogeotropik menetap bisa tanda sentral (GRACE-3). Gufoni: alternatif, langkah tidak dicantumkan. ' + UV('Gufoni belum dicocokkan')
   ])}
 ${fh('E. Kontraindikasi / hati-hati')}
 ${ul(['Stenosis spinal servikal atau gerak leher terbatas: bisa tidak tahan gerak cepat & hiperekstensi (StatPearls 2024).', 'Curiga sentral (lihat HINTS) → jangan dianggap BPPV.'])}
@@ -255,7 +259,7 @@ ${tb(['Jenis', 'Ciri', 'Interpretasi', 'Kegawatan / tindakan'], [
     ['<b>Paresis N.III dengan pupil lebar (sadar)</b>', 'Ptosis + mata ke bawah-luar + pupil lebar, diplopia', 'Aneurisma a. komunikans posterior, herniasi, jarang meningitis TB', '<b style="color:var(--red)">GAWAT</b> bila + nyeri kepala hebat mendadak (aneurisma pecah) → CT segera ± CTA/MRA, Konsul Sp.N/Sp.BS'],
     ['<b>Paresis N.III pupil normal (pupil sparing)</b>', 'Ptosis + gerak mata terganggu, pupil normal', 'Paling sering iskemia saraf (DM, hipertensi); kadang tetap aneurisma', 'Konsul Sp.N; pencitraan tetap dipertimbangkan'],
     ['<b>Pinpoint bilateral</b> (±1 mm)', 'Sangat kecil kedua sisi', 'Opioid, organofosfat/karbamat, perdarahan pons masif', '<b style="color:var(--red)">GAWAT</b>: ABC; opioid → nalokson (tab Obat); OP → kartu Keracunan organofosfat; curiga pons → CT, Konsul Sp.N/Sp.BS'],
-    ['<b>Midposisi, terfiksasi</b> (±4–5 mm, tidak bereaksi)', 'Ukuran tengah, refleks (−) kedua sisi', 'Lesi mesensefalon, herniasi sentral, depresi berat obat/toksin', '<b style="color:var(--red)">GAWAT</b>'],
+    ['<b>Midposisi, terfiksasi</b> (ukuran sedang, tidak bereaksi)', 'Ukuran tengah, refleks (−) kedua sisi', 'Lesi mesensefalon, herniasi sentral, depresi berat obat/toksin', '<b style="color:var(--red)">GAWAT</b>'],
     ['<b>Midriasis bilateral, refleks (−)</b>', 'Lebar kedua sisi', 'Herniasi lanjut/anoksia berat, atau obat (antikolinergik, simpatomimetik)', '<b style="color:var(--red)">GAWAT</b>; cari toksidrom'],
     ['<b>Refleks lambat tapi masih ada</b> sampai refleks batang otak lain hilang', '-', 'Disfungsi otak difus toksik-metabolik', 'Cari penyebab metabolik (GDS, elektrolit, AGD)'],
     ['<b>RAPD (Marcus Gunn)</b>', 'Pupil melebar saat senter diayun ke mata itu', 'Lesi saraf optik (neuritis optik, neuropati optik iskemik, kompresi, trauma) atau retina berat/asimetris (CRAO, ablasi luas). Katarak saja tidak menyebabkan RAPD.', 'Bila + visus turun mendadak → lihat <b>Kebutaan mendadak</b>'],
@@ -265,7 +269,7 @@ ${tb(['Jenis', 'Ciri', 'Interpretasi', 'Kegawatan / tindakan'], [
     ['<b>Farmakologis</b>', 'Pupil lebar/kecil, tidak mengecil dengan pilokarpin 0,1%', 'Tetes midriatik, koyo skopolamin, kokain; miosis: pilokarpin, organofosfat, klonidin', 'Tanya paparan'],
     ['<b>Midriasis traumatik</b>', 'Setelah trauma tumpul mata', 'Kerusakan sfingter iris', 'Periksa trauma bola mata (kartu Trauma bola mata)']
   ])}
-${OK('MSD Anisocoria 2025, Horner 2025, N.III 2025, Coma 2026; EyeWiki RAPD 2026')} ${UV('ukuran mm "midposisi 4–5 mm" = angka buku ajar; tindakan per kolom = penataan klinis')}
+${OK('MSD Anisocoria 2025, Horner 2025, N.III 2025, Coma 2026; EyeWiki RAPD 2026')} ${UV('tindakan per kolom = penataan klinis')} <span class="meta">Ukuran mm pupil midposisi sengaja tidak ditulis: MSD & EyeWiki 2026 tidak memberi angka.</span>
 ${red('Tanda bahaya pupil: anisokor + ptosis, + gerak mata terganggu, + nyeri kepala hebat, + penurunan kesadaran, atau + defisit neurologis fokal.')}
 ${src('MSD Manual Professional: Anisocoria (Okt 2025), Horner Syndrome (Mei 2025), Third Cranial Nerve Disorders (Agu 2025), Overview of Coma (Jul 2026); AAO EyeWiki: Relative Afferent Pupillary Defect (Jan 2026). Ilustrasi pupil juga ada di kartu Cedera kepala.')}`;
 

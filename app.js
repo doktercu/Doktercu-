@@ -322,7 +322,7 @@ function rPenyakit() {
     return;
   }
   $('chips').innerHTML = '';
-  const F = favP().map(n => PEN.find(p => p.n === n)).filter(Boolean), Rc = recP().map(n => PEN.find(p => p.n === n)).filter(Boolean).slice(0, 5);
+  const F = favP().map(n => PEN.find(p => p.n === n)).filter(Boolean), Rc = recP().map(n => PEN.find(p => p.n === n)).filter(Boolean).slice(0, 3);
   const nGD = PEN.filter(p => p._gd).length;
   $('view').innerHTML = `${F.length ? `<h2 class="gh">⭐ Favorit</h2><div class="list">${F.map(rowHTML).join('')}</div>` : ''}
     ${Rc.length ? `<h2 class="gh">🕘 Terakhir dibuka</h2><div class="list">${Rc.map(rowHTML).join('')}</div>` : ''}
