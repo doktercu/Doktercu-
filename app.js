@@ -340,13 +340,52 @@ function slot(nama, p) {
     return x.mentah ? h : sx(x.ikon || '📎', esc(x.judul || x.id), h, !!x.buka, x.kelas || '');
   }).join('');
 }
+/* Pecah butir panjang jadi poin pendek (hanya tampilan; teks & angka tidak diubah): pisah di ";" / "|" / akhir kalimat, di luar tanda kurung */
+function pecah(t) {
+  t = String(t || ''); const out = []; let d = 0, cur = '';
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i];
+    if (c === '(' || c === '[') d++; else if ((c === ')' || c === ']') && d > 0) d--;
+    if (d === 0 && (c === ';' || c === '|') ) {out.push(cur); cur = ''; continue}
+    if (d === 0 && c === '.' && t[i + 1] === ' ' && /[A-Z]/.test(t[i + 2] || '') && !/\b(dr|dkk|mis|vs|No|Sp|tab|inj|maks|min|kgBB|kg|th|bl|cth|dll|dsb|a\.n|i\.v)$/i.test(cur.trim().split(' ').pop()) && !/\d$/.test(cur)) {out.push(cur + '.'); cur = ''; i++; continue}
+    cur += c;
+  }
+  out.push(cur);
+  const a = out.map(x => x.trim()).filter(Boolean);
+  return a.length > 1 ? `${esc(a[0])}<ul class="sub">${a.slice(1).map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : esc(t);
+}
+/* Obat yang disebut di tatalaksana kartu → dosis & frekuensi dari tab Obat (angka sama persis dengan tab Obat) */
+const OB_ALIAS = {'adrenalin': 'Epinefrin (adrenalin)', 'mgso4': 'Magnesium sulfat (preeklampsia/eklampsia)', 'ctm': 'Klorfeniramin (CTM)', 'nacl 0,9%': 'Kristaloid (NaCl 0,9% / RL)', 'ringer laktat': 'Kristaloid (NaCl 0,9% / RL)', 'kristaloid': 'Kristaloid (NaCl 0,9% / RL)', 'prednisolon': 'Prednison / prednisolon', 'sabu': 'Serum antibisa ular (SABU)', 'antibisa': 'Serum antibisa ular (SABU)', 'hrig': 'Imunoglobulin rabies (HRIG)', 'htig': 'Anti tetanus (HTIG)', 'nac': 'N-asetilsistein (overdosis parasetamol)', 'asetilsistein': 'N-asetilsistein (overdosis parasetamol)', 'arang aktif': 'Karbon aktif', 'rtpa': 'Alteplase', 'ufh': 'Heparin (UFH)', 'bikarbonat': 'Natrium bikarbonat 8,4%', 'vitamin k': 'Vitamin K1 (fitomenadion)', 'fitomenadion': 'Vitamin K1 (fitomenadion)', 'klorpromazin': '', 'isdn': 'Isosorbid dinitrat (ISDN)', 'nitrat': ''};
+let OB_KEY = null;
+function obKeys() {
+  if (OB_KEY) return OB_KEY;
+  OB_KEY = [];
+  OBAT.forEach(o => {
+    const base = o.n.replace(/\(.*?\)/g, ' ').split(/\s*\/\s*/).map(x => norm(x.trim().split(/\s+/)[0])).filter(x => x.length > 3);
+    base.forEach(k => OB_KEY.push([k, o.n]));
+  });
+  Object.entries(OB_ALIAS).forEach(([k, n]) => n && OB_KEY.push([norm(k), n]));
+  return OB_KEY;
+}
+function obatDiKartu(p) {
+  const L = (window.LANGKAH || {})[p.n], items = L && L.tl ? L.tl.flatMap(t => t.l) : (p.pp || []);
+  const txt = norm(items.join(' \n '));
+  const pos = {};
+  obKeys().forEach(([k, n]) => {const m = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).exec(txt); if (m && !(n in pos && pos[n] <= m.index)) pos[n] = m.index});
+  const KONT = {'Epinefrin nebul (croup)': /croup|laringotrakeo/i, 'Magnesium sulfat (asma)': /asma|ppok|bronk/i, 'Magnesium sulfat (preeklampsia/eklampsia)': /eklamp|hamil|persalinan|preterm|neuroprotek|hellp/i};
+  const O = Object.keys(pos).filter(n => !KONT[n] || KONT[n].test(p.n)).sort((a, b) => pos[a] - pos[b]).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
+  if (!O.length) return '';
+  const w = kg();
+  return `<div class="meta" style="margin-bottom:6px">Dosis & frekuensi tiap obat yang disebut di langkah atas, diambil dari tab Obat${w ? ` (dihitung untuk BB ${f(w, 1)} kg)` : '. Isi BB di atas agar dosis anak dihitung otomatis'}. Tanda hijau/oranye = status verifikasi regimen itu.</div>`
+    + O.map(o => `<div class="obk"><div class="obn"><b>${esc(o.n)}</b> <small>${esc(o.k || '')}</small></div>${o.r.map((r, j) => regHTML(o, r, j)).join('')}${dwHTML(o)}</div>`).join('');
+}
 /* Tatalaksana bertahap & penunjang segera/menyusul (window.LANGKAH dari data-langkah.js, bila ada) */
 function tlHTML(p) {
   const L = (window.LANGKAH || {})[p.n];
-  if (!L || !L.tl) return `<ol>${p.pp.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+  if (!L || !L.tl) return `<ol>${p.pp.map(x => `<li>${pecah(x)}</li>`).join('')}</ol>`;
   let k = 0;
   const ab = p._gd && !/TTV/.test(JSON.stringify(L.tl[0])) ? `<div class="meta" style="margin:4px 0 2px">Pasien gawat: mulai dengan TTV lengkap (RR 1 menit, nadi, TD, suhu, SpO2, kesadaran) dan survei ABCDE, lalu ikuti langkah di bawah.</div>` : '';
-  return ab + L.tl.map((t, j) => `<div class="fase"><div class="fh">${j + 1}. ${esc(t.f.replace(/^\d+\.\s*/, ""))}</div><ol start="${k + 1}">${t.l.map(x => (k++, `<li>${esc(x)}</li>`)).join('')}</ol></div>`).join('');
+  return ab + L.tl.map((t, j) => `<div class="fase"><div class="fh">${j + 1}. ${esc(t.f.replace(/^\d+\.\s*/, ""))}</div><ol start="${k + 1}">${t.l.map(x => (k++, `<li>${pecah(x)}</li>`)).join('')}</ol></div>`).join('');
 }
 function pjHTML(p) {
   const L = (window.LANGKAH || {})[p.n];
@@ -372,7 +411,8 @@ function detailHTML(p) {
    <div>${lvTag(p)} ${verOf(p) ? '<span class="tag t-ok">✓ sebagian dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div>
    <div class="meta" style="margin-top:6px">SKD 2026: ${esc(p.k26 === 'R' ? 'Tatalaksana awal dan rujuk (istilah resmi)' : LV[p.k26])}${p.k && p.k !== '-' ? ' · SKDI 2012: ' + esc(p.k) : ''}${p.kn ? '<br>' + esc(p.kn) : ''}</div></div>
   ${slot('atas', p)}
-  ${sx('🚑', 'Tatalaksana awal saat pasien datang', `${tlHTML(p)}${langkahVer(p)}<div class="meta">Dosis lengkap per BB: lihat tab Obat.</div>`, true, 'pp')}
+  ${sx('🚑', 'Tatalaksana awal saat pasien datang', `${tlHTML(p)}${langkahVer(p)}`, true, 'pp')}
+  ${(() => {const h = obatDiKartu(p); return h ? sx('💊', 'Obat di kartu ini: dosis & berapa kali', h, true, 'obd') : ''})()}
   ${slot('tatalaksana', p)}
   ${(p.pj || ((window.LANGKAH || {})[p.n] || {}).pj) ? sx('🧪', 'Pemeriksaan penunjang', pjHTML(p), !!((window.LANGKAH || {})[p.n] || {}).pj) : ''}
   ${slot('penunjang', p)}
