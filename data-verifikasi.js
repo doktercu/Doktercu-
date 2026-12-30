@@ -8,6 +8,15 @@ const RCHab = 'RCH Melbourne Antimicrobial guidelines (Okt 2026)';
 const RCHan = 'RCH Melbourne Acute pain management (Okt 2024)';
 const QAS = 'QLD CHQ-GDL-60002 Asthma flowchart v5.0';
 window.VER = {
+'Vankomisin': {r: 'all', s: 'Label FDA vankomisin (Agu 2026); MSD endokarditis (Mei 2025)'},
+'Meropenem': {r: 'all', s: 'Label FDA Merrem via Drugs.com (Des 2024)'},
+'Sefazolin': {r: 'all', s: 'Label FDA sefazolin via Drugs.com (Rev 12/22)'},
+'Sefaleksin': {r: 'all', s: 'Label FDA sefaleksin via Drugs.com (Okt 2026)'},
+'Norepinefrin': {r: 'all', s: QLD + ' CREDD 3rd ed (Mar 2024); label FDA (Feb 2026)'},
+'Dobutamin': {r: 'all', s: QLD + ' CREDD 3rd ed (Mar 2024); label FDA (Nov 2020)'},
+'Vasopresin': {r: 'all', s: 'Label FDA Vasostrict via Drugs.com (Feb 2023)'},
+'Tiamin (vitamin B1)': {r: 'all', s: 'MSD Wernicke Encephalopathy (Nov 2026)'},
+'Diltiazem': {r: 'all', s: 'Label FDA diltiazem injeksi via Drugs.com (Feb 2026)'},
 'Parasetamol': {r: 'all', s: RCHan},
 'Ibuprofen': {r: 'all', s: RCHan},
 'Morfin': {r: 'all', s: QLD + '; ' + RCHan},
