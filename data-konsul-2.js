@@ -871,5 +871,49 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Trombosis vena dalam (DVT)": {
 "sp": "Sp.PD (KHOM/KKV) / Sp.JP; Sp.BTKV bila phlegmasia",
 "ks": "Rawat & konsul bila DVT proksimal luas, ada emboli paru, phlegmasia, atau tidak bisa rawat jalan."
+},
+"Iskemia tungkai akut (oklusi arteri akut)": {
+"sp": "Sp.B Vaskular / Sp.BTKV",
+"ks": "Segera saat dicurigai; tiap jam iskemia menambah risiko amputasi."
+},
+"Endokarditis infektif": {
+"sp": "Sp.JP dan Sp.PD (KPTI); Sp.BTKV bila perlu bedah",
+"ks": "Segera bila sepsis, gagal jantung akut, atau emboli; lainnya dalam rawat inap."
+},
+"Infeksi jaringan lunak nekrotikans (fasiitis nekrotikans, gangren Fournier)": {
+"sp": "Sp.B (bedah umum); Sp.U bila Fournier",
+"ks": "Segera, jangan tunggu CT/hasil lab; mortalitas 20–30% dan naik bila operasi tertunda."
+},
+"Ensefalopati hepatik (sirosis dekompensata)": {
+"sp": "Sp.PD (KGEH)",
+"ks": "Segera bila derajat ≥2, perdarahan, atau curiga infeksi."
+},
+"Kolangitis akut": {
+"sp": "Sp.PD-KGEH dan Sp.B Digestif",
+"ks": "Segera; pentad Reynolds/syok = drainase darurat dalam jam."
+},
+"Abses hati (piogenik & amuba)": {
+"sp": "Sp.PD (KGEH) dan Sp.B",
+"ks": "Segera bila sepsis, abses besar/dekat kapsul (risiko ruptur), atau tidak membaik 72 jam."
+},
+"Iskemia mesenterika akut": {
+"sp": "Sp.B / Sp.B Digestif / Sp.B Vaskular",
+"ks": "Segera saat dicurigai; jangan tunggu laktat naik."
+},
+"Sindrom kompartemen akut": {
+"sp": "Sp.OT (ortopedi)",
+"ks": "Segera, fasiotomi dalam jam; >6 jam risiko kerusakan permanen."
+},
+"Rabdomiolisis": {
+"sp": "Sp.PD (KGH)",
+"ks": "Segera bila K tinggi, AKI, oliguria, atau crush injury."
+},
+"Hemoptisis masif": {
+"sp": "Sp.P (paru); Sp.BTKV / radiologi intervensi",
+"ks": "Segera; ancaman asfiksia."
+},
+"Pneumonitis & pneumonia aspirasi": {
+"sp": "Sp.P (paru) atau Sp.PD",
+"ks": "Segera bila hipoksemia/gagal napas; lainnya saat rawat inap."
 }
 });

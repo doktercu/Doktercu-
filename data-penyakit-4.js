@@ -5102,5 +5102,330 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "rj": "Konsul Sp.PD (KHOM/KKV) atau Sp.JP; konsul Sp.BTKV/vaskular untuk phlegmasia.",
 "ref": "MSD Manual Professional Deep Venous Thrombosis (Jan 2026, diperbarui Mei 2026); MSD Medications for DVT (2026); label FDA Xarelto (Mar 2026) & Eliquis (Apr 2025)",
 "gd": 0
+},
+{
+"n": "Iskemia tungkai akut (oklusi arteri akut)",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Sumbatan mendadak arteri tungkai oleh emboli (tersering dari jantung: fibrilasi atrium, trombus pasca-infark, katup) atau trombosis in situ pada plak aterosklerosis/graft, diseksi, atau trauma. Tanpa aliran kolateral yang cukup, otot & saraf mulai rusak permanen dalam ±6 jam → nekrosis, rabdomiolisis, hiperkalemia, dan sindrom kompartemen setelah reperfusi.",
+"px": [
+"6 P: Pain (nyeri mendadak hebat), Pallor (pucat), Pulselessness (nadi distal hilang), Poikilothermia (dingin), Paresthesia (kesemutan/baal), Paralysis",
+"Baal & kelemahan otot = tungkai terancam, butuh revaskularisasi segera",
+"Cari sumber emboli: irama tidak teratur (AF), riwayat infark, nadi tungkai sisi lain normal (emboli) vs riwayat klaudikasio (trombosis)",
+"Kategori Rutherford: I viabel (sensorik & motorik normal, Doppler arteri terdengar); IIa terancam ringan (baal hanya jari); IIb terancam segera (baal > jari, kelemahan ringan-sedang); III ireversibel (baal total, paralisis, Doppler arteri & vena tak terdengar)"
+],
+"pj": "Doppler genggam (sinyal arteri/vena), ABI bila mungkin. EKG (AF/infark), darah lengkap, ureum-kreatinin, elektrolit (K), CK, faal hemostasis (aPTT dasar sebelum heparin), golongan darah. Pencitraan: CT angiografi atau angiografi (jangan menunda revaskularisasi pada kategori IIb).",
+"pp": [
+"ABC, TTV, pasang 2 akses IV, monitor EKG",
+"Posisikan tungkai sedikit lebih rendah dari jantung; jangan dikompres panas/dingin; lindungi tumit dari tekanan",
+"Analgesia IV titrasi (lihat tab Obat: Morfin/Fentanil)",
+"Heparin UFH segera bila tidak ada kontraindikasi: bolus 5000 IU atau 70–100 IU/kg IV, lalu infus kontinu disesuaikan aPTT (ESC 2024); contoh nomogram: 18 IU/kg/jam, cek aPTT tiap 6 jam (lihat tab Obat: Heparin)",
+"Cairan IV untuk menjaga perfusi & urin (risiko rabdomiolisis); pantau urin, K, CK",
+"Konsul Sp.B Vaskular/Sp.BTKV SEGERA, jangan tunggu pencitraan pada tungkai terancam (IIa/IIb)",
+"Revaskularisasi: embolektomi/trombektomi, trombolisis kateter (paling berguna oklusi <2 minggu), atau bypass (MSD)",
+"Setelah reperfusi: waspada sindrom kompartemen (fasiotomi), hiperkalemia, mioglobinuria",
+"Kategori III (ireversibel): amputasi primer, jangan revaskularisasi"
+],
+"rj": "Konsul Sp.B Vaskular (atau Sp.BTKV) cito untuk semua tungkai terancam; rujuk ke RS dengan bedah vaskular/intervensi bila tidak tersedia.",
+"ref": "MSD Manual Professional Acute Peripheral Arterial Occlusion (Jul 2025); ESC 2024 PAD (dosis heparin, dikutip UIC Drug Information Group Des 2024); label FDA heparin (Nov 2024); klasifikasi Rutherford (SVS/ISCVS 1997)",
+"gd": 1
+},
+{
+"n": "Endokarditis infektif",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Bakteri dalam darah (dari gigi, kulit, kateter, penasun) menempel pada endokardium/katup yang rusak (penyakit jantung rematik, katup prostetik, PJB) → vegetasi (trombosit + fibrin + kuman). Vegetasi merusak katup (regurgitasi, gagal jantung), lepas menjadi emboli (stroke, infark limpa/ginjal, abses), dan memicu kompleks imun (glomerulonefritis, Osler, Roth). Akut: S. aureus, cepat merusak. Subakut: Streptococcus viridans, enterokokus.",
+"px": [
+"Demam + bising jantung baru/berubah = curiga sampai terbukti lain",
+"Tanda emboli/imunologis: petekie konjungtiva, splinter hemorrhage, lesi Janeway (telapak, tidak nyeri), nodus Osler (ujung jari, nyeri), bercak Roth",
+"Gagal jantung akut, stroke/defisit neurologis, nyeri pinggang/perut kiri atas (infark ginjal/limpa)",
+"Faktor risiko: penasun (katup trikuspid, emboli paru septik), katup prostetik, PJR, alat intrakardiak, hemodialisis"
+],
+"pj": "Kultur darah 2–3 set dari lokasi pungsi berbeda, 8–10 mL per botol, SEBELUM antibiotik (pasien akut: 2 set dalam 1–2 jam lalu langsung antibiotik). Darah lengkap, LED/CRP, urinalisis (hematuria), ureum-kreatinin, EKG (blok AV = abses perivalvular), foto toraks. Ekokardiografi: TTE dulu, TEE bila TTE negatif tetapi curiga kuat, katup prostetik, atau curiga komplikasi. Diagnosis pakai kriteria Duke 2023.",
+"pp": [
+"ABC, TTV; tangani syok sepsis/gagal jantung bila ada (lihat kartu Sepsis, Gagal jantung)",
+"Ambil kultur darah 2–3 set dulu (lihat Penunjang)",
+"Sakit berat/akut: antibiotik empiris segera setelah kultur",
+"Empiris (MSD): vankomisin 15 mg/kg IV tiap 12 jam + seftriakson 2 g IV 1x/hari",
+"Katup prostetik: tambah gentamisin 1 mg/kg IV tiap 8 jam (pantau ginjal) dan rifampisin 300 mg oral tiap 8 jam setelah kultur (MSD)",
+"Stabil, subakut: boleh tunggu hasil kultur beberapa jam–hari sebelum antibiotik (atas keputusan Sp.PD/Sp.JP)",
+"Terapi definitif sesuai kuman (MSD, katup asli): Streptococcus sensitif penisilin = penisilin G 12–18 juta unit/hari IV (terbagi tiap 4 jam) ATAU seftriakson 2 g IV 1x/hari, 4 minggu",
+"Terapi definitif: MSSA = oksasilin 2 g IV tiap 4 jam, 6 minggu; MRSA = vankomisin 15 mg/kg IV tiap 12 jam, 6 minggu",
+"Terapi definitif: Enterococcus = ampisilin 2 g IV tiap 4 jam + seftriakson 2 g IV tiap 12 jam, 6 minggu",
+"JANGAN beri antikoagulan/trombolitik hanya untuk vegetasi; stroke emboli pada endokarditis bukan indikasi trombolisis",
+"Indikasi bedah (konsul Sp.BTKV): gagal jantung karena kerusakan katup, infeksi tidak terkontrol (abses, kultur tetap positif), vegetasi >10 mm dengan emboli",
+"Fornas 2026: vankomisin & meropenem = antibiotik cadangan (reserved), perlu persetujuan KFT/KPRA/pimpinan RS; vankomisin untuk MRSA/MRSE terbukti kultur, meropenem untuk kuman ESBL",
+"Fornas 2026: penisilin G kristal IV dan oksasilin TIDAK ada; yang ada kloksasilin inj 500 mg (pengganti oksasilin untuk MSSA, dosis sesuaikan Sp.PD)"
+],
+"rj": "Konsul Sp.JP & Sp.PD (KPTI bila ada); Sp.BTKV bila ada indikasi bedah. Rujuk ke RS dengan ekokardiografi/bedah jantung bila tidak tersedia.",
+"ref": "MSD Manual Professional Infective Endocarditis (Jul 2024, rev. Mei 2025); kriteria Duke-ISCVID 2023; Fornas 2026",
+"gd": 1
+},
+{
+"n": "Infeksi jaringan lunak nekrotikans (fasiitis nekrotikans, gangren Fournier)",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Infeksi bakteri yang menyebar cepat di sepanjang fasia & jaringan subkutan → trombosis pembuluh kecil, nekrosis jaringan, toksin sistemik. Tipe I polimikroba (aerob + anaerob; diabetes, perineum = gangren Fournier). Tipe II Streptococcus grup A ± S. aureus (dapat pada orang sehat, setelah luka kecil). Vibrio/Aeromonas pada luka air laut/air tawar. Kulit di atasnya sering tampak ringan padahal kerusakan di bawahnya luas.",
+"px": [
+"Nyeri hebat TIDAK SEBANDING dengan tampilan kulit (tanda paling awal)",
+"Edema keras melewati batas eritema, kulit keunguan/abu, bula (hemoragik), baal kulit, krepitasi",
+"Demam, takikardia, hipotensi, bingung (toksik sistemik), cepat memburuk dalam jam",
+"Faktor risiko: diabetes, imunokompromais, penasun, luka/operasi baru, varisela pada anak"
+],
+"pj": "Jangan menunda operasi demi pencitraan. Darah lengkap, CRP, elektrolit/Na, glukosa, ureum-kreatinin, CK, laktat, kultur darah, AGD. Foto/CT bisa menunjukkan gas di jaringan, tetapi normal tidak menyingkirkan. Skor LRINEC tidak andal untuk menyingkirkan (MSD). Diagnosis pasti = eksplorasi bedah (fasia pucat, mudah dipisah dengan jari, cairan 'dishwater').",
+"pp": [
+"ABC, TTV; resusitasi syok sepsis: kristaloid 30 mL/kg dalam 3 jam, vasopresor bila MAP <65 (lihat kartu Sepsis)",
+"Konsul Sp.B CITO untuk eksplorasi & debridemen SEGERA; ini tindakan penyelamat utama",
+"Antibiotik IV spektrum luas segera (setelah kultur darah bila tidak menunda):",
+"Vankomisin 15 mg/kg IV tiap 12 jam (cakupan MRSA)",
+"PLUS meropenem 1 g IV tiap 8 jam (dosis label infeksi berat; sesuaikan ginjal) ATAU seftriakson 2 g IV 1x/hari + metronidazol 500 mg IV tiap 8 jam",
+"PLUS klindamisin 900 mg IV tiap 8 jam untuk menekan produksi toksin (Streptococcus/Staphylococcus)",
+"Piperasilin-tazobaktam (dipakai MSD) tidak ditemukan di Fornas 2026",
+"Bila terbukti Streptococcus grup A: penisilin G 2–4 juta unit IV tiap 4 jam + klindamisin 900 mg IV tiap 8 jam",
+"Debridemen ulang tiap 1–2 hari sampai jaringan nekrotik habis (MSD)",
+"Kontrol gula darah, cegah tetanus (lihat tab Obat: Anti tetanus), analgesia",
+"Gangren Fournier: konsul Sp.U juga; mungkin perlu kolostomi/sistostomi",
+"Fornas 2026: vankomisin & meropenem = antibiotik cadangan (reserved), perlu persetujuan KFT/KPRA/pimpinan RS; vankomisin untuk MRSA/MRSE terbukti kultur, meropenem untuk kuman ESBL",
+"Fornas 2026: klindamisin hanya kapsul 150/300 mg (injeksi TIDAK ada), penisilin G kristal IV TIDAK ada; diskusikan pengganti dengan Sp.PD/farmasi"
+],
+"rj": "Konsul Sp.B cito (Sp.U untuk Fournier, Sp.BP-RE untuk rekonstruksi); rawat ICU bila syok.",
+"ref": "MSD Manual Professional Necrotizing Skin and Soft-Tissue Infections (Mei 2026); label FDA vankomisin (Agu 2026), meropenem/Merrem (Des 2024); panduan SSTI berbasis IDSA 2014 (dosis klindamisin 900 mg & penisilin G); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Ensefalopati hepatik (sirosis dekompensata)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Hati yang gagal (sirosis/gagal hati akut) dan pirau portosistemik membuat amonia & toksin dari usus lolos ke otak → edema astrosit, gangguan neurotransmisi. Hampir selalu ada pencetus: perdarahan saluran cerna, infeksi (termasuk PBS), konstipasi, dehidrasi/diuretik berlebih, hipokalemia, alkohol, obat sedatif/opioid, asupan protein sangat tinggi, TIPS.",
+"px": [
+"Derajat (West Haven): 0 minimal; 1 gangguan tidur, perhatian; 2 letargi, disorientasi, asteriksis (flapping tremor); 3 somnolen tapi bisa dibangunkan, bingung berat; 4 koma",
+"Stigmata sirosis: ikterus, spider nevi, eritema palmaris, asites, ginekomastia, splenomegali, fetor hepatikum",
+"Cari pencetus: melena/hematemesis, demam/nyeri perut (PBS), konstipasi, obat"
+],
+"pj": "Gula darah (singkirkan hipoglikemia), elektrolit (K, Na), ureum-kreatinin, darah lengkap, faal hati, PT/INR, albumin, kultur darah & urin, foto toraks. Asites: parasentesis diagnostik (PMN ≥250/mm³ = PBS). Kadar amonia tidak wajib dan tidak menentukan derajat. CT kepala bila ada tanda fokal/trauma.",
+"pp": [
+"ABC; derajat 3–4 dengan GCS ≤8: proteksi jalan napas (intubasi), posisi miring",
+"Cek gula darah; koreksi hipoglikemia (lihat tab Obat: Dekstrosa)",
+"Cari & atasi pencetus: perdarahan (lihat kartu Perdarahan saluran cerna (SCBA & SCBB)), infeksi, hipokalemia, dehidrasi",
+"Hentikan sedatif, opioid, diuretik sementara",
+"Laktulosa oral/NGT: 30–45 mL 3–4x/hari, titrasi sampai BAB lunak 2–3x/hari (lihat tab Obat: Laktulosa)",
+"Laktulosa awal boleh lebih sering (mis. tiap 1–2 jam) sampai BAB keluar, lalu turunkan ke dosis rumatan (praktik umum; belum dicocokkan)",
+"Tidak bisa oral & tidak ada NGT: enema laktulosa (dosis label 300 mL dalam 700 mL air, ditahan 30–60 menit; belum dicocokkan ulang)",
+"Rifaksimin = tambahan pilihan MSD, tetapi tidak ditemukan di Fornas 2026; alternatif lama metronidazol/neomisin (efek samping, bukan pilihan utama)",
+"Jangan batasi protein; berikan nutrisi cukup (MSD)",
+"Curiga PBS: seftriakson/sefotaksim IV sesuai kartu Peritonitis/konsul Sp.PD-KGEH"
+],
+"rj": "Konsul Sp.PD (KGEH bila ada); rawat ICU bila derajat 3–4 atau jalan napas terancam.",
+"ref": "MSD Manual Professional Portosystemic Encephalopathy (Agu 2025); dosis laktulosa BNF (tab Obat); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Kolangitis akut",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Sumbatan saluran empedu (tersering batu koledokus; juga striktur, tumor pankreas/kolangiokarsinoma, stent tersumbat) → empedu stasis dan terinfeksi kuman usus (E. coli, Klebsiella, Enterococcus, anaerob) → tekanan bilier naik → bakteri masuk ke darah (sepsis). Tanpa drainase bilier dapat cepat fatal.",
+"px": [
+"Trias Charcot: demam/menggigil, ikterus, nyeri perut kanan atas",
+"Pentad Reynolds: + hipotensi/syok + gangguan kesadaran = kolangitis berat, drainase darurat",
+"Riwayat batu empedu, kolik bilier, kolesistektomi, ERCP/stent"
+],
+"pj": "Darah lengkap (leukositosis), bilirubin total/direk, ALP, GGT, AST/ALT, lipase (pankreatitis bilier), ureum-kreatinin, laktat, kultur darah 2 set. USG abdomen: duktus koledokus melebar >6 mm (>10 mm pasca-kolesistektomi), batu. MRCP/EUS bila USG ragu.",
+"pp": [
+"ABC, TTV; syok: kristaloid 30 mL/kg, vasopresor bila MAP <65 (lihat kartu Sepsis)",
+"Puasa, analgesia IV, antiemetik bila muntah (lihat tab Obat)",
+"Kultur darah, lalu antibiotik IV dalam 1 jam bila sepsis",
+"Pilihan (MSD): sefotaksim IV (lihat tab Obat) ATAU seftriakson 2 g IV 1x/hari, ditambah metronidazol 500 mg IV tiap 8 jam untuk anaerob",
+"Sakit berat/syok: meropenem 1 g IV tiap 8 jam (dosis label infeksi intra-abdomen) ± siprofloksasin 400 mg IV tiap 12 jam + metronidazol 500 mg IV tiap 8 jam (kombinasi MSD)",
+"Piperasilin-tazobaktam (pilihan MSD) tidak ditemukan di Fornas 2026",
+"Drainase bilier: ERCP secepatnya (MSD); syok/Reynolds = darurat; bila ERCP tak ada → drainase perkutan (PTBD) atau bedah",
+"Konsul Sp.PD-KGEH (ERCP) & Sp.B Digestif",
+"Fornas 2026: vankomisin & meropenem = antibiotik cadangan (reserved), perlu persetujuan KFT/KPRA/pimpinan RS; vankomisin untuk MRSA/MRSE terbukti kultur, meropenem untuk kuman ESBL"
+],
+"rj": "Konsul Sp.PD-KGEH (ERCP) dan Sp.B/Sp.B Digestif; rujuk ke RS dengan ERCP bila tidak tersedia dan pasien sudah distabilkan.",
+"ref": "MSD Manual Professional Choledocholithiasis and Cholangitis (Okt 2025); label FDA Merrem (Des 2024), siprofloksasin (Okt 2024), seftriakson; Fornas 2026",
+"gd": 1
+},
+{
+"n": "Abses hati (piogenik & amuba)",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Abses piogenik: kuman dari saluran empedu (tersering), vena porta (apendisitis, divertikulitis), darah, atau langsung (trauma) → rongga nanah di hati (E. coli, Klebsiella, Streptococcus, anaerob). Abses amuba: Entamoeba histolytica dari usus naik melalui vena porta → nekrosis 'pasta cokelat' (anchovy paste); tersering di Asia Tenggara termasuk Indonesia, pria dewasa. Risiko: ruptur ke peritoneum/pleura/perikardium.",
+"px": [
+"Demam, menggigil, nyeri perut kanan atas atau dada kanan bawah, hepatomegali nyeri tekan",
+"Penurunan BB, mual; riwayat diare/disentri (amuba) atau penyakit bilier/diabetes (piogenik)",
+"Tanda bahaya: syok, peritonitis (ruptur), efusi pleura kanan, gesekan perikard"
+],
+"pj": "Darah lengkap, CRP, faal hati (ALP naik), ureum-kreatinin, gula darah, kultur darah. USG abdomen (lini pertama) atau CT; tidak bisa membedakan amuba vs piogenik dengan pasti. Serologi amuba (EIA, positif ±95% pada abses amuba). Aspirat: kultur/Gram (piogenik) atau cairan cokelat (amuba).",
+"pp": [
+"ABC, TTV; sepsis/syok: resusitasi (lihat kartu Sepsis)",
+"Curiga amuba (endemis, serologi +): metronidazol 750 mg oral/IV 3x/hari selama 7–10 hari (label FDA: 500–750 mg 3x/hari; MSD 7–10 hari)",
+"Setelah metronidazol: obat luminal untuk membasmi kista (MSD: paromomisin 7 hari; belum dicek ketersediaannya di Fornas)",
+"Uji terapi metronidazol sering membantu diagnosis amuba (membaik dalam 3–5 hari)",
+"Curiga piogenik: antibiotik IV empiris setelah kultur, mis. seftriakson 2 g IV 1x/hari + metronidazol 500 mg IV tiap 8 jam (sekunder; sesuaikan kultur)",
+"Piogenik: drainase perkutan/bedah biasanya diperlukan + kontrol sumber (bilier, usus); antibiotik saja jarang cukup",
+"Amuba: aspirasi hanya bila curiga piogenik/jamur, hampir ruptur, atau tidak membaik dengan obat (MSD)",
+"Lama antibiotik piogenik ditentukan respons & drainase (umumnya beberapa minggu; diatur Sp.PD/Sp.B)",
+"Ruptur/peritonitis: konsul Sp.B cito"
+],
+"rj": "Konsul Sp.PD (KGEH) dan Sp.B; radiologi intervensi untuk drainase perkutan bila tersedia.",
+"ref": "MSD Manual Professional Amebiasis (Mei 2024); label FDA metronidazol (Sep 2026); Lardière-Deguelte S dkk. Hepatic abscess: diagnosis and management. J Visc Surg 2015",
+"gd": 1
+},
+{
+"n": "Iskemia mesenterika akut",
+"s": "Gastrointestinal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Aliran darah usus terhenti mendadak: emboli a. mesenterika superior (>40%, dari jantung/AF), trombosis arteri pada aterosklerosis (±30%), trombosis vena mesenterika (±15%; hiperkoagulasi), atau iskemia non-oklusif (NOMI ±15%; syok, gagal jantung, vasopresor, digoksin). Mukosa nekrosis dalam jam → translokasi bakteri, sepsis, perforasi. Mortalitas tinggi bila diagnosis terlambat.",
+"px": [
+"Nyeri perut hebat TIDAK SEBANDING dengan pemeriksaan perut yang masih lunak (awal)",
+"Usia tua, AF, penyakit jantung/vaskular, riwayat 'angina abdominal' (nyeri setelah makan, BB turun)",
+"Lanjut: distensi, peritonitis, darah per rektum, syok"
+],
+"pj": "Laktat (naik, tetapi normal tidak menyingkirkan), darah lengkap (leukositosis), AGD (asidosis metabolik), elektrolit, ureum-kreatinin, amilase, EKG (AF). CT angiografi abdomen = pilihan bila tidak ada peritonitis. Foto polos sering normal di awal.",
+"pp": [
+"ABC, TTV; resusitasi cairan kristaloid agresif, pantau urin",
+"Puasa, NGT dekompresi bila distensi/muntah, analgesia IV (lihat tab Obat)",
+"Antibiotik IV spektrum luas (MSD), mis. seftriakson 2 g IV 1x/hari + metronidazol 500 mg IV tiap 8 jam (pilihan regimen = sekunder)",
+"Ada tanda peritoneal → langsung kamar operasi (konsul Sp.B cito) tanpa menunggu CT",
+"Emboli/trombosis arteri: embolektomi/revaskularisasi + reseksi usus nekrotik (Sp.B/Sp.B Vaskular)",
+"Heparin UFH untuk trombosis vena mesenterika (dan umumnya pada emboli setelah keputusan bedah): bolus 80 IU/kg lalu 18 IU/kg/jam, sesuaikan aPTT (nomogram, lihat tab Obat: Heparin)",
+"NOMI: perbaiki curah jantung, kurangi vasopresor bila mungkin; papaverin intra-arteri lewat angiografi (MSD; tidak ditemukan di Fornas 2026)",
+"Second-look laparotomi 24–48 jam sering diperlukan (keputusan bedah)"
+],
+"rj": "Konsul Sp.B (Sp.B Digestif/Vaskular) cito; ICU.",
+"ref": "MSD Manual Professional Acute Mesenteric Ischemia (Jul 2024); label FDA heparin (Nov 2024); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Sindrom kompartemen akut",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Tekanan di dalam kompartemen fasia (tungkai bawah tersering, lengan bawah) naik melebihi tekanan perfusi kapiler → otot & saraf iskemik → nekrosis dalam 4–6 jam. Penyebab: fraktur (tibia, suprakondiler), crush injury, reperfusi setelah iskemia, gips/balutan terlalu ketat, luka bakar melingkar, perdarahan (antikoagulan), injeksi/infus ekstravasasi, posisi tertindih lama (intoksikasi).",
+"px": [
+"Nyeri hebat TIDAK SEBANDING dengan cedera, tidak membaik dengan analgesik",
+"Nyeri saat otot di kompartemen itu DIREGANGKAN PASIF (tanda awal paling penting)",
+"Kompartemen tegang/keras, parestesia",
+"Nadi distal biasanya MASIH ADA; hilangnya nadi & paralisis = tanda sangat lambat"
+],
+"pj": "Diagnosis klinis. Ukur tekanan kompartemen bila ragu/pasien tidak sadar: >30 mmHg, atau selisih dengan TD diastolik (delta P) <30 mmHg = indikasi fasiotomi (normal ≤8 mmHg). CK, urinalisis (mioglobin), ureum-kreatinin, K (risiko rabdomiolisis).",
+"pp": [
+"Buka/belah gips & semua balutan melingkar sampai kulit SEGERA",
+"Posisikan anggota gerak setinggi jantung (JANGAN ditinggikan: menurunkan perfusi)",
+"Koreksi hipotensi (cairan IV), beri O2",
+"Analgesia IV (lihat tab Obat); nilai ulang nyeri tiap 30–60 menit",
+"Konsul Sp.OT cito: fasiotomi darurat bila klinis jelas atau tekanan >30 mmHg / delta P <30",
+"Pantau K, CK, urin; tangani rabdomiolisis (lihat kartu Rabdomiolisis) & hiperkalemia",
+"Jangan tunggu nadi hilang untuk konsul"
+],
+"rj": "Konsul Sp.OT cito (Sp.B Vaskular bila setelah revaskularisasi).",
+"ref": "MSD Manual Professional Compartment Syndrome (Mar 2025)",
+"gd": 1
+},
+{
+"n": "Rabdomiolisis",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kerusakan otot rangka masif → isi sel keluar ke darah: kalium (hiperkalemia, aritmia), fosfat, asam urat, mioglobin, CK. Mioglobin menyumbat & meracuni tubulus ginjal (terutama bila hipovolemia & urin asam) → AKI (15–55%, makin tinggi bila CK >15.000). Penyebab: crush/tertindih lama (gempa, imobilisasi pasca-intoksikasi), olahraga berat/heat stroke, kejang lama, obat (statin), alkohol, infeksi, hipokalemia.",
+"px": [
+"Nyeri, lemah, bengkak otot; bisa tanpa gejala otot",
+"Urin cokelat seperti teh/cola",
+"Riwayat tertindih/imobilisasi lama, olahraga ekstrem, kejang, heat stroke, obat",
+"Cari sindrom kompartemen pada anggota gerak yang bengkak tegang"
+],
+"pj": "CK (>5× batas atas, biasanya >1000 U/L; CK >5000 = cedera bermakna, risiko AKI naik). Urinalisis: dipstik darah POSITIF tanpa eritrosit di mikroskopis (= mioglobin). Elektrolit (K, Ca, fosfat), ureum-kreatinin, asam urat, AGD, EKG (hiperkalemia). Ulang CK & kreatinin tiap 6–12 jam awal.",
+"pp": [
+"ABC, TTV, monitor EKG; cek K segera",
+"Cairan IV SEGERA (NaCl 0,9% atau RL); pada crush mulai bahkan sebelum korban dibebaskan",
+"Contoh regimen dewasa (StatPearls): 1 L/jam selama 2 jam (total 2 L), lalu 500 mL/jam; sesuaikan usia, BB, fungsi jantung",
+"Target urin ±200–300 mL/jam tanpa overload; pasang kateter urin & hitung balans",
+"Non-trauma dengan CK <5000: cairan agresif tidak dianjurkan, titrasi ke urin",
+"Hiperkalemia ≥6 atau ada perubahan EKG: insulin reguler 10 unit IV + D50% 50 mL (StatPearls; lihat tab Obat: Insulin reguler, Kalsium glukonas); kalsium hati-hati (hiperkalsemia lambat)",
+"Bikarbonat: tidak rutin (data lemah); bila dipakai, hentikan saat pH darah 7,5",
+"Manitol: tidak rutin; jangan pada AKI/oliguria/anuria",
+"Hentikan obat pencetus (statin dll.), cari & tangani sindrom kompartemen (fasiotomi)",
+"Indikasi dialisis (konsul Sp.PD-KGH): anuria, hiperkalemia refrakter, overload cairan, uremia, asidosis berat"
+],
+"rj": "Konsul Sp.PD (KGH bila AKI/perlu dialisis); Sp.OT bila sindrom kompartemen.",
+"ref": "MSD Manual Professional Rhabdomyolysis (Feb 2026); StatPearls Rhabdomyolysis (NBK448168, seri 2026: regimen cairan, target urin, bikarbonat, manitol, hiperkalemia)",
+"gd": 1
+},
+{
+"n": "Hemoptisis masif",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Perdarahan dari saluran napas bawah, umumnya dari arteri bronkialis (tekanan sistemik) yang rapuh akibat TB aktif/bekas TB (penyebab tersering di Indonesia), bronkiektasis, aspergiloma, kanker paru, abses paru, atau gangguan koagulasi. Pasien meninggal karena ASFIKSIA (darah memenuhi saluran napas), bukan karena kehilangan darah.",
+"px": [
+"Batuk darah segar banyak/berbusa, bisa disertai sesak, desaturasi",
+"Bedakan dari hematemesis (muntah, darah gelap, ampas, pH asam) dan perdarahan hidung/mulut",
+"Riwayat TB, bronkiektasis, merokok/BB turun (kanker), antikoagulan",
+"Cari sisi sumber: ronki/suara napas lokal, keluhan rasa 'mengalir' di satu sisi"
+],
+"pj": "SpO2, AGD, darah lengkap, golongan darah & crossmatch, PT/aPTT/INR, ureum-kreatinin. Foto toraks (sisi & penyebab). CT angiografi toraks bila stabil (sumber & peta arteri bronkialis). Sputum BTA/TCM TB.",
+"pp": [
+"Jalan napas PRIORITAS: suction, O2 target SpO2 ≥94%",
+"Posisi miring dengan sisi paru yang berdarah DI BAWAH (bila sisi diketahui) agar darah tidak masuk paru sehat",
+"Gagal napas/darah terus memenuhi jalan napas: intubasi (pakai ETT besar agar bisa bronkoskopi); intubasi selektif ke paru yang sehat atau blokade bronkus sisi berdarah (MSD)",
+"2 akses IV besar, cairan/transfusi sesuai hemodinamik (lihat tab Obat: Transfusi PRC)",
+"Koreksi koagulopati: FFP, trombosit, faktor spesifik; uremia: desmopresin (MSD)",
+"Hentikan antikoagulan/antiplatelet; pasien warfarin: vitamin K (lihat tab Obat)",
+"Asam traneksamat (MSD menyebut IV atau inhalasi): inhalasi 500 mg nebul 3x/hari terbukti pada hemoptisis NON-masif (Wand 2018); dosis IV untuk hemoptisis belum dicocokkan",
+"Konsul Sp.P: bronkoskopi (rigid lebih baik untuk masif)",
+"Embolisasi arteri bronkialis = terapi pilihan untuk menghentikan perdarahan masif (berhasil s/d 90%); bedah darurat = pilihan terakhir (MSD)",
+"Batuk: jangan ditekan total, tetapi hindari batuk keras; tirah baring, tenangkan pasien"
+],
+"rj": "Konsul Sp.P segera (Sp.BTKV & radiologi intervensi untuk embolisasi); rujuk ke RS dengan bronkoskopi/embolisasi bila tidak tersedia setelah jalan napas aman.",
+"ref": "MSD Manual Professional Hemoptysis (Nov 2025); Wand O dkk. Inhaled Tranexamic Acid for Hemoptysis Treatment, Chest 2018 (RCT, n=47, non-masif)",
+"gd": 1
+},
+{
+"n": "Pneumonitis & pneumonia aspirasi",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Pneumonitis kimia: aspirasi isi lambung (asam) → peradangan non-infeksi dalam menit–jam; bisa sembuh dalam beberapa hari atau berlanjut ke ARDS. Pneumonia aspirasi: infeksi bakteri dari isi orofaring/saluran cerna atas yang teraspirasi, berkembang dalam jam–hari. Risiko: penurunan kesadaran (stroke, kejang, intoksikasi, alkohol, anestesi), gangguan menelan, muntah, NGT, gigi buruk.",
+"px": [
+"Aspirasi tersaksikan/diduga (muntah lalu sesak, tersedak saat makan)",
+"Sesak, takipnea, ronki, desaturasi; demam (lebih ke pneumonia)",
+"Sering di lobus bawah kanan / segmen posterior bila aspirasi saat berbaring"
+],
+"pj": "SpO2/AGD, darah lengkap, CRP, foto toraks (keduanya tidak bisa dibedakan di foto; CT lebih sensitif untuk pneumonia/abses). Kultur sputum bila mungkin. Evaluasi menelan setelah stabil.",
+"pp": [
+"ABC; suction orofaring; posisi kepala dinaikkan 30–45° atau miring",
+"O2 sesuai SpO2; ventilasi mekanik bila gagal napas (lihat kartu Gagal napas akut & ARDS)",
+"Pneumonitis kimia murni: antibiotik rutin TIDAK terbukti bermanfaat; observasi ketat",
+"Antibiotik dini boleh, hentikan bila membaik cepat (48 jam) (MSD)",
+"Pneumonia aspirasi komunitas: ampisilin-sulbaktam 1,5–3 g IV tiap 6 jam (maks sulbaktam 4 g/hari) ATAU amoksisilin-klavulanat oral 875/125 mg tiap 12 jam (lihat tab Obat)",
+"Alergi penisilin: klindamisin 600–900 mg IV tiap 8 jam atau moksifloksasin (MSD)",
+"Didapat di RS: meropenem 1 g IV tiap 8 jam (dosis label infeksi berat) ± cakupan MRSA (vankomisin 15 mg/kg IV tiap 12 jam) bila ada faktor risiko",
+"Lama antibiotik 5–7 hari; lebih lama bila abses/empiema (MSD)",
+"Kortikosteroid TIDAK dianjurkan rutin",
+"Puasakan sampai evaluasi menelan; cegah ulang: posisi, NGT bila perlu, perawatan mulut",
+"Fornas 2026: meropenem & vankomisin = antibiotik cadangan (reserved), perlu persetujuan KFT/KPRA/pimpinan RS; vankomisin untuk MRSA/MRSE terbukti kultur, meropenem untuk kuman ESBL",
+"Fornas 2026: ampisilin-sulbaktam inj 750 mg & 1500 mg ADA; klindamisin injeksi TIDAK ada (kapsul ada)"
+],
+"rj": "Konsul Sp.P (atau Sp.PD); ICU bila gagal napas/ARDS; rehabilitasi medik/THT untuk evaluasi menelan.",
+"ref": "MSD Manual Professional Chemical Pneumonitis and Aspiration Pneumonia (Sep 2026); label FDA ampisilin-sulbaktam (Jan 2027), Augmentin (Sep 2016), Merrem (Des 2024); klindamisin IV = IDSA (tab Obat)",
+"gd": 0
 }
 ]);

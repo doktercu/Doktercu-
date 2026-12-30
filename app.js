@@ -361,7 +361,7 @@ function obKeys() {
   if (OB_KEY) return OB_KEY;
   OB_KEY = [];
   OBAT.forEach(o => {
-    const GEN = /^(anti|serum|imunoglobulin|asam|natrium|kalium|kalsium|vitamin|magnesium|karbon|transfusi|insulin|budesonid|epinefrin nebul|bisakodil)$/;
+    const GEN = /^(anti|serum|imunoglobulin|asam|natrium|kalium|kalsium|vitamin|magnesium|karbon|transfusi|insulin|budesonid|epinefrin nebul|bisakodil|nacl)$/;
     const base = o.n.replace(/\(.*?\)/g, ' ').split(/\s*\/\s*/).map(x => {const w = norm(x.trim()).split(/\s+/); return GEN.test(w[0]) ? w.slice(0, 2).join(' ') : w[0]}).filter(x => x.length > 3);
     base.forEach(k => OB_KEY.push([k, o.n]));
   });
@@ -372,7 +372,7 @@ function obatDiKartu(p) {
   const L = (window.LANGKAH || {})[p.n], items = L && L.tl ? L.tl.flatMap(t => t.l) : (p.pp || []);
   const txt = norm(items.join(' \n '));
   const pos = {};
-  obKeys().forEach(([k, n]) => {const m = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).exec(txt); if (m && !(n in pos && pos[n] <= m.index)) pos[n] = m.index});
+  obKeys().forEach(([k, n]) => {const m = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z])').exec(txt); if (m && !(n in pos && pos[n] <= m.index)) pos[n] = m.index});
   const KONT = {'Epinefrin nebul (croup)': /croup|laringotrakeo/i, 'Magnesium sulfat (asma)': /asma|ppok|bronk/i, 'Magnesium sulfat (preeklampsia/eklampsia)': /eklamp|hamil|persalinan|preterm|neuroprotek|hellp/i};
   const O = Object.keys(pos).filter(n => !KONT[n] || KONT[n].test(p.n)).sort((a, b) => pos[a] - pos[b]).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
   if (!O.length) return '';

@@ -1191,5 +1191,49 @@ window.VER_ISI = {
 "Trombosis vena dalam (DVT)": [
 "pato+px+pj (Wells, D-dimer, USG kompresi)",
 "MSD Manual Professional: Deep Venous Thrombosis (Jan 2026)"
+],
+"Iskemia tungkai akut (oklusi arteri akut)": [
+"pato+px+pj (6 P, sumber emboli, angiografi)",
+"MSD Acute Peripheral Arterial Occlusion (Jul 2025)"
+],
+"Endokarditis infektif": [
+"pato+px+pj (Duke 2023, kultur 2–3 set 8–10 mL, TTE→TEE)",
+"MSD Infective Endocarditis (Jul 2024/Mei 2025)"
+],
+"Infeksi jaringan lunak nekrotikans (fasiitis nekrotikans, gangren Fournier)": [
+"pato+px+pj (nyeri tidak sebanding, bula, krepitasi; eksplorasi = baku emas; LRINEC tidak andal)",
+"MSD Necrotizing Skin and Soft-Tissue Infections (Mei 2026)"
+],
+"Ensefalopati hepatik (sirosis dekompensata)": [
+"pato+px+pj (derajat, pencetus, amonia tidak wajib)",
+"MSD Portosystemic Encephalopathy (Agu 2025)"
+],
+"Kolangitis akut": [
+"pato+px+pj (Charcot ±90% spesifik, Reynolds, CBD >6/>10 mm)",
+"MSD Choledocholithiasis and Cholangitis (Okt 2025)"
+],
+"Abses hati (piogenik & amuba)": [
+"pato+px+pj (amuba vs piogenik, serologi ±95%, USG/CT)",
+"MSD Amebiasis (Mei 2024); J Visc Surg 2015"
+],
+"Iskemia mesenterika akut": [
+"pato+px+pj (penyebab %, nyeri tidak sebanding, CTA)",
+"MSD Acute Mesenteric Ischemia (Jul 2024)"
+],
+"Sindrom kompartemen akut": [
+"pato+px+pj (nyeri regang pasif, tekanan >30/delta 30, normal ≤8)",
+"MSD Compartment Syndrome (Mar 2025)"
+],
+"Rabdomiolisis": [
+"pato+px+pj (CK >5×, risiko AKI 15–55%, dipstik darah tanpa eritrosit)",
+"MSD Rhabdomyolysis (Feb 2026)"
+],
+"Hemoptisis masif": [
+"pato+px+pj (sumber arteri bronkialis, foto toraks/CTA)",
+"MSD Hemoptysis (Nov 2025)"
+],
+"Pneumonitis & pneumonia aspirasi": [
+"pato+px+pj (beda pneumonitis vs pneumonia, CT lebih sensitif)",
+"MSD Chemical Pneumonitis and Aspiration Pneumonia (Sep 2026)"
 ]
 };

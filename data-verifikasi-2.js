@@ -855,5 +855,49 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Trombosis vena dalam (DVT)": [
 "rivaroksaban 15 mg 2x 21 hari → 20 mg; apiksaban 10 mg 2x 7 hari → 5 mg 2x; enoksaparin; lama terapi; indikasi trombolisis/filter",
 "Label FDA Xarelto (Mar 2026), Eliquis (Apr 2025); MSD DVT & Medications for DVT (2026)"
+],
+"Iskemia tungkai akut (oklusi arteri akut)": [
+"heparin bolus 5000 IU/70–100 IU/kg + infus sesuai aPTT; pilihan revaskularisasi; kategori Rutherford = sekunder",
+"ESC 2024 via UIC DIG (Des 2024); MSD (Jul 2025)"
+],
+"Endokarditis infektif": [
+"empiris vankomisin + seftriakson; regimen definitif per kuman & lama terapi; indikasi bedah",
+"MSD Infective Endocarditis, tabel antibiotik (Mei 2025)"
+],
+"Infeksi jaringan lunak nekrotikans (fasiitis nekrotikans, gangren Fournier)": [
+"debridemen segera & ulang 1–2 hari; kombinasi antibiotik + klindamisin; dosis dari label FDA & panduan SSTI (sekunder)",
+"MSD (Mei 2026); label FDA vankomisin & Merrem; Nebraska Medicine SSTI 2014 (adaptasi IDSA)"
+],
+"Ensefalopati hepatik (sirosis dekompensata)": [
+"laktulosa titrasi 2–3 BAB lunak, rifaksimin, tanpa restriksi protein; dosis laktulosa BNF; enema & dosis awal = sekunder",
+"MSD (Agu 2025); BNF"
+],
+"Kolangitis akut": [
+"antibiotik pilihan MSD + ERCP secepatnya; dosis dari label FDA",
+"MSD (Okt 2025); label FDA Merrem, siprofloksasin, seftriakson"
+],
+"Abses hati (piogenik & amuba)": [
+"metronidazol 7–10 hari lalu luminal; indikasi aspirasi amuba; piogenik antibiotik + drainase; regimen empiris piogenik = sekunder",
+"MSD Amebiasis (Mei 2024); label FDA metronidazol; J Visc Surg 2015"
+],
+"Iskemia mesenterika akut": [
+"cairan, antibiotik spektrum luas, peritoneal → OK, papaverin NOMI, antikoagulasi trombosis vena; dosis heparin dari tab Obat; regimen antibiotik = sekunder",
+"MSD (Jul 2024); label FDA heparin"
+],
+"Sindrom kompartemen akut": [
+"buka gips, koreksi hipotensi, analgesia/O2, pantau K, fasiotomi segera",
+"MSD Compartment Syndrome (Mar 2025)"
+],
+"Rabdomiolisis": [
+"regimen cairan 1 L/jam ×2 lalu 500 mL/jam, target urin 200–300, sikap bikarbonat/manitol, hiperkalemia, indikasi dialisis",
+"StatPearls NBK448168 (2026); MSD (Feb 2026)"
+],
+"Hemoptisis masif": [
+"posisi sisi berdarah di bawah, intubasi selektif, koreksi koagulopati, TXA, bronkoskopi rigid, embolisasi; dosis TXA inhalasi",
+"MSD Hemoptysis (Nov 2025); Chest 2018 (Wand)"
+],
+"Pneumonitis & pneumonia aspirasi": [
+"pneumonitis tanpa antibiotik rutin; BL/BLI komunitas; karbapenem RS; 5–7 hari; tanpa steroid; dosis label FDA",
+"MSD (Sep 2026); label FDA ampisilin-sulbaktam, Augmentin, Merrem"
 ]
 });
