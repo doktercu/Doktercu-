@@ -363,10 +363,10 @@ function secTransfusi(P) {
   if (C.ok(pl) && pl <= 1500) tr += `<br>Trombosit pasien <b>${f0(pl)}×10³/µL</b>: ${pl < 10 ? 'di bawah ambang profilaksis 10.' : pl < 20 ? 'di bawah 20: transfusi sebelum pungsi lumbal; profilaksis hanya bila ada faktor risiko perdarahan.' : pl < 50 ? 'di bawah 50: transfusi bila perdarahan aktif atau sebelum bedah mayor.' : pl < 100 ? 'transfusi hanya untuk perdarahan berat/intrakranial atau bedah risiko tinggi.' : 'di atas 100: umumnya tidak perlu transfusi.'}`;
   h += info(tr) + V(1, 'AABB25', 'RCHBP');
   h += `<div class="fh">FFP & kriopresipitat</div>`;
-  h += out(`<b>FFP</b>: ${P.anak ? `10–20 mL/kg (RCH) / 15–20 mL/kg (BSH) = <b>${f0(10 * w)}–${f0(20 * w)} mL</b>` : `dosis dewasa belum terverifikasi, tidak ditampilkan`}, laju 10–20 mL/kg/jam.<br>
+  h += out(`<b>FFP</b>: ${P.anak ? `10–20 mL/kg (RCH) / 15–20 mL/kg (BSH) = <b>${f0(10 * w)}–${f0(20 * w)} mL</b>` : `10–15 mL/kg (Lifeblood) = <b>${f0(10 * w)}–${f0(15 * w)} mL</b>`}, laju 10–20 mL/kg/jam.<br>
      Indikasi: koagulopati bermakna DENGAN perdarahan, DIC dengan perdarahan, transfusi masif, reversal warfarin perdarahan mengancam nyawa (bersama vitamin K + konsentrat kompleks protrombin). Bukan untuk PT/APTT sedikit memanjang tanpa perdarahan.<br>
-     <b>Kriopresipitat</b>: ${P.anak ? `5–10 mL/kg = <b>${f0(5 * w)}–${f0(10 * w)} mL</b>` : `dosis dewasa belum terverifikasi, tidak ditampilkan`}, laju 10–20 mL/kg/jam. Indikasi: perdarahan dengan fibrinogen &lt;1,5 g/L; DIC/sebelum tindakan dengan fibrinogen &lt;1,0 g/L.`)
-    + V(1, 'RCHBP', 'BSHB') + (P.anak ? '' : V(0, 'Dosis FFP & kriopresipitat dewasa disembunyikan sampai dicocokkan (keputusan dokter 30 Des 2026)'));
+     <b>Kriopresipitat</b>: ${P.anak ? `5–10 mL/kg = <b>${f0(5 * w)}–${f0(10 * w)} mL</b>` : `fibrinogen 3–4 g (Vic Health 2026); ±250 mg fibrinogen per unit (MSD) → ±12–16 unit (cek kandungan kantong lokal)`}, laju 10–20 mL/kg/jam. Indikasi: perdarahan dengan fibrinogen &lt;1,5 g/L; DIC/sebelum tindakan dengan fibrinogen &lt;1,0 g/L.`)
+    + V(1, 'RCHBP', 'BSHB') + (P.anak ? '' : V(1, 'Lifeblood (FFP dewasa)', 'Vic Health 2026 (kriopresipitat)', 'MSD (isi fibrinogen/unit)'));
   h += info('Semua produk darah selesai ≤4 jam sejak keluar bank darah. Pantau tanda vital sebelum, 15 menit pertama, dan akhir transfusi; hentikan bila reaksi (demam, sesak, urtikaria, hipotensi).') + V(1, 'RCHBP');
   return h;
 }
@@ -531,7 +531,7 @@ function secElektrolit(P) {
   }
   if (pil === 'ca') {
     if (P.anak) {
-      h += out(`Hipokalsemia bergejala/toksisitas Mg (anak): kalsium glukonas 10% IV pelan 5–10 menit dengan monitor EKG, vena besar; jangan dicampur bikarbonat. <b>Dosis hipokalsemia anak belum terverifikasi, tidak ditampilkan</b> (keputusan dokter 30 Des 2026); lihat tab Obat. Hiperkalemia (RCH): 0,68 mL/kg maks 30 mL = <b>${f(Math.min(0.68 * w, 30), 1)} mL</b>.`) + V(1, 'RCH (hiperkalemia)');
+      h += out(`Hipokalsemia bergejala/toksisitas Mg (anak): kalsium glukonas 10% IV pelan 5–10 menit dengan monitor EKG, vena besar; jangan dicampur bikarbonat. Hipokalsemia (RCH Jul 2026): 0,07–0,14 mmol/kg (maks 4,4 mmol) dalam 10–60 menit, ulang tiap 4–6 jam bila perlu = Ca glukonas 10% (0,22 mmol/mL) <b>${f(Math.min(0.32 * w, 20), 1)}–${f(Math.min(0.64 * w, 20), 1)} mL</b> (maks 20 mL; konversi mL dihitung dari kadar 0,22 mmol/mL). Hiperkalemia (RCH): 0,68 mL/kg maks 30 mL = <b>${f(Math.min(0.68 * w, 30), 1)} mL</b>.`) + V(1, 'RCH Hypocalcaemia (Jul 2026)', 'RCH (hiperkalemia)');
     } else {
       h += out(`Hipokalsemia akut bergejala (Ca terkoreksi biasanya &lt;1,9 mmol/L ≈ 7,6 mg/dL):<br>
         1. Bolus kalsium glukonas 10% <b>10–20 mL dalam 50–100 mL D5</b> IV dalam 10 menit, dengan monitor EKG. Ulang sampai gejala hilang.<br>

@@ -5218,7 +5218,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Hentikan sedatif, opioid, diuretik sementara",
 "Laktulosa oral/NGT: 30–45 mL 3–4x/hari, titrasi sampai BAB lunak 2–3x/hari (lihat tab Obat: Laktulosa)",
 "Laktulosa awal boleh lebih sering (mis. tiap 1–2 jam) sampai BAB keluar, lalu turunkan ke dosis rumatan (praktik umum; belum dicocokkan)",
-"Tidak bisa oral & tidak ada NGT: enema laktulosa (dosis belum terverifikasi, tidak ditampilkan)",
+"Tidak bisa oral & tidak ada NGT: enema laktulosa 300 mL + 700 mL air/NaCl 0,9%, ditahan 30–60 menit, boleh ulang tiap 4–6 jam (label FDA laktulosa)",
 "Rifaksimin = tambahan pilihan MSD, tetapi tidak ditemukan di Fornas 2026; alternatif lama metronidazol/neomisin (efek samping, bukan pilihan utama)",
 "Jangan batasi protein; berikan nutrisi cukup (MSD)",
 "Curiga PBS: seftriakson/sefotaksim IV sesuai kartu Peritonitis/konsul Sp.PD-KGEH"
@@ -5824,7 +5824,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Laju jantung tetap <60 setelah 30 detik ventilasi efektif: intubasi/LMA, O2 100%, kompresi dada 3:1 (90 kompresi + 30 napas per menit), teknik 2 ibu jari, kedalaman ⅓ diameter AP dada",
 "Masih <60 setelah ventilasi & kompresi optimal: epinefrin IV/IO (vena umbilikal) 0,01–0,03 mg/kg (= 0,1–0,3 mL/kg sediaan 0,1 mg/mL), bilas NaCl 3 mL; ulang tiap 3–5 menit (AHA 2025; lihat tab Obat: Epinefrin)",
 "Selama akses IV belum ada: epinefrin lewat ETT 0,05–0,1 mg/kg (AHA 2025)",
-"Curiga kehilangan darah & tidak respons epinefrin: ekspansi volume NaCl 0,9% (AHA 2025: diindikasikan bila tidak respons epinefrin & curiga kehilangan darah; dosis belum terverifikasi, tidak ditampilkan)",
+"Curiga kehilangan darah & tidak respons epinefrin: ekspansi volume NaCl 0,9% atau darah 10 mL/kg dalam 5–10 menit (AHA 2020 via AAFP 2021; AHA 2025: diindikasikan bila tidak respons epinefrin & curiga kehilangan darah)",
 "Setelah ROSC: jaga suhu, cek gula darah (lihat tab Obat: Dekstrosa neonatus), pantau napas & kejang, rawat NICU/perinatologi",
 "Tidak ada laju jantung setelah semua langkah selama 20 menit: diskusikan penghentian dengan tim dan keluarga (AHA 2025)"
 ],

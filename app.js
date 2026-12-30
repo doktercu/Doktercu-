@@ -90,7 +90,7 @@ function verHTML(o) {
 }
 const DWV = (window.DW || {});
 /* dosis dewasa di field dw yang sudah bersumber label FDA/MSD (28zzp), belum masuk window.DW */
-const DW_SRC = ['Vankomisin', 'Meropenem', 'Sefazolin', 'Sefaleksin', 'Norepinefrin', 'Dobutamin', 'Vasopresin', 'Tiamin (vitamin B1)', 'Diltiazem'];
+const DW_SRC = ['Vankomisin', 'Meropenem', 'Sefazolin', 'Sefaleksin', 'Norepinefrin', 'Dobutamin', 'Vasopresin', 'Tiamin (vitamin B1)', 'Diltiazem', 'Dihidroartemisinin-piperakuin (DHP)', 'Laktulosa'];
 function dwText(o) {const v = DWV[o.n]; return (v && v.d) || o.dw || ''}
 function dwHTML(o) {
   const t = dwText(o); if (!t) return '';
