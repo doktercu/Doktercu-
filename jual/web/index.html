@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Doktercu Jaga IGD</title>
+<meta name="theme-color" content="#0b3a53">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Doktercu IGD">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8fa,#0d1418);--card:light-dark(#fff,#16222a);--ink:light-dark(#10222d,#e8f0f4);--mut:light-dark(#5b6b75,#9fb1bb);--line:light-dark(#dde5ea,#26363f);--navy:#0b3a53;--teal:#13a589;--red:#c8164c;--org:#f4a34b;--blue:#3d7be0;--hi:light-dark(#e6f6f2,#123a33);--warn:light-dark(#fff4e5,#3a2a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+header{background:var(--navy);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 12px;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #0004}
+.brand{display:flex;align-items:center;gap:10px;max-width:900px;margin:auto}
+.brand img{width:40px;height:40px;border-radius:10px;background:#fff;flex:none}
+.brand h1{font-size:19px;line-height:1.1;margin:0;font-weight:800}
+.brand small{display:block;font-size:12.5px;opacity:.85}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px;max-width:900px;margin:10px auto 0}
+.bar label{font-size:12.5px;opacity:.9;display:block}
+.bar input,.bar select{width:100%;font-size:17px;font-weight:700;padding:8px 10px;border-radius:10px;border:0;background:#fff;color:#10222d;height:44px}
+#ageInfo{grid-column:1/-1;font-size:12.5px;opacity:.9;min-height:0}
+#ageInfo:empty{display:none}
+main{max-width:900px;margin:auto;padding:12px 14px}
+.search{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:8px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 13px;font:600 14px inherit;cursor:pointer;min-height:40px}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px}
+.card h3{margin:0;font-size:17px;line-height:1.25}
+.cat{font-size:12px;color:var(--mut)}
+.reg{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.reg .ind{font-size:13px;font-weight:700;color:var(--mut)}
+.res{font-size:21px;font-weight:800;color:var(--teal);line-height:1.2;margin:2px 0}
+.res small{font-size:14px;color:var(--ink);font-weight:600}
+.freq{font-weight:700;color:var(--ink);font-size:15px}
+.sed{font-size:14px;margin-top:3px}
+.sed span{display:inline-block;background:var(--hi);border-radius:8px;padding:2px 8px;margin:2px 4px 2px 0}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle;color:#fff}
+.t-ok{background:#1f7a4d}.t-uv{background:#f4a34b;color:#1b1111}.ver{font-size:12.5px;margin-top:6px;padding:6px 8px;border-radius:8px;background:#fff4e6;border-left:3px solid #f4a34b}.ver.ok{background:#e8f6ef;border-left-color:#1f7a4d}.reg.uv{border-left:3px solid #f4a34b;padding-left:6px}
+.t-max{background:var(--org);color:#1b1111}.t-fn{background:var(--teal)}.t-nf{background:#8a96a0}.t-4A{background:var(--teal)}.t-3B{background:var(--red)}.t-3A{background:var(--org);color:#1b1111}.t-2{background:var(--blue)}
+.meta{font-size:13.5px;color:var(--mut)}
+.note{font-size:14px;margin-top:8px;border-left:3px solid var(--org);padding-left:8px}
+.fn{font-size:13px;margin-top:8px;background:var(--warn);border-radius:8px;padding:6px 9px}
+.src{font-size:12px;color:var(--mut);margin-top:6px}
+.empty{color:var(--mut);text-align:center;padding:24px 10px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:8px}
+.f label{font-size:13px;color:var(--mut);display:block}
+.f input,.f select,.sc select{width:100%;font-size:16px;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.out{margin-top:10px;background:var(--hi);border-radius:10px;padding:10px 12px;font-size:15px}
+.out b{color:var(--teal);font-size:19px}
+.big{font-size:34px;font-weight:800;color:var(--teal);line-height:1.1}
+.sc{display:grid;gap:4px;margin-top:8px}
+.sc label{display:flex;gap:10px;align-items:flex-start;font-size:15px;padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.sc input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--teal)}
+.pts{margin-left:auto;color:var(--mut);font-size:13px;flex:none}
+details.card>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1;flex:none}
+details[open].card>summary::after{content:"–"}
+.sec{margin-top:10px}
+.sec h4{margin:0 0 3px;font-size:14px;color:var(--navy)}
+:root[data-theme=dark] .sec h4{color:#7fd3c2}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sec h4{color:#7fd3c2}}
+.sec ul,.sec ol{margin:0;padding-left:20px}.sec li{margin-bottom:4px}
+.sec p{margin:0}
+table.pt{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+table.pt th,table.pt td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.pr{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
+.pr input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--teal);margin-top:2px}
+.pr .pk{width:74px;font-size:16px;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.rx{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;white-space:pre-wrap;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px;margin-top:10px}
+.btn{border:0;background:var(--navy);color:#fff;font:600 15px inherit;border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+.disc{font-size:12.5px;color:var(--mut);margin:16px 2px}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+nav button{background:none;border:0;color:var(--mut);font:600 12px inherit;padding:8px 0 9px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;min-height:58px}
+nav button.on{color:var(--teal)}
+nav svg{width:24px;height:24px}
+.gh{font-size:16px;margin:16px 2px 8px;display:flex;align-items:baseline;gap:8px}.gh small{font-size:12.5px;color:var(--mut);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile{display:flex;align-items:center;gap:10px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 10px;min-height:64px;color:var(--ink);font:inherit;cursor:pointer;width:100%}
+.tile b{display:block;font-size:14.5px;line-height:1.2}.tile small{display:block;font-size:12px;color:var(--mut);line-height:1.3;margin-top:2px}
+.tile .ti{font-size:24px;width:38px;height:38px;border-radius:10px;background:var(--hi);display:grid;place-items:center;flex:none}
+.tile.gdt{background:linear-gradient(135deg,#c8164c,#8e0f37);color:#fff;border:0;margin-top:4px;padding:14px 12px}.tile.gdt small{color:#ffe3ea}.tile.gdt .ti{background:#ffffff26}.tile.gdt .chev{color:#fff}
+.list{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 12px;color:var(--ink);font:inherit;cursor:pointer;min-height:56px}
+.row:last-child{border-bottom:0}.row b{display:block;font-size:15px;line-height:1.25}.row small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.rn{flex:1}.chev{color:var(--mut);font-size:22px;flex:none;margin-left:auto}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}.dot.gd{background:#c8164c}.dot.rr{background:#f4a34b}.dot.tt{background:#13a589}
+.legend{display:flex;gap:12px;font-size:12px;color:var(--mut);margin:0 2px 8px}.legend span{display:flex;align-items:center;gap:4px}
+.back{background:none;border:0;color:var(--teal);font:700 15px inherit;padding:6px 0;cursor:pointer;min-height:40px}
+.dtop{display:flex;justify-content:space-between;align-items:center}
+.star{background:none;border:1px solid var(--line);border-radius:10px;font-size:20px;width:42px;height:42px;color:var(--mut);cursor:pointer;flex:none}.star.on{color:#e8a10c;border-color:#e8a10c}
+.dhead{border-left:5px solid var(--navy)}.dt{font-size:20px;line-height:1.25;margin:2px 0 6px}
+details.sx{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
+details.sx>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:800;font-size:15.5px;display:flex;justify-content:space-between;align-items:center;min-height:48px}
+details.sx>summary::-webkit-details-marker{display:none}details.sx>summary::after{content:"›";color:var(--mut);font-size:22px;transform:rotate(90deg);transition:.15s}details[open].sx>summary::after{transform:rotate(-90deg)}
+details.sx.pp{border-color:var(--teal)}details.sx.pp>summary{background:var(--hi)}
+.sxb{padding:2px 14px 12px}.fase{margin:6px 0 4px}.fh{font-weight:700;font-size:13px;color:var(--teal,#0f766e);text-transform:uppercase;letter-spacing:.3px;margin:10px 0 2px}.pjt{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0}.pjt td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}.pjt td:first-child{width:38%}.sxb ul,.sxb ol{margin:4px 0;padding-left:20px}.sxb li{margin-bottom:6px;line-height:1.45}.sxb p{margin:4px 0}.sxb ul.sub{margin:3px 0 2px;padding-left:16px;list-style:"– "}.sxb ul.sub li{margin-bottom:3px}.obk{border-top:1px solid var(--line);padding:6px 0}.obk:first-of-type{border-top:0}.obn small{color:var(--mut)}
+.dch{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.dsec{margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:6px}
+.dsec.dw{color:#6b3fa0;border-top:2px solid #6b3fa033;padding-top:8px}.bbn{background:var(--navy);color:#fff;border-radius:6px;padding:1px 6px;text-transform:none;letter-spacing:0}
+:root[data-theme=dark] .dsec{color:#7fd3c2}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dsec{color:#7fd3c2}:root:not([data-theme=light]) .dsec.dw{color:#c7a6ef}}
+:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+/* ---- layar akun (kunci) ---- */
+body.terkunci>header,body.terkunci>main,body.terkunci>nav{display:none}
+#kunci{display:none}
+body.terkunci #kunci{display:flex;min-height:100vh;align-items:flex-start;justify-content:center;padding:calc(30px + env(safe-area-inset-top)) 16px 30px;background:var(--navy)}
+.k-box{background:var(--card);color:var(--ink);border-radius:18px;padding:22px 18px;width:100%;max-width:400px;box-shadow:0 10px 30px #0005;text-align:center}
+.k-logo{width:64px;height:64px;border-radius:14px;background:#fff}
+.k-box h2{margin:8px 0 2px;font-size:21px}
+.k-sub{margin:0 0 14px;color:var(--mut);font-size:14px}
+.k-lay{text-align:left}
+.k-lay label{display:block;font-size:13.5px;color:var(--mut);margin-bottom:10px}
+.k-lay input{display:block;width:100%;margin-top:3px;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+.k-full{display:block;width:100%;text-align:center;text-decoration:none;margin-top:8px;font-size:16px;font-family:inherit}
+.k-sek{background:var(--teal)}.k-wa{background:#1f8f4e}
+.k-alt{font-size:13.5px;text-align:center;margin:12px 0 0;color:var(--mut)}
+.k-alt a{color:var(--teal);font-weight:600}
+.k-info{font-size:15px;margin:4px 0 10px}
+.k-bayar{background:var(--hi);border-radius:10px;padding:10px 12px;font-size:14.5px;white-space:pre-line}
+.k-pesan{min-height:1.2em;font-size:14px;color:var(--red);margin:10px 0 0;text-align:center}
+.k-pesan.ok{color:var(--teal)}
+.k-akunbar{font-size:12.5px;color:var(--mut);margin:4px 2px 16px}
+.k-akunbar a{color:var(--teal);font-weight:600}
+
+</style>
+</head>
+<body class="terkunci">
+<div id="kunci" role="dialog" aria-label="Masuk akun">
+  <div class="k-box">
+    <img src="icons/logo-96.png" alt="" class="k-logo">
+    <h2>Doktercu Jaga IGD</h2>
+    <p class="k-sub">Khusus pembeli. Masuk dengan akun Anda.</p>
+
+    <div id="k-muat" class="k-lay"><p class="k-info">Memeriksa akun…</p></div>
+
+    <form id="k-masuk" class="k-lay" hidden>
+      <label>Email<input name="email" type="email" autocomplete="username" required></label>
+      <label>Kata sandi<input name="pass" type="password" autocomplete="current-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Masuk</button>
+      <p class="k-alt"><a href="#" data-ke="k-daftar">Belum punya akun? Daftar</a> · <a href="#" data-ke="k-lupa">Lupa sandi</a></p>
+    </form>
+
+    <form id="k-daftar" class="k-lay" hidden>
+      <label>Nama (untuk konfirmasi pembayaran)<input name="nama" autocomplete="name" required maxlength="60"></label>
+      <label>Email<input name="email" type="email" autocomplete="username" required></label>
+      <label>Kata sandi (min. 8 karakter)<input name="pass" type="password" autocomplete="new-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Daftar</button>
+      <p class="k-alt"><a href="#" data-ke="k-masuk">Sudah punya akun? Masuk</a></p>
+    </form>
+
+    <form id="k-lupa" class="k-lay" hidden>
+      <label>Email akun<input name="email" type="email" autocomplete="username" required></label>
+      <button class="btn k-full" type="submit">Kirim tautan atur ulang sandi</button>
+      <p class="k-alt"><a href="#" data-ke="k-masuk">Kembali</a></p>
+    </form>
+
+    <form id="k-sandi" class="k-lay" hidden>
+      <label>Kata sandi baru (min. 8 karakter)<input name="pass" type="password" autocomplete="new-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Simpan sandi</button>
+    </form>
+
+    <div id="k-tunggu" class="k-lay" hidden>
+      <p class="k-info"><b>Akun belum aktif.</b> Selesaikan pembayaran, lalu akun diaktifkan admin.</p>
+      <div id="k-bayar" class="k-bayar"></div>
+      <a id="k-wa" class="btn k-full k-wa" target="_blank" rel="noopener" hidden>Konfirmasi lewat WhatsApp</a>
+      <button class="btn k-full k-sek" data-aksi="cek" type="button">Saya sudah diaktifkan, cek lagi</button>
+    </div>
+
+    <div id="k-penuh" class="k-lay" hidden>
+      <p class="k-info"><b>Batas HP untuk akun ini sudah tercapai.</b> Satu akun hanya bisa dipakai di <span id="k-maks">2</span> HP. Pindah HP? Hubungi admin untuk mengatur ulang daftar HP.</p>
+      <a class="btn k-full k-wa" data-wa target="_blank" rel="noopener" hidden>Hubungi admin</a>
+    </div>
+
+    <div id="k-offline" class="k-lay" hidden>
+      <p class="k-info"><b>Perlu internet sebentar.</b> Aplikasi perlu online untuk memeriksa akun (pertama kali, atau sudah lama tidak online). Setelah itu bisa dipakai offline lagi.</p>
+      <button class="btn k-full" data-aksi="cek" type="button">Coba lagi</button>
+    </div>
+
+    <div id="k-belum" class="k-lay" hidden>
+      <p class="k-info">Layanan akun belum disiapkan (config.js masih kosong).</p>
+    </div>
+
+    <p id="k-pesan" class="k-pesan" role="status"></p>
+    <p class="k-alt" id="k-akun" hidden><span id="k-email"></span> · <a href="#" data-aksi="keluar">Keluar</a></p>
+  </div>
+</div>
+
+<header>
+  <div class="brand">
+    <img src="icons/logo-96.png" alt="Logo Doktercu">
+    <div><h1>Doktercu Jaga IGD</h1><small>Dosis per BB · puyer · infus · penyakit gawat darurat</small></div>
+  </div>
+  <div class="bar">
+    <div><label for="bb">Berat badan (kg)</label><input id="bb" type="number" inputmode="decimal" min="0.3" max="250" step="0.1" placeholder="mis. 25"></div>
+    <div><label for="age">atau estimasi dari usia</label><select id="age"><option value="">pilih usia…</option></select></div>
+    <div id="ageInfo"></div>
+  </div>
+</header>
+
+<main>
+  <input id="q" class="search" type="search" placeholder="Ketik nama obat…" aria-label="Cari" autocomplete="off">
+  <div id="chips" class="chips"></div>
+  <div id="view"></div>
+  <p class="disc">Alat bantu klinis & belajar, bukan pengganti penilaian dokter. Dosis dari referensi yang tertulis di tiap kartu (BNFc, WHO, AHA 2025, GINA, IDAI, dll.); sediaan dicocokkan dengan Formularium Nasional 2026 (KMK HK.01.07/MENKES/1451/2026). Pengelompokan penyakit mengikuti Standar Kompetensi Dokter 2026 (Kepkonsil KKI HK.01.02/KKI/2183/2026). Selalu cocokkan dengan formularium RS dan kondisi pasien.</p>
+</main>
+
+<nav>
+  <button data-t="obat" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M12 8v8"/></svg>Obat</button>
+  <button data-t="puyer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16l-2 11H6z"/><path d="M9 9V5h6v4"/></svg>Puyer</button>
+  <button data-t="infus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3h8v8a4 4 0 0 1-8 0z"/><path d="M12 15v3M12 21v0"/></svg>Infus</button>
+  <button data-t="penyakit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>Penyakit</button>
+  <button data-t="alat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>Skor</button>
+  <button data-t="catatan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>Catatan</button>
+</nav>
+<script src="config.js"></script>
+<script src="supabase.js"></script>
+<script src="kunci.js"></script>
+</body>
+</html>

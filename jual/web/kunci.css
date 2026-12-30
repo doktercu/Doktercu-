@@ -1,0 +1,21 @@
+/* ---- layar akun (kunci) ---- */
+body.terkunci>header,body.terkunci>main,body.terkunci>nav{display:none}
+#kunci{display:none}
+body.terkunci #kunci{display:flex;min-height:100vh;align-items:flex-start;justify-content:center;padding:calc(30px + env(safe-area-inset-top)) 16px 30px;background:var(--navy)}
+.k-box{background:var(--card);color:var(--ink);border-radius:18px;padding:22px 18px;width:100%;max-width:400px;box-shadow:0 10px 30px #0005;text-align:center}
+.k-logo{width:64px;height:64px;border-radius:14px;background:#fff}
+.k-box h2{margin:8px 0 2px;font-size:21px}
+.k-sub{margin:0 0 14px;color:var(--mut);font-size:14px}
+.k-lay{text-align:left}
+.k-lay label{display:block;font-size:13.5px;color:var(--mut);margin-bottom:10px}
+.k-lay input{display:block;width:100%;margin-top:3px;font-size:16px;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+.k-full{display:block;width:100%;text-align:center;text-decoration:none;margin-top:8px;font-size:16px;font-family:inherit}
+.k-sek{background:var(--teal)}.k-wa{background:#1f8f4e}
+.k-alt{font-size:13.5px;text-align:center;margin:12px 0 0;color:var(--mut)}
+.k-alt a{color:var(--teal);font-weight:600}
+.k-info{font-size:15px;margin:4px 0 10px}
+.k-bayar{background:var(--hi);border-radius:10px;padding:10px 12px;font-size:14.5px;white-space:pre-line}
+.k-pesan{min-height:1.2em;font-size:14px;color:var(--red);margin:10px 0 0;text-align:center}
+.k-pesan.ok{color:var(--teal)}
+.k-akunbar{font-size:12.5px;color:var(--mut);margin:4px 2px 16px}
+.k-akunbar a{color:var(--teal);font-weight:600}

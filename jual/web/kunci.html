@@ -1,0 +1,59 @@
+<div id="kunci" role="dialog" aria-label="Masuk akun">
+  <div class="k-box">
+    <img src="icons/logo-96.png" alt="" class="k-logo">
+    <h2>Doktercu Jaga IGD</h2>
+    <p class="k-sub">Khusus pembeli. Masuk dengan akun Anda.</p>
+
+    <div id="k-muat" class="k-lay"><p class="k-info">Memeriksa akun…</p></div>
+
+    <form id="k-masuk" class="k-lay" hidden>
+      <label>Email<input name="email" type="email" autocomplete="username" required></label>
+      <label>Kata sandi<input name="pass" type="password" autocomplete="current-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Masuk</button>
+      <p class="k-alt"><a href="#" data-ke="k-daftar">Belum punya akun? Daftar</a> · <a href="#" data-ke="k-lupa">Lupa sandi</a></p>
+    </form>
+
+    <form id="k-daftar" class="k-lay" hidden>
+      <label>Nama (untuk konfirmasi pembayaran)<input name="nama" autocomplete="name" required maxlength="60"></label>
+      <label>Email<input name="email" type="email" autocomplete="username" required></label>
+      <label>Kata sandi (min. 8 karakter)<input name="pass" type="password" autocomplete="new-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Daftar</button>
+      <p class="k-alt"><a href="#" data-ke="k-masuk">Sudah punya akun? Masuk</a></p>
+    </form>
+
+    <form id="k-lupa" class="k-lay" hidden>
+      <label>Email akun<input name="email" type="email" autocomplete="username" required></label>
+      <button class="btn k-full" type="submit">Kirim tautan atur ulang sandi</button>
+      <p class="k-alt"><a href="#" data-ke="k-masuk">Kembali</a></p>
+    </form>
+
+    <form id="k-sandi" class="k-lay" hidden>
+      <label>Kata sandi baru (min. 8 karakter)<input name="pass" type="password" autocomplete="new-password" required minlength="8"></label>
+      <button class="btn k-full" type="submit">Simpan sandi</button>
+    </form>
+
+    <div id="k-tunggu" class="k-lay" hidden>
+      <p class="k-info"><b>Akun belum aktif.</b> Selesaikan pembayaran, lalu akun diaktifkan admin.</p>
+      <div id="k-bayar" class="k-bayar"></div>
+      <a id="k-wa" class="btn k-full k-wa" target="_blank" rel="noopener" hidden>Konfirmasi lewat WhatsApp</a>
+      <button class="btn k-full k-sek" data-aksi="cek" type="button">Saya sudah diaktifkan, cek lagi</button>
+    </div>
+
+    <div id="k-penuh" class="k-lay" hidden>
+      <p class="k-info"><b>Batas HP untuk akun ini sudah tercapai.</b> Satu akun hanya bisa dipakai di <span id="k-maks">2</span> HP. Pindah HP? Hubungi admin untuk mengatur ulang daftar HP.</p>
+      <a class="btn k-full k-wa" data-wa target="_blank" rel="noopener" hidden>Hubungi admin</a>
+    </div>
+
+    <div id="k-offline" class="k-lay" hidden>
+      <p class="k-info"><b>Perlu internet sebentar.</b> Aplikasi perlu online untuk memeriksa akun (pertama kali, atau sudah lama tidak online). Setelah itu bisa dipakai offline lagi.</p>
+      <button class="btn k-full" data-aksi="cek" type="button">Coba lagi</button>
+    </div>
+
+    <div id="k-belum" class="k-lay" hidden>
+      <p class="k-info">Layanan akun belum disiapkan (config.js masih kosong).</p>
+    </div>
+
+    <p id="k-pesan" class="k-pesan" role="status"></p>
+    <p class="k-alt" id="k-akun" hidden><span id="k-email"></span> · <a href="#" data-aksi="keluar">Keluar</a></p>
+  </div>
+</div>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Admin pembeli · Doktercu Jaga IGD</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8fa,#0d1418);--card:light-dark(#fff,#16222a);--ink:light-dark(#10222d,#e8f0f4);--mut:light-dark(#5b6b75,#9fb1bb);--line:light-dark(#dde5ea,#26363f);--navy:#0b3a53;--teal:#13a589;--red:#c8164c;--org:#f4a34b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 14px 12px;display:flex;align-items:center;gap:10px}
+header h1{font-size:18px;margin:0;flex:1}header a{color:#fff;font-size:14px}
+main{max-width:760px;margin:auto;padding:12px 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+input,select{font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;min-height:44px}
+label{display:block;font-size:13.5px;color:var(--mut);margin-bottom:8px}
+.btn{border:0;background:var(--navy);color:#fff;font:600 14.5px inherit;border-radius:10px;padding:9px 13px;min-height:42px;cursor:pointer}
+.btn.hijau{background:var(--teal)}.btn.merah{background:var(--red)}.btn.abu{background:#6b7a84}
+.chips{display:flex;gap:6px;margin:4px 0 10px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 12px;font:600 14px inherit;cursor:pointer}.chip.on{background:var(--navy);color:#fff}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.st{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;color:#fff;flex:none}.st.on{background:#1f7a4d}.st.off{background:var(--org);color:#1b1111}
+.meta{font-size:13px;color:var(--mut);margin-top:2px}
+.aksi{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#pesan{min-height:1.2em;color:var(--red);font-size:14px}
+.ring{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.ring div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}.ring b{display:block;font-size:22px}
+</style>
+</head>
+<body>
+<header><h1>Admin pembeli</h1><a href="./">Aplikasi</a></header>
+<main>
+  <form id="masuk" class="card" hidden>
+    <label>Email admin<input name="email" type="email" autocomplete="username" required></label>
+    <label>Kata sandi<input name="pass" type="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Masuk</button>
+  </form>
+  <div id="panel" hidden>
+    <div class="ring"><div><b id="n-tunggu">0</b>menunggu</div><div><b id="n-aktif">0</b>aktif</div><div><b id="n-semua">0</b>semua akun</div></div>
+    <input id="cari" type="search" placeholder="Cari email / nama / catatan…">
+    <div class="chips"><button class="chip on" data-f="tunggu">Menunggu aktivasi</button><button class="chip" data-f="aktif">Aktif</button><button class="chip" data-f="semua">Semua</button></div>
+    <div id="daftar"></div>
+    <p class="meta">Masuk sebagai <span id="saya"></span> · <a href="#" id="keluar">Keluar</a></p>
+  </div>
+  <p id="pesan" role="status"></p>
+</main>
+<script src="config.js"></script>
+<script src="supabase.js"></script>
+<script>
+(() => {
+const K = window.DOKTERCU_KONF || {}, $ = id => document.getElementById(id);
+if (!K.url || !K.key) { $('pesan').textContent = 'config.js belum diisi.'; return; }
+// sesi admin dipisah dari sesi aplikasi supaya tidak memakai slot HP
+const sb = supabase.createClient(K.url, K.key, { auth: { storageKey: 'dc-admin-auth' } });
+let semua = [], filter = 'tunggu';
+const tgl = s => s ? new Date(s).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' }) : '–';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pesan = t => { $('pesan').textContent = t || ''; };
+
+async function muat() {
+  const { data, error } = await sb.rpc('admin_daftar');
+  if (error) { pesan(/bukan admin/.test(error.message) ? 'Akun ini bukan admin.' : error.message); return; }
+  semua = data; gambar();
+}
+function gambar() {
+  $('n-tunggu').textContent = semua.filter(x => !x.aktif).length;
+  $('n-aktif').textContent = semua.filter(x => x.aktif).length;
+  $('n-semua').textContent = semua.length;
+  const q = $('cari').value.toLowerCase();
+  const xs = semua.filter(x => (filter === 'semua' || (filter === 'aktif') === x.aktif) &&
+    (!q || [x.email, x.nama, x.catatan].join(' ').toLowerCase().includes(q)));
+  $('daftar').innerHTML = xs.length ? xs.map(x => `
+    <div class="card" data-u="${x.user_id}">
+      <div class="row"><div><b>${esc(x.nama) || '(tanpa nama)'}</b><div class="meta">${esc(x.email)}</div></div>
+        <span class="st ${x.aktif ? 'on' : 'off'}">${x.aktif ? 'AKTIF' : 'MENUNGGU'}</span></div>
+      <div class="meta">Daftar ${tgl(x.dibuat)}${x.aktif ? ' · aktif sejak ' + tgl(x.diaktifkan) : ''}</div>
+      <div class="meta">HP terpakai ${x.terpakai}/${x.maks_perangkat} · terakhir buka ${tgl(x.terakhir)}</div>
+      ${x.catatan ? `<div class="meta">Catatan: ${esc(x.catatan)}</div>` : ''}
+      <div class="aksi">
+        ${x.aktif ? '<button class="btn merah" data-a="off">Nonaktifkan</button>' : '<button class="btn hijau" data-a="on">Aktifkan</button>'}
+        <button class="btn abu" data-a="reset">Reset HP</button>
+        <button class="btn abu" data-a="maks">Batas HP</button>
+        <button class="btn abu" data-a="cat">Catatan</button>
+      </div>
+    </div>`).join('') : '<p class="meta">Tidak ada akun di daftar ini.</p>';
+}
+async function atur(u, arg) {
+  const { error } = await sb.rpc('admin_atur', Object.assign({ p_user: u }, arg));
+  if (error) return pesan(error.message);
+  pesan(''); muat();
+}
+$('daftar').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-a]'); if (!b) return;
+  const u = b.closest('[data-u]').dataset.u, x = semua.find(y => y.user_id === u), a = b.dataset.a;
+  if (a === 'on') {
+    const c = prompt('Aktifkan ' + x.email + '?\nCatatan pembayaran (opsional, mis. "BCA 30/12 Rp…"):', x.catatan || '');
+    if (c !== null) atur(u, { p_aktif: true, p_catatan: c || null });
+  } else if (a === 'off') {
+    if (confirm('Nonaktifkan ' + x.email + '? Isi aplikasi di HP-nya akan terhapus saat online berikutnya.')) atur(u, { p_aktif: false });
+  } else if (a === 'reset') {
+    if (confirm('Hapus semua HP terdaftar untuk ' + x.email + '? Pembeli bisa masuk lagi dari HP baru.')) atur(u, { p_reset_perangkat: true });
+  } else if (a === 'maks') {
+    const n = parseInt(prompt('Batas jumlah HP untuk ' + x.email + ' (1–10):', x.maks_perangkat), 10);
+    if (n >= 1 && n <= 10) atur(u, { p_maks: n });
+  } else if (a === 'cat') {
+    const c = prompt('Catatan untuk ' + x.email + ':', x.catatan || '');
+    if (c !== null) atur(u, { p_catatan: c });
+  }
+});
+document.querySelector('.chips').addEventListener('click', ev => {
+  const c = ev.target.closest('[data-f]'); if (!c) return;
+  filter = c.dataset.f;
+  document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c));
+  gambar();
+});
+$('cari').addEventListener('input', gambar);
+$('masuk').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const d = Object.fromEntries(new FormData(ev.target));
+  const { error } = await sb.auth.signInWithPassword({ email: d.email.trim(), password: d.pass });
+  if (error) return pesan(/Invalid login/.test(error.message) ? 'Email atau sandi salah.' : error.message);
+  mulai();
+});
+$('keluar').addEventListener('click', async ev => { ev.preventDefault(); await sb.auth.signOut(); location.reload(); });
+async function mulai() {
+  const { data } = await sb.auth.getSession();
+  $('masuk').hidden = !!data.session; $('panel').hidden = !data.session;
+  if (data.session) { $('saya').textContent = data.session.user.email; muat(); }
+}
+mulai();
+})();
+</script>
+</body>
+</html>

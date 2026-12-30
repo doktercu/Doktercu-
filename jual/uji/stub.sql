@@ -1,0 +1,10 @@
+create schema auth; create schema storage;
+grant usage on schema public, auth, storage to anon, authenticated;
+create table auth.users(id uuid primary key default gen_random_uuid(), email text, raw_user_meta_data jsonb default '{}');
+create function auth.jwt() returns jsonb language sql stable as $$ select coalesce(nullif(current_setting('request.jwt.claims', true),''),'{}')::jsonb $$;
+create function auth.uid() returns uuid language sql stable as $$ select nullif(auth.jwt()->>'sub','')::uuid $$;
+grant execute on function auth.jwt(), auth.uid() to anon, authenticated;
+create table storage.buckets(id text primary key, name text, public boolean);
+create table storage.objects(id serial primary key, bucket_id text, name text);
+alter table storage.objects enable row level security;
+grant select on storage.objects to authenticated;
