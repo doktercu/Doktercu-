@@ -19,10 +19,10 @@
     const sum = a => a.reduce((t, [id, , p]) => t + (v[id] ? p : 0), 0);
     const a = sum(ALV), p = sum(PAS), oa = document.getElementById('alvOut'), op = document.getElementById('pasOut');
     if (oa) {
-      const k = a < 4 ? ['Rendah', '#2e7d32', 'Apendisitis tidak mungkin. Tetap periksa ulang/observasi bila keluhan menetap; pikirkan diagnosis lain (kartu ini: diagnosis banding).']
+      const k = a < 4 ? ['Rendah', '#2e7d32', 'Apendisitis kecil kemungkinannya, tetapi BELUM tersingkir sepenuhnya. Periksa ulang bila nyeri menetap atau memburuk (kontrol 12–24 jam / observasi); pikirkan diagnosis lain.']
         : a <= 6 ? ['Sedang', '#f9a825', 'Mungkin apendisitis → pencitraan (USG; CT bila USG tidak jelas pada dewasa) atau observasi dengan pemeriksaan ulang.']
         : ['Tinggi', '#c62828', 'Curiga kuat → puasa, infus, analgetik, konsul Sp.B segera.'];
-      oa.innerHTML = `<div class="alv-res">Alvarado <b>${a}</b>/10 · ${pill(k[0], k[1])}<br><b>${esc(k[2])}</b></div><div class="meta" style="margin-top:6px">Pita asli Alvarado 1986: &lt;5 bukan apendisitis · 5–6 cocok (observasi) · 7–8 mungkin · 9–10 sangat mungkin. Skor rendah lebih berguna untuk <i>menyingkirkan</i> daripada memastikan; skor tinggi tidak menggantikan penilaian Sp.B. Hamil, lansia, dan imunokompromais sering atipikal.</div>`;
+      oa.innerHTML = `<div class="alv-res">Alvarado <b>${a}</b>/10 · ${pill(k[0], k[1])}<br><b>${esc(k[2])}</b></div><div class="meta" style="margin-top:6px">Pita asli Alvarado 1986: &lt;5 kecil kemungkinan (penulis asli: "non-appendicitis") · 5–6 cocok (observasi) · 7–8 mungkin · 9–10 sangat mungkin. Skor rendah lebih berguna untuk <i>menyingkirkan</i> daripada memastikan; skor tinggi tidak menggantikan penilaian Sp.B. Hamil, lansia, dan imunokompromais sering atipikal.</div>`;
     }
     if (op) {
       const k = p >= 8 ? ['Tinggi', '#c62828', 'Risiko tinggi → konsul Sp.B (anak) segera; USG untuk konfirmasi.'] : p >= 4 ? ['Tidak pasti', '#f9a825', 'Zona tengah → USG abdomen dan/atau observasi dengan pemeriksaan ulang berkala.'] : ['Lebih rendah', '#ef6c00', 'PAS <4 TIDAK cukup aman untuk memulangkan tanpa evaluasi lanjut (AAFP 2023). Edukasi tanda bahaya, kontrol ulang 12–24 jam, atau USG.'];
@@ -40,7 +40,7 @@
       <div class="src">Alvarado 1986; batas &lt;4 / 4–6 / ≥7: AAFP POC Guide Jun 2026 (batas berbeda antar studi).</div></div>
       <div class="card"><h3>👧 Anak: batas pemakaian Alvarado & PAS</h3>
       <div class="meta">Pada anak, kedua skor hanya <b>alat bantu</b>, bukan penentu operasi atau pulang. <span class="tag t-ok">✓ AAFP 2023</span></div>
-      <ul><li>Meta-analisis 11 studi anak: Alvarado <b>&lt;4</b> → peluang apendisitis ±1–2% (risiko rendah); <b>≥9</b> → ±81–90%.</li><li>PAS <b>≥8</b> = risiko tinggi (setara Alvarado). PAS <b>&lt;4</b> tidak cukup rendah untuk dianggap aman.</li><li>Skor di tengah (Alvarado 4–8 / PAS 4–7): USG abdomen (lini pertama pada anak, hindari radiasi CT) atau observasi + periksa ulang.</li><li>Jangan pakai skor untuk menunda konsul bila ada peritonitis difus, syok, atau curiga perforasi.</li></ul><div class="meta">Dua butir terakhir = penataan klinis, bukan kutipan AAFP.</div></div>
+      <ul><li>Meta-analisis 11 studi anak: Alvarado <b>&lt;4</b> → peluang apendisitis ±1–2% (risiko rendah, bukan nol: periksa ulang bila nyeri menetap/memburuk); <b>≥9</b> → ±81–90%.</li><li>PAS <b>≥8</b> = risiko tinggi (setara Alvarado). PAS <b>&lt;4</b> tidak cukup rendah untuk dianggap aman.</li><li>Skor di tengah (Alvarado 4–8 / PAS 4–7): USG abdomen (lini pertama pada anak, hindari radiasi CT) atau observasi + periksa ulang.</li><li>Jangan pakai skor untuk menunda konsul bila ada peritonitis difus, syok, atau curiga perforasi.</li></ul><div class="meta">Dua butir terakhir = penataan klinis, bukan kutipan AAFP.</div></div>
       <div class="card"><h3>Pediatric Appendicitis Score (PAS)</h3>
       <div class="alv-g">${box(PAS, v)}</div><div class="out" id="pasOut"></div>
       <div class="src">Samuel 2002; poin sesuai tabel studi PMC5006246 (2016) & AAFP 2023. Studi lain memakai PAS ≤3 rendah / ≥7 tinggi.</div></div>
@@ -51,7 +51,7 @@
   }
   (window.KARTU_EKSTRA = window.KARTU_EKSTRA || []).push({
     id: 'alvarado', slot: 'tatalaksana', urut: 5, ikon: '🩺', judul: 'Skor Alvarado / PAS', buka: false,
-    render: p => /^Apendisitis/.test(p.n) ? `<p>Alvarado (dewasa): &lt;4 tidak mungkin · 4–6 pencitraan/observasi · ≥7 konsul Sp.B dini. Anak: Alvarado &lt;4 risiko rendah; PAS ≥8 risiko tinggi, PAS &lt;4 belum aman.</p><a class="btn" href="#alvarado" style="display:inline-block;text-decoration:none">Hitung skor Alvarado / PAS →</a> <span class="tag t-ok">✓ AAFP 2023/2026</span>` : ''
+    render: p => /^Apendisitis/.test(p.n) ? `<p>Alvarado (dewasa): &lt;4 kecil kemungkinan (belum tersingkir, periksa ulang bila nyeri menetap/memburuk) · 4–6 pencitraan/observasi · ≥7 konsul Sp.B dini. Anak: Alvarado &lt;4 risiko rendah; PAS ≥8 risiko tinggi, PAS &lt;4 belum aman.</p><a class="btn" href="#alvarado" style="display:inline-block;text-decoration:none">Hitung skor Alvarado / PAS →</a> <span class="tag t-ok">✓ AAFP 2023/2026</span>` : ''
   });
   function pasang() {
     const s = document.createElement('style'); s.textContent = CSS; document.head.appendChild(s);
