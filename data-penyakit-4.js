@@ -3441,7 +3441,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "px": [
 "KGB membesar, nyeri tekan, hangat, kemerahan (bakteri akut); fluktuasi = abses",
 "Cari sumber infeksi di daerah drainase",
-"Tanda curiga TB/ganas: >2 cm, keras, terfiksir, tidak nyeri, >4–6 minggu, supraklavikula, demam-keringat malam-BB turun",
+"Tanda curiga TB/ganas: >2 cm, keras, terfiksir, tidak nyeri, menetap >3–4 minggu (MSD: pertimbangkan biopsi), supraklavikula, demam-keringat malam-BB turun",
 "Hepatosplenomegali, limfadenopati generalisata"
 ],
 "pj": "DL, LED/CRP; USG (abses); bila kronik: rontgen toraks, tes TB, HIV, biopsi/FNAB.",
