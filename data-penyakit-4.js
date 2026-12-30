@@ -2610,7 +2610,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "pp": [
 "Tenangkan bayi (digendong ibu), posisi KNEE-CHEST (lutut ke dada) → naikkan resistensi sistemik",
 "Oksigen",
-"Cairan IV bolus untuk ekspansi volume (volume per kg tidak tercantum di sumber; praktik umum 10–20 mL/kg kristaloid, sekunder)",
+"Cairan IV bolus untuk ekspansi volume (volume per kg tidak tercantum di sumber; dosis belum terverifikasi, tidak ditampilkan)",
 "Morfin 0,1 mg/kg IV/IM/SC (mengurangi hiperpnea & spasme infundibulum)",
 "Asidosis: natrium bikarbonat 1 mEq/kg IV",
 "Menetap: fenilefrin 5–20 mcg/kg IV tiap 10–15 menit (maks bolus 500 mcg) atau propranolol IV 0,015–0,02 mg/kg (maks 0,1–0,2 mg/kg); ketamin 0,5–2 mg/kg IV bila perlu",
@@ -4496,7 +4496,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "RJP berkualitas tinggi + pergeseran uterus ke kiri secara manual terus-menerus (bila fundus setinggi/di atas pusar); defibrilasi dan obat sama seperti ACLS dewasa",
 "Jalan napas oleh operator paling berpengalaman sedini mungkin (jalan napas sulit sering terjadi)",
 "Akses IV di atas diafragma; lepas monitor janin",
-"Bila sedang mendapat MgSO4 IV: hentikan dan beri kalsium (kalsium glukonas 10% 10–30 mL IV)",
+"Bila sedang mendapat MgSO4 IV: hentikan dan beri kalsium (kalsium glukonas 10% IV (dosis belum terverifikasi, tidak ditampilkan))",
 "Curiga emboli air ketuban atau perdarahan: aktifkan protokol transfusi masif",
 "Fundus setinggi/di atas pusar dan belum ROSC: siapkan persalinan resusitatif (histerotomi/SC perimortem) di tempat, target bayi lahir dalam 5 menit",
 "Bayi lahir: resusitasi neonatus oleh tim terpisah"
@@ -5218,7 +5218,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Hentikan sedatif, opioid, diuretik sementara",
 "Laktulosa oral/NGT: 30–45 mL 3–4x/hari, titrasi sampai BAB lunak 2–3x/hari (lihat tab Obat: Laktulosa)",
 "Laktulosa awal boleh lebih sering (mis. tiap 1–2 jam) sampai BAB keluar, lalu turunkan ke dosis rumatan (praktik umum; belum dicocokkan)",
-"Tidak bisa oral & tidak ada NGT: enema laktulosa (dosis label 300 mL dalam 700 mL air, ditahan 30–60 menit; belum dicocokkan ulang)",
+"Tidak bisa oral & tidak ada NGT: enema laktulosa (dosis belum terverifikasi, tidak ditampilkan)",
 "Rifaksimin = tambahan pilihan MSD, tetapi tidak ditemukan di Fornas 2026; alternatif lama metronidazol/neomisin (efek samping, bukan pilihan utama)",
 "Jangan batasi protein; berikan nutrisi cukup (MSD)",
 "Curiga PBS: seftriakson/sefotaksim IV sesuai kartu Peritonitis/konsul Sp.PD-KGEH"
@@ -5824,7 +5824,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Laju jantung tetap <60 setelah 30 detik ventilasi efektif: intubasi/LMA, O2 100%, kompresi dada 3:1 (90 kompresi + 30 napas per menit), teknik 2 ibu jari, kedalaman ⅓ diameter AP dada",
 "Masih <60 setelah ventilasi & kompresi optimal: epinefrin IV/IO (vena umbilikal) 0,01–0,03 mg/kg (= 0,1–0,3 mL/kg sediaan 0,1 mg/mL), bilas NaCl 3 mL; ulang tiap 3–5 menit (AHA 2025; lihat tab Obat: Epinefrin)",
 "Selama akses IV belum ada: epinefrin lewat ETT 0,05–0,1 mg/kg (AHA 2025)",
-"Curiga kehilangan darah & tidak respons epinefrin: ekspansi volume NaCl 0,9% 10 mL/kg dalam 5–10 menit (dosis praktik NRP; belum dicocokkan ulang)",
+"Curiga kehilangan darah & tidak respons epinefrin: ekspansi volume NaCl 0,9% (AHA 2025: diindikasikan bila tidak respons epinefrin & curiga kehilangan darah; dosis belum terverifikasi, tidak ditampilkan)",
 "Setelah ROSC: jaga suhu, cek gula darah (lihat tab Obat: Dekstrosa neonatus), pantau napas & kejang, rawat NICU/perinatologi",
 "Tidak ada laju jantung setelah semua langkah selama 20 menit: diskusikan penghentian dengan tim dan keluarga (AHA 2025)"
 ],

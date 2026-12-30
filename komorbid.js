@@ -123,7 +123,7 @@ const SKEN = [
  fase: [
   ['1. Cairan', [
     ['CLOVERS (CKD eGFR <30 atau dialisis): kelompok restriktif (vasopresor diutamakan) kematian 21,7% vs liberal 39,4% (HR 0,5), manfaat terbesar pada pasien dialisis (HR 0,37); hari bebas ventilator lebih banyak.', 'CLOVERS', 1],
-    ['Praktis: bolus kecil dengan nilai ulang tiap bolus (seperti KAD pada dialisis: 250 mL), bukan langsung 30 mL/kg.', 'KONS24', 0],
+    ['Praktis: bolus kecil dengan nilai ulang tiap bolus (volume per bolus untuk kondisi ini belum terverifikasi, tidak ditampilkan), bukan langsung 30 mL/kg.', 'KONS24', 0],
     ['Ukur BB dan bandingkan dengan BB kering; tanyakan jadwal dan sesi HD terakhir.', 'KLINIS', 2]]],
   ['2. Vasopresor', [
     ['Norepinefrin bila MAP <65 meski cairan, mulai lebih dini daripada pasien tanpa gagal ginjal.', 'CLOVERS', 1]]],

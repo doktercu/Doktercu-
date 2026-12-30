@@ -312,7 +312,8 @@ function out(el, bb) {
   const rs = (st.per || {})[r.id] || {};
   const box = el.querySelector('#rnOut');
   let calc = '';
-  if (r.k.length && r.st !== 'k' || (r.k.length && r.st === 'k')) {
+  if (r.k.length && r.st === 'k') calc = '<div class="meta" style="color:var(--red)">Dosis racikan kebiasaan ini tidak ditampilkan (belum terverifikasi & tidak dianjurkan). Lihat pengganti di bawah.</div>';
+  else if (r.k.length) {
     const h = hitung(r, rs, bb);
     if (r.u === 'a' && !bb) calc = '<div class="out">Isi berat badan di atas dulu.</div>';
     else {

@@ -55,7 +55,10 @@ const fr = x => {if (!isFinite(x)) return '–'; const q = Math.round(x * 4) / 4
 const VERI = (window.VER || {});
 function isVer(o, j) {const v = VERI[o.n]; return !!(v && (v.r === 'all' || (Array.isArray(v.r) && v.r.includes(j))))}
 function vb(o, j) {return isVer(o, j) ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}
+const HIDE_T = 'Dosis belum terverifikasi, tidak ditampilkan (keputusan dokter 30 Des 2026). Ikuti referensi/protokol RS.';
+function hideHTML(lbl) {return `<div class="reg uv"><div class="ind">${esc(lbl)} <span class="tag t-uv">dosis disembunyikan</span></div><div class="meta">${HIDE_T}</div></div>`}
 function regHTML(o, r, j) {
+  if (!isVer(o, j)) return hideHTML(r.i);
   const w = kg(), u = r.u || o.u || 'mg';
   let h = `<div class="reg${isVer(o, j) ? '' : ' uv'}"><div class="ind">${esc(r.i)} ${vb(o, j)}</div>`;
   if (r.f) return h + `<div class="freq">${esc(r.f)}</div></div>`;
@@ -80,17 +83,20 @@ function regHTML(o, r, j) {
 function verHTML(o) {
   const v = VERI[o.n], n = o.r.length, k = o.r.filter((r, j) => isVer(o, j)).length;
   let t = k === n ? `<b>Semua regimen di atas sudah dicocokkan</b> ke: ${esc(v.s)}.`
-    : k ? `<b>${k} dari ${n} regimen dicocokkan</b> ke: ${esc(v.s)}. Regimen bertanda oranye belum dicocokkan.`
-    : `<b>Belum terverifikasi.</b> Dosis ditulis dari referensi asal di bawah tetapi belum dicocokkan langsung ke dokumennya. Cek ulang sebelum dipakai.`;
+    : k ? `<b>${k} dari ${n} regimen dicocokkan</b> ke: ${esc(v.s)}. Regimen yang belum dicocokkan tidak ditampilkan dosisnya.`
+    : `<b>Belum terverifikasi.</b> Dosis belum dicocokkan langsung ke dokumen sumbernya, jadi tidak ditampilkan (keputusan dokter 30 Des 2026).`;
   if (v && v.n) t += ` <i>${esc(v.n)}</i>`;
   return `<div class="ver${k === n ? ' ok' : ''}">${t} <span class="meta">(cek ${esc(window.VER_DATE || '')}${dwText(o) ? (DWV[o.n] && DWV[o.n].s ? '; dosis dewasa dicocokkan terpisah, lihat baris Dewasa' : '; dosis dewasa belum dicocokkan') : ''})</span></div>`;
 }
 const DWV = (window.DW || {});
+/* dosis dewasa di field dw yang sudah bersumber label FDA/MSD (28zzp), belum masuk window.DW */
+const DW_SRC = ['Vankomisin', 'Meropenem', 'Sefazolin', 'Sefaleksin', 'Norepinefrin', 'Dobutamin', 'Vasopresin', 'Tiamin (vitamin B1)', 'Diltiazem'];
 function dwText(o) {const v = DWV[o.n]; return (v && v.d) || o.dw || ''}
 function dwHTML(o) {
   const t = dwText(o); if (!t) return '';
-  const v = DWV[o.n], ok = !!(v && v.s);
-  return `<div class="reg${ok ? '' : ' uv'}"><div class="ind">Dewasa ${ok ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div><div class="freq">${esc(t)}</div>${ok ? `<div class="meta">Sumber dewasa: ${esc(v.s)}${v.n ? ' · ' + esc(v.n) : ''}</div>` : ''}</div>`;
+  const v = DWV[o.n], ok = !!(v && v.s) || DW_SRC.includes(o.n);
+  if (!ok) return hideHTML('Dewasa');
+  return `<div class="reg${ok ? '' : ' uv'}"><div class="ind">Dewasa ${ok ? '<span class="tag t-ok">✓ dicocokkan</span>' : '<span class="tag t-uv">belum terverifikasi</span>'}</div><div class="freq">${esc(t)}</div>${v && v.s ? `<div class="meta">Sumber dewasa: ${esc(v.s)}${v.n ? ' · ' + esc(v.n) : ''}</div>` : `<div class="meta">Sumber dewasa: ${esc(o.src || '')}</div>`}</div>`;
 }
 function fnHTML(o) {
   const x = o._fn;
@@ -378,7 +384,7 @@ function obatDiKartu(p) {
   const O = Object.keys(pos).filter(n => !KONT[n] || KONT[n].test(p.n)).sort((a, b) => pos[a] - pos[b]).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
   if (!O.length) return '';
   const w = kg();
-  return `<div class="meta" style="margin-bottom:6px">Dosis & frekuensi tiap obat yang disebut di langkah atas, diambil dari tab Obat${w ? ` (dihitung untuk BB ${f(w, 1)} kg)` : '. Isi BB di atas agar dosis anak dihitung otomatis'}. Tanda hijau/oranye = status verifikasi regimen itu.</div>`
+  return `<div class="meta" style="margin-bottom:6px">Dosis & frekuensi tiap obat yang disebut di langkah atas, diambil dari tab Obat${w ? ` (dihitung untuk BB ${f(w, 1)} kg)` : '. Isi BB di atas agar dosis anak dihitung otomatis'}. Dosis yang belum terverifikasi tidak ditampilkan.</div>`
     + O.map(o => `<div class="obk"><div class="obn"><b>${esc(o.n)}</b> <small>${esc(o.k || '')}</small></div>${o.r.map((r, j) => regHTML(o, r, j)).join('')}${dwHTML(o)}</div>`).join('');
 }
 /* Tatalaksana bertahap & penunjang segera/menyusul (window.LANGKAH dari data-langkah.js, bila ada) */

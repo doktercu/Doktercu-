@@ -2,8 +2,8 @@
    Permintaan user 30 Des 2026: NGT, chest tube, pasang EKG, pasang DC (kateter urin) & DC shock, ekstraksi kuku, intubasi + indikasi,
    aff hecting, aff drain, cara & jenis hecting, benang & jarum, cuci luka, rawat luka diabetik, rawat luka bakar (salep), rawat luka post hecting,
    insisi abses, injeksi keloid, suntik KB, dosis oksigen, GCS & tingkat kesadaran, dll.
-   ATURAN VALIDITAS: tiap tindakan menyebut sumbernya. Butir yang diawali "⚠" BELUM dicocokkan ke sumber primer (praktik umum/buku ajar,
-   atau sumber berbeda pendapat) dan tampil oranye. Butir tanpa ⚠ sudah dicocokkan ke sumber yang tertulis (dibuka 29–30 Des 2026).
+   ATURAN VALIDITAS: tiap tindakan menyebut sumbernya. Butir yang diawali "⚠" = "kebiasaan di IGD" (tidak ditemukan di sumber tertulis),
+   tampil oranye berlabel itu. Dosis obat yang belum terverifikasi TIDAK ditampilkan (permintaan user 30 Des 2026). Butir tanpa ⚠ sudah dicocokkan ke sumber yang tertulis (dibuka 29–30 Des 2026).
    Dosis obat sistemik mengikuti tab Obat (data-obat.js / data-dewasa.js); berkas ini tidak membuat angka tandingan.
    Dimuat SESUDAH app.js. Tab: DOKTERCU.R.tindakan (ubin "Alat lain") + bagian di kartu penyakit terkait (slot 'tatalaksana'). */
 (function () {
@@ -122,7 +122,7 @@
     'Buka mulut dengan teknik gunting (ibu jari & telunjuk), masukkan bilah ±2,5 cm.',
     'Kendalikan lidah agar tidak tumpah ke sisi bilah (menyapu lidah agresif ke kiri tidak perlu) (LITFL/Levitan).',
     'Ujung bilah di valekula: angkat lidah → epiglotis ikut terangkat (sudut angkat ±40° dari horizontal).',
-    '⚠ Jangan mengungkit dengan gigi atas sebagai tumpuan (praktik umum; tidak tertulis di sumber).',
+    '⚠ Jangan mengungkit dengan gigi atas sebagai tumpuan.',
     'Masukkan ETT di depan takik interaritenoid sampai cuff berada di bawah pita suara.',
     'Ujung ETT ideal ±4 cm (±2) di atas karina (StatPearls).',
     'Kedalaman: dewasa **21–23 cm** di gigi; anak **3 × ukuran ETT** (mis. ETT 4,0 → 12 cm).',
@@ -203,7 +203,7 @@
   ['Elektroda ekstremitas', [
     'Empat elektroda berjarak kira-kira sama dari jantung, di posisi yang setara pada tiap anggota gerak.',
     'Warna standar IEC (Eropa): lengan kanan **merah**, lengan kiri **kuning**, tungkai kiri **hijau**, tungkai kanan **hitam** (SCST; warna bisa beda antar-pabrik).',
-    '⚠ Warna standar AHA (Amerika): RA putih, LA hitam, LL merah, RL hijau (tidak dicocokkan).',
+    '⚠ Warna standar AHA (Amerika): RA putih, LA hitam, LL merah, RL hijau.',
     'Selalu baca label huruf (RA/LA/LL/RL atau R/L/F/N) di kabel.']],
   ['Elektroda dada', [
     'Cari angulus sterni (Louis) = sambungan iga 2; sela di bawahnya = ICS 2; hitung turun.',
@@ -270,7 +270,7 @@
     'Absolut: trauma maksilofasial berat; sumbatan nasofaring/esofagus; kelainan esofagus (baru tertelan zat korosif, divertikel, striktur).',
     'Relatif: koagulopati belum terkoreksi; baru ligasi varises (diskusi dulu dengan Sp.PD-KGEH).',
     'Curiga fraktur basis kranii & trauma kraniofasial berat: jangan NGT (risiko masuk intrakranial) (StatPearls).',
-    '⚠ Pada kondisi itu dekompresi lambung lewat mulut (OGT) (praktik ATLS; tidak tertulis di sumber).']],
+    '⚠ Pada kondisi itu dekompresi lambung lewat mulut (OGT) (praktik ATLS).']],
   ['Langkah', [
     'Ukuran dewasa tersering (Salem sump): **14 Fr** atau **18 Fr** (StatPearls).',
     'Pakai gaun, sarung tangan, pelindung wajah.',
@@ -329,9 +329,9 @@
     'Tarik pelan sampai tertahan di leher kandung kemih.',
     'Kateter masuk vagina → buang, pakai kateter BARU.']],
   ['Aff kateter', [
-    '⚠ Kosongkan balon dengan spuit sampai habis (sesuai volume isi) (praktik umum; tidak dicocokkan).',
-    '⚠ Jangan memotong selang balon (praktik umum; tidak dicocokkan).',
-    '⚠ Tarik pelan (praktik umum; tidak dicocokkan).',
+    '⚠ Kosongkan balon dengan spuit sampai habis (sesuai volume isi).',
+    '⚠ Jangan memotong selang balon.',
+    '⚠ Tarik pelan.',
     'Target BAK spontan dalam **6 jam** setelah aff; catat jam & volume BAK pertama.',
     'Tidak BAK dalam 4–6 jam atau terasa penuh → nilai pengosongan.',
     'BAK <180 mL → bladder scan residu; tidak ada alat → kateter intermiten (straight cath).']],
@@ -484,14 +484,14 @@
   ['Sebelum menjahit', ['Luka sudah dibersihkan & dieksplorasi (lihat Cara membersihkan luka).', 'Anestesi cukup.', 'Pilih benang **terkecil yang masih cukup kuat** (lihat Benang & jarum).']],
   ['Langkah', [
     'Jahitan pertama di patokan: satu jahitan di tiap tepi alis (AAFP).',
-    '⚠ Batas vermilion bibir juga patokan (praktik umum; tidak dicocokkan).',
+    '⚠ Batas vermilion bibir juga patokan.',
     'Jarum masuk & keluar kulit tegak lurus (**90°**); ikuti lengkung jarum dengan memutar pergelangan.',
     'Titik masuk & keluar berjarak SAMA dari tepi luka dan SAMA dalamnya.',
     'Gigitan lebih lebar di dasar daripada di permukaan → tepi luka terangkat (eversi).',
     'Jarak antar-jahitan ≈ jarak titik masuk ke tepi luka.',
     'Simpul instrumen ±**4 lilitan**: lilitan pertama ganda (dasar surgeon\'s knot), berikutnya tunggal, arah bergantian agar simpul persegi.',
     'Lilitan pertama mantap tapi tidak kencang; terlalu kencang → iskemia.',
-    '⚠ Letakkan simpul di satu sisi, bukan di atas garis luka (praktik umum; tidak dicocokkan).',
+    '⚠ Letakkan simpul di satu sisi, bukan di atas garis luka.',
     'Potong ujung benang ±**1 cm**.']],
   ['Luka dalam / tegang', [
     'Galea robek >0,5 cm: jahit absorbable **2-0 atau 3-0**.',
@@ -538,7 +538,7 @@
     'Taper point / round body: bulat, menembus tanpa memotong; untuk jaringan lunak & halus serta tendon.',
     'Telinga: reverse cutting atau taper (AAFP).',
     'Lengkung: sebagian besar jahitan kulit memakai **3/8 lingkaran**.',
-    '⚠ 1/2 lingkaran untuk ruang sempit/dalam (praktik umum; StatPearls hanya menyebut sebagai lengkung umum).']]]},
+    '⚠ 1/2 lingkaran untuk ruang sempit/dalam.']]]},
 
 {id: 'aff', g: 'luka', n: 'Aff hecting: kapan & caranya', kw: 'aff hecting lepas jahitan buka jahitan angkat jahitan hari ke',
  src: 'AAFP 2017 (waktu aff); MSD How To Repair a Laceration With Simple Interrupted Sutures (2026); BCcampus Clinical Procedures – Suture care and removal (Checklist 34–35)',
@@ -563,7 +563,7 @@
  s: [
   ['Langkah', [
     'Oles **salep antibiotik** di laserasi yang dijahit (kecuali alergi).',
-    'Basitrasin/neomisin = angka infeksi terendah. ⚠ Basitrasin tidak ada di Fornas 2026; pakai salep antibiotik yang tersedia.',
+    'Basitrasin/neomisin = angka infeksi terendah. Catatan: basitrasin tidak ada di Fornas 2026; pakai salep antibiotik yang tersedia.',
     'Tradisi: tutup kering 24 jam.',
     'Satu studi: dibuka untuk mandi dalam 12 jam pertama tidak menaikkan infeksi.',
     'Luka tidak merembes: film transparan atau hidrokoloid.',
@@ -695,7 +695,7 @@
   ['Salep / topikal', {h: ['Pilihan', 'Catatan'], r: [
     ['Basitrasin atau mupirosin', 'MSD: pertimbangkan pada semua luka bakar kecuali superfisial (derajat 1). Basitrasin tidak ada di Fornas 2026; mupirosin di Fornas berestriksi (MRSA).'],
     ['Perak sulfadiazin krim 1%', 'Fornas 2026 ("hanya untuk luka bakar"). MSD: **tidak lagi dianjurkan** (tidak lebih efektif & bisa menghambat penyembuhan); kadang masih dipakai untuk derajat 2 (partial thickness).'],
-    ['Framisetin tulle 1%', 'Fornas 2026. ⚠ Termasuk balutan berimpregnasi antimikroba (MSD menyebut jenisnya secara umum, tidak menyebut framisetin).'],
+    ['Framisetin tulle 1%', 'Fornas 2026. Termasuk balutan berimpregnasi antimikroba (MSD menyebut jenisnya secara umum, tidak menyebut framisetin).'],
     ['Derajat 1 (superfisial)', 'Tidak perlu salep antibiotik (MSD).']]}],
   ['Perak sulfadiazin: kontraindikasi & cara pakai (label FDA)', ['Hipersensitif terhadap perak sulfadiazin.', 'Hamil mendekati/saat aterm.', 'Bayi prematur & bayi baru lahir **2 bulan pertama** (risiko kernikterus).', 'Oles **1–2 kali/hari**, tebal ±1,5 mm (1/16 inci).']],
   ['Wajah', ['Bersihkan klorheksidin, buang bula & kulit lepas.', 'Oles basitrasin (atau salep antibiotik tersedia), **biarkan terbuka**.', 'Cuci & oles ulang **2–3 kali/hari**.', 'Tidur dengan kepala ditinggikan.']],
@@ -733,7 +733,7 @@
   ['Bila tidak membaik ≥2 minggu', ['Ulkus neuro-iskemik tanpa infeksi: pertimbangkan balutan sucrose-octasulfate (IWGDF).', 'Konsul Sp.B / klinik kaki diabetik.']]]},
 
 {id: 'drain', g: 'minor', n: 'Aff drain (drain luka tertutup)', kw: 'aff drain cabut drain jackson pratt hemovac redon penrose',
- src: 'BCcampus Clinical Procedures for Safer Patient Care – Drain Management & Removal (Checklist 40). Penrose: ⚠ tidak dicakup sumber',
+ src: 'BCcampus Clinical Procedures for Safer Patient Care – Drain Management & Removal (Checklist 40). Penrose: tidak dicakup sumber',
  s: [
   ['Sebelum mencabut', [
     'Pastikan ada instruksi cabut dari dokter operator (Sp.B/Sp.OG/dll.).',
@@ -769,7 +769,7 @@
     ['**V**', '5 mengoceh normal · 4 menangis lemah · 3 menangis hanya bila nyeri · 2 merintih bila nyeri · 1 tidak ada'],
     ['**M**', '6 gerak spontan · 5 menarik bila disentuh · 4 menarik bila nyeri · 3 fleksi abnormal · 2 ekstensi abnormal · 1 tidak ada']]}],
   ['Cara menulis', ['Tulis per komponen, mis. **E3V4M6 = 13**, bukan angka total saja.', 'Komponen yang tidak bisa dinilai (mis. V saat diintubasi) tulis **NT** (not testable), BUKAN angka 1; jangan laporkan total (glasgowcomascale.org).', 'Nilai motorik terbaik dari sisi yang lebih baik.']],
-  ['Istilah tingkat kesadaran (⚠ pita berbeda antar-buku)', {h: ['GCS', 'Istilah', 'Gambaran'], r: [
+  ['Istilah tingkat kesadaran (kebiasaan di IGD; pita berbeda antar-buku)', {h: ['GCS', 'Istilah', 'Gambaran'], r: [
     ['14–15', 'Compos mentis (CM)', 'Sadar penuh, menjawab baik'],
     ['12–13', 'Apatis', 'Acuh tak acuh terhadap sekitar'],
     ['10–11', 'Delirium', 'Gelisah, disorientasi, siklus tidur terganggu'],
@@ -784,13 +784,12 @@
     'GCS <8 = indikasi intubasi untuk proteksi jalan napas (lihat Indikasi intubasi).']]]},
 
 {id: 'kb', g: 'lain', n: 'Suntik KB (3 bulan & 1 bulan)', kw: 'suntik kb dmpa depo provera depo progestin 3 bulan cyclofem 1 bulan kontrasepsi injeksi',
- src: 'WHO/JHU Family Planning Global Handbook 2022 (Bab 4–5); MSD Manual Progestin Contraceptive Injections (2026); WHO EML; Fornas 2026',
+ src: 'WHO/JHU Family Planning Global Handbook 2022 (Bab 4–5); MSD Manual Progestin Contraceptive Injections (2026); Fornas 2026',
  s: [
   ['Sediaan', [
     'KB 3 bulan: DMPA **150 mg IM** (Fornas 2026: inj 150 mg/mL). Versi SC 104 mg (MSD).',
     'KB 2 bulan: NET-EN **200 mg IM** (WHO).',
-    'KB 1 bulan (kombinasi): WHO EML = MPA **25 mg** + estradiol sipionat **5 mg** IM.',
-    '⚠ Fornas 2026 menulis kombinasi "medroksiprogesteron asetat 120 mg + estradiol sipionat 10 mg"; tidak cocok dengan WHO EML. Ikuti label kemasan di RS Anda.']],
+    'KB 1 bulan (kombinasi MPA + estradiol sipionat) IM: **dosis belum terverifikasi** (angka di Fornas 2026 dan WHO berbeda) → ikuti label kemasan di RS Anda.']],
   ['Jadwal ulang', {h: ['Jenis', 'Interval', 'Boleh lebih awal / terlambat'], r: [
     ['DMPA (3 bulan)', 'tiap **13 minggu**', 's/d 2 minggu lebih awal / s/d **4 minggu terlambat**'],
     ['NET-EN (2 bulan)', 'tiap 8 minggu', 's/d 2 minggu lebih awal / 2 minggu terlambat'],
@@ -914,7 +913,7 @@
   const KEY = 'dc-td';
   let esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-  const CSS = `.td-uv{color:#e65100}.td-uv::before{content:"⚠ ";font-weight:700}.td-l li{margin:3px 0}.td-it>summary{cursor:pointer;padding:9px 2px;font-weight:600;list-style:none;border-bottom:1px solid var(--line)}.td-it>summary::-webkit-details-marker{display:none}.td-it>summary::before{content:"▸ ";color:var(--teal)}.td-it[open]>summary::before{content:"▾ "}.td-b{padding:6px 2px 12px}.td-b h4{margin:12px 0 4px;color:var(--teal);font-size:.98em}.td-t{border-collapse:collapse;width:100%;font-size:.92em;margin:4px 0}.td-t th,.td-t td{border:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}.td-t th{background:rgba(0,128,128,.08)}.td-src{font-size:.85em;color:var(--mut);margin-top:10px}.td-n{font-size:.8em;color:var(--mut);font-weight:400}.td-calc input{width:90px;padding:6px;font-size:1em}.td-calc .out{margin-top:6px}`;
+  const CSS = `.td-uv{color:#e65100}.td-uv::before{content:"kebiasaan di IGD · ";font-weight:700;font-size:.85em}.td-l li{margin:3px 0}.td-it>summary{cursor:pointer;padding:9px 2px;font-weight:600;list-style:none;border-bottom:1px solid var(--line)}.td-it>summary::-webkit-details-marker{display:none}.td-it>summary::before{content:"▸ ";color:var(--teal)}.td-it[open]>summary::before{content:"▾ "}.td-b{padding:6px 2px 12px}.td-b h4{margin:12px 0 4px;color:var(--teal);font-size:.98em}.td-t{border-collapse:collapse;width:100%;font-size:.92em;margin:4px 0}.td-t th,.td-t td{border:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}.td-t th{background:rgba(0,128,128,.08)}.td-src{font-size:.85em;color:var(--mut);margin-top:10px}.td-n{font-size:.8em;color:var(--mut);font-weight:400}.td-calc input{width:90px;padding:6px;font-size:1em}.td-calc .out{margin-top:6px}`;
   const uvCount = it => it.s.reduce((t, [, b]) => t + (Array.isArray(b) ? b.filter(x => x.startsWith('⚠')).length : 0), 0);
   const li = x => x.startsWith('⚠') ? `<li class="td-uv">${md(x.replace(/^⚠\s*/, ''))}</li>` : `<li>${md(x)}</li>`;
   const tabel = t => `<table class="td-t"><tr>${t.h.map(h => `<th>${esc(h)}</th>`).join('')}</tr>${t.r.map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</table>`;
@@ -931,8 +930,8 @@
   }
   function isi(it) {
     const n = uvCount(it);
-    const tag = n ? `<span class="tag t-ok">✓ dicocokkan</span> <span class="tag t-uv">${n} butir ⚠ belum dicocokkan</span>` : `<span class="tag t-ok">✓ semua butir dicocokkan</span>`;
-    return `<div class="td-b"><div>${tag}</div>${it.s.map(([h, b]) => `<h4>${esc(h)}</h4>${b === 'CALC_LIDO' ? calc() : Array.isArray(b) ? `<ul class="td-l">${b.map(li).join('')}</ul>` : tabel(b)}`).join('')}<div class="td-src"><b>Sumber:</b> ${esc(it.src)}. Butir oranye (⚠) = belum dicocokkan ke sumber primer / sumber berbeda pendapat: pakai dengan hati-hati, ikuti protokol RS.</div></div>`;
+    const tag = n ? `<span class="tag t-ok">✓ dicocokkan</span> <span class="tag t-uv">${n} butir kebiasaan di IGD (tanpa sumber tertulis)</span>` : `<span class="tag t-ok">✓ semua butir dicocokkan</span>`;
+    return `<div class="td-b"><div>${tag}</div>${it.s.map(([h, b]) => `<h4>${esc(h)}</h4>${b === 'CALC_LIDO' ? calc() : Array.isArray(b) ? `<ul class="td-l">${b.map(li).join('')}</ul>` : tabel(b)}`).join('')}<div class="td-src"><b>Sumber:</b> ${esc(it.src)}. Butir oranye berlabel "kebiasaan di IGD" = praktik yang lazim tetapi tidak ditemukan di sumber tertulis; ikuti protokol RS. Dosis obat yang belum terverifikasi tidak ditampilkan.</div></div>`;
   }
   const pasangCalc = () => {const e = document.getElementById('tdBB'); if (e) {e.oninput = hitLido; hitLido()}};
   function rTd() {
@@ -943,8 +942,8 @@
     const nm = s => (D.norm ? D.norm(s) : s.toLowerCase());
     const L = T.filter(it => !q || nm(it.n + ' ' + it.kw).includes(q));
     const total = T.reduce((t, it) => t + it.s.reduce((u, [, b]) => u + (Array.isArray(b) ? b.length : 0), 0), 0), uv = T.reduce((t, it) => t + uvCount(it), 0);
-    $('view').innerHTML = `<div class="card"><h3>🛠️ Panduan tindakan IGD</h3><div class="meta">${T.length} tindakan · langkah per poin · dosis + berapa kali. <span class="tag t-uv">⚠ oranye = belum dicocokkan (${uv} dari ${total} butir)</span> Selalu ikuti protokol RS & kompetensi Anda.</div></div>` +
-      G.map(([g, gj]) => {const A = L.filter(it => it.g === g); return A.length ? `<div class="card"><h3>${esc(gj)}</h3>${A.map(it => `<details class="td-it" id="td-${it.id}"${buka === it.id || (q && L.length <= 3) ? ' open' : ''}><summary>${esc(it.n)}${uvCount(it) ? ` <span class="td-n">· ${uvCount(it)} ⚠</span>` : ''}</summary>${isi(it)}</details>`).join('')}</div>` : ''}).join('') +
+    $('view').innerHTML = `<div class="card"><h3>🛠️ Panduan tindakan IGD</h3><div class="meta">${T.length} tindakan · langkah per poin · dosis + berapa kali. <span class="tag t-uv">oranye = kebiasaan di IGD, tanpa sumber tertulis (${uv} dari ${total} butir)</span> Selalu ikuti protokol RS & kompetensi Anda.</div></div>` +
+      G.map(([g, gj]) => {const A = L.filter(it => it.g === g); return A.length ? `<div class="card"><h3>${esc(gj)}</h3>${A.map(it => `<details class="td-it" id="td-${it.id}"${buka === it.id || (q && L.length <= 3) ? ' open' : ''}><summary>${esc(it.n)}${uvCount(it) ? ` <span class="td-n">· ${uvCount(it)} kebiasaan</span>` : ''}</summary>${isi(it)}</details>`).join('')}</div>` : ''}).join('') +
       (L.length ? '' : '<div class="card">Tidak ditemukan. Coba kata lain.</div>');
     pasangCalc();
     document.querySelectorAll('.td-it').forEach(d => d.addEventListener('toggle', pasangCalc));
