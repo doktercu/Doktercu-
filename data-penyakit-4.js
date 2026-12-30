@@ -5801,5 +5801,357 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "rj": "Konsul Sp.JP bila aritmia/EKG abnormal, Sp.N/Sp.BS bila defisit neurologis, Sp.THT (gendang telinga), Sp.M (mata).",
 "ref": "MSD Manual Professional Lightning Injuries (Agu 2024, rev. Apr 2025)",
 "gd": 1
+},
+{
+"n": "Resusitasi neonatus (bayi baru lahir tidak bernapas)",
+"s": "Respirasi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Saat lahir paru harus mengembang dan sirkulasi janin beralih. Hipoksia intrapartum (asfiksia), prematuritas, depresi obat ibu, atau infeksi membuat bayi apnea/megap-megap dan bradikardia. Pada neonatus, henti jantung hampir selalu akibat masalah NAPAS, sehingga VENTILASI yang efektif adalah langkah terpenting; kompresi & epinefrin jarang diperlukan bila ventilasi benar.",
+"px": [
+"Tiga pertanyaan saat lahir: cukup bulan? tonus baik? bernapas/menangis?",
+"Apnea atau megap-megap, tonus lemah, sianosis sentral",
+"Laju jantung (stetoskop/EKG lebih akurat dari palpasi tali pusat): <100 = perlu VTP; <60 setelah 30 detik ventilasi efektif = kompresi"
+],
+"pj": "Pulse oksimetri di tangan KANAN (preduktal) sejak awal resusitasi; EKG 3 sadapan untuk laju jantung bila perlu kompresi. Setelah stabil: gula darah, AGD tali pusat bila tersedia, suhu, darah lengkap/kultur bila curiga sepsis.",
+"pp": [
+"Tunda penjepitan tali pusat ≥60 detik pada bayi bugar (AHA 2025)",
+"Langkah awal: hangatkan (target suhu 36,5–37,5°C), keringkan, posisikan kepala sedikit ekstensi, isap mulut-hidung hanya bila ada sumbatan, rangsang taktil",
+"Apnea/megap-megap ATAU laju jantung <100 meski langkah awal: mulai VTP dalam 60 detik pertama (AHA 2025)",
+"VTP: 30–60 kali/menit, waktu inflasi 0,5–1 detik, tekanan awal 20–30 cmH2O; pastikan dada mengembang (koreksi masker, posisi, isap, buka mulut, naikkan tekanan, jalan napas alternatif)",
+"O2 awal: 21% untuk ≥35 minggu; 21–30% untuk 32–34 minggu; 30–100% untuk <32 minggu; titrasi sesuai SpO2 preduktal (AHA 2025)",
+"Laju jantung tetap <60 setelah 30 detik ventilasi efektif: intubasi/LMA, O2 100%, kompresi dada 3:1 (90 kompresi + 30 napas per menit), teknik 2 ibu jari, kedalaman ⅓ diameter AP dada",
+"Masih <60 setelah ventilasi & kompresi optimal: epinefrin IV/IO (vena umbilikal) 0,01–0,03 mg/kg (= 0,1–0,3 mL/kg sediaan 0,1 mg/mL), bilas NaCl 3 mL; ulang tiap 3–5 menit (AHA 2025; lihat tab Obat: Epinefrin)",
+"Selama akses IV belum ada: epinefrin lewat ETT 0,05–0,1 mg/kg (AHA 2025)",
+"Curiga kehilangan darah & tidak respons epinefrin: ekspansi volume NaCl 0,9% 10 mL/kg dalam 5–10 menit (dosis praktik NRP; belum dicocokkan ulang)",
+"Setelah ROSC: jaga suhu, cek gula darah (lihat tab Obat: Dekstrosa neonatus), pantau napas & kejang, rawat NICU/perinatologi",
+"Tidak ada laju jantung setelah semua langkah selama 20 menit: diskusikan penghentian dengan tim dan keluarga (AHA 2025)"
+],
+"rj": "Konsul Sp.A (neonatologi/perinatologi) segera; rawat NICU setelah resusitasi lanjutan.",
+"ref": "AHA & AAP 2025 Guidelines Part 5: Neonatal Resuscitation (Circulation 2025)",
+"gd": 1
+},
+{
+"n": "Sepsis neonatorum",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Infeksi sistemik pada bayi ≤28 hari. Awitan dini (≤72 jam) dari jalan lahir ibu (Streptococcus grup B, E. coli, Listeria; risiko: KPD lama, demam/korioamnionitis ibu, prematur). Awitan lambat dari lingkungan/RS (Staphylococcus, Klebsiella, gram negatif lain). Imunitas neonatus belum matang sehingga gejala tidak khas dan perburukan cepat; meningitis sering menyertai.",
+"px": [
+"Tanda bahaya (MSF/WHO): suhu aksila >38°C atau <35,5°C; letargi/hipotonia, tidak mau menyusu, kejang (termasuk gerakan halus), ubun-ubun membonjol",
+"Napas: apnea atau RR <30, RR >60, retraksi berat, merintih; sianosis",
+"Sirkulasi: nadi >180, CRT >2 detik, pucat sangat",
+"Lain: perut sangat kembung, ikterus luas, tali pusat merah/bernanah, pustul banyak, sendi bengkak, hipoglikemia berulang"
+],
+"pj": "Kultur darah SEBELUM antibiotik (jangan menunda antibiotik), darah lengkap & hitung jenis, CRP, gula darah, elektrolit; pungsi lumbal bila stabil (meningitis sering ada); urinalisis/kultur urin pada awitan lambat; AGD & laktat bila syok; foto toraks bila distres napas.",
+"pp": [
+"ABC: O2 bila SpO2 rendah, VTP bila apnea (lihat kartu Resusitasi neonatus); jaga suhu (inkubator/kontak kulit)",
+"Cek gula darah; hipoglikemia → dekstrosa 10% 2 mL/kg IV lalu infus rumatan (lihat tab Obat: Dekstrosa neonatus)",
+"Syok: NaCl 0,9% 10 mL/kg dalam 10–20 menit, nilai ulang (bolus neonatal praktik umum; sekunder)",
+"Antibiotik empiris SEGERA setelah kultur (MSF, berbasis WHO):",
+"Ampisilin IV: BB ≤2000 g = 50 mg/kg tiap 12 jam; BB >2000 g = 50 mg/kg tiap 8 jam (curiga meningitis: 100 mg/kg dengan interval yang sama)",
+"PLUS gentamisin IV/IM: BB ≤2000 g = 3 mg/kg tiap 24 jam; BB >2000 g = 5 mg/kg tiap 24 jam (hentikan setelah 5 hari)",
+"Sumber kulit/tali pusat (curiga Staphylococcus): ganti ampisilin dengan kloksasilin IV 25 mg/kg (≤2000 g tiap 12 jam, >2000 g tiap 8 jam) (MSF)",
+"Meningitis/gram negatif berat: sefotaksim 50 mg/kg tiap 8 jam (tiap 6 jam bila meningitis) dapat dipakai (lihat tab Obat: Sefotaksim); hindari seftriakson pada neonatus ikterik/yang mendapat kalsium IV",
+"Lama terapi 7–10 hari sesuai respons (MSF); meningitis lebih lama (Sp.A)",
+"Pantau tanda vital, urin, gula darah, kejang; ASI/nutrisi bila stabil, NGT bila tidak bisa menyusu"
+],
+"rj": "Konsul Sp.A (perinatologi) segera; rawat NICU/perinatologi.",
+"ref": "MSF Clinical Guidelines 10.3 Care of the sick newborn (tabel 10.5; berbasis WHO); data dosis sefotaksim dan dekstrosa di tab Obat",
+"gd": 1
+},
+{
+"n": "Ikterus neonatorum (hiperbilirubinemia)",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Neonatus memproduksi bilirubin lebih banyak (umur eritrosit pendek) dan konjugasi hati belum matang → ikterus fisiologis hari 2–4. Patologis bila muncul <24 jam, naik cepat, atau sangat tinggi: hemolisis (inkompatibilitas ABO/Rh, defisiensi G6PD), sepsis, sefalhematoma, kurang ASI. Bilirubin indirek tinggi dapat masuk otak → ensefalopati bilirubin akut/kernikterus. Ikterus >2 minggu dengan tinja pucat/urin gelap → curiga kolestasis (atresia bilier).",
+"px": [
+"Periksa kulit di cahaya siang dengan menekan kulit; ikterus menyebar dari kepala ke kaki",
+"Ikterus hari 1 = selalu patologis (MSF)",
+"Tanda bahaya ensefalopati bilirubin: letargi, malas menyusu, hipotonia lalu hipertonia/opistotonus, tangis melengking, demam",
+"Faktor risiko neurotoksisitas (AAP 2022): usia gestasi <38 minggu, albumin <3 g/dL, hemolisis (G6PD, isoimun/DAT positif), sepsis, klinis tidak stabil 24 jam terakhir"
+],
+"pj": "Bilirubin serum total (TSB) & direk; TcB boleh untuk skrining, konfirmasi TSB bila TcB ≥15 mg/dL atau dalam 3 mg/dL dari ambang fototerapi (AAP 2022). Golongan darah & Rh ibu-bayi, DAT (Coombs), darah lengkap & retikulosit, G6PD; albumin; kultur bila curiga sepsis. Plot TSB pada kurva AAP 2022 menurut jam kehidupan, usia gestasi, dan faktor risiko.",
+"pp": [
+"Tentukan jam kehidupan bayi & usia gestasi, lalu bandingkan TSB dengan kurva fototerapi AAP 2022 (ambang lebih tinggi dari pedoman lama)",
+"Di atas ambang: fototerapi intensif, lanjutkan menyusu (ASI ≥8x/24 jam; suplementasi susu bila asupan kurang)",
+"Jangan beri air putih atau dekstrosa untuk mencegah/menurunkan ikterus (AAP 2022); jemur matahari bukan terapi",
+"Dalam 2 mg/dL dari ambang transfusi tukar: eskalasi — rawat NICU yang mampu transfusi tukar, cek TSB minimal tiap 2 jam (AAP 2022)",
+"TSB ≥ ambang transfusi tukar ATAU tanda ensefalopati bilirubin: transfusi tukar SEGERA (AAP 2022)",
+"Penyakit hemolitik isoimun: IVIG dapat dipertimbangkan (AAP 2022; dosis oleh Sp.A)",
+"Curiga sepsis: lihat kartu Sepsis neonatorum",
+"Pulang: jadwal kontrol sesuai selisih TSB dengan ambang fototerapi; kembali bila tinja pucat, urin gelap, atau ikterus >2 minggu (MSF)"
+],
+"rj": "Konsul Sp.A (perinatologi) bila perlu fototerapi, ikterus <24 jam, curiga hemolisis/sepsis, tanda ensefalopati, atau ikterus kolestatik; rujuk ke RS dengan transfusi tukar bila perlu eskalasi.",
+"ref": "AAP Clinical Practice Guideline Hyperbilirubinemia in the Newborn ≥35 Weeks (Pediatrics 2022), ringkasan AAFP Jun 2023; MSF Clinical Guidelines 10.3.5",
+"gd": 0
+},
+{
+"n": "Penyakit Kawasaki",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Vaskulitis sistemik akut pembuluh sedang pada anak (tersering <5 tahun), penyebab belum pasti (respons imun terhadap pemicu infeksi pada anak rentan). Komplikasi utama aneurisma arteri koroner (±25% bila tidak diobati) → trombosis, infark miokard. Terapi IVIG dalam 10 hari pertama demam menurunkan risiko aneurisma.",
+"px": [
+"Demam ≥38°C ≥5 hari + ≥4 dari 5: konjungtivitis bilateral non-eksudatif; perubahan bibir/mulut (bibir merah pecah, lidah stroberi); perubahan ekstremitas (edema, eritema telapak, lalu deskuamasi ujung jari); ruam polimorf di badan; limfadenopati leher ≥1,5 cm (MSD)",
+"Kawasaki tidak lengkap: demam ≥5 hari + 2–3 kriteria, sering pada bayi <1 tahun → tetap periksa lab & ekokardiografi (MSD)",
+"Rewel berat, kemerahan bekas BCG, nyeri sendi; syok (Kawasaki shock syndrome)"
+],
+"pj": "Darah lengkap (leukositosis, anemia; trombositosis minggu 2–3), LED, CRP, albumin, ALT, urinalisis (piuria steril), kultur tenggorok & darah, foto toraks. EKG & ekokardiografi saat diagnosis, diulang 2–3 minggu dan 6–8 minggu (MSD). Singkirkan campak, scarlet fever, sindrom Stevens-Johnson, MIS-C.",
+"pp": [
+"IVIG 2 g/kg dosis tunggal IV dalam 10–12 jam, idealnya dalam 10 hari awal demam (MSD; CPS 2026); infus lebih lambat/dibagi 2 hari bila fungsi jantung terganggu",
+"Aspirin dosis sedang 30–50 mg/kg/hari dibagi tiap 6 jam sampai bebas demam, lalu 3–5 mg/kg 1x/hari (CPS 2026); dosis rendah sejak awal juga dapat diterima (CPS)",
+"Aspirin dosis rendah dilanjutkan sampai ekokardiografi kontrol normal dan dokter menghentikan (umumnya 4–6 minggu) (CPS 2026)",
+"Hindari aspirin saat influenza/varisela (risiko Reye) → ganti dipiridamol/klopidogrel; vaksin influenza tahunan bila aspirin jangka panjang (MSD; CPS)",
+"Risiko tinggi/resisten IVIG (demam menetap >36 jam setelah IVIG): IVIG ulang, kortikosteroid (prednison 2 mg/kg/hari maks 60 mg), atau infliximab bersama Sp.A kardiologi/rematologi (MSD; CPS)",
+"Kawasaki shock syndrome: resusitasi syok; metilprednisolon 30 mg/kg (maks 1 g) IV (CPS)",
+"Tunda vaksin hidup (campak, varisela) 11 bulan setelah IVIG (praktik umum; sekunder)"
+],
+"rj": "Konsul Sp.A (kardiologi anak) untuk ekokardiografi & IVIG; rujuk ke RS dengan IVIG/ekokardiografi anak bila tidak tersedia.",
+"ref": "MSD Manual Professional Kawasaki Disease (Feb 2025, rev. Jun 2025); Canadian Paediatric Society position statement Kawasaki disease (Feb 2026)",
+"gd": 0
+},
+{
+"n": "Epiglotitis (supraglotitis) akut",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Infeksi bakteri epiglotis dan struktur supraglotis (dulu H. influenzae tipe b pada anak; kini lebih sering Streptococcus, S. aureus, dan dewasa) → edema cepat yang dapat menutup jalan napas total dalam jam. Pemeriksaan tenggorok pada anak dapat memicu laringospasme dan sumbatan total.",
+"px": [
+"Nyeri tenggorok berat, sulit menelan, demam tinggi, ngiler (drooling), stridor inspirasi",
+"Duduk condong ke depan bertumpu tangan (posisi tripod), suara teredam ('hot potato'), TANPA batuk menggonggong (beda dengan croup) (MSD)",
+"Tampak toksik, cemas; dewasa: nyeri menelan hebat yang tidak sebanding dengan faring yang tampak normal"
+],
+"pj": "Anak dengan curiga kuat: JANGAN periksa tenggorok/pasang tongue spatel, jangan paksa berbaring, jangan ambil darah/foto bila membuat menangis — amankan jalan napas dulu di kamar operasi oleh tenaga ahli (MSD). Dewasa stabil: laringoskopi fiberoptik oleh Sp.THT; foto leher lateral (thumb sign) bila stabil. Setelah jalan napas aman: darah lengkap, kultur darah & swab epiglotis.",
+"pp": [
+"Biarkan anak di pangkuan orang tua dalam posisi nyaman; O2 tanpa paksaan (blow-by)",
+"Panggil Sp.An + Sp.THT SEGERA; siapkan intubasi di kamar operasi (ETT lebih kecil) dan set krikotirotomi/trakeostomi",
+"Anak: jalan napas diamankan segera oleh tenaga berpengalaman; intubasi biasanya 24–48 jam (MSD)",
+"Henti napas sebelum intubasi: ventilasi bag-mask sementara (MSD)",
+"Antibiotik IV setelah jalan napas aman: seftriakson 50–75 mg/kg IV 1x/hari, maks 2 g (MSD); dewasa 2 g IV 1x/hari; sesuaikan kultur",
+"Dewasa tanpa distres: observasi ketat di ICU/HCU, kepala tinggi, laringoskopi ulang",
+"Profilaksis kontak Hib bila kasus Hib dan ada kontak rumah berisiko (konsul)"
+],
+"rj": "Konsul Sp.An dan Sp.THT cito; ICU.",
+"ref": "MSD Manual Professional Epiglottitis (Jun 2026)",
+"gd": 1
+},
+{
+"n": "Angina Ludwig (infeksi ruang submandibula)",
+"s": "THT",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Selulitis cepat menyebar di ruang submandibula & sublingual bilateral, tersering dari infeksi gigi geraham bawah (molar 2–3). Lidah & dasar mulut terdorong ke atas-belakang → sumbatan jalan napas dalam jam. Kuman campuran aerob & anaerob mulut.",
+"px": [
+"Nyeri gigi, bengkak keras seperti papan di bawah dagu & dasar mulut, bilateral",
+"Lidah terangkat, ngiler, trismus, sulit menelan, suara teredam, stridor",
+"Demam, menggigil, takikardia"
+],
+"pj": "Diagnosis umumnya klinis. CT leher jaringan lunak bila ragu (pasien harus stabil & jalan napas aman); USG POC membantu (MSD). Darah lengkap, gula darah (diabetes), kultur darah & pus.",
+"pp": [
+"Jalan napas PRIORITAS TERTINGGI (MSD): posisi duduk, O2, siapkan alat jalan napas sulit",
+"Konsul Sp.An + Sp.THT/Sp.BM segera; intubasi nasotrakeal fiberoptik sadar adalah pilihan; sebagian perlu trakeostomi; nasal trumpet sementara bila belum perlu intubasi (MSD)",
+"Antibiotik IV cakupan aerob & anaerob mulut (MSD): ampisilin-sulbaktam 3 g IV tiap 6 jam (label FDA; ada di Fornas) dan/atau penisilin dosis tinggi; klindamisin IV (injeksi tidak ada di Fornas 2026)",
+"Alternatif tersedia: seftriakson 2 g IV 1x/hari + metronidazol 500 mg IV tiap 8 jam (sekunder)",
+"Insisi & drainase bedah dengan drain dalam bila ada abses/tidak membaik (MSD)",
+"Cabut/obati gigi sumber setelah akut; kontrol gula darah; analgesia (lihat tab Obat)"
+],
+"rj": "Konsul Sp.An, Sp.THT-BKL atau Sp.BM (bedah mulut) cito; ICU.",
+"ref": "MSD Manual Professional Submandibular Space Infection (Jun 2026); label FDA ampisilin-sulbaktam (Jan 2027); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Selulitis orbita & preseptal",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Preseptal: infeksi kelopak di depan septum orbita (dari luka, gigitan serangga, hordeolum). Orbita: infeksi di belakang septum, tersering perluasan sinusitis etmoid (anak) → abses subperiosteal, kebutaan (kompresi saraf optik), trombosis sinus kavernosus, meningitis, abses otak.",
+"px": [
+"Preseptal: kelopak bengkak, merah, nyeri; visus, gerak bola mata, dan posisi bola mata NORMAL",
+"Orbita: + proptosis, nyeri saat menggerakkan mata, gerak bola mata terbatas (diplopia), visus turun, demam (MSD)",
+"Sakit kepala/letargi/kaku kuduk = curiga meningitis/trombosis sinus kavernosus (MSD)"
+],
+"pj": "CT orbita & sinus dengan kontras bila curiga orbita, temuan ragu, anak sulit diperiksa, atau ada sinusitis; MRI bila curiga trombosis sinus kavernosus (MSD). Darah lengkap, kultur darah; pungsi lumbal bila tanda meningitis.",
+"pp": [
+"Periksa & catat visus, pupil (RAPD), gerak bola mata, proptosis tiap beberapa jam",
+"Orbita: rawat inap, antibiotik IV 'dosis meningitis' (MSD):",
+"Seftriakson 2 g IV tiap 12 jam dewasa (lihat tab Obat: dosis meningitis) atau anak 100 mg/kg/hari (maks 4 g) — ATAU sefotaksim IV (tab Obat)",
+"Tambah vankomisin 15 mg/kg IV tiap 12 jam bila trauma/benda asing di daerah MRSA (MSD; Fornas: reserved, perlu bukti MRSA/persetujuan)",
+"Tambah metronidazol 500 mg IV tiap 8 jam (anak 7,5 mg/kg tiap 8 jam) bila curiga anaerob/sinusitis kronik (MSD; dosis tab Obat)",
+"Preseptal rawat inap: ampisilin-sulbaktam IV (dewasa 1,5–3 g tiap 6 jam, label FDA; ada di Fornas)",
+"Preseptal rawat jalan (setelah orbita disingkirkan): amoksisilin-klavulanat oral (lihat tab Obat), kontrol 24–48 jam",
+"Indikasi bedah (konsul Sp.M & Sp.THT): visus terganggu, abses orbita/subperiosteal besar, benda asing, tidak membaik dengan antibiotik (MSD)"
+],
+"rj": "Konsul Sp.M dan Sp.THT segera untuk selulitis orbita; Sp.N bila komplikasi intrakranial.",
+"ref": "MSD Manual Professional Preseptal and Orbital Cellulitis (Apr 2026); dosis antibiotik dari tab Obat & label FDA ampisilin-sulbaktam; Fornas 2026",
+"gd": 1
+},
+{
+"n": "Trauma bola mata terbuka (ruptur/laserasi bola mata)",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Trauma tajam atau tumpul berat merobek kornea/sklera sampai seluruh ketebalan → isi bola mata keluar, risiko endoftalmitis, ablasi retina, kebutaan, dan oftalmia simpatika pada mata sebelahnya. Benda asing intraokular sering pada palu-paku/gerinda logam.",
+"px": [
+"Laserasi kornea/sklera tampak, uji Seidel positif, bilik mata depan sangat dangkal atau dalam, pupil tidak bulat/tertarik (peaked), refleks merah hilang (MSD)",
+"Visus turun, perdarahan subkonjungtiva luas, prolaps jaringan uvea",
+"Riwayat palu-logam, gerinda, ledakan = curiga benda asing intraokular"
+],
+"pj": "CT orbita tipis (benda asing & fraktur); JANGAN MRI bila mungkin logam (MSD). Jangan ukur tekanan intraokular, jangan tekan bola mata (AAFP 2020).",
+"pp": [
+"JANGAN tekan bola mata, JANGAN bebat mata (patch), JANGAN cabut benda asing yang menancap (MSD; AAFP)",
+"Pasang pelindung mata keras (shield/gelas plastik) bertumpu pada tulang orbita (MSD)",
+"Jangan beri tetes/salep mata, jangan dilatasi pupil (MSD; AAFP)",
+"Puasakan (persiapan anestesi umum), kepala dinaikkan, cegah mengejan & batuk",
+"Antiemetik bila mual (muntah menaikkan TIO): ondansetron (lihat tab Obat)",
+"Analgesia (lihat tab Obat)",
+"Antibiotik sistemik profilaksis: levofloksasin 500 mg oral tiap 12 jam (AAFP 2020; Fornas: levofloksasin tidak untuk <18 th, hamil, menyusui) ATAU vankomisin + seftazidim IV (MSD; dosis seftazidim di tab Obat)",
+"Kortikosteroid dikontraindikasikan sampai luka dijahit (MSD)",
+"Profilaksis tetanus (lihat tab Obat: Anti tetanus)",
+"Konsul Sp.M SEGERA: operasi dalam 24 jam menurunkan risiko endoftalmitis (AAFP 2020)"
+],
+"rj": "Konsul Sp.M cito; rujuk ke RS dengan bedah mata bila tidak tersedia (setelah pelindung, puasa, antibiotik).",
+"ref": "MSD Manual Professional Globe Injury (Sep 2026); AAFP Eye Emergencies (Am Fam Physician 2020;102(9))",
+"gd": 1
+},
+{
+"n": "Ablasi retina",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Retina sensorik lepas dari epitel pigmen di bawahnya, tersering karena robekan retina (regmatogen) akibat vitreus yang menarik retina (usia lanjut, miopia tinggi, pasca-operasi katarak, trauma). Cairan masuk ke bawah retina → retina terlepas meluas. Bila makula ikut lepas, tajam penglihatan sentral turun permanen.",
+"px": [
+"Kilatan cahaya (fotopsia) & floaters baru yang banyak, biasanya satu mata",
+"Lalu bayangan seperti tirai/bayang-bayang dari tepi yang meluas dalam jam–hari; visus turun bila makula terlibat (AAFP 2020)",
+"Faktor risiko: miopia, usia ≥50, riwayat ablasi mata sebelah, operasi mata, riwayat keluarga (AAFP 2020)",
+"Tanpa nyeri, mata tidak merah"
+],
+"pj": "Visus, lapang pandang konfrontasi, refleks merah, funduskopi (retina terlepas bergelombang); USG mata (POCUS) membantu bila media keruh. Pemeriksaan pasti funduskopi indirek oleh Sp.M.",
+"pp": [
+"Ablasi ditemukan/kuat dicurigai: konsul Sp.M SEGERA (AAFP 2020)",
+"Fotopsia/floaters dengan visus turun, lapang pandang menyempit, atau faktor risiko: periksa Sp.M dalam 24 jam (AAFP 2020)",
+"Fotopsia/floaters tanpa tanda di atas (kemungkinan PVD): ke Sp.M dalam beberapa hari, edukasi kembali segera bila muncul tirai (AAFP 2020)",
+"Sambil menunggu: kurangi aktivitas berat, hindari mengejan (praktik umum)",
+"Terapi oleh Sp.M: laser untuk robekan kecil, pneumatik retinopeksi, scleral buckle, atau vitrektomi; keberhasilan >95% (AAFP 2020)"
+],
+"rj": "Konsul Sp.M (subspesialis vitreoretina) segera.",
+"ref": "AAFP Eye Emergencies (Am Fam Physician 2020;102(9))",
+"gd": 0
+},
+{
+"n": "Oklusi arteri retina sentral (CRAO)",
+"s": "Mata",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Sumbatan arteri retina sentral oleh emboli (plak karotis, jantung/AF) atau trombosis, kadang arteritis sel raksasa (usia >50) → iskemia retina dalam menit; ini adalah 'stroke mata' dan penanda risiko stroke otak & infark jantung. Retina rusak permanen setelah sekitar beberapa jam.",
+"px": [
+"Kehilangan penglihatan mendadak, TANPA nyeri, satu mata (AAFP 2020)",
+"RAPD (defek pupil aferen relatif) (AAFP 2020)",
+"Funduskopi: retina putih pucat dengan cherry-red spot di fovea; kadang plak Hollenhorst (AAFP 2020)",
+"Usia >50 + nyeri kepala/rahang saat mengunyah, nyeri kulit kepala, demam, BB turun = curiga arteritis sel raksasa (AAFP 2020)"
+],
+"pj": "Tangani seperti stroke: EKG (AF), ekokardiografi, USG karotis, gula darah, profil lipid; LED & CRP bila usia >50 (arteritis sel raksasa); usia <50 pertimbangkan panel hiperkoagulasi (AAFP 2020). CT/MRI otak sesuai protokol stroke.",
+"pp": [
+"Konsul Sp.M SEGERA dan aktifkan alur stroke (konsul Sp.N) (AAFP 2020)",
+"Catat jam mulai gejala; makin cepat ditangani makin baik",
+"Terapi yang pernah dipakai (manfaat belum terbukti pada CRAO non-arteritik, AAFP 2020): pijat bola mata, parasentesis bilik mata depan, asetazolamid, vasodilator; trombolisis intra-arteri (hasil lebih baik dibanding standar, dilakukan di pusat khusus)",
+"Curiga arteritis sel raksasa (LED/CRP tinggi): mulai kortikosteroid segera (AAFP 2020; dosis oleh Sp.M/Sp.PD)",
+"Cari & tangani sumber emboli (AF, stenosis karotis) bersama Sp.N/Sp.JP"
+],
+"rj": "Konsul Sp.M dan Sp.N segera (sebagai stroke); Sp.JP bila sumber emboli jantung.",
+"ref": "AAFP Eye Emergencies (Am Fam Physician 2020;102(9))",
+"gd": 1
+},
+{
+"n": "Hipokalsemia",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kalsium terionisasi rendah → ambang eksitasi saraf & otot turun → tetani, kejang, laringospasme, QT memanjang. Penyebab: hipoparatiroid (terutama pasca-operasi tiroid/paratiroid), defisiensi/resistensi vitamin D, hipomagnesemia, pankreatitis, gagal ginjal, transfusi masif (sitrat), sepsis, obat (bifosfonat, foskarnet). Kalsium total rendah karena albumin rendah belum tentu hipokalsemia sejati.",
+"px": [
+"Kesemutan bibir, lidah, jari tangan & kaki; kram otot; spasme karpopedal",
+"Berat (Ca <7 mg/dL): hiperrefleksia, tetani, laringospasme (stridor), kejang (MSD)",
+"Tanda Chvostek (positif pada ≤10% orang sehat) & Trousseau (manset 20 mmHg di atas sistolik selama 3 menit) (MSD)"
+],
+"pj": "Kalsium total + albumin (koreksi: Ca terkoreksi ≈ Ca terukur + 0,8 × (4 − albumin), MSD), kalsium ion bila ada (<1,17 mmol/L rendah), magnesium, fosfat, kalium, ureum-kreatinin, PTH & 25(OH)D (tidak mendesak), lipase. EKG pada hipokalsemia berat (QTc panjang).",
+"pp": [
+"Pasang monitor EKG bila berat atau bergejala",
+"Tetani/kejang/laringospasme: kalsium glukonas 10% 10 mL IV dalam 10 menit (MSD); anak 0,5–0,6 mL/kg (lihat tab Obat)",
+"Ulang bolus atau lanjut infus: 20–30 mL kalsium glukonas 10% dalam 1 L D5W selama 12–24 jam (MSD)",
+"Beri pelan lewat vena besar; jangan campur dengan bikarbonat; HATI-HATI pada pengguna digoksin (MSD)",
+"Koreksi hipokalemia lebih dulu/bersamaan (MSD)",
+"Hipomagnesemia: tetani hanya pulih bila Mg dikoreksi → MgSO4 10% (1 g/10 mL) IV, lalu Mg glukonat oral 500–1000 mg 3x/hari (MSD)",
+"Rumatan oral: kalsium elemental 1–2 g/hari + vitamin D3 800 IU/hari; hipoparatiroid/gagal ginjal: kalsitriol 0,5–2 mcg/hari (MSD)",
+"Pantau Ca tiap 4–6 jam saat koreksi IV (praktik umum)"
+],
+"rj": "Konsul Sp.PD-KEMD (dewasa) / Sp.A endokrin (anak); Sp.B bila pasca-tiroidektomi.",
+"ref": "MSD Manual Professional Hypocalcemia (Jun 2025)",
+"gd": 1
+},
+{
+"n": "Hiperkalsemia (termasuk krisis hiperkalsemia)",
+"s": "Endokrin",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kalsium serum >10,4 mg/dL (ion >5,2 mg/dL). Penyebab tersering: hiperparatiroid primer (ringan, kronik) dan keganasan (berat, cepat: PTHrP, metastasis tulang, mieloma). Lain: intoksikasi vitamin D, granulomatosa (TB, sarkoidosis), imobilisasi, tiazid, litium. Kalsium tinggi → poliuria (diabetes insipidus nefrogenik) → dehidrasi → kalsium makin naik; juga konstipasi, kelemahan, penurunan kesadaran, QT pendek, aritmia.",
+"px": [
+"Konstipasi, mual-muntah, nyeri perut, poliuria-polidipsia, lemas (MSD)",
+"Ca >12 mg/dL: bingung, somnolen, koma (MSD)",
+"Dehidrasi, riwayat kanker/BB turun, nyeri tulang, batu ginjal"
+],
+"pj": "Kalsium (koreksi albumin) atau kalsium ion, fosfat, ALP, PTH intak (tinggi/normal-tinggi = diperantarai PTH; <20 pg/mL = non-PTH), 25(OH)D, ureum-kreatinin, elektrolit, Mg, foto toraks (MSD). EKG (QTc pendek, aritmia; waspada pengguna digoksin).",
+"pp": [
+"Hentikan obat pencetus (tiazid, litium, suplemen kalsium/vitamin D)",
+"Rehidrasi: NaCl 0,9% 1–2 L dalam 2–4 jam (MSD), lalu sesuaikan; hati-hati gagal jantung/ginjal",
+"Setelah volume cukup: furosemid 20–40 mg IV tiap 2–4 jam bila perlu, target urin ±250 mL/jam; pantau K & Mg (MSD)",
+"Sedang (11,5–18 mg/dL) atau bergejala: tambah bifosfonat — asam zoledronat 4 mg IV dosis tunggal (efek >40 hari) atau pamidronat 60–90 mg IV dosis tunggal (MSD; asam zoledronat ADA di Fornas 2026, pamidronat tidak ditemukan; sesuaikan fungsi ginjal)",
+"Kalsitonin salmon 4–8 IU/kg SC tiap 12 jam untuk efek cepat (takifilaksis setelah ±48 jam) (MSD; tidak ditemukan di Fornas 2026)",
+"Intoksikasi vitamin D/granulomatosa: prednison 20–40 mg oral 1x/hari (MSD)",
+"Berat (>18 mg/dL) atau gagal ginjal: hemodialisis dengan dialisat rendah kalsium (MSD) → konsul Sp.PD-KGH",
+"Cari keganasan (konsul Sp.PD-KHOM) bila PTH rendah"
+],
+"rj": "Konsul Sp.PD (KEMD/KHOM/KGH sesuai penyebab); segera bila Ca >14, penurunan kesadaran, atau aritmia.",
+"ref": "MSD Manual Professional Hypercalcemia (Jun 2025, rev. Nov 2026)",
+"gd": 1
+},
+{
+"n": "Paralisis periodik hipokalemik (termasuk tirotoksik)",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kelainan kanal ion otot (familial) atau tirotoksikosis (paralisis periodik tirotoksik, tersering pria muda Asia) membuat kalium berpindah masuk ke dalam sel secara mendadak → K serum turun → kelemahan otot flaksid. Total kalium tubuh sebenarnya normal, sehingga koreksi berlebihan bisa berbalik menjadi hiperkalemia. Pencetus: makan banyak karbohidrat, istirahat setelah olahraga berat, stres, alkohol, dingin.",
+"px": [
+"Kelemahan/lumpuh mendadak keempat anggota gerak (proksimal > distal), sering bangun tidur pagi atau setelah makan banyak/olahraga",
+"Kesadaran normal; otot mata, menelan, dan napas biasanya tidak terkena (MSD); refleks menurun",
+"Tirotoksik: berdebar, tremor, BB turun, keringat banyak, struma (bisa samar)",
+"Bedakan GBS (progresif hari, sensorik, K normal), mielitis, stroke batang otak"
+],
+"pj": "Kalium serum (rendah), EKG (gelombang U, ST depresi, aritmia), Mg, fosfat, gula darah, CK, AGD, TSH & FT4 (WAJIB, terutama pria muda), kalium urin/rasio K-kreatinin urin (rendah pada redistribusi).",
+"pp": [
+"Monitor EKG; nilai otot napas (jarang terkena)",
+"Kalium klorida ORAL bila bisa menelan: 2–10 g KCl dalam larutan tanpa gula (MSD; ≈ 27–134 mEq), dosis sesuai kadar; anak lihat tab Obat: KCl oral",
+"KCl IV bila tidak bisa menelan atau aritmia: encerkan dalam NaCl 0,9% (JANGAN dalam dekstrosa, memicu K masuk sel), kecepatan sesuai tab Obat: KCl (praktik umum)",
+"Cek ulang K tiap 1–2 jam: waspada hiperkalemia rebound saat K keluar dari sel (praktik umum; sekunder)",
+"Tirotoksik: propranolol oral menghentikan serangan & mencegah kambuh (MSD menyebut beta bloker; dosis oleh Sp.PD), terapi hipertiroid (lihat kartu Hipertiroid/krisis tiroid)",
+"Hindari infus dekstrosa & makan karbohidrat tinggi saat serangan",
+"Pencegahan (familial): diet rendah karbohidrat & natrium, hindari olahraga berat lalu istirahat, asetazolamid harian (MSD; oleh Sp.N)"
+],
+"rj": "Konsul Sp.N (familial) atau Sp.PD-KEMD (tirotoksik); ICU bila aritmia atau kelemahan otot napas.",
+"ref": "MSD Manual Professional Familial Periodic Paralysis (Jan 2024) — termasuk paralisis periodik tirotoksik; dosis KCl IV di tab Obat",
+"gd": 1
 }
 ]);

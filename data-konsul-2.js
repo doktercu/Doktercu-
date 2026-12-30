@@ -967,5 +967,57 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Sambaran petir": {
 "sp": "Sp.JP, Sp.N sesuai temuan",
 "ks": "Segera bila henti jantung, aritmia, penurunan kesadaran, atau trauma berat."
+},
+"Resusitasi neonatus (bayi baru lahir tidak bernapas)": {
+"sp": "Sp.A (perinatologi/neonatologi)",
+"ks": "Segera; panggil tim sejak awal bila VTP diperlukan."
+},
+"Sepsis neonatorum": {
+"sp": "Sp.A (perinatologi)",
+"ks": "Segera pada setiap tanda bahaya."
+},
+"Ikterus neonatorum (hiperbilirubinemia)": {
+"sp": "Sp.A (perinatologi)",
+"ks": "Segera bila ikterus hari 1, mendekati ambang tukar, atau tanda ensefalopati."
+},
+"Penyakit Kawasaki": {
+"sp": "Sp.A (kardiologi anak)",
+"ks": "Dalam 24 jam setelah dicurigai; IVIG sebaiknya ≤10 hari demam."
+},
+"Epiglotitis (supraglotitis) akut": {
+"sp": "Sp.THT-BKL dan Sp.An",
+"ks": "Segera; ancaman sumbatan jalan napas total."
+},
+"Angina Ludwig (infeksi ruang submandibula)": {
+"sp": "Sp.THT-BKL / Sp.BM dan Sp.An",
+"ks": "Segera; jalan napas dapat tersumbat dalam jam."
+},
+"Selulitis orbita & preseptal": {
+"sp": "Sp.M dan Sp.THT-BKL",
+"ks": "Selulitis orbita: segera; preseptal: kontrol 24–48 jam."
+},
+"Trauma bola mata terbuka (ruptur/laserasi bola mata)": {
+"sp": "Sp.M (mata)",
+"ks": "Segera; operasi ≤24 jam."
+},
+"Ablasi retina": {
+"sp": "Sp.M (vitreoretina)",
+"ks": "Segera bila ablasi terlihat/makula masih menempel; ≤24 jam bila ada tanda risiko."
+},
+"Oklusi arteri retina sentral (CRAO)": {
+"sp": "Sp.M dan Sp.N",
+"ks": "Segera, sebagai kegawatan stroke."
+},
+"Hipokalsemia": {
+"sp": "Sp.PD-KEMD / Sp.A",
+"ks": "Segera bila tetani, kejang, laringospasme, atau QT memanjang."
+},
+"Hiperkalsemia (termasuk krisis hiperkalsemia)": {
+"sp": "Sp.PD-KEMD / KHOM",
+"ks": "Segera bila bergejala berat, Ca sangat tinggi, AKI, atau aritmia."
+},
+"Paralisis periodik hipokalemik (termasuk tirotoksik)": {
+"sp": "Sp.N / Sp.PD-KEMD",
+"ks": "Segera bila aritmia, K <2,5, atau kelemahan otot napas."
 }
 });

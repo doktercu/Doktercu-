@@ -372,7 +372,7 @@ function obatDiKartu(p) {
   const L = (window.LANGKAH || {})[p.n], items = L && L.tl ? L.tl.flatMap(t => t.l) : (p.pp || []);
   const txt = norm(items.join(' \n '));
   const pos = {};
-  obKeys().forEach(([k, n]) => {const m = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z-])').exec(txt); if (m && !(n in pos && pos[n] <= m.index)) pos[n] = m.index});
+  obKeys().forEach(([k, n]) => {const re = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z-])', 'g'); let m; while ((m = re.exec(txt))) {const st = Math.max(txt.lastIndexOf('\n', m.index), txt.lastIndexOf(';', m.index), txt.lastIndexOf(',', m.index), txt.lastIndexOf('(', m.index), txt.lastIndexOf('.', m.index - 1)); if (/jangan|hindari|tidak dianjurkan|kontraindikasi|bukan |hati-hati pada|pengguna/.test(txt.slice(st + 1, m.index))) continue; if (!(n in pos && pos[n] <= m.index)) pos[n] = m.index; break}});
   const KONT = {'Epinefrin nebul (croup)': /croup|laringotrakeo/i, 'Magnesium sulfat (asma)': /asma|ppok|bronk/i, 'Magnesium sulfat (preeklampsia/eklampsia)': /eklamp|hamil|persalinan|preterm|neuroprotek|hellp/i};
   const O = Object.keys(pos).filter(n => !KONT[n] || KONT[n].test(p.n)).sort((a, b) => pos[a] - pos[b]).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
   if (!O.length) return '';

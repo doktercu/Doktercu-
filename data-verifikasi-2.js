@@ -951,5 +951,57 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Sambaran petir": [
 "triase terbalik, RJP+AED, restriksi cairan, evaluasi trauma, kriteria pulang",
 "MSD Lightning Injuries (Apr 2025)"
+],
+"Resusitasi neonatus (bayi baru lahir tidak bernapas)": [
+"tunda klem ≥60 dtk, VTP 30–60/mnt 20–30 cmH2O, O2 awal per usia gestasi, kompresi 3:1, epinefrin IV 0,01–0,03 & ETT 0,05–0,1 mg/kg, henti 20 mnt; volume 10 mL/kg = sekunder",
+"AHA/AAP 2025 Part 5"
+],
+"Sepsis neonatorum": [
+"ampisilin + gentamisin per BB ≤/>2000 g, dosis meningitis, kloksasilin, 7–10 hari, gentamisin stop 5 hari; bolus 10 mL/kg & sefotaksim = sekunder",
+"MSF 10.3 tabel 10.5"
+],
+"Ikterus neonatorum (hiperbilirubinemia)": [
+"fototerapi per kurva, eskalasi 2 mg/dL, tukar, IVIG isoimun, tanpa dekstrosa/air, kontrol pulang",
+"AAP 2022 (AAFP 2023)"
+],
+"Penyakit Kawasaki": [
+"IVIG 2 g/kg 10–12 jam, aspirin 30–50 lalu 3–5 mg/kg, lama 4–6 minggu, steroid/infliximab refrakter, Reye; penundaan vaksin hidup = sekunder",
+"MSD (Jun 2025); CPS (Feb 2026)"
+],
+"Epiglotitis (supraglotitis) akut": [
+"amankan jalan napas di OK oleh ahli, intubasi 24–48 jam, seftriakson 50–75 mg/kg maks 2 g",
+"MSD Epiglottitis (Jun 2026)"
+],
+"Angina Ludwig (infeksi ruang submandibula)": [
+"jalan napas (fiberoptik sadar/trakeostomi), antibiotik aerob-anaerob, drainase; dosis ampisilin-sulbaktam label FDA; seftriakson+metronidazol = sekunder",
+"MSD (Jun 2026); label FDA"
+],
+"Selulitis orbita & preseptal": [
+"antibiotik dosis meningitis + vankomisin/metronidazol sesuai risiko, ampisilin-sulbaktam preseptal, indikasi bedah; dosis dari tab Obat/label",
+"MSD (Apr 2026)"
+],
+"Trauma bola mata terbuka (ruptur/laserasi bola mata)": [
+"pelindung tanpa tekanan, tanpa obat topikal, antiemetik, antibiotik sistemik, tanpa steroid, tetanus, operasi ≤24 jam",
+"MSD (Sep 2026); AAFP 2020"
+],
+"Ablasi retina": [
+"urgensi konsul (segera / 24 jam / beberapa hari), pilihan terapi Sp.M",
+"AAFP 2020"
+],
+"Oklusi arteri retina sentral (CRAO)": [
+"konsul segera + alur stroke, daftar terapi tanpa bukti kuat, steroid bila GCA",
+"AAFP 2020"
+],
+"Hipokalsemia": [
+"kalsium glukonas 10 mL/10 mnt, infus 20–30 mL/1 L 12–24 jam, Mg, oral Ca/vit D/kalsitriol",
+"MSD Hypocalcemia (Jun 2025)"
+],
+"Hiperkalsemia (termasuk krisis hiperkalsemia)": [
+"salin 1–2 L/2–4 jam, furosemid setelah rehidrasi, zoledronat 4 mg/pamidronat 60–90, kalsitonin 4–8 IU/kg, prednison, dialisis",
+"MSD (Nov 2026)"
+],
+"Paralisis periodik hipokalemik (termasuk tirotoksik)": [
+"KCl oral 2–10 g atau IV, pencegahan asetazolamid, tirotoksik beta bloker; pelarut tanpa dekstrosa & rebound = sekunder",
+"MSD (Jan 2024)"
 ]
 });

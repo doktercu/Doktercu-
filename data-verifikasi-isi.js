@@ -1287,5 +1287,57 @@ window.VER_ISI = {
 "Sambaran petir": [
 "pato+px+pj (saraf & jantung, keraunoparalisis, EKG/enzim/CT)",
 "MSD Lightning Injuries (Apr 2025)"
+],
+"Resusitasi neonatus (bayi baru lahir tidak bernapas)": [
+"pato+px+pj (ventilasi kunci, SpO2 preduktal, ambang laju jantung)",
+"AHA/AAP 2025 Neonatal Resuscitation"
+],
+"Sepsis neonatorum": [
+"px (tanda bahaya neonatus) + pato + pj",
+"MSF Clinical Guidelines 10.3 (berbasis WHO)"
+],
+"Ikterus neonatorum (hiperbilirubinemia)": [
+"pato+px+pj (faktor risiko neurotoksisitas, konfirmasi TcB)",
+"AAP 2022 (AAFP 2023); MSF 10.3.5"
+],
+"Penyakit Kawasaki": [
+"pato+px+pj (kriteria, inkomplet, jadwal ekokardiografi)",
+"MSD Kawasaki Disease (Jun 2025)"
+],
+"Epiglotitis (supraglotitis) akut": [
+"pato+px+pj (tanpa batuk menggonggong, jangan periksa faring anak)",
+"MSD Epiglottitis (Jun 2026)"
+],
+"Angina Ludwig (infeksi ruang submandibula)": [
+"pato+px+pj (dasar mulut seperti papan, CT bila ragu)",
+"MSD Submandibular Space Infection (Jun 2026)"
+],
+"Selulitis orbita & preseptal": [
+"pato+px+pj (beda preseptal vs orbita, CT/MRI)",
+"MSD Preseptal and Orbital Cellulitis (Apr 2026)"
+],
+"Trauma bola mata terbuka (ruptur/laserasi bola mata)": [
+"pato+px+pj (tanda laserasi, CT tanpa MRI)",
+"MSD Globe Injury (Sep 2026)"
+],
+"Ablasi retina": [
+"px+pato (fotopsia, floaters, tirai, faktor risiko)",
+"AAFP Eye Emergencies 2020"
+],
+"Oklusi arteri retina sentral (CRAO)": [
+"px+pato+pj (tanpa nyeri, RAPD, cherry-red spot, pemeriksaan stroke, GCA)",
+"AAFP Eye Emergencies 2020"
+],
+"Hipokalsemia": [
+"pato+px+pj (gejala, Chvostek ≤10%, koreksi albumin 0,8)",
+"MSD Hypocalcemia (Jun 2025)"
+],
+"Hiperkalsemia (termasuk krisis hiperkalsemia)": [
+"pato+px+pj (definisi, penyebab, PTH)",
+"MSD Hypercalcemia (Nov 2026)"
+],
+"Paralisis periodik hipokalemik (termasuk tirotoksik)": [
+"pato+px (pencetus, otot napas tidak terkena, K rendah)",
+"MSD Familial Periodic Paralysis (Jan 2024)"
 ]
 };
