@@ -811,5 +811,49 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Hipernatremia": [
 "air tubuh total, kecepatan koreksi, pilihan cairan; anak 48 jam NaCl 0,9%",
 "MSD Hypernatremia; NICE NG29"
+],
+"Diseksi aorta akut": [
+"urutan beta bloker → vasodilator, target TD ≤120 & nadi 60–80, larangan vasodilator tunggal, indikasi bedah; dosis nikardipin dari tab Obat",
+"MSD Aortic Dissection (Des 2024); label FDA metoprolol inj (Mei 2024), diltiazem inj (Feb 2026)"
+],
+"Tamponade jantung": [
+"perikardiosentesis subksifoid, 10 mL, torakotomi IGD, tindakan definitif",
+"MSD Cardiac Tamponade (Mei 2026); MSD Overview of Thoracic Trauma (Mei 2026)"
+],
+"Sindrom syok dengue (dengue berat)": [
+"bolus 20 mL/kg ×3, koloid, PRC/darah lengkap, tappering 10→5–7→3–5→2–4 mL/kg/jam, vasopresor MAP 60–70",
+"CDC Dengue Pocket Guide 2024 (Grup C)"
+],
+"Malaria berat": [
+"regimen artesunat, minimal 3 dosis, peralihan ACT, hipoglikemia, hindari steroid, pantau Hb 4 minggu",
+"CDC Severe Malaria (Agu 2026); MSF (Jun 2025); MSD (2025)"
+],
+"Keracunan parasetamol": [
+"NAC IV 150/50/100 mg/kg, oral 140 lalu 70 mg/kg × 17, kriteria henti, tanda prognosis buruk",
+"MSD Acetaminophen Poisoning (Apr 2025, diperbarui Mar 2026)"
+],
+"Keracunan karbon monoksida (CO)": [
+"O2 100% NRB, indikasi hiperbarik, kehamilan, gejala tertunda",
+"MSD Carbon Monoxide Poisoning (Apr 2025)"
+],
+"Keracunan metanol (miras oplosan)": [
+"fomepizol, etanol IV/oral, target 100 mg/dL, indikasi dialisis",
+"StatPearls Methanol Toxicity (2026)"
+],
+"Trauma toraks": [
+"dekompresi, kasa oklusif, chest tube, ventilasi flail, indikasi torakotomi IGD",
+"MSD Overview of Thoracic Trauma (Mei 2026)"
+],
+"Trauma abdomen": [
+"resusitasi 1:1:1 target TDS >100, indikasi laparotomi, luka tusuk/tembak, nonoperatif",
+"MSD Overview of Abdominal Trauma (Okt 2025)"
+],
+"Cedera tulang belakang servikal & medula spinalis": [
+"stabilisasi segaris, collar semirigid, hindari long board",
+"Can-SCIP rekomendasi IGD (UHN, 2026)"
+],
+"Trombosis vena dalam (DVT)": [
+"rivaroksaban 15 mg 2x 21 hari → 20 mg; apiksaban 10 mg 2x 7 hari → 5 mg 2x; enoksaparin; lama terapi; indikasi trombolisis/filter",
+"Label FDA Xarelto (Mar 2026), Eliquis (Apr 2025); MSD DVT & Medications for DVT (2026)"
 ]
 });

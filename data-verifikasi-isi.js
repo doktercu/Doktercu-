@@ -1147,5 +1147,49 @@ window.VER_ISI = {
 "Hipernatremia": [
 "pato+px (definisi, gejala, kelompok penyebab)",
 "MSD Manual Professional: Hypernatremia"
+],
+"Diseksi aorta akut": [
+"pato+px+pj (klasifikasi, tanda, CTA/TEE, foto toraks)",
+"MSD Manual Professional: Aortic Dissection (Des 2024)"
+],
+"Tamponade jantung": [
+"pato+px+pj",
+"MSD Manual Professional: Cardiac Tamponade (Mei 2026)"
+],
+"Sindrom syok dengue (dengue berat)": [
+"px+pj (syok terkompensasi vs hipotensif, Ht serial)",
+"CDC Dengue Pocket Guide 2024"
+],
+"Malaria berat": [
+"px+pj (kriteria berat)",
+"MSD Manual Professional: Malaria (Sep 2025)"
+],
+"Keracunan parasetamol": [
+"pato+px+pj (dosis toksik, stadium, kadar ≥4 jam)",
+"MSD Manual Professional: Acetaminophen Poisoning (Apr 2025)"
+],
+"Keracunan karbon monoksida (CO)": [
+"pato+px+pj (waktu paruh, gejala per COHb, CO-oksimetri)",
+"MSD Manual Professional: Carbon Monoxide Poisoning (Apr 2025)"
+],
+"Keracunan metanol (miras oplosan)": [
+"pato+px+pj (laten 12–24 jam, gap osmolal/anion gap)",
+"StatPearls Methanol Toxicity (2026)"
+],
+"Trauma toraks": [
+"pato+px+pj (5 ancaman langsung, foto toraks, eFAST, CT)",
+"MSD Manual Professional: Overview of Thoracic Trauma (Mei 2026)"
+],
+"Trauma abdomen": [
+"pato+px+pj (FAST, CT kontras IV, DPL)",
+"MSD Manual Professional: Overview of Abdominal Trauma (Okt 2025)"
+],
+"Cedera tulang belakang servikal & medula spinalis": [
+"pj (Canadian C-spine rule, kapan CT, kapan tanpa pencitraan)",
+"Can-SCIP rekomendasi IGD (UHN, 2026)"
+],
+"Trombosis vena dalam (DVT)": [
+"pato+px+pj (Wells, D-dimer, USG kompresi)",
+"MSD Manual Professional: Deep Venous Thrombosis (Jan 2026)"
 ]
 };

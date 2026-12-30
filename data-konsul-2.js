@@ -827,5 +827,49 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Hipernatremia": {
 "sp": "Sp.PD; anak Sp.A",
 "ks": "Konsul bila bergejala neurologis, Na >160, urin banyak dan encer (curiga diabetes insipidus), atau penyebab tidak jelas."
+},
+"Diseksi aorta akut": {
+"sp": "Sp.JP dan Sp.BTKV (bedah toraks kardiovaskular)",
+"ks": "Segera setelah dicurigai, jangan tunggu CT selesai bila klinis kuat; Stanford A operasi cito."
+},
+"Tamponade jantung": {
+"sp": "Sp.BTKV (trauma) / Sp.JP (nontrauma)",
+"ks": "Segera saat dicurigai; jangan tunda karena menunggu ekokardiografi formal bila pasien syok."
+},
+"Sindrom syok dengue (dengue berat)": {
+"sp": "Sp.A (anak) / Sp.PD (dewasa), ICU",
+"ks": "Saat syok dikenali; pindah ke ICU bila syok menetap setelah 2 bolus."
+},
+"Malaria berat": {
+"sp": "Sp.PD-KPTI / Sp.A",
+"ks": "Segera saat ada satu kriteria berat."
+},
+"Keracunan parasetamol": {
+"sp": "Sp.PD (KGEH); Sp.KJ bila disengaja",
+"ks": "Setelah NAC dimulai; segera bila ada tanda gagal hati."
+},
+"Keracunan karbon monoksida (CO)": {
+"sp": "Sp.PD / Sp.EM; fasilitas hiperbarik",
+"ks": "Saat indikasi hiperbarik terpenuhi atau gejala berat."
+},
+"Keracunan metanol (miras oplosan)": {
+"sp": "Sp.PD-KGH (dialisis), Sp.M",
+"ks": "Segera bila asidosis atau gangguan penglihatan."
+},
+"Trauma toraks": {
+"sp": "Sp.BTKV / Sp.B",
+"ks": "Segera bila syok, hematotoraks masif, luka tembus kotak jantung."
+},
+"Trauma abdomen": {
+"sp": "Sp.B (bedah umum/digestif)",
+"ks": "Cito bila tidak stabil atau peritonitis."
+},
+"Cedera tulang belakang servikal & medula spinalis": {
+"sp": "Sp.BS / Sp.OT (spine)",
+"ks": "Segera bila defisit neurologis atau fraktur tidak stabil."
+},
+"Trombosis vena dalam (DVT)": {
+"sp": "Sp.PD (KHOM/KKV) / Sp.JP; Sp.BTKV bila phlegmasia",
+"ks": "Rawat & konsul bila DVT proksimal luas, ada emboli paru, phlegmasia, atau tidak bisa rawat jalan."
 }
 });

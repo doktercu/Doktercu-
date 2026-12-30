@@ -4765,5 +4765,342 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "rj": "Na >160, bergejala neurologis, atau penurunan kesadaran: rawat (HCU bila berat). Konsul Sp.PD (anak Sp.A); curiga diabetes insipidus: Sp.PD-KEMD.",
 "ref": "MSD Manual Professional: Hypernatremia; NICE NG29 (anak, rek. 1.6.1)"
+},
+{
+"n": "Diseksi aorta akut",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Robekan intima aorta → darah masuk ke tunika media dan membelah dinding (lumen palsu) yang meluas ke proksimal/distal. Stanford A melibatkan aorta asendens (risiko tamponade, regurgitasi aorta, oklusi koroner, stroke); Stanford B terbatas pada aorta desendens distal a. subklavia kiri. Faktor risiko: hipertensi (tersering), aterosklerosis, Marfan/kelainan jaringan ikat, katup aorta bikuspid, kehamilan, kokain, trauma. Cabang aorta yang tertutup lumen palsu → malperfusi (otak, jantung, usus, ginjal, tungkai, medula spinalis).",
+"px": [
+"Nyeri dada/punggung (interskapular) mendadak, sangat hebat, \"merobek\", sering berpindah",
+"Beda TD sistolik lengan kanan-kiri >30 mmHg (prognosis buruk) atau defisit nadi (±20–30%)",
+"Bising regurgitasi aorta (diseksi proksimal), tanda tamponade",
+"Sinkop (s/d 20%), defisit neurologis, nyeri perut (iskemia mesenterika), tungkai dingin",
+"Hipotensi + takikardia = curiga ruptur/perdarahan aktif"
+],
+"pj": "Segera: EKG (bedakan/ada SKA; diseksi dapat menyumbat koroner), foto toraks (mediastinum melebar, efusi pleura kiri), darah lengkap, ureum-kreatinin, troponin, golongan darah & crossmatch 4–6 kantong PRC bila mungkin operasi. Diagnostik: CT angiografi aorta (lini pertama, sensitivitas 90–100%); TEE bila tidak stabil (97–99%, <20 menit di samping ranjang).",
+"pp": [
+"TTV & ABCDE: monitor, 2 akses IV besar, ukur TD KEDUA lengan; tidak stabil → intubasi",
+"JANGAN beri antiplatelet, antikoagulan, atau trombolitik sebelum diseksi disingkirkan",
+"Analgesia segera (opioid IV titrasi, lihat tab Obat: Morfin/Fentanil)",
+"Beta bloker IV DULU, target nadi 60–80 x/menit (MSD): metoprolol IV 5 mg bolus tiap 2 menit, s/d 3 dosis (label FDA; ada di Fornas 2026), pantau TD-nadi-EKG",
+"Esmolol & labetalol IV juga dianjurkan MSD tetapi TIDAK ada di Fornas 2026",
+"Target TD sistolik ≤120 mmHg (atau serendah yang masih menjaga perfusi otak, jantung, ginjal)",
+"Tidak tahan beta bloker: diltiazem IV 0,25 mg/kg dalam 2 menit, boleh 0,35 mg/kg setelah 15 menit, lalu infus 5–15 mg/jam (label FDA; ada di Fornas 2026)",
+"TD sistolik masih >110 setelah beta bloker: tambah vasodilator infus titrasi; MSD memakai nitroprusid (tidak di Fornas 2026); yang tersedia: nikardipin 5 mg/jam naik 2,5 mg/jam tiap 5–15 menit, maks 15 mg/jam (lihat tab Obat)",
+"Vasodilator TANPA beta bloker dulu dilarang (refleks takikardia menambah robekan)",
+"Pasang kateter urin; target urin ≥0,5 mL/kg/jam",
+"Hipotensi: cari tamponade/ruptur (eFAST), resusitasi darah, konsul Sp.BTKV cito",
+"Stanford A: hampir selalu operasi segera → konsul Sp.BTKV/Sp.JP, siapkan rujuk ke RS dengan bedah jantung",
+"Stanford B tanpa komplikasi: medikamentosa di ICU; dengan malperfusi/nyeri menetap/ruptur → TEVAR"
+],
+"rj": "Semua diseksi aorta: konsul Sp.JP & Sp.BTKV segera; Stanford A = bedah emergensi (rujuk ke RS dengan bedah jantung bila tidak tersedia).",
+"ref": "MSD Manual Professional Aortic Dissection (Des 2024); AHA/ACC 2022 Aortic Disease (target TD/nadi); label FDA metoprolol injeksi (Mei 2024) & diltiazem injeksi (Feb 2026); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Tamponade jantung",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Cairan/darah menumpuk di kantong perikard sehingga tekanan intraperikard melebihi tekanan pengisian jantung kanan → pengisian diastolik terhambat → curah jantung turun → syok obstruktif. Pada trauma, 150 mL darah yang terkumpul cepat sudah cukup; efusi yang lambat bisa mencapai 2 L. Penyebab: luka tusuk dada (medial puting/di atas skapula), perikarditis, keganasan, uremia, pascabedah/prosedur jantung, diseksi aorta tipe A.",
+"px": [
+"Trias Beck: hipotensi, bunyi jantung menjauh, JVP meningkat (sering tidak lengkap: JVP bisa datar bila hipovolemia)",
+"Pulsus paradoksus: TD sistolik turun >10 mmHg saat inspirasi",
+"Takikardia, akral dingin, gelisah",
+"Bedakan tension pneumotoraks: suara napas hilang + hipersonor satu sisi",
+"Luka tembus di area \"kotak jantung\" (medial garis puting, di atas skapula)"
+],
+"pj": "Segera: eFAST/ekokardiografi bedside (efusi perikard, kolaps diastolik ventrikel kanan); EKG (tegangan rendah, alternans elektrik); foto toraks; golongan darah & crossmatch. Aspirasi gagal TIDAK menyingkirkan tamponade (darah segar membeku).",
+"pp": [
+"TTV & ABCDE: O2, monitor, 2 akses IV besar",
+"Bolus cairan untuk menopang preload sambil menyiapkan tindakan (kristaloid; trauma: darah lebih awal)",
+"Hindari diuretik dan vasodilator; hati-hati intubasi/ventilasi tekanan positif (curah jantung bisa anjlok)",
+"Tidak stabil + curiga tamponade: perikardiosentesis subksifoid dengan panduan USG bila ada; pantau EKG (ST elevasi = jarum menyentuh epikardium, tarik sedikit)",
+"Mengeluarkan 10 mL darah saja bisa menormalkan TD; perikardiosentesis hanya sementara",
+"Trauma tidak respons + tenaga terlatih: torakotomi dengan perikardiotomi di IGD",
+"Definitif: jendela perikard/sternotomi di OK → konsul Sp.BTKV/Sp.B segera",
+"Nontrauma (keganasan, uremia, perikarditis): konsul Sp.JP untuk perikardiosentesis terencana; uremia → dialisis"
+],
+"rj": "Semua tamponade: konsul Sp.BTKV (trauma) atau Sp.JP (nontrauma) segera.",
+"ref": "MSD Manual Professional Cardiac Tamponade (Mei 2026); MSD Overview of Thoracic Trauma (Mei 2026)",
+"gd": 1
+},
+{
+"n": "Sindrom syok dengue (dengue berat)",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026: syok pada infeksi dengue = tatalaksana awal dan rujuk. Kartu terpisah dari \"Demam dengue & DBD (tanpa syok)\".",
+"pato": "Pada fase kritis (biasanya hari ke-3–7, saat demam turun) kebocoran plasma akibat kerusakan glikokaliks endotel menyebabkan hemokonsentrasi (Ht naik), efusi pleura/asites, dan hipovolemia. Syok terkompensasi (tekanan nadi ≤20 mmHg, takikardia, CRT >2 detik, akral dingin, urin turun) dapat cepat menjadi syok hipotensif. Perdarahan masif (sering tersembunyi, mis. saluran cerna) menyebabkan Ht turun tanpa perbaikan klinis.",
+"px": [
+"Syok terkompensasi: tekanan nadi ≤20 mmHg, nadi cepat, CRT >2 detik, akral dingin, urin berkurang",
+"Syok hipotensif: TD rendah/tak terukur, nadi lemah/tak teraba, akral dingin lembap, oliguria/anuria",
+"Tanda kebocoran: efusi pleura, asites, edema",
+"Perdarahan: melena, hematemesis, perdarahan vagina",
+"Tanda kelebihan cairan: sesak, ronki, edema paru (terutama fase pemulihan)"
+],
+"pj": "Segera: hematokrit SEBELUM dan SESUDAH tiap bolus, darah lengkap, golongan darah, gula darah, elektrolit, laktat/AGD, fungsi hati & ginjal; Ht tiap 12–24 jam setelah stabil. USG/foto toraks bila curiga efusi.",
+"pp": [
+"TTV & ABCDE: O2, 2 akses IV, monitor; TTV tiap 5–30 menit, catat cairan masuk-keluar",
+"Bolus kristaloid isotonik 20 mL/kg dalam 15–30 menit, lalu nilai ulang (CDC 2024)",
+"Belum membaik: ulangi 20 mL/kg, maksimal total 3 bolus; cek Ht",
+"Ht tinggi dibanding awal & syok menetap: pertimbangkan koloid (albumin) s/d 2 dosis",
+"Ht TURUN & syok menetap: curigai perdarahan → PRC 5–10 mL/kg atau darah lengkap 10–20 mL/kg",
+"Membaik: turunkan kristaloid ke 10 mL/kg selama 1–2 jam",
+"Lalu 5–7 mL/kg/jam selama 2–4 jam",
+"Lalu 3–5 mL/kg/jam selama 2–4 jam",
+"Lalu 2–4 mL/kg/jam selama 24–48 jam; hentikan cairan IV bila bisa minum dan membaik",
+"PNPK Kemenkes: syok terkompensasi 10–20 mL/kg/jam selama 1 jam lalu turun bertahap (lihat kartu DBD)",
+"Syok menetap setelah cairan: ICU, vasopresor target MAP >60–70 mmHg, koreksi asidosis & hipoglikemia",
+"Trombosit/FFP TIDAK rutin; hindari NaCl 0,45% (memperberat efusi); steroid/imunoglobulin tidak dianjurkan",
+"Lansia >65 th, hamil, gagal jantung/ginjal: kecepatan lebih rendah, nilai ulang lebih sering"
+],
+"rj": "Semua syok dengue: rawat ICU/HCU, konsul Sp.PD/Sp.A segera.",
+"ref": "CDC Dengue Clinical Management Pocket Guide (update 2024); PNPK Infeksi Dengue Anak & Remaja KMK 2021; PNPK Dengue Dewasa",
+"gd": 1
+},
+{
+"n": "Malaria berat",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "SKD 2026: malaria berat = tatalaksana awal dan rujuk (kartu \"Malaria (tanpa komplikasi)\" terpisah).",
+"pato": "Terutama P. falciparum (juga P. knowlesi/vivax). Eritrosit terinfeksi melekat ke endotel mikrovaskular (sitoadherens) dan membentuk roset → sumbatan mikrosirkulasi otak, ginjal, paru, usus; hemolisis masif → anemia berat & hemoglobinuria; konsumsi glukosa parasit + hiperinsulinemia (kina) → hipoglikemia; asidosis laktat.",
+"px": [
+"Penurunan kesadaran/koma, kejang berulang",
+"Syok, distres napas (ARDS/edema paru), perdarahan",
+"Ikterus, urin gelap (hemoglobinuria), oliguria",
+"Pucat berat",
+"Riwayat tinggal/kunjungan daerah endemis"
+],
+"pj": "Segera: apusan darah tebal-tipis (hitung parasit) atau RDT, gula darah (ulang berkala), darah lengkap, golongan darah, ureum-kreatinin, bilirubin, AGD/laktat, elektrolit, faal hemostasis. Kriteria berat (MSD): parasitemia >5%, Hb <7 g/dL, asidosis metabolik, gagal ginjal, DIC, hemoglobinuria, koma, kejang berulang, syok, ARDS/edema paru, ikterus, perdarahan.",
+"pp": [
+"TTV & ABCDE: O2, akses IV, monitor; jaga jalan napas bila koma",
+"Cek gula darah SEGERA dan berkala; hipoglikemia → dekstrosa IV (lihat tab Obat)",
+"Artesunat IV 2,4 mg/kg (anak <20 kg: 3 mg/kg) pada jam 0, 12, 24, lalu 1x/hari (lihat tab Obat: Artesunat)",
+"Minimal 24 jam & 3 dosis IV; bila bisa minum lanjut ACT oral penuh 3 hari (DHP), dosis pertama 8–12 jam setelah injeksi terakhir",
+"Artesunat belum tersedia: jangan tunda, berikan terapi oral/alternatif sesuai pedoman sambil merujuk",
+"Cairan hati-hati (risiko edema paru); jangan bolus berlebihan kecuali syok",
+"Kejang: benzodiazepin (lihat kartu status epileptikus)",
+"Anemia berat/perdarahan: transfusi PRC",
+"Curigai sepsis bakteri bersamaan bila syok: kultur & antibiotik",
+"Hindari kortikosteroid",
+"Pantau parasit tiap 12–24 jam; Hb selama 4 minggu (hemolisis lambat pascaartesunat)"
+],
+"rj": "Semua malaria berat: rawat HCU/ICU, konsul Sp.PD/Sp.A (konsultan tropik infeksi bila ada).",
+"ref": "MSD Manual Professional Malaria (Sep 2025, diperbarui Sep 2026); CDC Treatment of Severe Malaria (Agu 2026); MSF Essential Drugs artesunat (Jun 2025)",
+"gd": 1
+},
+{
+"n": "Keracunan parasetamol",
+"s": "Toksikologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Pada dosis toksik, jalur glukuronidasi/sulfasi jenuh → lebih banyak parasetamol diubah CYP2E1 menjadi NAPQI. Glutation hati habis → NAPQI merusak hepatosit (nekrosis sentrilobular) dalam 24–72 jam. N-asetilsistein (NAC) mengisi ulang glutation; paling efektif bila diberi ≤8 jam.",
+"px": [
+"Stadium I (0–24 jam): mual, muntah, anoreksia, atau tanpa gejala",
+"Stadium II (24–72 jam): nyeri kuadran kanan atas, SGOT/SGPT mulai naik",
+"Stadium III (72–96 jam): gagal hati (ikterus, ensefalopati, koagulopati), kadang gagal ginjal/pankreatitis",
+"Stadium IV (>5 hari): pulih atau gagal multiorgan",
+"Tanyakan jam minum, jumlah, jenis tablet (lepas lambat), obat lain, niat bunuh diri"
+],
+"pj": "Kadar parasetamol pada ≥4 jam setelah minum (lepas lambat: ulang 4 jam kemudian), plot di nomogram Rumack-Matthew; SGOT/SGPT, bilirubin, INR, kreatinin, gula darah, AGD/laktat, kadar salisilat & etanol bila ada.",
+"pp": [
+"TTV & ABCDE; nilai risiko bunuh diri (lihat kartu Percobaan bunuh diri)",
+"Dosis toksik: ≥150 mg/kg dalam 24 jam (dewasa ±7,5–10 g)",
+"Karbon aktif bila parasetamol kemungkinan masih di saluran cerna (lihat tab Obat: Karbon aktif)",
+"Mulai NAC bila kadar di atas garis nomogram, ATAU dosis toksik dan kadar belum ada, ATAU waktu minum tidak jelas/ada gangguan hati",
+"NAC IV (21 jam): 150 mg/kg dalam 200 mL D5% selama 15 menit",
+"lalu 50 mg/kg dalam 500 mL D5% selama 4 jam",
+"lalu 100 mg/kg dalam 1000 mL D5% selama 16 jam (anak: volume pelarut dikurangi)",
+"NAC oral: 140 mg/kg, lalu 70 mg/kg tiap 4 jam sebanyak 17 dosis (encerkan 1:4 dalam jus/minuman bersoda; muntah <1 jam → ulangi dosis)",
+"Hentikan NAC bila kadar <10 mcg/mL, INR <2, SGOT/SGPT normal atau turun 50% dari puncak, dan klinis baik",
+"Tanda prognosis buruk (24–48 jam): pH <7,3, laktat >3,5 (>3 setelah resusitasi), INR >6,5, kreatinin >3,4 mg/dL, ensefalopati derajat III–IV → konsul untuk transplantasi hati"
+],
+"rj": "Konsul Sp.PD (KGEH) bila hepatotoksik; konsul psikiatri setelah stabil untuk overdosis disengaja.",
+"ref": "MSD Manual Professional Acetaminophen Poisoning (Apr 2025, diperbarui Mar 2026)",
+"gd": 1
+},
+{
+"n": "Keracunan karbon monoksida (CO)",
+"s": "Toksikologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "CO (dari kebakaran, genset/knalpot/kompor di ruang tertutup) berikatan dengan hemoglobin ±200x lebih kuat daripada O2 → karboksihemoglobin (COHb) → hantaran O2 turun dan kurva disosiasi bergeser ke kiri; CO juga menghambat sitokrom oksidase → hipoksia sel, terutama otak dan jantung. Waktu paruh CO: ±4,5 jam (udara ruang), 1,5 jam (O2 100%), 20 menit (O2 hiperbarik 3 atm).",
+"px": [
+"Sakit kepala, mual, pusing (COHb 10–20%)",
+"Lemas, sulit konsentrasi, sesak saat aktivitas, nyeri dada (>20–30%)",
+"Bingung, sinkop, kejang, koma (lebih tinggi); hipotensi, gagal napas (>60%)",
+"Beberapa orang serumah/sekelompok bergejala sama; riwayat ruang tertutup/kebakaran",
+"Kulit \"merah ceri\" jarang; SpO2 oksimetri biasa TAMPAK NORMAL (palsu)"
+],
+"pj": "COHb dengan CO-oksimeter (darah vena boleh); AGD biasa & pulse oksimetri TIDAK cukup. EKG & troponin (iskemia), laktat, CK. Kadar COHb yang normal tidak menyingkirkan bila O2 sudah diberikan. Hamil: CTG.",
+"pp": [
+"Jauhkan dari sumber CO; amankan penolong",
+"TTV & ABCDE: O2 100% lewat masker nonrebreather segera (jangan tunggu hasil COHb); intubasi bila koma",
+"Lanjutkan O2 100% sampai gejala hilang dan COHb normal",
+"Pertimbangkan oksigen hiperbarik bila: penurunan kesadaran/pingsan walau sebentar, COHb >25%, komplikasi kardiopulmonal mengancam jiwa, nyeri dada menetap; ambang lebih rendah pada kehamilan",
+"Korban kebakaran dengan asidosis laktat berat/syok: curigai juga keracunan sianida",
+"EKG & troponin; tangani iskemia",
+"Edukasi: gejala neuropsikiatri dapat muncul tertunda hari–minggu kemudian; kontrol"
+],
+"rj": "Konsul Sp.PD/Sp.EM; rujuk ke fasilitas hiperbarik bila indikasi dan tersedia (mis. RS TNI AL).",
+"ref": "MSD Manual Professional Carbon Monoxide Poisoning (Apr 2025)",
+"gd": 1
+},
+{
+"n": "Keracunan metanol (miras oplosan)",
+"s": "Toksikologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Metanol (pada miras oplosan/spiritus) dimetabolisme alkohol dehidrogenase menjadi formaldehida lalu asam format → asidosis metabolik anion gap tinggi dan kerusakan saraf optik/ganglia basal. Gejala muncul setelah periode laten 12–24 jam (lebih lama bila diminum bersama etanol). ±1 g/kg (1–2 mL/kg metanol murni) berpotensi fatal.",
+"px": [
+"Riwayat minum miras oplosan; sering kasus berkelompok",
+"Awal: seperti mabuk ringan atau normal",
+"Setelah 12–24 jam: mual, muntah, nyeri perut, sesak/napas Kussmaul",
+"Gangguan penglihatan: kabur, silau, \"halo\"/seperti badai salju, sampai buta; papiledema/diskus hiperemis",
+"Penurunan kesadaran, kejang"
+],
+"pj": "AGD (asidosis metabolik), elektrolit (anion gap), osmolalitas serum terukur → gap osmolal (>25 mendukung terapi, >50 sangat mendukung alkohol toksik); gap osmolal tinggi di awal, menyempit saat anion gap melebar. Gula darah, ureum-kreatinin, kadar etanol; kadar metanol bila tersedia. Elektrolit/AGD tiap 2–4 jam.",
+"pp": [
+"TTV & ABCDE; amankan jalan napas bila kesadaran turun; cari korban lain",
+"Mulai antidot bila curiga kuat (riwayat + asidosis/gap osmolal), jangan tunggu kadar metanol",
+"Fomepizol (tidak di Fornas 2026; bila ada): 15 mg/kg IV, lalu 10 mg/kg tiap 12 jam sampai metanol <25 mg/dL dan asam-basa normal; >4 dosis rumatan → 15 mg/kg tiap 12 jam",
+"Fomepizol tidak ada: etanol sebagai antidot, target kadar etanol 100 mg/dL (80–120)",
+"Etanol 10% IV: loading 8 mL/kg dalam 30–60 menit, rumatan 1–2 mL/kg/jam (dobel saat dialisis)",
+"Etanol 50% oral/NGT: loading 2 mL/kg, rumatan 0,2–0,4 mL/kg/jam (dobel saat dialisis); pantau gula darah & kesadaran",
+"Koreksi asidosis berat dengan natrium bikarbonat (lihat tab Obat) sambil menyiapkan dialisis",
+"Asam folat/folinat dapat dipertimbangkan (manfaat teoretis)",
+"Hemodialisis bila asidosis berat, koma, kejang, gangguan penglihatan baru, atau anion gap tinggi → konsul Sp.PD-KGH",
+"Observasi 16–24 jam setelah etanol tidak terdeteksi bila hanya curiga"
+],
+"rj": "Konsul Sp.PD (KGH untuk dialisis) dan Sp.M bila gangguan penglihatan; laporkan kasus berkelompok ke dinas kesehatan.",
+"ref": "StatPearls Methanol Toxicity (NBK482121, 2026)",
+"gd": 1
+},
+{
+"n": "Trauma toraks",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Trauma tumpul/tajam dada dapat langsung mengancam jiwa melalui gangguan ventilasi (tension pneumotoraks, pneumotoraks terbuka, flail chest dengan kontusio paru) atau sirkulasi (hematotoraks masif, tamponade jantung). Kontusio paru menyebabkan ketidakcocokan ventilasi-perfusi yang memburuk dalam beberapa jam.",
+"px": [
+"Lima ancaman langsung: hematotoraks masif, tension pneumotoraks, pneumotoraks terbuka, tamponade jantung, flail chest",
+"Inspeksi gerak dinding dada (paradoks = flail), luka, jejas sabuk pengaman",
+"Auskultasi & perkusi: suara napas hilang + hipersonor (pneumotoraks) atau redup (hematotoraks)",
+"Leher: deviasi trakea, distensi vena, emfisema subkutis",
+"Luka tembus medial puting/skapula atau melintas sisi ke sisi = risiko tinggi (jantung/mediastinum)"
+],
+"pj": "Foto toraks (hampir selalu), eFAST (tamponade, pneumotoraks, hematotoraks), AGD/SpO2 serial, EKG (kontusio jantung), darah lengkap, golongan darah. CT toraks bila stabil dan curiga cedera aorta, fraktur sternum/iga, cedera mediastinum, pneumotoraks kecil.",
+"pp": [
+"TTV & primary survey ABCDE; O2; intubasi segera bila sumbatan jalan napas",
+"Jangan mengorek/menyelidiki luka tembus dengan jari/alat",
+"Tension pneumotoraks dengan distres: dekompresi jarum/jari segera (lihat kartu Pneumotoraks untuk lokasi), lalu chest tube",
+"Pneumotoraks terbuka: tutup dengan kasa oklusif sebagian (3 sisi), lalu chest tube",
+"Curiga hematotoraks (suara napas turun): pasang chest tube",
+"Hematotoraks masif (darah banyak keluar/terus mengalir) atau syok: transfusi dan konsul Sp.BTKV untuk torakotomi",
+"Curiga tamponade: lihat kartu Tamponade jantung",
+"Flail chest/kontusio dengan distres: ventilasi mekanik; analgesia adekuat (lihat tab Obat)",
+"Syok setelah trauma mayor: selalu cari perdarahan di tempat lain walau ada cedera dada",
+"Torakotomi IGD (hanya oleh tenaga mahir): trauma tembus RJP <15 menit, trauma tumpul RJP <10 menit, atau TDS <60 menetap karena tamponade/perdarahan/emboli udara"
+],
+"rj": "Konsul Sp.BTKV/Sp.B untuk chest tube yang terus berdarah, hematotoraks masif, cedera aorta/jantung, atau luka tembus mediastinum.",
+"ref": "MSD Manual Professional Overview of Thoracic Trauma (Mei 2026); ATLS 10th ed.",
+"gd": 1
+},
+{
+"n": "Trauma abdomen",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Trauma tumpul (kecelakaan, jatuh, pukulan) terutama mencederai organ padat (limpa, hati) → perdarahan intraabdomen, atau organ berongga (usus) → peritonitis yang gejalanya muncul lambat. Trauma tajam (tusuk, tembak) dapat mencederai organ mana pun di jalurnya; luka tembak hampir selalu menembus peritoneum. Nyeri bisa samar bila ada cedera lain yang mengalihkan atau kesadaran menurun.",
+"px": [
+"Inspeksi seluruh perut, punggung, bokong, perineum, flank, dada bawah (jejas sabuk, luka)",
+"Nyeri tekan, defans, tanda peritonitis",
+"Distensi progresif, syok tanpa sumber jelas",
+"Pemeriksaan tidak andal menilai beratnya cedera"
+],
+"pj": "FAST/eFAST (cairan bebas di perikard, kuadran kanan & kiri atas, pelvis); CT abdomen dengan kontras IV (tanpa kontras oral) bila stabil; foto toraks (udara bebas di bawah diafragma, hemidiafragma naik); urinalisis (hematuria), darah lengkap, golongan darah & crossmatch, laktat/base deficit. DPL bila FAST meragukan pada pasien hipotensif.",
+"pp": [
+"TTV & primary survey ABCDE; 2 akses IV besar; hentikan perdarahan luar",
+"Tidak stabil: resusitasi kontrol kerusakan, produk darah rasio ±1:1:1 (plasma:trombosit:PRC), target TDS >100 mmHg; kristaloid sebagai pilihan terakhir",
+"Asam traneksamat ≤3 jam sejak cedera (lihat tab Obat)",
+"Jangan tunda laparotomi/embolisasi untuk CT pada pasien tidak stabil",
+"Laparotomi segera bila: peritonitis, syok karena trauma perut, eviserasi, sebagian besar luka tembak, hipotensi + cairan bebas banyak di FAST → konsul Sp.B cito",
+"Jangan menyelidiki luka tembus secara membabi buta; benda tertancap jangan dicabut",
+"Luka tusuk depan, stabil, tanpa peritonitis: eksplorasi lokal oleh Sp.B; luka tusuk flank/punggung: CT",
+"Cedera organ padat stabil: rawat nonoperatif di ICU, darah lengkap tiap 4–6 jam; perdarahan berlanjut (transfusi >2–4 kantong/12 jam, Ht turun >10–12 poin) → konsul ulang",
+"Antibiotik profilaksis sebelum eksplorasi bedah; profilaksis tetanus sesuai status (lihat kartu Tetanus/luka)"
+],
+"rj": "Semua trauma abdomen dengan syok, peritonitis, luka tembus, atau cedera organ di CT: konsul Sp.B segera.",
+"ref": "MSD Manual Professional Overview of Abdominal Trauma (Okt 2025)",
+"gd": 1
+},
+{
+"n": "Cedera tulang belakang servikal & medula spinalis",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Trauma (kecelakaan, jatuh dari ketinggian, menyelam) dapat menyebabkan fraktur/dislokasi vertebra servikal yang tidak stabil dan menekan medula spinalis. Cedera medula servikal tinggi dapat menghentikan napas (C3–C5 menginervasi diafragma) dan menimbulkan syok neurogenik (hipotensi + bradikardia karena hilangnya tonus simpatis). Gerakan leher yang tidak terkendali dapat memperberat cedera.",
+"px": [
+"Nyeri tengah leher, nyeri tekan prosesus spinosus",
+"Defisit motorik/sensorik, parestesia ekstremitas, priapismus, tonus sfingter ani turun",
+"Napas diafragmatik/perut, gagal napas",
+"Syok neurogenik: hipotensi + bradikardia, kulit hangat",
+"Canadian C-spine rule: risiko tinggi = usia ≥65, mekanisme berbahaya (jatuh >1 m atau 5 anak tangga), parestesia ekstremitas"
+],
+"pj": "CT servikal bila ada faktor risiko tinggi, atau faktor risiko rendah tetapi tidak bisa menoleh 45° ke kiri dan kanan. Tidak perlu pencitraan bila sadar penuh, tanpa nyeri/nyeri tekan leher, dan dapat menggerakkan leher penuh. MRI bila ada defisit neurologis. Foto toraks, AGD bila napas terganggu.",
+"pp": [
+"TTV & ABCDE dengan stabilisasi segaris manual (manual in-line stabilization)",
+"Pasang collar servikal semirigid kecuali ada kontraindikasi",
+"Pindahkan dari papan spinal (long board) secepatnya ke permukaan padat berlapis (cegah luka tekan)",
+"Jalan napas: intubasi dengan stabilisasi segaris bila gagal napas/cedera tinggi",
+"Hipotensi: singkirkan dulu syok perdarahan; syok neurogenik → cairan, vasopresor, atropin bila bradikardia (lihat tab Obat)",
+"Kateter urin, cegah hipotermia, pemeriksaan neurologis serial (catat level)",
+"Tentukan perlu CT dengan Canadian C-spine rule",
+"Defisit neurologis: konsul Sp.BS/Sp.OT segera"
+],
+"rj": "Konsul Sp.BS (bedah saraf) atau Sp.OT (spine) bila fraktur/dislokasi atau defisit neurologis.",
+"ref": "Canadian Spinal Cord Injury Practice Guideline (Can-SCIP), rekomendasi IGD (UHN, 2026)",
+"gd": 1
+},
+{
+"n": "Trombosis vena dalam (DVT)",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Bekuan darah terbentuk di vena dalam tungkai/pelvis karena trias Virchow: stasis (imobilisasi, operasi, perjalanan panjang), cedera endotel (trauma, kateter), dan hiperkoagulasi (kanker, hamil/nifas, kontrasepsi hormonal, trombofilia). Bekuan dapat lepas menjadi emboli paru. Phlegmasia cerulea dolens = sumbatan masif yang mengancam tungkai.",
+"px": [
+"Tungkai bengkak satu sisi, nyeri, nyeri tekan sepanjang vena, hangat; sering tanpa gejala",
+"Ukur beda lingkar betis (>3 cm bermakna dalam skor Wells)",
+"Tanda emboli paru: sesak, nyeri dada pleuritik, takikardia",
+"Phlegmasia: tungkai sangat bengkak, biru/pucat, nyeri hebat, nadi lemah"
+],
+"pj": "Skor Wells DVT (tab Skor/MSD): probabilitas rendah + D-dimer negatif = DVT tersingkir; probabilitas tinggi atau D-dimer positif → USG kompresi/dupleks. Darah lengkap, fungsi ginjal (pilih antikoagulan), PT/aPTT awal.",
+"pp": [
+"TTV; curiga emboli paru (sesak, takikardia, hipoksia) → kartu Emboli paru",
+"Antikoagulan segera bila DVT terbukti (atau probabilitas tinggi sambil menunggu USG bila tidak ada kontraindikasi)",
+"Rivaroksaban 15 mg 2x/hari bersama makan selama 21 hari, lalu 20 mg 1x/hari (hindari bila CrCl <15)",
+"atau apiksaban 10 mg 2x/hari selama 7 hari, lalu 5 mg 2x/hari (apiksaban tidak di Fornas 2026; rivaroksaban ada)",
+"atau enoksaparin 1 mg/kg SC tiap 12 jam atau 1,5 mg/kg 1x/hari (MSD; lihat tab Obat), lanjut warfarin/DOAC",
+"Lama terapi 3–6 bulan bila faktor pencetus sementara; tanpa pencetus/kanker/berulang: pertimbangkan jangka panjang",
+"Rawat jalan boleh bila gejala tidak berat, tanpa penyakit penyerta berat, dan kepatuhan baik",
+"Phlegmasia/iliofemoral luas pada usia muda: konsul untuk trombolisis/trombektomi",
+"Tidak bisa antikoagulan: filter vena kava (konsul)"
+],
+"rj": "Konsul Sp.PD (KHOM/KKV) atau Sp.JP; konsul Sp.BTKV/vaskular untuk phlegmasia.",
+"ref": "MSD Manual Professional Deep Venous Thrombosis (Jan 2026, diperbarui Mei 2026); MSD Medications for DVT (2026); label FDA Xarelto (Mar 2026) & Eliquis (Apr 2025)",
+"gd": 0
 }
 ]);

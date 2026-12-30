@@ -280,7 +280,7 @@ const ORD = {T: 0, R: 1, '-': 2};
 const SYS_IC = {'Kardiovaskular':'❤️','Respirasi':'🫁','Saraf':'🧠','Gastrointestinal':'🍽️','Ginjal-saluran kemih':'💧','Endokrin':'🧪','Hematologi-imunologi':'🩸','Imunologi':'🩸',
   'Integumen':'🧴','Muskuloskeletal':'🦴','Mata':'👁️','THT':'👂','Reproduksi':'🤰','Psikiatri':'💭','Trauma':'🚑','Toksikologi':'☠️','Forensik-Medikolegal':'⚖️'};
 const NOT_GD = new Set(['Otitis media akut','Faringitis & tonsilitis akut (termasuk abses peritonsil)','Selulitis & erisipelas','Abses perianal/anorektal']);
-PEN.forEach((p, i) => {p._i = i; p._sys = p.s === 'Imunologi' ? 'Hematologi-imunologi' : p.s; p._gd = i < 96 && p.k26 === 'R' && !NOT_GD.has(p.n)});
+PEN.forEach((p, i) => {p._i = i; p._sys = p.s === 'Imunologi' ? 'Hematologi-imunologi' : p.s; p._gd = p.gd === 1 || (i < 96 && p.k26 === 'R' && !NOT_GD.has(p.n))});
 const GD = '__gd', FAVK = 'favP', RECK = 'recP';
 const favP = () => store.get(FAVK, []), recP = () => store.get(RECK, []);
 const SYS = [...new Set(PEN.map(p => p._sys))].sort((a, b) => a.localeCompare(b));
@@ -361,7 +361,8 @@ function obKeys() {
   if (OB_KEY) return OB_KEY;
   OB_KEY = [];
   OBAT.forEach(o => {
-    const base = o.n.replace(/\(.*?\)/g, ' ').split(/\s*\/\s*/).map(x => norm(x.trim().split(/\s+/)[0])).filter(x => x.length > 3);
+    const GEN = /^(anti|serum|imunoglobulin|asam|natrium|kalium|kalsium|vitamin|magnesium|karbon|transfusi|insulin|budesonid|epinefrin nebul|bisakodil)$/;
+    const base = o.n.replace(/\(.*?\)/g, ' ').split(/\s*\/\s*/).map(x => {const w = norm(x.trim()).split(/\s+/); return GEN.test(w[0]) ? w.slice(0, 2).join(' ') : w[0]}).filter(x => x.length > 3);
     base.forEach(k => OB_KEY.push([k, o.n]));
   });
   Object.entries(OB_ALIAS).forEach(([k, n]) => n && OB_KEY.push([norm(k), n]));
