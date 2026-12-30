@@ -915,5 +915,57 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Pneumonitis & pneumonia aspirasi": {
 "sp": "Sp.P (paru) atau Sp.PD",
 "ks": "Segera bila hipoksemia/gagal napas; lainnya saat rawat inap."
+},
+"PGK dengan sindrom uremia & indikasi dialisis cito": {
+"sp": "Sp.PD-KGH (ginjal hipertensi)",
+"ks": "Segera bila K ≥6/EKG berubah, edema paru, perikarditis, ensefalopati, atau asidosis berat."
+},
+"Sindrom nefrotik": {
+"sp": "Sp.A (nefrologi anak) / Sp.PD-KGH",
+"ks": "Rawat inap episode pertama/edema berat; segera bila komplikasi."
+},
+"Glomerulonefritis akut pascastreptokokus (GNAPS)": {
+"sp": "Sp.A (nefrologi anak) / Sp.PD-KGH",
+"ks": "Rawat inap bila hipertensi, oliguria, edema bermakna; segera bila komplikasi."
+},
+"Imun trombositopenia (ITP)": {
+"sp": "Sp.PD-KHOM / Sp.A (hematologi anak)",
+"ks": "Segera bila perdarahan mukosa/organ atau gejala neurologis."
+},
+"Hemofilia dengan perdarahan akut": {
+"sp": "Sp.PD-KHOM / Sp.A (hematologi anak)",
+"ks": "Segera untuk perdarahan intrakranial, leher/jalan napas, iliopsoas, atau perdarahan yang tidak berhenti."
+},
+"Talasemia dengan anemia berat / dekompensasi": {
+"sp": "Sp.A (hematologi) / Sp.PD-KHOM",
+"ks": "Segera bila gagal jantung, Hb sangat rendah dengan gejala, atau demam pasca-splenektomi."
+},
+"Reaksi transfusi akut": {
+"sp": "Sp.PD / Sp.A; Sp.PK (bank darah)",
+"ks": "Segera untuk hemolitik akut, anafilaksis, TRALI, atau TACO berat."
+},
+"Demam chikungunya": {
+"sp": "Sp.PD / Sp.A",
+"ks": "Rawat jalan bila stabil; konsul bila tanda bahaya atau kelompok risiko."
+},
+"HIV dengan infeksi oportunistik berat (PCP, toksoplasmosis, kriptokokus)": {
+"sp": "Sp.PD-KPTI (tropik infeksi) dan Sp.N",
+"ks": "Segera bila hipoksemia, penurunan kesadaran, kejang, atau defisit fokal."
+},
+"Keracunan minyak tanah & hidrokarbon": {
+"sp": "Sp.A / Sp.P",
+"ks": "Rawat bila bergejala atau foto toraks abnormal; ICU bila hipoksemia berat."
+},
+"Gigitan ular berbisa": {
+"sp": "Sp.PD / Sp.A; Sp.An (ICU)",
+"ks": "Segera bila tanda envenomasi; jangan pulangkan sebelum observasi cukup."
+},
+"Gigitan hewan (anjing, kucing, monyet, manusia)": {
+"sp": "Sp.B / Sp.BP-RE / Sp.OT sesuai cedera",
+"ks": "Segera bila cedera struktur dalam, wajah luas, atau infeksi berat/sepsis."
+},
+"Sambaran petir": {
+"sp": "Sp.JP, Sp.N sesuai temuan",
+"ks": "Segera bila henti jantung, aritmia, penurunan kesadaran, atau trauma berat."
 }
 });

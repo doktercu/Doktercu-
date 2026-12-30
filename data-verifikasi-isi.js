@@ -1235,5 +1235,57 @@ window.VER_ISI = {
 "Pneumonitis & pneumonia aspirasi": [
 "pato+px+pj (beda pneumonitis vs pneumonia, CT lebih sensitif)",
 "MSD Chemical Pneumonitis and Aspiration Pneumonia (Sep 2026)"
+],
+"PGK dengan sindrom uremia & indikasi dialisis cito": [
+"pato+px+pj (gejala uremia, kegawatan)",
+"MSD Chronic Kidney Disease (Feb 2025/Feb 2026)"
+],
+"Sindrom nefrotik": [
+"pato+px+pj (definisi ≥3 g, albumin <2,5, komplikasi trombosis/infeksi)",
+"MSD Overview of Nephrotic Syndrome (Apr 2025/Okt 2026)"
+],
+"Glomerulonefritis akut pascastreptokokus (GNAPS)": [
+"pato+px+pj (latensi 6–21 hari, C3 normal 6–8 mg, ASTO/anti-DNase B)",
+"MSD Postinfectious Glomerulonephritis (Apr 2025)"
+],
+"Imun trombositopenia (ITP)": [
+"pato+px+pj (trombositopenia terisolasi, singkirkan penyebab lain)",
+"MSD Immune Thrombocytopenia (Jun 2026)"
+],
+"Hemofilia dengan perdarahan akut": [
+"pato+px+pj (X-linked, aPTT memanjang, faktor dulu baru CT)",
+"MSD Hemophilia (Jul 2025)"
+],
+"Talasemia dengan anemia berat / dekompensasi": [
+"pato+px+pj (tipe, Hb ≤6 pada mayor, kelebihan besi)",
+"MSD Thalassemias (Apr 2026)"
+],
+"Reaksi transfusi akut": [
+"pato+px+pj (jenis reaksi, langkah lab bank darah)",
+"MSD Complications of Transfusion (Okt 2026)"
+],
+"Demam chikungunya": [
+"pato+px (dua penyakit Aedes, kelola sebagai dengue sampai disingkirkan)",
+"CDC chikungunya HCP (Feb 2026)"
+],
+"HIV dengan infeksi oportunistik berat (PCP, toksoplasmosis, kriptokokus)": [
+"pato+px+pj (CD4 & IO, CT sebelum LP)",
+"NIH/HIV.gov PCP (Des 2025); CDC toksoplasmosis (Mei 2026)"
+],
+"Keracunan minyak tanah & hidrokarbon": [
+"pato+px+pj (aspirasi pneumonitis, foto & oksimetri 6 jam)",
+"MSD Hydrocarbon Poisoning (Apr 2025)"
+],
+"Gigitan ular berbisa": [
+"pato+px+pj (jenis bisa, lab & pemantauan)",
+"MSD Snakebites (Jul 2025); WHO SEARO 2016"
+],
+"Gigitan hewan (anjing, kucing, monyet, manusia)": [
+"pato+px (faktor risiko luka)",
+"AAFP 2023 Dog and Cat Bites"
+],
+"Sambaran petir": [
+"pato+px+pj (saraf & jantung, keraunoparalisis, EKG/enzim/CT)",
+"MSD Lightning Injuries (Apr 2025)"
 ]
 };

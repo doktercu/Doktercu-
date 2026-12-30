@@ -899,5 +899,57 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Pneumonitis & pneumonia aspirasi": [
 "pneumonitis tanpa antibiotik rutin; BL/BLI komunitas; karbapenem RS; 5–7 hari; tanpa steroid; dosis label FDA",
 "MSD (Sep 2026); label FDA ampisilin-sulbaktam, Augmentin, Merrem"
+],
+"PGK dengan sindrom uremia & indikasi dialisis cito": [
+"indikasi dialisis, bikarbonat oral, transfusi Hb <8; regimen hiperkalemia dari tab Obat",
+"MSD CKD (Feb 2026); MSD Hyperkalemia (Jun 2025)"
+],
+"Sindrom nefrotik": [
+"natrium <2 g, diuretik bila perlu, ACEi/statin, antikoagulan bila trombosis; steroid anak 4+4 minggu (dosis = dosis KDIGO, nilai mg/m² awal dari KDIGO 2021, sekunder)",
+"MSD (Okt 2026); KDIGO 2025 Executive Summary"
+],
+"Glomerulonefritis akut pascastreptokokus (GNAPS)": [
+"suportif: restriksi protein/garam/cairan, atasi edema & hipertensi, dialisis bila perlu, antibiotik tidak mengubah nefritis; furosemid = sekunder",
+"MSD (Apr 2025)"
+],
+"Imun trombositopenia (ITP)": [
+"ambang terapi 30.000, prednison 1 mg/kg / deksametason 40 mg ×4 hari, IVIG 1 g/kg ×1–2 hari, metilprednisolon 1 g ×3 hari, transfusi trombosit hanya mengancam jiwa, anak suportif",
+"MSD (Jun 2026)"
+],
+"Hemofilia dengan perdarahan akut": [
+"rumus dosis faktor VIII/IX, target 50/50–80/100%, kriopresipitat 80 unit, desmopresin hanya ringan, antifibrinolitik, hindari IM/OAINS",
+"MSD Hemophilia (Jul 2025)"
+],
+"Talasemia dengan anemia berat / dekompensasi": [
+"target Hb 9–10, kelasi bila feritin >1000; transfusi pelan + furosemid & antibiotik pasca-splenektomi = sekunder",
+"MSD Thalassemias (Apr 2026)"
+],
+"Reaksi transfusi akut": [
+"langkah segera, difenhidramin 50 mg, hidrokortison 100–200 mg, NaCl urin 100 mL/jam + furosemid 40–80 mg, dopamin 2–5, TACO furosemid 20–40, TRALI tanpa diuretik",
+"MSD (Okt 2026)"
+],
+"Demam chikungunya": [
+"suportif, parasetamol, OAINS hanya setelah dengue disingkirkan, terapi nyeri sendi menetap",
+"CDC (Feb 2026)"
+],
+"HIV dengan infeksi oportunistik berat (PCP, toksoplasmosis, kriptokokus)": [
+"kotrimoksazol PCP 15–20 mg/kg TMP 21 hari + prednison bertahap bila PaO2 <70; toxo & kripto hanya garis besar (dosis belum dicocokkan)",
+"NIH/HIV.gov PCP (Des 2025); WHO 2022"
+],
+"Keracunan minyak tanah & hidrokarbon": [
+"tanpa emesis/bilas/arang, observasi 4–6 jam, tanpa antibiotik/steroid rutin, koreksi K, epinefrin hati-hati",
+"MSD (Apr 2025)"
+],
+"Gigitan ular berbisa": [
+"pertolongan pertama, larangan torniket/sayat, indikasi antibisa, epinefrin siap, transfusi setelah antibisa, tanpa antibiotik rutin; 20WBCT & jadwal ulang = sekunder",
+"MSD (Jul 2025); WHO SEARO"
+],
+"Gigitan hewan (anjing, kucing, monyet, manusia)": [
+"irigasi, aturan jahit primer, indikasi & regimen profilaksis 3–7 hari dewasa/anak/alergi, ampisilin-sulbaktam rawat inap, asiklovir monyet",
+"AAFP 2023; MSD tabel Antimicrobials for Bite Wounds"
+],
+"Sambaran petir": [
+"triase terbalik, RJP+AED, restriksi cairan, evaluasi trauma, kriteria pulang",
+"MSD Lightning Injuries (Apr 2025)"
 ]
 });

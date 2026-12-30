@@ -5427,5 +5427,379 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "rj": "Konsul Sp.P (atau Sp.PD); ICU bila gagal napas/ARDS; rehabilitasi medik/THT untuk evaluasi menelan.",
 "ref": "MSD Manual Professional Chemical Pneumonitis and Aspiration Pneumonia (Sep 2026); label FDA ampisilin-sulbaktam (Jan 2027), Augmentin (Sep 2016), Merrem (Des 2024); klindamisin IV = IDSA (tab Obat)",
 "gd": 0
+},
+{
+"n": "PGK dengan sindrom uremia & indikasi dialisis cito",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Penyakit ginjal kronik lanjut (eGFR <15) membuat sisa metabolisme (ureum dan toksin uremik), kalium, asam, dan cairan menumpuk. Akibatnya: hiperkalemia (aritmia), asidosis metabolik, overload cairan (edema paru, hipertensi), perikarditis & ensefalopati uremik, gangguan trombosit (mudah berdarah), anemia (kurang eritropoietin). Sering dipicu dehidrasi, infeksi, obat nefrotoksik (OAINS, kontras), atau putus jadwal HD.",
+"px": [
+"Gejala uremia: mual-muntah, anoreksia, lemas, gatal, kram, napas bau amonia, cegukan",
+"Sesak + ronki + edema + JVP naik = overload cairan/edema paru",
+"Nyeri dada pleuritik + friction rub = perikarditis uremik (indikasi dialisis)",
+"Penurunan kesadaran, mioklonus/asteriksis, kejang = ensefalopati uremik",
+"Napas Kussmaul (asidosis), perdarahan saluran cerna"
+],
+"pj": "Segera: EKG (hiperkalemia: T tinggi, QRS lebar), elektrolit (K, Na, Ca, fosfat), ureum-kreatinin, AGD (asidosis), darah lengkap (anemia), gula darah, foto toraks (edema paru, efusi, kardiomegali). USG ginjal (ukuran kecil = kronik; hidronefrosis = obstruksi). Ekokardiografi bila curiga efusi perikard.",
+"pp": [
+"ABC, TTV, monitor EKG; posisi setengah duduk bila sesak",
+"Hiperkalemia ≥6 atau ada perubahan EKG: kalsium glukonas 10% 10–20 mL IV dalam 5–10 menit (lihat tab Obat)",
+"Lalu insulin reguler 5–10 unit IV + D50% 50 mL, lanjut D10% 50 mL/jam cegah hipoglikemia (MSD; lihat tab Obat)",
+"Tambahan untuk K: salbutamol nebul (lihat tab Obat), furosemid bila masih ada urin; dialisis bila refrakter",
+"Edema paru: O2/NIV, furosemid IV dosis lebih besar pada PGK (respons kurang; lihat tab Obat), nitrat bila TD tinggi; tidak respons → dialisis",
+"Asidosis kronik: natrium bikarbonat oral 1–2 g 2x/hari sampai HCO3 >18 (MSD); asidosis berat akut: konsul untuk dialisis",
+"Anemia: transfusi hanya bila Hb <8 g/dL atau bergejala (MSD); PGK cenderung overload, beri pelan",
+"Hindari OAINS, kontras, dan obat nefrotoksik; sesuaikan dosis semua obat dengan eGFR",
+"Indikasi dialisis segera (konsul Sp.PD-KGH): hiperkalemia, overload/edema paru, atau asidosis yang tidak terkendali obat; perikarditis/pleuritis uremik; ensefalopati uremik; gejala uremia berat (MSD)",
+"Pasien HD rutin yang terlambat jadwal: tangani K & cairan lalu jadwalkan HD cito"
+],
+"rj": "Konsul Sp.PD-KGH (atau Sp.PD) untuk dialisis cito; rujuk ke RS dengan HD bila tidak tersedia setelah stabil.",
+"ref": "MSD Manual Professional Chronic Kidney Disease (Feb 2025, rev. Feb 2026); MSD Hyperkalemia (Jun 2025, dosis di tab Obat)",
+"gd": 1
+},
+{
+"n": "Sindrom nefrotik",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kerusakan filter glomerulus (anak: tersering kelainan minimal; dewasa: GSFS, nefropati membranosa, diabetes, lupus) → protein bocor masif ke urin → albumin darah turun → tekanan onkotik turun + retensi natrium → edema. Hati memproduksi lipid & faktor pembekuan lebih banyak, antitrombin III & imunoglobulin hilang lewat urin → risiko trombosis (vena renalis, emboli paru) dan infeksi (selulitis, peritonitis bakterial spontan).",
+"px": [
+"Edema periorbita pagi hari → edema anasarka, asites, efusi pleura, edema skrotum",
+"Urin berbuih; BB naik",
+"Waspada: nyeri perut + demam (peritonitis), sesak (efusi/emboli paru), tungkai bengkak asimetris (trombosis), syok hipovolemik (intravaskular kering walau edema)"
+],
+"pj": "Urinalisis (protein +3/+4), rasio protein/kreatinin urin ≥3 (dewasa) atau proteinuria ≥3 g/24 jam, albumin serum (sering <2,5 g/dL), kolesterol, ureum-kreatinin, elektrolit, darah lengkap. Anak tipikal tidak perlu biopsi awal. Dewasa: C3/C4, ANA, HBsAg/anti-HCV/HIV, gula darah; biopsi oleh Sp.PD-KGH.",
+"pp": [
+"Nilai status volume: edema tidak sama dengan intravaskular penuh; cek tanda syok/hipovolemia",
+"Diet natrium <2 g/hari bila edema (MSD)",
+"Diuretik loop (furosemid, lihat tab Obat) hanya bila restriksi garam gagal atau ada overload; hati-hati pada hipovolemia",
+"Anak (kelainan minimal, episode pertama): prednison/prednisolon 60 mg/m²/hari atau 2 mg/kg/hari (maks 60 mg) 1x/hari selama 4 minggu, lalu 40 mg/m² atau 1,5 mg/kg (maks 40 mg) selang sehari 4 minggu (KDIGO; total 8 minggu, atau 6+6 minggu)",
+"Tidak remisi dalam 4 minggu steroid = resisten steroid → konsul Sp.A(K) nefrologi untuk biopsi",
+"Dewasa: ACE inhibitor/ARB untuk proteinuria, statin untuk dislipidemia; terapi imunosupresan sesuai biopsi (Sp.PD-KGH)",
+"Antikoagulan bila sudah terjadi tromboemboli (profilaksis primer: data sedikit, MSD)",
+"Curiga peritonitis/selulitis: antibiotik IV segera (lihat kartu Peritonitis/Selulitis)",
+"Vaksin pneumokokus bila tidak ada kontraindikasi (MSD)"
+],
+"rj": "Anak: konsul Sp.A (nefrologi anak); dewasa: Sp.PD-KGH. Segera bila syok, infeksi berat, trombosis, atau AKI.",
+"ref": "MSD Manual Professional Overview of Nephrotic Syndrome (Apr 2025, rev. Okt 2026); KDIGO 2025 Nephrotic Syndrome in Children (Rec 1.3.1.1 & dosis kambuh) / KDIGO 2021",
+"gd": 0
+},
+{
+"n": "Glomerulonefritis akut pascastreptokokus (GNAPS)",
+"s": "Ginjal-saluran kemih",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "6–21 hari (bisa s/d 6 minggu) setelah faringitis atau impetigo oleh Streptococcus grup A nefritogenik, kompleks imun mengendap di glomerulus dan mengaktifkan komplemen (C3 turun) → peradangan glomerulus → hematuria, retensi natrium & air (edema, hipertensi), oliguria, kadang AKI. Tersering anak 5–12 tahun; biasanya sembuh pada anak.",
+"px": [
+"Riwayat radang tenggorok 1–2 minggu atau infeksi kulit/impetigo 3–6 minggu sebelumnya",
+"Urin merah/cokelat seperti teh, sembab kelopak mata & wajah, BAK berkurang",
+"Hipertensi; waspada ensefalopati hipertensi (sakit kepala, muntah, kejang, penurunan kesadaran) dan edema paru"
+],
+"pj": "Urinalisis (eritrosit dismorfik, silinder eritrosit, proteinuria ringan-sedang), ureum-kreatinin, elektrolit (K), C3 (rendah, normal kembali dalam 6–8 minggu pada ±80%), ASTO (naik setelah faringitis; tidak spesifik), anti-DNase B (lebih baik setelah impetigo), darah lengkap, foto toraks bila sesak. Biopsi jarang diperlukan (bila C3 tetap rendah >8 minggu atau fungsi ginjal memburuk).",
+"pp": [
+"TTV, ukur TD tiap 4–6 jam, timbang BB, catat input-output",
+"Restriksi garam & cairan (input ≈ urin + IWL) dan protein bila azotemia (MSD)",
+"Edema/hipertensi/overload: furosemid IV/oral (lihat tab Obat: Furosemid) (pedoman, sekunder)",
+"Hipertensi berat atau ensefalopati hipertensi: lihat kartu Krisis hipertensi; obat (nifedipin/amlodipin/nikardipin) dosis di tab Obat",
+"Infeksi streptokokus masih ada: antibiotik untuk eradikasi (amoksisilin/penisilin; lihat tab Obat) — tidak mengubah perjalanan nefritis (MSD: hanya mencegah bila dimulai ≤36 jam sebelum nefritis)",
+"Pantau K & kreatinin; hiperkalemia → lihat kartu Hiperkalemia",
+"Indikasi dialisis (±1% anak): overload/edema paru, hiperkalemia, uremia yang tidak terkendali"
+],
+"rj": "Konsul Sp.A (anak) / Sp.PD-KGH (dewasa); segera bila ensefalopati hipertensi, edema paru, oliguria berat/AKI.",
+"ref": "MSD Manual Professional Postinfectious Glomerulonephritis (Apr 2025)",
+"gd": 0
+},
+{
+"n": "Imun trombositopenia (ITP)",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Autoantibodi terhadap trombosit (dan megakariosit) → trombosit dihancurkan di limpa & produksinya terganggu → trombositopenia terisolasi. Anak: sering akut setelah infeksi virus, sembuh sendiri dalam minggu–bulan. Dewasa: lebih sering kronik. Singkirkan penyebab lain: obat, alkohol, HIV, hepatitis C, lupus, limfoproliferatif, dengue.",
+"px": [
+"Petekie, purpura, mimisan, gusi berdarah, menorrhagia",
+"Umumnya tampak sehat, tanpa hepatosplenomegali atau limfadenopati (bila ada → pikirkan penyebab lain)",
+"Tanda bahaya: perdarahan mukosa aktif, hematuria/melena, sakit kepala hebat/defisit neurologis (perdarahan intrakranial)"
+],
+"pj": "Darah lengkap + hapusan darah tepi (trombosit rendah saja; leukosit & Hb normal), retikulosit, HIV, anti-HCV, (dengue NS1/serologi bila demam). Aspirasi sumsum tulang hanya bila sel lain abnormal, gambaran atipik, atau tidak respons terapi.",
+"pp": [
+"Nilai perdarahan; trombosit >30.000 tanpa perdarahan & tanpa faktor risiko: biasanya cukup observasi (MSD)",
+"Hindari aspirin, OAINS, injeksi IM; analgesik pakai parasetamol",
+"Dewasa dengan perdarahan dan trombosit <30.000: prednison 1 mg/kg oral 1x/hari ATAU deksametason 40 mg oral 1x/hari selama 4 hari (MSD); steroid umumnya tidak >6 minggu",
+"Anak: umumnya suportif/observasi; steroid atau IVIG dapat diberikan untuk perdarahan mukosa (manfaat diperdebatkan, MSD) → keputusan Sp.A",
+"Perdarahan mengancam jiwa: IVIG 1 g/kg IV 1x/hari selama 1–2 hari ATAU metilprednisolon 1 g IV 1x/hari selama 3 hari (MSD; lihat tab Obat: Metilprednisolon)",
+"Transfusi trombosit HANYA untuk perdarahan mengancam jiwa, bersama IVIG/steroid; bukan profilaksis (MSD)",
+"Perdarahan intrakranial: konsul Sp.BS/Sp.N segera + terapi di atas",
+"Menstruasi berat: asam traneksamat (lihat tab Obat) atas pertimbangan Sp.OG/Sp.PD"
+],
+"rj": "Konsul Sp.PD-KHOM (dewasa) / Sp.A hematologi (anak); segera bila perdarahan aktif atau trombosit <20.000 dengan perdarahan.",
+"ref": "MSD Manual Professional Immune Thrombocytopenia (Jun 2026)",
+"gd": 0
+},
+{
+"n": "Hemofilia dengan perdarahan akut",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kekurangan faktor VIII (hemofilia A) atau IX (hemofilia B), diturunkan terkait kromosom X (hampir selalu laki-laki). Bekuan primer trombosit terbentuk tetapi tidak distabilkan fibrin → perdarahan berulang/lama ke sendi (hemartrosis), otot (iliopsoas), setelah cabut gigi/operasi, dan intrakranial. Derajat berat: faktor <1%.",
+"px": [
+"Sendi bengkak, hangat, nyeri, gerak terbatas (lutut, siku, pergelangan kaki)",
+"Hematoma otot; iliopsoas: nyeri lipat paha/perut bawah, panggul fleksi, baal paha (n. femoralis)",
+"Tanda bahaya: sakit kepala/muntah/kejang setelah benturan ringan (perdarahan intrakranial), perdarahan leher/tenggorok (jalan napas), perdarahan saluran cerna/kemih, sindrom kompartemen"
+],
+"pj": "Darah lengkap, aPTT memanjang (PT & trombosit normal), kadar faktor VIII/IX, inhibitor bila respons faktor buruk, golongan darah. CT kepala SETELAH faktor diberikan pada curiga perdarahan intrakranial (jangan menunda faktor). USG untuk iliopsoas.",
+"pp": [
+"Beri faktor pengganti SEGERA (sebelum pemeriksaan) bila perdarahan berat/curiga intrakranial; tanyakan kartu/catatan dosis pasien",
+"Hemofilia A: 1 unit/kg faktor VIII menaikkan kadar ±2% → dosis (unit) = BB × kenaikan target (%) ÷ 2 (MSD)",
+"Hemofilia B: 1 unit/kg faktor IX menaikkan ±1% → dosis = BB × kenaikan target (%); dosis awal ±25% lebih tinggi dari dosis berikutnya (MSD)",
+"Target kadar: 50% untuk hemartrosis awal/cabut gigi; 50–80% untuk perdarahan sendi/otot berat; 100% untuk intrakranial, jalan napas, mengancam jiwa, atau operasi besar (MSD)",
+"Konsentrat faktor tidak ada: kriopresipitat (±80 unit faktor VIII per kantong) untuk hemofilia A, atau FFP (volume besar) hanya darurat (MSD)",
+"Desmopresin hanya untuk hemofilia A RINGAN (faktor ≥5%) yang terbukti respons (MSD)",
+"Asam traneksamat sebagai tambahan untuk perdarahan mulut/cabut gigi (MSD; dosis lihat tab Obat); hindari pada hematuria (risiko bekuan saluran kemih; sekunder)",
+"Hemartrosis: RICE (istirahat, es, kompresi, elevasi), imobilisasi sementara",
+"JANGAN injeksi IM, aspirin, atau OAINS; analgesik: parasetamol, opioid bila perlu (tab Obat)",
+"Konsul Sp.PD-KHOM/Sp.A hematologi; perdarahan intrakranial → Sp.BS"
+],
+"rj": "Konsul Sp.PD-KHOM (dewasa) / Sp.A hematologi (anak) segera; rujuk ke RS dengan konsentrat faktor bila tidak tersedia.",
+"ref": "MSD Manual Professional Hemophilia (Jul 2025)",
+"gd": 1
+},
+{
+"n": "Talasemia dengan anemia berat / dekompensasi",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Kelainan genetik sintesis rantai globin (alfa atau beta) → eritropoiesis tidak efektif + hemolisis → anemia kronik, hepatosplenomegali, perubahan tulang wajah. Talasemia beta mayor bergantung transfusi; transfusi berulang + penyerapan besi berlebih → kelebihan besi (jantung: gagal jantung & aritmia; hati; endokrin). Sering datang ke IGD karena Hb turun berat, gagal jantung, infeksi (terutama pasca-splenektomi), atau jadwal transfusi.",
+"px": [
+"Pucat berat, lemas, sesak, takikardia, tanda gagal jantung (JVP naik, ronki, hepatomegali)",
+"Ikterus ringan, hepatosplenomegali, facies talasemia",
+"Demam pada pasien pasca-splenektomi = darurat (sepsis fulminan)"
+],
+"pj": "Darah lengkap (Hb sering ≤6 g/dL pada beta mayor), retikulosit, hapusan darah, feritin, faal hati, gula darah, golongan darah & skrining antibodi (riwayat transfusi berulang), kultur darah bila demam. EKG & foto toraks bila sesak/takikardia.",
+"pp": [
+"ABC, TTV; nilai gagal jantung sebelum transfusi",
+"Transfusi PRC untuk menjaga Hb ±9–10 g/dL pada beta mayor (MSD); hitung volume di tab Hitung/Obat: Transfusi PRC",
+"Anemia sangat berat atau gagal jantung: transfusi lebih pelan dan bertahap, pertimbangkan furosemid di antara kantong (lihat tab Obat; praktik umum, sekunder)",
+"Jangan beri preparat besi (sudah kelebihan besi)",
+"Demam pasca-splenektomi: kultur darah lalu antibiotik IV segera (seftriakson, lihat tab Obat dan kartu Sepsis)",
+"Kelat besi (deferoksamin/deferasiroks/deferipron) dimulai bila feritin >1000 ng/mL atau setelah 1–2 tahun transfusi rutin; diatur Sp.A/Sp.PD-KHOM (MSD)",
+"Rujuk balik ke poli talasemia untuk jadwal transfusi & kelasi"
+],
+"rj": "Konsul Sp.A hematologi (anak) / Sp.PD-KHOM (dewasa); Sp.JP bila gagal jantung/aritmia kelebihan besi.",
+"ref": "MSD Manual Professional Thalassemias (Apr 2026)",
+"gd": 0
+},
+{
+"n": "Reaksi transfusi akut",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Reaksi selama/setelah transfusi: hemolitik akut (inkompatibilitas ABO, biasanya salah identitas → antibodi menghancurkan eritrosit donor → syok, DIC, gagal ginjal), demam non-hemolitik (sitokin/antibodi leukosit), alergi/anafilaksis (protein plasma; defisiensi IgA), TACO (overload cairan; penyebab kematian terkait transfusi tersering), TRALI (antibodi donor → edema paru non-kardiogenik), sepsis karena kontaminasi (terutama trombosit).",
+"px": [
+"Demam/menggigil (naik ≥1°C), urtikaria, gatal",
+"Hemolitik: sesak, nyeri pinggang/punggung, rasa takut, hipotensi, urin merah gelap (hemoglobinuria), perdarahan (DIC)",
+"Anafilaksis: mengi, edema laring, hipotensi",
+"TACO: sesak, TD naik, JVP naik, ronki (lansia, gagal jantung/ginjal)",
+"TRALI: hipoksemia + infiltrat bilateral dalam 6 jam, TD sering turun"
+],
+"pj": "Cek ulang identitas pasien & label kantong. Kirim sisa darah + set transfusi + sampel darah pasien (beku & antikoagulan) ke bank darah: uji Coombs langsung, golongan darah ulang, crossmatch. Darah lengkap, bilirubin, LDH, haptoglobin, faal hemostasis, ureum-kreatinin, urinalisis (hemoglobinuria). Kultur darah pasien & kantong bila curiga sepsis. Foto toraks bila sesak.",
+"pp": [
+"HENTIKAN transfusi segera; jangan dilanjutkan atau diganti kantong lain",
+"Pertahankan jalur IV dengan NaCl 0,9%",
+"Cek identitas pasien & kantong; lapor & kirim kantong + sampel ke bank darah",
+"Urtikaria ringan saja: antihistamin (difenhidramin 50 mg IV/oral, MSD; lihat tab Obat); transfusi boleh dilanjutkan bila membaik",
+"Alergi sedang: tambah hidrokortison 100–200 mg IV (MSD)",
+"Anafilaksis: epinefrin IM + cairan (lihat kartu Reaksi anafilaktik)",
+"Demam non-hemolitik: parasetamol (lihat tab Obat); singkirkan hemolisis & sepsis dulu",
+"Hemolitik akut: NaCl 0,9% IV untuk menjaga urin ≥100 mL/jam selama 24 jam; furosemid 40–80 mg IV (anak 1–2 mg/kg) disesuaikan agar urin >100 mL/jam (MSD)",
+"Hemolitik akut dengan hipotensi: hindari epinefrin/norepinefrin dosis tinggi; bila perlu vasopresor, dopamin 2–5 mcg/kg/menit (MSD); konsul Sp.PD-KGH dini",
+"TACO: hentikan, posisi duduk, O2, furosemid 20–40 mg IV (MSD)",
+"TRALI: O2/ventilasi suportif, JANGAN diuretik (MSD)",
+"Transfusi berikut ditunda sampai penyebab jelas; bila sangat mendesak pakai PRC golongan O Rh negatif (MSD)"
+],
+"rj": "Konsul Sp.PD/Sp.A dan dokter bank darah (Sp.PK); ICU untuk hemolitik akut, TRALI, anafilaksis.",
+"ref": "MSD Manual Professional Complications of Transfusion (Mar 2026, rev. Okt 2026)",
+"gd": 1
+},
+{
+"n": "Demam chikungunya",
+"s": "Muskuloskeletal",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Infeksi virus chikungunya (alphavirus) lewat gigitan nyamuk Aedes (sama dengan dengue). Virus bereplikasi di kulit, sendi, otot → demam tinggi mendadak dan radang sendi simetris yang sangat nyeri. Sebagian pasien mengalami nyeri sendi menetap berbulan-bulan. Berat/atipik pada neonatus, lansia, dan komorbid.",
+"px": [
+"Demam tinggi mendadak + nyeri sendi hebat, simetris, terutama tangan, pergelangan, kaki (pasien sulit berjalan)",
+"Ruam makulopapular, sakit kepala, nyeri otot, bengkak sendi",
+"Bedakan dengan dengue: dengue lebih sering nyeri retro-orbita, trombositopenia, kebocoran plasma; keduanya bisa bersamaan"
+],
+"pj": "Darah lengkap (trombosit, hematokrit: singkirkan dengue), NS1/serologi dengue sesuai hari demam; RT-PCR chikungunya (≤7 hari) atau IgM bila tersedia. Faal hati/ginjal pada pasien berat atau komorbid.",
+"pp": [
+"Tatalaksana suportif: istirahat, cairan oral cukup",
+"Demam & nyeri: parasetamol (lihat tab Obat untuk dosis per BB) sebagai pilihan pertama",
+"JANGAN aspirin/OAINS sampai dengue disingkirkan (risiko perdarahan, CDC); kelola seperti dengue sampai terbukti bukan",
+"Setelah dengue disingkirkan: OAINS boleh untuk nyeri sendi (mis. ibuprofen, lihat tab Obat)",
+"Nyeri sendi menetap (minggu–bulan): OAINS, kortikosteroid (termasuk topikal), fisioterapi (CDC); konsul Sp.PD-KR bila kronik",
+"Rawat inap bila tanda bahaya dengue, tidak bisa minum, neonatus, lansia rapuh, atau gejala neurologis",
+"Cegah gigitan nyamuk selama demam (kelambu/repelan) agar tidak menulari"
+],
+"rj": "Umumnya rawat jalan; konsul Sp.PD/Sp.A bila berat atau tanda bahaya dengue; Sp.PD-KR untuk artritis kronik.",
+"ref": "CDC Treatment and Prevention of Chikungunya Virus Disease (Feb 2026)",
+"gd": 0
+},
+{
+"n": "HIV dengan infeksi oportunistik berat (PCP, toksoplasmosis, kriptokokus)",
+"s": "Hematologi-imunologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "HIV merusak sel CD4 → imunitas seluler runtuh → infeksi oportunistik saat CD4 rendah: pneumonia Pneumocystis (PCP, CD4 <200), toksoplasmosis serebral & meningitis kriptokokus (CD4 <100), TB (semua CD4), kandidiasis esofagus, CMV. Banyak pasien baru diketahui HIV saat datang dengan infeksi oportunistik di IGD.",
+"px": [
+"PCP: sesak & batuk kering bertahap (minggu), demam, desaturasi saat aktivitas, ronki minimal",
+"Toksoplasmosis serebral: sakit kepala, demam, defisit neurologis fokal, kejang, penurunan kesadaran",
+"Meningitis kriptokokus: sakit kepala berat subakut, demam, muntah, penurunan kesadaran, papiledema; kaku kuduk sering tidak jelas",
+"Tanda imunodefisiensi: kandidiasis oral, BB turun, diare kronik, limfadenopati, herpes zoster berulang"
+],
+"pj": "Tes HIV (dengan konseling, sesuai alur Kemenkes), CD4, darah lengkap, ureum-kreatinin, faal hati, elektrolit. PCP: foto toraks (infiltrat interstisial bilateral; bisa normal), AGD (PaO2 & gradien A-a), LDH. Neurologis: CT kepala dengan kontras (toxo: lesi multipel ring-enhancing) SEBELUM pungsi lumbal; LP: tekanan buka, CrAg/tinta India, kultur. CrAg serum bila tersedia. Sputum TCM TB.",
+"pp": [
+"ABC, O2 sesuai SpO2; tangani syok/kejang (lihat kartu Sepsis, Status epileptikus)",
+"PCP: kotrimoksazol dosis trimetoprim 15–20 mg/kg/hari IV/oral, dibagi tiap 6–8 jam, selama 21 hari (NIH/HIV.gov)",
+"PCP dengan PaO2 <70 mmHg (udara ruang) atau gradien A-a ≥35: tambah prednison 40 mg 2x/hari hari 1–5, 40 mg 1x/hari hari 6–10, 20 mg 1x/hari hari 11–21; mulai dalam 72 jam (NIH/HIV.gov)",
+"Contoh hitung PCP: BB 50 kg × 15–20 = 750–1000 mg TMP/hari ≈ 3x/hari 2–3 tablet forte (160/800) atau sesuaikan sediaan (lihat tab Obat: Kotrimoksazol)",
+"Toksoplasmosis serebral: terapi pirimetamin + sulfadiazin + leukovorin (pirimetamin 25 mg ada di Fornas) atau kotrimoksazol dosis tinggi, minimal 6 minggu; dosis ditentukan Sp.PD-KPTI/Sp.N (belum dicocokkan di aplikasi)",
+"Meningitis kriptokokus: induksi amfoterisin B + flusitosin + flukonazol (WHO 2022); pungsi lumbal terapeutik berulang bila tekanan tinggi; dosis ditentukan Sp.PD-KPTI/Sp.N (belum dicocokkan di aplikasi)",
+"ARV tidak dimulai di IGD; waktunya diatur dokter HIV (meningitis kriptokokus & TB meningitis: ARV ditunda karena risiko IRIS)",
+"Kewaspadaan standar; konseling & kerahasiaan status HIV"
+],
+"rj": "Konsul Sp.PD-KPTI (atau Sp.PD) dan Sp.N untuk kasus neurologis; Sp.P bila PCP/TB berat; rujuk ke RS layanan PDP HIV bila perlu.",
+"ref": "NIH/HIV.gov Guidelines for Opportunistic Infections — Pneumocystis Pneumonia (Des 2025); CDC Clinical Care of Toxoplasmosis (Mei 2026); WHO Guidelines for Cryptococcal Disease in PLHIV (2022); Fornas 2026",
+"gd": 1
+},
+{
+"n": "Keracunan minyak tanah & hidrokarbon",
+"s": "Toksikologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Minyak tanah, bensin, solar, tiner adalah hidrokarbon berviskositas rendah yang mudah menyebar dan teraspirasi ke paru saat ditelan/muntah → pneumonitis kimia (rusak surfaktan, edema, perdarahan alveolus), bisa berlanjut ke ARDS. Efek sistemik minimal kecuali jumlah besar atau dihirup ('ngelem/huffing': miokardium peka katekolamin → VF mendadak). Paling sering pada balita yang meminum dari botol minuman.",
+"px": [
+"Batuk, tersedak, muntah segera setelah menelan; napas bau minyak",
+"Sesak, takipnea, sianosis, ronki/mengi (aspirasi) — bisa muncul beberapa jam sebelum foto toraks berubah",
+"Penurunan kesadaran, kejang (jumlah besar/hidrokarbon tertentu); demam ringan sering pada pneumonitis"
+],
+"pj": "SpO2, foto toraks dan oksimetri ±6 jam setelah tertelan (lebih cepat bila gejala berat); AGD bila curiga gagal napas; elektrolit (koreksi hipokalemia), gula darah, EKG bila dihirup/aritmia.",
+"pp": [
+"ABC; O2 sesuai SpO2; lepaskan pakaian yang terkena & cuci kulit",
+"JANGAN pancing muntah dan JANGAN bilas lambung (risiko aspirasi) (MSD)",
+"JANGAN beri arang aktif (tidak efektif, menambah risiko muntah) (MSD)",
+"Observasi minimal 4–6 jam; tanpa gejala & foto toraks normal → boleh pulang dengan edukasi (MSD)",
+"Bergejala/pneumonitis → rawat inap, terapi suportif (O2, NIV/ventilasi bila gagal napas)",
+"Antibiotik & kortikosteroid TIDAK diindikasikan rutin (MSD); beri antibiotik bila timbul infeksi sekunder",
+"Mengi: bronkodilator salbutamol nebul (lihat tab Obat)",
+"Koreksi elektrolit (terutama hipokalemia) sebelum pulang (MSD)",
+"VF/henti jantung akibat inhalasi: RJP standar, epinefrin dengan hati-hati (miokardium peka) (MSD)"
+],
+"rj": "Konsul Sp.A (anak) / Sp.P atau Sp.PD (dewasa) bila bergejala; ICU bila gagal napas.",
+"ref": "MSD Manual Professional Hydrocarbon Poisoning (Apr 2025)",
+"gd": 1
+},
+{
+"n": "Gigitan ular berbisa",
+"s": "Toksikologi",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Bisa ular berisi enzim & toksin: hemotoksik (viper, mis. ular tanah/Calloselasma, ular hijau/Trimeresurus) → koagulopati konsumtif, perdarahan, bengkak & nekrosis lokal, AKI; neurotoksik (kobra, welang/Bungarus) → ptosis, sulit menelan, paralisis otot napas; miotoksik (ular laut) → rabdomiolisis, hiperkalemia. Sebagian gigitan 'kering' tanpa bisa.",
+"px": [
+"Bekas taring, nyeri & bengkak yang meluas (tandai batas bengkak + jam tiap 1–2 jam), memar, bula",
+"Hemotoksik: perdarahan gusi/bekas suntik/luka, hematuria, darah tidak membeku",
+"Neurotoksik: ptosis, oftalmoplegia, disfagia, suara sengau, kelemahan, sesak (gagal napas)",
+"Miotoksik: nyeri otot, urin gelap; syok, oliguria (AKI)"
+],
+"pj": "20WBCT (20-minute whole blood clotting test): 2 mL darah vena dalam tabung kaca bersih & kering, diamkan 20 menit lalu miringkan; tidak membeku = koagulopati → indikasi antibisa (WHO SEARO; praktik luas, sekunder). Darah lengkap & trombosit, PT/aPTT, fibrinogen, urinalisis, elektrolit, ureum-kreatinin, CK; EKG, golongan darah pada kasus sedang-berat (MSD). Ulang tiap 4–6 jam pada 12–24 jam pertama.",
+"pp": [
+"Pertolongan pertama: tenangkan, imobilisasi seluruh tubuh & anggota gerak yang digigit (bidai), lepaskan cincin/jam (MSD, WHO)",
+"JANGAN diikat torniket, disayat, dihisap, dikompres es atau disetrum (MSD)",
+"Anggap berbisa sampai terbukti tidak; observasi minimal 12–24 jam (MSD: viper ≥8 jam, elapid ≥12 jam)",
+"Antibisa (SABU) bila ada tanda envenomasi sistemik (20WBCT tidak membeku/perdarahan, neurotoksik, syok, AKI, mioglobinuria) atau lokal berat (bengkak meluas cepat, >½ anggota gerak, nekrosis) (WHO SEARO)",
+"Dosis SABU: lihat tab Obat (Biosave 2 vial dalam 5 mL/kg cairan, 40–80 tpm, ulang tiap 6 jam bila belum membaik); dosis ANAK = DEWASA",
+"Siapkan epinefrin sebelum antibisa; reaksi anafilaktoid → hentikan infus, epinefrin IM (lihat kartu Reaksi anafilaktik), lalu lanjutkan pelan bila membaik",
+"Tes kulit TIDAK dianjurkan; epinefrin profilaksis tidak terbukti (WHO SEARO)",
+"Ulang 20WBCT tiap 6 jam setelah antibisa (koagulopati); neurotoksik: nilai ulang tiap 1–2 jam (WHO SEARO, sekunder)",
+"Neurotoksik dengan gagal napas: intubasi & ventilasi; uji neostigmin (dengan atropin) dapat dicoba pada kobra (sekunder, konsul)",
+"Transfusi komponen hanya SETELAH antibisa adekuat (MSD)",
+"Profilaksis tetanus (lihat tab Obat: Anti tetanus); antibiotik hanya bila ada infeksi (MSD)",
+"Bengkak masif saja bukan indikasi fasiotomi; fasiotomi hanya bila tekanan kompartemen terbukti tinggi (MSD)"
+],
+"rj": "Konsul Sp.PD/Sp.A; Sp.An/ICU bila neurotoksik atau syok; Sp.B/Sp.OT bila nekrosis/kompartemen.",
+"ref": "MSD Manual Professional Snakebites (Jan 2025, rev. Jul 2025); WHO SEARO Guidelines for the Management of Snakebites (2016, 2nd ed.); dosis SABU di tab Obat (Kemenkes 2023)",
+"gd": 1
+},
+{
+"n": "Gigitan hewan (anjing, kucing, monyet, manusia)",
+"s": "Integumen",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Gigitan menyebabkan luka robek, tusuk, atau remuk yang terkontaminasi flora mulut hewan (Pasteurella, Capnocytophaga, Staphylococcus, Streptococcus, anaerob; manusia: Eikenella). Gigitan kucing = luka tusuk dalam, risiko infeksi tinggi. Ancaman tambahan: rabies (anjing, kucing, kera di daerah endemis), tetanus, herpes B (monyet).",
+"px": [
+"Lokasi & kedalaman luka; cedera tendon, sendi, tulang, saraf, pembuluh darah",
+"Luka risiko tinggi infeksi: tangan, kaki, wajah, genital, dekat sendi/prostesis, luka tusuk, luka remuk, gigitan kucing, terlambat datang (>8–12 jam), imunokompromais",
+"Tanda infeksi: nyeri bertambah, kemerahan meluas, nanah, demam"
+],
+"pj": "Umumnya klinis. Foto rontgen bila curiga fraktur/benda asing (gigi). Kultur luka (sebelum irigasi) & darah bila terinfeksi atau datang terlambat.",
+"pp": [
+"Cuci luka SEGERA dengan sabun & air mengalir 15 menit (pencegahan rabies), lalu irigasi NaCl 0,9%",
+"Debridemen jaringan mati, keluarkan benda asing (pecahan gigi)",
+"Gigitan anjing risiko rendah (terutama wajah): boleh dijahit primer; gigitan kucing yang tembus kulit & luka risiko tinggi: biarkan sembuh sekunder (AAFP 2023)",
+"Antibiotik profilaksis untuk luka risiko tinggi (lihat daftar di PF), 3–7 hari (AAFP 2023):",
+"Dewasa: amoksisilin-klavulanat 875/125 mg tiap 12 jam",
+"Anak: amoksisilin-klavulanat 45 mg/kg/hari (komponen amoksisilin) dibagi tiap 12 jam (lihat tab Obat)",
+"Alergi penisilin dewasa: klindamisin 300 mg 3x/hari + siprofloksasin 500 mg 2x/hari (AAFP 2023)",
+"Alergi penisilin anak: klindamisin 10–25 mg/kg/hari dibagi tiap 6–8 jam + kotrimoksazol 8–10 mg/kg/hari (TMP) dibagi tiap 12 jam (AAFP 2023)",
+"Luka sudah terinfeksi: terapi 5–7 hari; rawat inap: ampisilin-sulbaktam IV (MSD; dosis di kartu Pneumonia aspirasi/tab Obat)",
+"Monyet: asiklovir profilaksis (herpes B) (MSD; dosis lihat tab Obat/konsul)",
+"Profilaksis tetanus sesuai status imunisasi (lihat tab Obat: Anti tetanus)",
+"Risiko rabies: VAR ± SAR/HRIG sesuai kategori luka (lihat kartu Rabies & tab Obat: Imunoglobulin rabies)"
+],
+"rj": "Konsul Sp.B/Sp.BP-RE bila wajah luas, tangan, cedera tendon/sendi/tulang; Sp.OT bila fraktur/sendi.",
+"ref": "AAFP Dog and Cat Bites: Rapid Evidence Review (Am Fam Physician 2023;108(5)); MSD Manual Professional tabel Antimicrobials for Bite Wounds",
+"gd": 0
+},
+{
+"n": "Sambaran petir",
+"s": "Trauma",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan karena sering/gawat di IGD (permintaan user 30 Des 2026).",
+"pato": "Arus petir sangat besar tetapi sangat singkat (1/10.000–1/1.000 detik) → kerusakan utama pada SISTEM SARAF (otak, otonom, saraf tepi) dan jantung (asistol/VF saat sambaran). Henti napas bisa berlangsung lebih lama dari henti jantung. Luka bakar kulit biasanya ringan (beda dengan luka listrik tegangan tinggi). Bisa juga trauma tumpul karena terlempar.",
+"px": [
+"Henti jantung/napas (penyebab kematian tersering: VF/asistol saat sambaran)",
+"Penurunan kesadaran, bingung, amnesia",
+"Keraunoparalisis: tungkai lumpuh, dingin, pucat/belang, nadi tak teraba — biasanya pulih dalam jam",
+"Kulit: luka bakar ringan berpola bercabang seperti pakis/bulu, luka titik",
+"Gendang telinga pecah; katarak (muncul hari kemudian); cedera akibat terlempar (servikal, fraktur)"
+],
+"pj": "EKG bila cedera berat/curiga efek jantung; enzim jantung bila nyeri dada, EKG abnormal, atau gangguan kesadaran; CT/MRI kepala bila status mental abnormal/memburuk atau defisit fokal (MSD). Evaluasi trauma (servikal, toraks, abdomen) sesuai mekanisme.",
+"pp": [
+"Korban banyak: TRIASE TERBALIK — dahulukan yang henti jantung/napas, karena peluang hidup baik bila diresusitasi (MSD)",
+"RJP segera + AED/defibrilasi bila VF (lihat kartu Henti jantung); lanjutkan ventilasi lebih lama karena henti napas bisa lebih panjang",
+"Proteksi servikal bila curiga terlempar/jatuh",
+"Survei primer & sekunder trauma (ATLS)",
+"Cairan: BATASI untuk mengurangi risiko edema otak (berbeda dengan luka listrik tegangan tinggi) (MSD)",
+"Keraunoparalisis: observasi; jangan langsung dianggap cedera tulang belakang permanen, tetapi tetap singkirkan trauma",
+"Rawat luka bakar kulit (lihat kartu Luka bakar), tetanus profilaksis (tab Obat)",
+"Sebagian besar dapat pulang bila tanpa efek jantung atau cedera otak (MSD); edukasi gejala lambat (katarak, gangguan kognitif, nyeri kronik)"
+],
+"rj": "Konsul Sp.JP bila aritmia/EKG abnormal, Sp.N/Sp.BS bila defisit neurologis, Sp.THT (gendang telinga), Sp.M (mata).",
+"ref": "MSD Manual Professional Lightning Injuries (Agu 2024, rev. Apr 2025)",
+"gd": 1
 }
 ]);
