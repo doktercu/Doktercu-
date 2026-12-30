@@ -1019,5 +1019,25 @@ Object.assign(window.KONSUL = window.KONSUL || {}, {
 "Paralisis periodik hipokalemik (termasuk tirotoksik)": {
 "sp": "Sp.N / Sp.PD-KEMD",
 "ks": "Segera bila aritmia, K <2,5, atau kelemahan otot napas."
+},
+"Syok kardiogenik": {
+"sp": "Sp.JP + Sp.An-KIC (ICU)",
+"ks": "Segera."
+},
+"Syok hipovolemik & hemoragik": {
+"sp": "Sp.B / sesuai sumber perdarahan + Sp.An (ICU)",
+"ks": "Segera."
+},
+"Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)": {
+"sp": "Sp.B/Sp.BTKV, Sp.JP, Sp.P + ICU",
+"ks": "Segera."
+},
+"Syok neurogenik": {
+"sp": "Sp.BS / Sp.OT + ICU",
+"ks": "Segera."
+},
+"Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna": {
+"sp": "Sp.KJ / Sp.N (+ ICU bila NMS/distonia laring)",
+"ks": "Segera bila distonia laring atau curiga sindrom neuroleptik maligna."
 }
 });

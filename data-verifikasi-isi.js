@@ -1339,5 +1339,25 @@ window.VER_ISI = {
 "Paralisis periodik hipokalemik (termasuk tirotoksik)": [
 "pato+px (pencetus, otot napas tidak terkena, K rendah)",
 "MSD Familial Periodic Paralysis (Jan 2024)"
+],
+"Syok kardiogenik": [
+"pato+pj (penyebab, POCUS/EKG)",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026)"
+],
+"Syok hipovolemik & hemoragik": [
+"pato+px",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026)"
+],
+"Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)": [
+"pato (mekanisme obstruksi)",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026)"
+],
+"Syok neurogenik": [
+"pato+px (di atas T6, hipotensi + bradikardia, kulit hangat)",
+"StatPearls Neurogenic Shock (2026)"
+],
+"Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna": [
+"pato+px (obat pencetus, gejala, NMS)",
+"StatPearls Acute Dystonic Reactions (2023); StatPearls Akathisia (2026); MSD NMS (Nov 2025)"
 ]
 };

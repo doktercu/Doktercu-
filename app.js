@@ -303,9 +303,10 @@ function rPenyakit() {
   $('q').placeholder = 'Cari penyakit, gejala, atau obat…';
   if (st.pd) {const p = PEN.find(x => x.n === st.pd); if (p) {$('chips').innerHTML = ''; $('view').innerHTML = detailHTML(p); return} st.pd = ''}
   if (q) {
-    const base = PEN.filter(p => norm([p.n, p.s, p.pato, ...(p.px || []), ...(p.pp || [])].join(' ')).includes(q));
+    const base = PEN.filter(p => norm([p.n, p.s, ...(ALIAS_P[p.n] || []), p.pato, ...(p.px || []), ...(p.pp || [])].join(' ')).includes(q));
     $('chips').innerHTML = lvlChips(base);
-    const L = sortP(base.filter(p => st.lvl === 'Semua' || p.k26 === st.lvl));
+    const nm = p => norm([p.n, ...(ALIAS_P[p.n] || [])].join(' ')).includes(q) ? 0 : 1;
+    const L = sortP(base.filter(p => st.lvl === 'Semua' || p.k26 === st.lvl)).sort((a, b) => nm(a) - nm(b));
     $('view').innerHTML = `<div class="meta" style="margin-bottom:6px">${L.length} hasil untuk "${esc(st.q.trim())}"</div><div class="list">${L.map(rowHTML).join('')}</div>` || '';
     if (!L.length) $('view').innerHTML = '<div class="empty">Tidak ditemukan.</div>';
     return;
@@ -372,7 +373,7 @@ function obatDiKartu(p) {
   const L = (window.LANGKAH || {})[p.n], items = L && L.tl ? L.tl.flatMap(t => t.l) : (p.pp || []);
   const txt = norm(items.join(' \n '));
   const pos = {};
-  obKeys().forEach(([k, n]) => {const re = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z-])', 'g'); let m; while ((m = re.exec(txt))) {const st = Math.max(txt.lastIndexOf('\n', m.index), txt.lastIndexOf(';', m.index), txt.lastIndexOf(',', m.index), txt.lastIndexOf('(', m.index), txt.lastIndexOf('.', m.index - 1)); if (/jangan|hindari|tidak dianjurkan|kontraindikasi|bukan |hati-hati pada|pengguna/.test(txt.slice(st + 1, m.index))) continue; if (!(n in pos && pos[n] <= m.index)) pos[n] = m.index; break}});
+  obKeys().forEach(([k, n]) => {const re = new RegExp('(^|[^a-z])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z-])', 'g'); let m; while ((m = re.exec(txt))) {const st = Math.max(txt.lastIndexOf('\n', m.index), txt.lastIndexOf(';', m.index), txt.lastIndexOf(',', m.index), txt.lastIndexOf('(', m.index), txt.lastIndexOf('.', m.index - 1)); if (/jangan|hindari|tidak dianjurkan|kontraindikasi|bukan |hati-hati pada|pengguna|pencetus/.test(txt.slice(st + 1, m.index))) continue; if (!(n in pos && pos[n] <= m.index)) pos[n] = m.index; break}});
   const KONT = {'Epinefrin nebul (croup)': /croup|laringotrakeo/i, 'Magnesium sulfat (asma)': /asma|ppok|bronk/i, 'Magnesium sulfat (preeklampsia/eklampsia)': /eklamp|hamil|persalinan|preterm|neuroprotek|hellp/i};
   const O = Object.keys(pos).filter(n => !KONT[n] || KONT[n].test(p.n)).sort((a, b) => pos[a] - pos[b]).map(n => OBAT.find(o => o.n === n)).filter(Boolean);
   if (!O.length) return '';
@@ -428,6 +429,8 @@ function detailHTML(p) {
 function openPd(n) {st.pd = n; store.set(RECK, [n, ...recP().filter(x => x !== n)].slice(0, 8)); render(); scrollTo(0, 0)}
 function toggleFav(key, n) {const a = store.get(key, []); store.set(key, a.includes(n) ? a.filter(x => x !== n) : [n, ...a])}
 
+/* Nama lain untuk pencarian penyakit (permintaan user 30 Des 2026: cari "syok ..."). */
+const ALIAS_P = {'Reaksi anafilaktik': ['syok anafilaktik', 'anafilaksis'], 'Sepsis & syok sepsis': ['syok septik', 'septic shock'], 'Sindrom syok dengue (dengue berat)': ['DSS', 'syok dengue'], 'Status asmatikus (asma akut berat)': ['status asthmaticus', 'asma berat'], 'PPOK eksaserbasi akut': ['COPD', 'penyakit paru obstruktif kronik'], 'Syok kardiogenik': ['cardiogenic shock'], 'Syok hipovolemik & hemoragik': ['syok perdarahan', 'hemorrhagic shock'], 'Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)': ['obstructive shock'], 'Syok neurogenik': ['neurogenic shock', 'spinal shock'], 'Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna': ['EPS', 'ekstrapiramidal sindrom', 'NMS', 'distonia', 'krisis okulogirik']};
 /* ---------- Skor & kalkulator ---------- */
 const SKOR = [
  {n:'GCS (dewasa)',g:[['Mata (E)',[['4 spontan',4],['3 terhadap suara',3],['2 terhadap tekanan/nyeri',2],['1 tidak ada',1]]],['Verbal (V)',[['5 orientasi baik',5],['4 bingung',4],['3 kata-kata',3],['2 suara',2],['1 tidak ada',1]]],['Motorik (M)',[['6 ikut perintah',6],['5 lokalisasi',5],['4 fleksi normal (menarik)',4],['3 fleksi abnormal',3],['2 ekstensi',2],['1 tidak ada',1]]]],r:s=>s<=8?'≤8: koma/cedera kepala berat, pertimbangkan proteksi airway.':s<=12?'9–12: sedang.':'13–15: ringan.',src:'Teasdale 2014'},

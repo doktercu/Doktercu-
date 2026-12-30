@@ -44,7 +44,7 @@
       <div class="meta">Bahasa sehari-hari, siap dibacakan. Sesuaikan dengan obat & jadwal yang benar-benar Anda berikan.</div>
       ${body}
       ${e.cat ? `<div class="ver"><b>Catatan untuk dokter:</b> ${esc(e.cat)}</div>` : ''}
-      <div class="src">Sumber edukasi: ${esc(arr(e.src).join('; '))}</div>`;
+      <div class="src">Rujukan acuan: ${esc(arr(e.src).join('; '))}. ${e.vb?'Hanya bagian berlabel hijau yang sudah dicocokkan ke sumber; bagian oranye belum, jangan dianggap pasti.':'Belum ada bagian yang dicocokkan ke sumber: seluruh isi masih perlu dicek dokter.'}</div>`;
   }
   function plain(p, e) {
     const out = [`EDUKASI: ${p.n}`];

@@ -6153,5 +6153,147 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "rj": "Konsul Sp.N (familial) atau Sp.PD-KEMD (tirotoksik); ICU bila aritmia atau kelemahan otot napas.",
 "ref": "MSD Manual Professional Familial Periodic Paralysis (Jan 2024) — termasuk paralisis periodik tirotoksik; dosis KCl IV di tab Obat",
 "gd": 1
+},
+{
+"n": "Syok kardiogenik",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan atas permintaan user 30 Des 2026 (tatalaksana syok per jenis & sindrom ekstrapiramidal).",
+"pato": "Pompa jantung gagal sehingga curah jantung turun walau volume cukup. Penyebab tersering infark miokard luas; lainnya komplikasi mekanik infark (ruptur septum, regurgitasi mitral akut berat), aritmia berat, miokarditis, kardiomiopati. Curah jantung rendah → hipoperfusi organ → asidosis laktat; tekanan pengisian naik → edema paru.",
+"px": [
+"Hipotensi (TDS <90 atau MAP <65) dengan tanda hipoperfusi: akral dingin-lembap, CRT memanjang, oliguria, gelisah/penurunan kesadaran",
+"Tanda kongesti: JVP meningkat, ronki basah/edema paru, S3",
+"Nyeri dada/riwayat SKA, aritmia, atau bising baru (curiga komplikasi mekanik)"
+],
+"pj": "Segera: EKG 12 sadapan (STEMI/iskemia, aritmia), POCUS/ekokardiografi (fungsi pompa, efusi perikard, komplikasi mekanik), laktat & AGD, troponin, foto toraks, elektrolit, ureum-kreatinin, gula darah, darah lengkap.",
+"pp": [
+"ABC: O2, monitor EKG kontinu, 2 akses IV, kateter urin; pantau TD, nadi, SpO2, urin per jam, laktat serial (MSD)",
+"EKG 12 sadapan segera: STEMI/SKA = reperfusi (PCI, bedah pintas koroner, atau trombolisis) → kartu Sindrom koroner akut (angina tidak stabil, NSTEMI, STEMI); konsul Sp.JP segera (MSD)",
+"Cairan HATI-HATI: tanpa edema paru, coba bolus kristaloid seimbang 250–500 mL sambil auskultasi paru ulang; JANGAN bila edema paru (MSD)",
+"MAP <70 mmHg: vasopresor norepinefrin (lini pertama) dewasa 2–12 mcg/menit atau ±0,1 mcg/kg/menit, titrasi; target TDS 80–90 mmHg, bukan >110 (MSD). Dosis anak & cara pengenceran: tab Obat Norepinefrin",
+"MAP 70–90 mmHg dengan curah jantung rendah: dobutamin 2,5–10 mcg/kg/menit; turunkan bila takikardia/aritmia (MSD). Anak: tab Obat Dobutamin",
+"Tanpa hipotensi berat: vasodilator (nitrogliserin) boleh dengan pemantauan EKG & hemodinamik ketat (MSD)",
+"Takiaritmia (AF cepat, VT): kardioversi atau antiaritmia → kartu Takiaritmia (SVT, VT, fibrilasi atrium/flutter) (MSD)",
+"Bradikardia: siapkan pacu jantung transkutan/transvena; sambil menunggu atropin 0,5 mg IV tiap 5 menit, maks 4 dosis (MSD Shock). ACLS: atropin 1 mg tiap 3–5 menit, maks 3 mg (tab Obat Atropin; kartu Bradiaritmia & blok AV)",
+"Komplikasi mekanik (ruptur septum, regurgitasi mitral akut berat): perbaikan bedah; IABP sebagai jembatan ke kateterisasi bila butuh vasopresor >30 menit (MSD)",
+"Rawat ICU/ICCU; konsul Sp.JP (dan Sp.An-KIC)"
+],
+"rj": "Konsul Sp.JP segera (reperfusi/kateterisasi); ICU/ICCU. Rujuk ke RS dengan kateterisasi jantung bila tidak tersedia.",
+"ref": "MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); dosis anak dari tab Obat (QLD CREDD)",
+"gd": 1
+},
+{
+"n": "Syok hipovolemik & hemoragik",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan atas permintaan user 30 Des 2026 (tatalaksana syok per jenis & sindrom ekstrapiramidal).",
+"pato": "Volume intravaskular hilang (perdarahan, diare/muntah berat, luka bakar, poliuria, perpindahan cairan ke rongga ketiga) sehingga preload dan curah jantung turun. Pada perdarahan, kehilangan darah juga menurunkan kapasitas angkut O2 dan memicu koagulopati, asidosis, dan hipotermia yang saling memperburuk.",
+"px": [
+"Takikardia, nadi lemah, akral dingin-pucat, CRT memanjang, oliguria, gelisah → penurunan kesadaran",
+"Hipotensi bisa muncul TERLAMBAT (terutama anak & dewasa muda)",
+"Cari sumber: perdarahan luar, dada, perut, panggul, tulang panjang, saluran cerna, jalan lahir; atau diare/muntah, luka bakar"
+],
+"pj": "Segera: golongan darah & crossmatch, Hb/Ht (awal bisa normal), laktat & AGD, gula darah, PT/INR, aPTT, fibrinogen; FAST/POCUS pada trauma. Menyusul: elektrolit, ureum-kreatinin.",
+"pp": [
+"Perdarahan: KONTROL SUMBER = prioritas (tekan langsung/torniket untuk perdarahan luar; perdarahan dalam → bedah). Cairan menyertai, bukan mendahului, hemostasis (MSD)",
+"2 akses IV besar atau IO; ambil darah untuk golongan & crossmatch",
+"Hipovolemik tanpa perdarahan (diare, luka bakar, dll.): dewasa kristaloid seimbang 30 mL/kg dalam 3 jam, lanjutkan selama parameter klinis belum normal (MSD); anak: lihat kartu Syok (hipovolemik, distributif, kardiogenik, obstruktif) & Gastroenteritis akut dengan dehidrasi",
+"Perdarahan mayor: transfusi PRC : FFP : trombosit = 1:1:1 sedini mungkin (MSD)",
+"Hipotensi permisif sampai perdarahan terkontrol: TDS 80–90 mmHg atau MAP 55–60 mmHg; KONTRAINDIKASI pada cedera otak traumatik (MSD)",
+"Trauma ≤3 jam sejak cedera: asam traneksamat dewasa 1 g IV dalam 10 menit lalu 1 g dalam 8 jam (CRASH-2); anak 15 mg/kg (maks 1 g) dalam 10 menit lalu 2 mg/kg/jam selama 8 jam (tab Obat)",
+"Vasopresor umumnya DITUNDA sampai volume pulih & perdarahan terkontrol (MSD)",
+"Cari & atasi sumber → kartu Trauma abdomen, Trauma toraks, Perdarahan saluran cerna (SCBA & SCBB), Perdarahan pascapersalinan (atonia/hipotonia uteri, retensio plasenta), Perdarahan antepartum (plasenta previa, solusio plasenta)",
+"Pantau TD, nadi, kesadaran, urin per jam, laktat & Hb serial; cegah hipotermia (kartu Syok (hipovolemik, distributif, kardiogenik, obstruktif))"
+],
+"rj": "Konsul Sp.B/Sp.BTKV/Sp.OG sesuai sumber perdarahan; ICU. Bank darah: aktifkan transfusi masif bila tersedia.",
+"ref": "MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); CRASH-2 (HTA 2013) & QLD CREDD untuk asam traneksamat",
+"gd": 1
+},
+{
+"n": "Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)",
+"s": "Kardiovaskular",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan atas permintaan user 30 Des 2026 (tatalaksana syok per jenis & sindrom ekstrapiramidal).",
+"pato": "Aliran darah terhambat secara mekanik: tension pneumotoraks dan tamponade jantung menekan jantung/vena besar sehingga pengisian jantung gagal; emboli paru masif menyumbat arteri pulmonal sehingga ventrikel kanan gagal. Cairan dan vasopresor hanya menunda; nyawa bergantung pada membebaskan sumbatan.",
+"px": [
+"Tension pneumotoraks: sesak berat, suara napas hilang satu sisi, hipersonor, deviasi trakea (lambat), JVP naik, hipotensi",
+"Tamponade: hipotensi, JVP naik, bunyi jantung menjauh (trias Beck), pulsus paradoksus; efusi perikard di POCUS",
+"Emboli paru masif: sesak mendadak, hipoksemia, takikardia, hipotensi, JVP naik; POCUS: ventrikel kanan melebar"
+],
+"pj": "POCUS segera (paru, perikard, ventrikel kanan, VCI), EKG, AGD, foto toraks bila pasien cukup stabil (tension = diagnosis klinis, jangan tunggu foto), CT angiografi paru bila stabil.",
+"pp": [
+"O2, monitor, 2 akses IV; POCUS untuk menentukan penyebab",
+"Tension pneumotoraks: dekompresi jarum SEGERA di ICS 5 linea midaksilaris, lalu WSD secepatnya (MSD) → kartu Pneumotoraks & pneumotoraks ventil (tension)",
+"Tamponade nontrauma (keganasan, uremia): perikardiosentesis segera; tamponade trauma: dekompresi & perbaikan bedah (MSD) → kartu Tamponade jantung",
+"Emboli paru masif: bolus cairan HATI-HATI (beban berlebih memperburuk ventrikel kanan); vasopresor lini pertama norepinefrin; pertimbangkan dobutamin sesuai fungsi ventrikel kanan (MSD PE)",
+"Emboli paru dengan hipotensi (TDS <90 atau turun >40 mmHg selama ≥15 menit) yang tidak membaik dengan cairan → trombolisis atau embolektomi; konsul Sp.JP/Sp.P segera (MSD PE)",
+"Antikoagulan: heparin UFH bolus lalu infus, target aPTT 1,5–2,5 kali kontrol (MSD PE); dosis berbasis BB: tab Obat Heparin & kartu Emboli paru",
+"Kontraindikasi absolut trombolisis (MSD PE): riwayat stroke perdarahan, stroke iskemik <1 tahun, perdarahan aktif, cedera/operasi intrakranial <2 bulan, tumor intrakranial. Bila kematian hampir pasti, trombolisis masih dapat dipertimbangkan kecuali ada perdarahan intraserebral",
+"Dosis alteplase untuk emboli paru TIDAK dicantumkan di sumber yang dipakai (MSD); ikuti protokol RS/Sp.JP",
+"Rawat ICU"
+],
+"rj": "Konsul Sp.BTKV/Sp.B (tension, tamponade trauma), Sp.JP (tamponade nontrauma, emboli paru), ICU.",
+"ref": "MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); MSD Manual Professional Pulmonary Embolism (Nov 2024, diperbarui Jan 2026)",
+"gd": 1
+},
+{
+"n": "Syok neurogenik",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan atas permintaan user 30 Des 2026 (tatalaksana syok per jenis & sindrom ekstrapiramidal).",
+"pato": "Cedera medula spinalis servikal atau torakal atas (umumnya di atas T6) memutus jalur simpatis, sehingga tonus pembuluh hilang (vasodilatasi) dan tonus vagus tidak terlawan (bradikardia). Hasilnya hipotensi dengan nadi lambat dan kulit hangat-merah, berbeda dari syok perdarahan.",
+"px": [
+"Trauma tulang belakang/defisit neurologis (lumpuh, level sensorik)",
+"Hipotensi + BRADIKARDIA, kulit hangat dan kemerahan di bawah level cedera",
+"Syok perdarahan: hipotensi + takikardia, kulit pucat-dingin (sering bersamaan pada trauma)"
+],
+"pj": "Golongan darah & crossmatch, Hb, laktat, AGD; FAST/CT untuk menyingkirkan perdarahan; CT/MRI tulang belakang; EKG.",
+"pp": [
+"Syok neurogenik = diagnosis eksklusi: singkirkan dulu syok perdarahan sesuai ATLS (StatPearls)",
+"Imobilisasi tulang belakang & ABCDE → kartu Cedera tulang belakang servikal & medula spinalis",
+"Cairan kristaloid = lini pertama, hindari resusitasi berlebihan (StatPearls)",
+"Tetap hipotensi setelah euvolemia: norepinefrin pilihan (efek alfa + beta, mengatasi hipotensi & bradikardia); fenilefrin dapat memicu bradikardia refleks; epinefrin hanya untuk hipotensi refrakter (StatPearls). Dosis: tab Obat Norepinefrin",
+"Target MAP 85–90 mmHg selama 7 hari pertama untuk perfusi medula (StatPearls)",
+"Bradikardia (terutama saat suction): atropin (StatPearls); dosis: tab Obat Atropin. Refrakter: isoproterenol, teofilin/aminofilin (StatPearls; konsul)",
+"Konsul Sp.BS/Sp.OT; rawat ICU"
+],
+"rj": "Konsul Sp.BS/Sp.OT segera; ICU.",
+"ref": "StatPearls Neurogenic Shock (NCBI NBK459361, edisi 2026)",
+"gd": 1
+},
+{
+"n": "Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna",
+"s": "Saraf",
+"k": "-",
+"k26": "R",
+"kn": "Tidak tercantum sebagai butir sendiri di daftar SKD 2026; ditambahkan atas permintaan user 30 Des 2026 (tatalaksana syok per jenis & sindrom ekstrapiramidal).",
+"pato": "Obat penghambat dopamin D2 di ganglia basalis (antipsikotik, terutama generasi pertama seperti haloperidol; juga metoklopramid dan proklorperazin) mengganggu keseimbangan dopamin-asetilkolin. Akibatnya distonia akut (jam–hari), akatisia (umumnya 2 minggu pertama atau setelah dosis naik), parkinsonisme, atau tardive dyskinesia (jangka panjang). Sindrom neuroleptik maligna adalah reaksi berat yang mengancam nyawa.",
+"px": [
+"Distonia akut: kontraksi otot tak sadar: leher tertarik (tortikolis), mata mendelik ke atas (krisis okulogirik), lidah menjulur, rahang kaku, punggung melengkung",
+"Distonia laring: suara serak, stridor, rasa tercekik = GAWAT NAPAS",
+"Akatisia: gelisah dari dalam, tidak bisa diam, kaki terus bergerak/berpindah tumpuan",
+"Sindrom neuroleptik maligna: penurunan kesadaran, kaku otot berat, demam (>38 °C), instabilitas otonom (takikardia, TD labil, takipnea)"
+],
+"pj": "Umumnya klinis. Curiga sindrom neuroleptik maligna: CK, elektrolit, ureum-kreatinin, gula darah, kalsium, magnesium, mioglobin urin, darah lengkap.",
+"pp": [
+"Distonia laring/stridor: O2; intubasi bila tidak dapat melindungi jalan napas atau gagal oksigenasi/ventilasi (StatPearls)",
+"Cari obat pencetus (antipsikotik, metoklopramid, proklorperazin) dan hentikan/kurangi (StatPearls)",
+"Distonia akut: difenhidramin dewasa 50 mg IV; anak 1 mg/kg IV (maks 50 mg); IV lebih cepat dari IM (StatPearls). Tab Obat: anak 1–1,25 mg/kg tiap 6 jam, maks 50 mg/dosis",
+"Setelah membaik: difenhidramin oral tiap 6 jam selama 1–2 hari agar tidak kambuh (StatPearls)",
+"Alternatif: benztropin 1–2 mg IV lalu 1–2 mg oral 2x/hari s/d 7 hari (StatPearls); benztropin TIDAK ada di Fornas 2026 (triheksifenidil ada; dosis triheksifenidil untuk distonia akut belum dicocokkan ke sumber)",
+"Respons tidak lengkap: lorazepam 0,05–0,1 mg/kg IV/IM atau diazepam 0,1 mg/kg IV (StatPearls)",
+"Ada gejala napas atau perlu O2: observasi 12–24 jam setelah gejala hilang (StatPearls)",
+"Akatisia: kurangi dosis atau ganti antipsikotik; mirtazapin dosis rendah dapat menjadi pilihan pertama; propranolol atau benzodiazepin (bukti terbatas; waspada bradikardia & hipotensi); antikolinergik umumnya tidak efektif kecuali ada parkinsonisme (StatPearls Akathisia; dosis tidak tercantum di sumber)",
+"Akatisia berat terkait risiko menyakiti diri: nilai risiko bunuh diri (StatPearls Akathisia)",
+"Curiga sindrom neuroleptik maligna: HENTIKAN obat pencetus, pendinginan cepat, amankan jalan napas, cairan, TD & elektrolit, rawat ICU (MSD)",
+"Sindrom neuroleptik maligna: benzodiazepin atau deksmedetomidin untuk agitasi; agonis dopamin (bromokriptin atau amantadin); dantrolen bila kaku/hipertermia memburuk (MSD; dosis tidak tercantum di sumber, konsul Sp.N/ICU)"
+],
+"rj": "Distonia akut yang membaik: pulang dengan obat oral & edukasi; konsul Sp.KJ untuk penyesuaian antipsikotik. Distonia laring, sindrom neuroleptik maligna: ICU, konsul Sp.N/Sp.KJ.",
+"ref": "StatPearls Acute Dystonic Reactions (NBK531466, Mei 2023); StatPearls Akathisia (NBK519543, edisi 2026); MSD Manual Professional Neuroleptic Malignant Syndrome (Nov 2025); Fornas 2026",
+"gd": 1
 }
 ]);

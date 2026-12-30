@@ -1003,5 +1003,25 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "Paralisis periodik hipokalemik (termasuk tirotoksik)": [
 "KCl oral 2–10 g atau IV, pencegahan asetazolamid, tirotoksik beta bloker; pelarut tanpa dekstrosa & rebound = sekunder",
 "MSD (Jan 2024)"
+],
+"Syok kardiogenik": [
+"cairan 250–500 mL hati-hati, norepinefrin 2–12 mcg/menit, dobutamin 2,5–10 mcg/kg/menit, target TDS 80–90, reperfusi, atropin 0,5 mg ×4, IABP",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026)"
+],
+"Syok hipovolemik & hemoragik": [
+"kontrol sumber dulu, kristaloid 30 mL/kg/3 jam, 1:1:1, hipotensi permisif TDS 80–90/MAP 55–60 (bukan TBI), vasopresor ditunda; asam traneksamat dari tab Obat",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026)"
+],
+"Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)": [
+"dekompresi ICS 5 MAL + WSD, perikardiosentesis/bedah, EP: cairan hati-hati, norepinefrin, trombolisis bila hipotensi menetap, UFH aPTT 1,5–2,5×, kontraindikasi absolut",
+"MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); MSD PE (Jan 2026)"
+],
+"Syok neurogenik": [
+"diagnosis eksklusi, cairan lini 1, norepinefrin pilihan, MAP 85–90 selama 7 hari, atropin untuk bradikardia",
+"StatPearls Neurogenic Shock (2026)"
+],
+"Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna": [
+"difenhidramin 50 mg/1 mg/kg IV + oral 1–2 hari, benztropin, lorazepam/diazepam, observasi 12–24 jam, akatisia, NMS; dosis triheksifenidil & dosis obat NMS tidak ada di sumber",
+"StatPearls (2023, 2026); MSD NMS (Nov 2025)"
 ]
 });
