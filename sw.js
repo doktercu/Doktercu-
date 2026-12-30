@@ -2,7 +2,7 @@
    Prinsip: SELALU ambil versi terbaru dari internet bila ada sinyal (network-first),
    dan hanya memakai salinan tersimpan saat offline. Ini supaya dosis yang sudah
    diperbaiki tidak tersangkut di cache iPhone. */
-const VERSI = 'doktercu-20261230-0316-8131b9e5';
+const VERSI = 'doktercu-20261230-0318-14ea9c2c';
 const FILES = ["./", "index.html", "manifest.webmanifest", "agd.js", "app.js", "catatan.js", "data-alur.js", "data-ddx.js", "data-dewasa.js", "data-edukasi.js", "data-fornas.js", "data-gambar.js", "data-konsul-2.js", "data-konsul.js", "data-langkah.js", "data-obat.js", "data-obgin.js", "data-penyakit-1.js", "data-penyakit-2.js", "data-penyakit-3.js", "data-penyakit-4.js", "data-puyer.js", "data-racik-nyeri.js", "data-verifikasi-2.js", "data-verifikasi-isi.js", "data-verifikasi.js", "edukasi.js", "ekg.js", "hitung.js", "komorbid.js", "nilai-normal.js", "psi.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/logo-96.png"];
 const TUNGGU_MS = 5000; // sinyal IGD sering lemah: setelah 5 detik pakai salinan offline
 
