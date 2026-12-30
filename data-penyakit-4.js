@@ -4614,7 +4614,7 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 ],
 "pj": "Diagnosis klinis (eksklusi): darah lengkap, PT/aPTT, fibrinogen, D-dimer, AGD, EKG, ekokardiografi bila ada; jangan menunda resusitasi.",
 "pp": [
-"Henti jantung: RJP dengan pergeseran uterus ke kiri; SC perimortem bila belum ROSC dalam 4 menit, bayi lahir dalam 5 menit",
+"Henti jantung: RJP dengan pergeseran uterus ke kiri; fundus setinggi/di atas pusar dan belum ROSC → persalinan resusitatif (SC perimortem), bayi idealnya lahir dalam 5 menit (AHA 2025)",
 "Oksigen, intubasi dan ventilasi bila gagal napas",
 "Vasopresor bila hipotensi; hindari kelebihan cairan",
 "Koagulopati: transfusi PRC dan kriopresipitat (lebih dipilih daripada FFP karena volume lebih kecil); faktor VIIa rekombinan bukan rutin",
