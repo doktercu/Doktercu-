@@ -6232,11 +6232,11 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Emboli paru dengan hipotensi (TDS <90 atau turun >40 mmHg selama ≥15 menit) yang tidak membaik dengan cairan → trombolisis atau embolektomi; konsul Sp.JP/Sp.P segera (MSD PE)",
 "Antikoagulan: heparin UFH bolus lalu infus, target aPTT 1,5–2,5 kali kontrol (MSD PE); dosis berbasis BB: tab Obat Heparin & kartu Emboli paru",
 "Kontraindikasi absolut trombolisis (MSD PE): riwayat stroke perdarahan, stroke iskemik <1 tahun, perdarahan aktif, cedera/operasi intrakranial <2 bulan, tumor intrakranial. Bila kematian hampir pasti, trombolisis masih dapat dipertimbangkan kecuali ada perdarahan intraserebral",
-"Dosis alteplase untuk emboli paru TIDAK dicantumkan di sumber yang dipakai (MSD); ikuti protokol RS/Sp.JP",
+"Trombolisis emboli paru: alteplase 100 mg IV infus selama 2 jam; mulai heparin di akhir atau segera setelah infus, bila aPTT ≤2 kali normal (label FDA Activase, rev. Sep 2022)",
 "Rawat ICU"
 ],
 "rj": "Konsul Sp.BTKV/Sp.B (tension, tamponade trauma), Sp.JP (tamponade nontrauma, emboli paru), ICU.",
-"ref": "MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); MSD Manual Professional Pulmonary Embolism (Nov 2024, diperbarui Jan 2026)",
+"ref": "MSD Manual Professional Shock (ditinjau Jun 2026, diperbarui Jul 2026); MSD Manual Professional Pulmonary Embolism (Nov 2024, diperbarui Jan 2026); label FDA Activase (Sep 2022)",
 "gd": 1
 },
 {
@@ -6284,16 +6284,18 @@ window.PENYAKIT = (window.PENYAKIT || []).concat([
 "Cari obat pencetus (antipsikotik, metoklopramid, proklorperazin) dan hentikan/kurangi (StatPearls)",
 "Distonia akut: difenhidramin dewasa 50 mg IV; anak 1 mg/kg IV (maks 50 mg); IV lebih cepat dari IM (StatPearls). Tab Obat: anak 1–1,25 mg/kg tiap 6 jam, maks 50 mg/dosis",
 "Setelah membaik: difenhidramin oral tiap 6 jam selama 1–2 hari agar tidak kambuh (StatPearls)",
-"Alternatif: benztropin 1–2 mg IV lalu 1–2 mg oral 2x/hari s/d 7 hari (StatPearls); benztropin TIDAK ada di Fornas 2026 (triheksifenidil ada; dosis triheksifenidil untuk distonia akut belum dicocokkan ke sumber)",
+"Alternatif: benztropin 1–2 mg IV lalu 1–2 mg oral 2x/hari s/d 7 hari (StatPearls); benztropin TIDAK ada di Fornas 2026",
+"Triheksifenidil oral (Fornas ada) = lini kedua untuk reaksi ekstrapiramidal akibat antipsikotik: dewasa 2 mg 1x/hari, naikkan bila perlu s/d 2 mg 2–3x/hari (maks 12 mg/hari; lansia maks 10 mg). Kontraindikasi glaukoma sudut tertutup, gangguan prostat, obstruksi saluran cerna (MSF Essential Drugs)",
 "Respons tidak lengkap: lorazepam 0,05–0,1 mg/kg IV/IM atau diazepam 0,1 mg/kg IV (StatPearls)",
 "Ada gejala napas atau perlu O2: observasi 12–24 jam setelah gejala hilang (StatPearls)",
 "Akatisia: kurangi dosis atau ganti antipsikotik; mirtazapin dosis rendah dapat menjadi pilihan pertama; propranolol atau benzodiazepin (bukti terbatas; waspada bradikardia & hipotensi); antikolinergik umumnya tidak efektif kecuali ada parkinsonisme (StatPearls Akathisia; dosis tidak tercantum di sumber)",
 "Akatisia berat terkait risiko menyakiti diri: nilai risiko bunuh diri (StatPearls Akathisia)",
 "Curiga sindrom neuroleptik maligna: HENTIKAN obat pencetus, pendinginan cepat, amankan jalan napas, cairan, TD & elektrolit, rawat ICU (MSD)",
-"Sindrom neuroleptik maligna: benzodiazepin atau deksmedetomidin untuk agitasi; agonis dopamin (bromokriptin atau amantadin); dantrolen bila kaku/hipertermia memburuk (MSD; dosis tidak tercantum di sumber, konsul Sp.N/ICU)"
+"Sindrom neuroleptik maligna: benzodiazepin atau deksmedetomidin untuk agitasi; agonis dopamin (bromokriptin atau amantadin); dantrolen bila kaku/hipertermia memburuk (MSD)",
+"Bromokriptin untuk NMS: dewasa 2,5–10 mg oral/NGT tiap 6–8 jam; anak 0,08 mg/kg/dosis (maks 10 mg) tiap 6–8 jam (Panduan Antidot Kanada/CAPQ, Feb 2024). Dantrolen: dosis khusus NMS tidak ada di sumber yang dibuka (dosis yang tersedia untuk hipertermia maligna); dantrolen tidak ada di Fornas 2026 → konsul Sp.N/ICU"
 ],
 "rj": "Distonia akut yang membaik: pulang dengan obat oral & edukasi; konsul Sp.KJ untuk penyesuaian antipsikotik. Distonia laring, sindrom neuroleptik maligna: ICU, konsul Sp.N/Sp.KJ.",
-"ref": "StatPearls Acute Dystonic Reactions (NBK531466, Mei 2023); StatPearls Akathisia (NBK519543, edisi 2026); MSD Manual Professional Neuroleptic Malignant Syndrome (Nov 2025); Fornas 2026",
+"ref": "StatPearls Acute Dystonic Reactions (NBK531466, Mei 2023); StatPearls Akathisia (NBK519543, edisi 2026); MSD Manual Professional Neuroleptic Malignant Syndrome (Nov 2025); MSF Essential Drugs (triheksifenidil); Panduan Antidot Kanada CAPQ bromokriptin (Feb 2024); Fornas 2026",
 "gd": 1
 }
 ]);

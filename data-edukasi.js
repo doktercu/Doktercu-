@@ -682,5 +682,63 @@ window.EDUKASI = Object.assign(window.EDUKASI || {}, {
 
 "Hiperkalsemia (termasuk krisis hiperkalsemia)": { "apa": [ "Kadar kalsium dalam darah terlalu tinggi: haus, sering kencing, sembelit, mual, lemas, bingung. Penyebab tersering kelenjar paratiroid atau kanker." ], "rawat": [ "Pasien diberi banyak cairan infus dan obat penurun kalsium, sambil dicari penyebabnya." ], "obat": [ "Hentikan suplemen kalsium dan vitamin D, serta obat tertentu, bila dokter meminta." ], "rumah": [ "Minum cukup air sesuai anjuran." ], "bahaya": [ "Sangat haus, muntah, sembelit berat, sangat lemas, bingung, mengantuk, atau berdebar." ], "kontrol": "Kontrol ke dokter penyakit dalam untuk hasil pemeriksaan penyebab.", "tb": [ "Suplemen apa yang perlu dihentikan?" ], "src": [ "Society for Endocrinology Emergency guidance: Acute hypercalcaemia 2016" ], "vb": "", "cat": "Belum dicocokkan ke sumber pasien." },
 
-"Paralisis periodik hipokalemik (termasuk tirotoksik)": { "apa": [ "Serangan lumpuh mendadak pada lengan dan tungkai karena kalium dalam darah turun, sering setelah makan banyak karbohidrat atau manis, minuman beralkohol, atau istirahat setelah olahraga berat. Sebagian disebabkan kelenjar tiroid terlalu aktif." ], "obat": [ "Bila tiroid terlalu aktif, minum obat tiroid sesuai resep; serangan biasanya berhenti setelah tiroid terkendali.", "Kalium hanya sesuai resep; jangan minum berlebihan." ], "rumah": [ "Hindari makan karbohidrat atau manis dalam jumlah sangat banyak sekaligus, alkohol, dan olahraga sangat berat." ], "bahaya": [ "Lemas mendadak di lengan dan tungkai lagi, sesak, atau berdebar: segera ke IGD." ], "kontrol": "Kontrol ke dokter penyakit dalam atau saraf untuk pemeriksaan tiroid dan pengobatan lanjutan.", "tb": [ "Apa saja pemicu serangan?" ], "src": [ "MSD Manual Periodic paralysis" ], "vb": "", "cat": "Belum dicocokkan ke sumber pasien." }
+"Paralisis periodik hipokalemik (termasuk tirotoksik)": { "apa": [ "Serangan lumpuh mendadak pada lengan dan tungkai karena kalium dalam darah turun, sering setelah makan banyak karbohidrat atau manis, minuman beralkohol, atau istirahat setelah olahraga berat. Sebagian disebabkan kelenjar tiroid terlalu aktif." ], "obat": [ "Bila tiroid terlalu aktif, minum obat tiroid sesuai resep; serangan biasanya berhenti setelah tiroid terkendali.", "Kalium hanya sesuai resep; jangan minum berlebihan." ], "rumah": [ "Hindari makan karbohidrat atau manis dalam jumlah sangat banyak sekaligus, alkohol, dan olahraga sangat berat." ], "bahaya": [ "Lemas mendadak di lengan dan tungkai lagi, sesak, atau berdebar: segera ke IGD." ], "kontrol": "Kontrol ke dokter penyakit dalam atau saraf untuk pemeriksaan tiroid dan pengobatan lanjutan.", "tb": [ "Apa saja pemicu serangan?" ], "src": [ "MSD Manual Periodic paralysis" ], "vb": "", "cat": "Belum dicocokkan ke sumber pasien." },
+
+'Syok kardiogenik': {
+ apa: ['Syok kardiogenik berarti jantung terlalu lemah memompa darah sehingga tekanan darah turun dan organ kekurangan darah. Penyebab tersering serangan jantung. Ini sangat gawat.'],
+ rawat: ['Pasien dirawat di ICU/ICCU dengan monitor, oksigen, dan obat penguat jantung lewat infus. Dokter jantung menilai perlunya kateterisasi untuk membuka pembuluh darah jantung.', 'Keluarga diminta siap memberi persetujuan tindakan. Kondisi ini berisiko tinggi.'],
+ obat: ['Setelah pulang, minum semua obat jantung setiap hari sesuai resep. Jangan berhenti sendiri.'],
+ bahaya: ['Nyeri dada, sesak bertambah, berdebar, pingsan, atau kaki makin bengkak setelah pulang: hubungi 119 atau segera ke IGD.'],
+ kontrol: 'Kontrol ke dokter jantung sesuai jadwal setelah pulang.',
+ tb: ['Apa yang ingin keluarga tanyakan tentang rencana perawatan?'],
+ src: ['AHA Cardiogenic shock scientific statement 2017', 'ESC Heart Failure 2021/2023'],
+ vb: '',
+ cat: 'Penjelasan keluarga; belum dicocokkan ke sumber pasien.'
+},
+
+'Syok hipovolemik & hemoragik': {
+ apa: ['Syok hipovolemik terjadi karena tubuh kehilangan banyak darah atau cairan (perdarahan, diare, muntah) sehingga tekanan darah turun dan organ kekurangan darah.'],
+ rawat: ['Pasien diberi cairan atau darah lewat infus dan sumber perdarahan dicari serta dihentikan, kadang dengan operasi.', 'Keluarga mungkin diminta membantu mencari donor darah dan memberi persetujuan tindakan.'],
+ bahaya: ['Setelah pulang: pusing berat, pingsan, berdebar, sangat pucat, BAB hitam atau berdarah, muntah darah, atau kencing sangat sedikit.'],
+ kontrol: 'Kontrol sesuai penyebabnya dan cek Hb sesuai jadwal.',
+ tb: ['Tanda apa yang menunjukkan perdarahan berulang?'],
+ src: ['ATLS 10th ed', 'MSD Manual Shock'],
+ vb: '',
+ cat: 'Penjelasan keluarga; belum dicocokkan ke sumber pasien.'
+},
+
+'Syok obstruktif (tension pneumotoraks, tamponade jantung, emboli paru masif)': {
+ apa: ['Syok obstruktif terjadi karena aliran darah ke atau dari jantung terhalang: udara menekan paru dan jantung, cairan menjepit jantung, atau gumpalan darah besar menyumbat pembuluh paru.'],
+ rawat: ['Tim segera menghilangkan sumbatan: menusuk dada dan memasang selang (pneumotoraks), mengeluarkan cairan dari kantong jantung (tamponade), atau memberi obat penghancur gumpalan (emboli paru). Pasien lalu dirawat di ICU.'],
+ obat: ['Bila penyebabnya emboli paru: minum pengencer darah setiap hari sesuai resep, biasanya minimal 3 bulan.'],
+ bahaya: ['Sesak mendadak, nyeri dada, berdebar, pusing, atau pingsan setelah pulang: hubungi 119 atau segera ke IGD.', 'Saat minum pengencer darah: perdarahan sulit berhenti, BAB hitam, atau sakit kepala hebat mendadak.'],
+ kontrol: 'Kontrol ke dokter paru, jantung, atau bedah sesuai penyebab.',
+ tb: ['Tanda apa yang perlu segera kembali ke IGD?'],
+ src: ['ATLS 10th ed', 'ESC Acute PE 2019', 'ESC Pericardial 2015/2025'],
+ vb: '',
+ cat: 'Penjelasan keluarga; belum dicocokkan ke sumber pasien.'
+},
+
+'Syok neurogenik': {
+ apa: ['Syok neurogenik terjadi setelah cedera sumsum tulang belakang di leher atau punggung atas. Saraf yang mengatur pembuluh darah dan jantung terganggu sehingga tekanan darah dan nadi turun.'],
+ rawat: ['Leher dan punggung dijaga lurus. Pasien diberi cairan dan obat untuk menaikkan tekanan darah, dan perdarahan lain dicari. Dokter bedah saraf atau ortopedi menilai perlunya operasi.', 'Pemulihan saraf bisa butuh waktu lama dengan rehabilitasi.'],
+ bahaya: ['Pada cedera tulang belakang tinggi setelah pulang: sakit kepala berdenyut mendadak, wajah merah, berkeringat, hidung tersumbat (tekanan darah naik mendadak): periksa kateter dan BAB, duduk tegak, segera ke IGD.', 'Sesak, demam, atau luka tekan.'],
+ kontrol: 'Kontrol ke dokter bedah saraf, ortopedi, dan rehabilitasi medik sesuai jadwal.',
+ tb: ['Apa yang dilakukan bila tiba-tiba sakit kepala berdenyut dan wajah merah?'],
+ src: ['ATLS 10th ed', 'Consortium for Spinal Cord Medicine Autonomic dysreflexia'],
+ vb: '',
+ cat: 'Penjelasan keluarga; belum dicocokkan ke sumber pasien.'
+},
+
+'Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna': {
+ apa: ['Beberapa obat (obat antimual seperti metoklopramid, dan obat gangguan jiwa) bisa menyebabkan otot kaku atau tertarik sendiri, misalnya leher miring, mata mendelik ke atas, lidah menjulur, atau rasa sangat gelisah tidak bisa diam.', 'Reaksi ini biasanya cepat membaik dengan obat penawar. Reaksi yang jauh lebih jarang tetapi berbahaya adalah sindrom neuroleptik maligna: demam tinggi, kaku seluruh badan, dan bingung.'],
+ obat: ['Minum obat penawar sesuai resep selama beberapa hari bila diberikan.', 'Jangan minum lagi obat pemicu kecuali dokter mengizinkan. Ingat nama obatnya dan sampaikan setiap berobat.', 'Obat gangguan jiwa jangan dihentikan sendiri; dokter jiwa akan mengatur ulang dosis atau jenisnya.'],
+ bahaya: ['Leher atau lidah kaku lagi, sulit bicara, menelan, atau bernapas: segera ke IGD.', 'Demam tinggi, badan kaku, berkeringat banyak, bingung, atau kencing gelap: segera ke IGD.'],
+ kontrol: 'Kontrol ke dokter jiwa atau dokter yang meresepkan obat untuk penyesuaian.',
+ tb: ['Obat apa yang perlu dihindari dan disampaikan saat berobat?'],
+ src: ['MSD Manual Drug-induced movement disorders', 'MSD Manual Neuroleptic malignant syndrome'],
+ vb: '',
+ cat: 'Belum dicocokkan ke sumber pasien.'
+}
+
 });

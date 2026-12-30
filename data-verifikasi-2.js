@@ -1021,7 +1021,7 @@ Object.assign(window.VER_PEN = window.VER_PEN || {}, {
 "StatPearls Neurogenic Shock (2026)"
 ],
 "Sindrom ekstrapiramidal akibat obat (distonia akut, akatisia) & sindrom neuroleptik maligna": [
-"difenhidramin 50 mg/1 mg/kg IV + oral 1–2 hari, benztropin, lorazepam/diazepam, observasi 12–24 jam, akatisia, NMS; dosis triheksifenidil & dosis obat NMS tidak ada di sumber",
+"difenhidramin 50 mg/1 mg/kg IV + oral 1–2 hari, benztropin, lorazepam/diazepam, observasi 12–24 jam, akatisia, NMS; triheksifenidil (MSF), bromokriptin (CAPQ 2024); dosis dantrolen untuk NMS tidak ada di sumber",
 "StatPearls (2023, 2026); MSD NMS (Nov 2025)"
 ]
 });
