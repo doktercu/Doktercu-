@@ -11,7 +11,7 @@
   const T = [
 /* ================= JALAN NAPAS & OKSIGEN ================= */
 {id: 'o2', g: 'napas', n: 'Dosis oksigen: nasal kanul, sungkup, NRM, venturi, HFNC', kw: 'oksigen o2 liter nasal kanul sungkup simple mask nrm rebreathing venturi hfnc target saturasi spo2',
- src: 'BTS Guideline Oxygen Use in Adults 2017 (Tabel 2); UCSF Hospital Handbook – Oxygen Therapy; MSD Manual BVM (2026)',
+ src: 'BTS Guideline Oxygen Use in Adults 2017 (Tabel 2); UCSF Hospital Handbook – Oxygen Therapy; MSD Manual BVM (2026); RCH Melbourne Oxygen delivery (anak)',
  s: [
   ['Tabel alat & aliran (dewasa)', {h: ['Alat', 'Aliran', 'FiO2 kira-kira'], r: [
     ['Nasal kanul', '1–6 L/menit (BTS: 2–6)', '24–44% (±4% per liter); turun bila napas cepat'],
@@ -31,7 +31,7 @@
     'Pasang oksimetri dulu.',
     'Pilih alat sesuai tabel & target.',
     'NRM: isi penuh kantong reservoir sebelum ditempel ke wajah.',
-    '⚠ Sungkup sederhana jangan di bawah 5 L/menit (CO2 terhirup ulang).',
+    'Sungkup sederhana: dewasa 5–10 L/menit (BTS); anak minimal 4 L/menit (RCH).',
     'Titrasi turun bila SpO2 di atas target (hindari hiperoksia).',
     'Sesak berat menetap dengan NRM: nilai NIV/HFNC atau intubasi (lihat Indikasi intubasi).']],
   ['Situasi khusus (BTS 2017)', [
@@ -39,10 +39,11 @@
     'Edema paru akut: pertimbangkan CPAP/NIV.',
     'Anemia berat: koreksi anemianya; sebagian besar tidak perlu oksigen.',
     'Emboli paru ringan: umumnya tidak perlu oksigen.',
-    '⚠ Aliran nasal kanul untuk bayi/anak kecil: tidak dicocokkan di sini. Ikuti protokol anak RS atau Sp.A.']]]},
+    'Anak (RCH): nasal kanul tanpa pelembap maks **1 L/menit neonatus**, **2 L/menit <2 th**, **4 L/menit >2 th**.',
+    'Anak (RCH): target SpO2 94–98%; neonatus 91–95%; bronkiolitis ≥90%.']]]},
 
 {id: 'bvm', g: 'napas', n: 'Bebaskan jalan napas & ventilasi BVM (ambu bag)', kw: 'bvm ambu bag valve mask jaw thrust chin lift opa npa guedel mayo ventilasi',
- src: 'MSD Manual – How To Do Bag-Valve-Mask Ventilation (2026); AHA 2025 ALS',
+ src: 'MSD Manual – How To Do Bag-Valve-Mask Ventilation, Insert an Oropharyngeal / Nasopharyngeal Airway (2026); AHA 2025 ALS',
  s: [
   ['Indikasi', ['Apnea, gagal napas, atau mau henti napas.', 'Preoksigenasi / ventilasi sementara saat intubasi.']],
   ['Langkah', [
@@ -51,7 +52,9 @@
     'Curiga cedera servikal: stabilisasi kepala, pakai jaw thrust / chin lift **tanpa** head tilt.',
     'Refleks muntah (–): pasang OPA (guedel).',
     'Refleks muntah masih ada: pakai NPA (1–2 buah), bukan OPA.',
-    '⚠ Ukuran OPA: sudut mulut → angulus mandibula. NPA: lubang hidung → tragus.',
+    'Ukuran OPA: pangkal di sudut mulut, ujung tepat mencapai angulus mandibula.',
+    'Ukuran NPA: ujung hidung → tragus telinga.',
+    'NPA JANGAN pada curiga fraktur basis kranii (lamina kribrosa).',
     'Sambung O2 **15 L/menit** + kantong reservoir.',
     'Paling baik 2 orang: satu memegang sungkup (pegangan C-E atau thenar), satu meremas kantong.',
     'Tarik mandibula (tulang), jangan menekan jaringan lunak di bawah dagu atau mata.',
@@ -65,23 +68,25 @@
     'Lambung kembung: pasang NGT/OGT.']]]},
 
 {id: 'intind', g: 'napas', n: 'Indikasi intubasi', kw: 'indikasi intubasi ett gcs 8 gagal napas proteksi jalan napas',
- src: 'UCSF Hospital Handbook – Indications for Intubation; MSD Manual Tracheal Intubation (2026)',
+ src: 'UCSF Hospital Handbook – Indications for Intubation; MSD Manual Tracheal Intubation, Treatment of Acute COPD Exacerbation, Traumatic Brain Injury, Smoke Inhalation (2026); RCH Burns acute management',
  s: [
   ['Indikasi', [
     'Gagal napas hipoksemia: PaO2 **<55 mmHg** meski oksigen noninvasif sudah maksimal.',
     'Gagal napas hiperkapnia: PaCO2 **>45** dengan pH **<7,35**.',
-    '⚠ Pada hiperkapnia, banyak pasien (mis. PPOK) dicoba NIV dulu bila sadar & kooperatif; keputusan intubasi = penilaian klinis.',
+    'PPOK eksaserbasi berat (pH <7,30), hemodinamik stabil, tidak segera henti napas: NIV menurunkan kebutuhan intubasi & kematian (MSD).',
+    'PPOK: intubasi bila AGD memburuk, kesadaran memburuk, atau kelelahan napas progresif, termasuk saat memburuk dengan NIV (MSD).',
     'Proteksi jalan napas: **GCS <8**, apnea, atau tidak mampu membersihkan sekret.',
-    '⚠ ATLS: cedera kepala dengan GCS ≤8 = indikasi airway definitif.',
+    'Cedera kepala berat (GCS 3–8): intubasi cepat (RSI) (MSD TBI).',
     'Sumbatan jalan napas atas: angioedema, tumor, stenosis trakea.',
-    '⚠ Luka bakar inhalasi dengan suara serak/stridor/edema: intubasi dini sebelum edema bertambah (ATLS).',
+    'Trauma inhalasi: edema atau jelaga banyak di saluran napas atas (terutama faring posterior) → intubasi secepatnya, makin lama makin sulit (MSD).',
+    'Stridor atau suara serak pada luka bakar → pertimbangkan intubasi dini (RCH).',
     'Kerja napas berat, mis. asidosis metabolik berat yang butuh ventilasi menit tinggi.',
     'Kelemahan neuromuskular: MIP atau KVP turun (GBS: lihat kartu GBS, KV <20 mL/kg siap intubasi).',
     'Relatif: hemodinamik tidak stabil, atau agar prosedur/pencitraan aman.']],
   ['Ingat', ['Konsul Sp.An / tim ICU sedini mungkin.', 'Sambil menunggu: oksigenasi dengan BVM / NRM, posisi, suction.']]]},
 
 {id: 'intubasi', g: 'napas', n: 'Intubasi (RSI) langkah demi langkah', kw: 'intubasi rsi ett laringoskop rapid sequence ketamin propofol rokuronium suksinilkolin',
- src: 'MSD Manual Tracheal Intubation & Medications to Aid Intubation (Jun 2026); dosis = tab Obat (DAS 2015, BNF)',
+ src: 'MSD Manual Tracheal Intubation & Medications to Aid Intubation (Jun 2026); DAS 2015 & 2025; StatPearls Endotracheal Tube; LITFL Direct Laryngoscopy (Levitan); dosis = tab Obat (DAS 2015, BNF)',
  s: [
   ['1. Persiapan', [
     'Panggil bantuan; bagi tugas (airway, obat, monitor).',
@@ -91,15 +96,17 @@
     'Laringoskop: cek lampu.',
     'ETT: siapkan ukuran pilihan + satu ukuran lebih kecil.',
     'Dewasa: sebagian besar menerima ETT ID **≥8 mm** (MSD).',
-    '⚠ Kebiasaan praktik: perempuan 7–7,5 mm, laki-laki 7,5–8 mm.',
+    'Rata-rata: laki-laki **8,0 mm**, perempuan **7,0 mm** (StatPearls; tergantung kebiasaan RS).',
     'Anak ≥1 th: tanpa cuff = **(usia + 16) / 4** mm; dengan cuff kurangi **0,5 mm** (kalkulator ETT anak ada di tab Skor).',
     'Stilet, spuit 10 mL (cuff), pelumas, plester/pengikat ETT.',
     'Detektor CO2 (kapnografi gelombang lebih baik).',
-    '⚠ Alat cadangan: LMA/SGA & set krikotirotomi (sesuai Plan B–D DAS 2015).']],
+    'Alat cadangan: SGA generasi kedua (Plan B) & set krikotirotomi: skalpel no. 10, bougie, ETT cuff 6.0 (Plan D, DAS 2015).']],
   ['2. Preoksigenasi & posisi', [
     'O2 100% (NRM 15 L/menit atau BVM).',
     'NIV untuk preoksigenasi → hipoksemia saat intubasi lebih sedikit daripada sungkup biasa (MSD).',
-    '⚠ Lama preoksigenasi yang lazim: ±3 menit napas biasa (tidak dicocokkan di sumber ini).',
+    'DAS 2015: O2 100% lewat sungkup sampai **EtO2 0,87–0,9** (tanpa preoksigenasi, apnea aman hanya ±1–2 menit; dengan preoksigenasi s/d 8 menit).',
+    'Pasien risiko tinggi: tambah nasal kanul O2 selama upaya intubasi (DAS 2015).',
+    'Obesitas: posisi ramp / kepala naik 20–25° (DAS 2015).',
     'Posisi: angkat oksiput; jangan ekstensi kepala bila curiga cedera servikal.']],
   ['3. Obat induksi (pilih SATU)', [
     'Ketamin **1–2 mg/kg IV, 1 kali** dalam 1–2 menit.',
@@ -112,9 +119,12 @@
     'Suksinilkolin **1,5 mg/kg IV, 1 kali** (bayi 2 mg/kg); mula kerja 30–60 detik, lama 3–5 menit.',
     'Suksinilkolin JANGAN pada: hiperkalemia, luka bakar/crush >1–2 hari, cedera medula spinalis, penyakit neuromuskular, riwayat hipertermia maligna.']],
   ['5. Memasukkan ETT', [
-    '⚠ Laringoskop di tangan kiri, masuk dari sisi kanan mulut, geser lidah ke kiri.',
-    '⚠ Angkat ke arah depan-atas (searah gagang); jangan mengungkit dengan gigi atas sebagai tumpuan.',
-    '⚠ Masukkan ETT melewati pita suara sampai cuff tepat di bawah pita suara.',
+    'Buka mulut dengan teknik gunting (ibu jari & telunjuk), masukkan bilah ±2,5 cm.',
+    'Kendalikan lidah agar tidak tumpah ke sisi bilah (menyapu lidah agresif ke kiri tidak perlu) (LITFL/Levitan).',
+    'Ujung bilah di valekula: angkat lidah → epiglotis ikut terangkat (sudut angkat ±40° dari horizontal).',
+    '⚠ Jangan mengungkit dengan gigi atas sebagai tumpuan (praktik umum; tidak tertulis di sumber).',
+    'Masukkan ETT di depan takik interaritenoid sampai cuff berada di bawah pita suara.',
+    'Ujung ETT ideal ±4 cm (±2) di atas karina (StatPearls).',
     'Kedalaman: dewasa **21–23 cm** di gigi; anak **3 × ukuran ETT** (mis. ETT 4,0 → 12 cm).',
     'Kembangkan cuff; tekanan cuff **<30 cmH2O**.',
     'Tekanan krikoid (Sellick) tidak lagi rutin: mungkin kurang efektif dan bisa mengganggu pandangan.']],
@@ -126,17 +136,21 @@
   ['7. Gagal intubasi', [
     'Laringoskopi **≥3 kali** → hipoksemia, aspirasi & henti jantung jauh lebih sering.',
     'Prioritaskan oksigenasi, kurangi upaya alat jalan napas berulang.',
-    '⚠ Urutan DAS 2015: BVM / SGA → bila tidak bisa intubasi & tidak bisa oksigenasi (CICO) → krikotirotomi.']],
+    'DAS: maks **3 kali** laringoskopi (+1 oleh yang lebih berpengalaman) → nyatakan gagal → Plan B.',
+    'Plan B: SGA, maks 3 kali pasang.',
+    'Plan C: ventilasi sungkup; berhasil → bangunkan pasien.',
+    'Plan D (tidak bisa intubasi, tidak bisa oksigenasi/CICO): krikotirotomi skalpel "tusuk, putar, bougie, ETT 6.0".',
+    'DAS 2025 tetap memakai urutan Plan A–D, menekankan keberhasilan percobaan pertama & oksigen terus-menerus.']],
   ['8. Setelah intubasi', [
     'Fiksasi ETT, catat angka di gigi.',
     'Cek posisi ETT berkala (mudah bergeser saat pasien dipindah).',
     'Cek tekanan cuff ±tiap 8 jam.',
-    '⚠ Sedasi & analgesia lanjutan sesuai tab Obat / Sp.An.',
-    '⚠ Pasang OGT/NGT untuk dekompresi lambung.',
+    'Sedasi & analgesia lanjutan: bersama Sp.An (dosis di tab Obat).',
+    'Lambung kembung (mis. setelah BVM): pasang NGT/OGT (MSD).',
     'Konsul Sp.An / ICU.']]]},
 
 {id: 'wsd', g: 'napas', n: 'Chest tube / WSD (torakostomi)', kw: 'chest tube wsd torakostomi pneumotoraks hemotoraks efusi empiema selang dada',
- src: 'MSD Manual – How To Do Tube and Catheter Thoracostomy (2026); ATLS 10 (dekompresi jarum, sama dengan tab Gambar)',
+ src: 'MSD Manual – How To Do Tube and Catheter Thoracostomy & Hemothorax (2026); LITFL Underwater seal; ATLS 10 (dekompresi jarum, sama dengan tab Gambar)',
  s: [
   ['Indikasi', [
     'Pneumotoraks: berulang, menetap, traumatik, besar, tension, bilateral, atau pasien dengan ventilator.',
@@ -152,7 +166,8 @@
   ['Alat', ['APD steril (gaun, masker, kacamata, sarung tangan), duk.', 'Klorheksidin 2% / povidon iodin.', 'Lidokain 1%, jarum 25G & 21G, spuit 10 & 20 mL.', 'Skalpel no. 11, 2 klem Kelly.', 'Benang silk/nilon 0 atau 1-0 untuk fiksasi.', 'Kasa vaselin, plester.', 'Botol WSD + selang, suction.']],
   ['Langkah', [
     'Siapkan botol WSD (sambung ke suction bila perlu).',
-    '⚠ Ujung selang di botol terendam air ±2 cm (water seal).',
+    'Ujung selang di botol terendam air **±3 cm** (water seal) (LITFL).',
+    'Gelembung terus-menerus di botol water seal = kebocoran udara dari paru (fistula bronkopleura).',
     'Posisi: kepala tempat tidur naik 30–60°.',
     'Lengan sisi sakit diangkat ke atas kepala (tangan di belakang kepala).',
     'Lokasi: **ICS 4** (pneumotoraks) atau **ICS 5** (indikasi lain), di linea aksilaris media atau anterior.',
@@ -175,20 +190,21 @@
     'Pasien ventilator / risiko tinggi: konsul Sp.P sebelum mencabut.',
     'Cabut saat **ekspirasi paksa**, pasien setengah duduk.',
     'Tutup kasa vaselin; foto toraks beberapa jam kemudian.',
-    '⚠ Hemotoraks masif (ATLS: ≥1.500 mL awal atau 200 mL/jam selama 2–4 jam) → konsul Sp.BTKV/Sp.B segera.']],
+    'Hemotoraks: torakotomi segera bila drainase awal **>1.500 mL**, atau **>200 mL/jam selama 2–4 jam** dengan gangguan napas/hemodinamik atau butuh transfusi berulang → konsul Sp.BTKV/Sp.B (MSD).']],
   ['Komplikasi', ['Selang salah posisi (parenkim paru, fisura, bawah diafragma, subkutan).', 'Tersumbat, terlepas.', 'Perdarahan, infeksi, efusi berulang.', 'Edema paru re-ekspansi.', 'Emfisema subkutis.', 'Laserasi paru/diafragma, neuralgia interkostal.']]]},
 
 /* ================= JANTUNG ================= */
 {id: 'ekg', g: 'jantung', n: 'Pasang EKG 12 sadapan', kw: 'ekg pasang elektroda sadapan v1 v2 v3 v4 v5 v6 lead posisi kabel warna v4r v7 v8 v9',
- src: 'Duke – EKG Lead Placement (posisi V1–V6 & ekstremitas). Warna kabel & sadapan tambahan: ⚠ belum dicocokkan',
+ src: 'SCST Clinical Guidelines: Recording a standard 12-lead ECG; Duke – EKG Lead Placement; ESC 2023 ACS Guidelines (sadapan tambahan)',
  s: [
   ['Persiapan', [
     'Pasien telentang, dada terbuka, tenang, tidak bicara saat rekam.',
-    'Kulit kering; ⚠ cukur bulu dada bila elektroda tidak menempel.']],
+    'Bersihkan kulit (sabun ringan/alkohol); cukur bulu dada bila perlu (minta izin, pisau sekali pakai).']],
   ['Elektroda ekstremitas', [
     'Empat elektroda berjarak kira-kira sama dari jantung, di posisi yang setara pada tiap anggota gerak.',
-    '⚠ Warna standar IEC (umum di Indonesia/Eropa): kanan atas **merah**, kiri atas **kuning**, kiri bawah **hijau**, kanan bawah **hitam**.',
-    '⚠ Warna standar AHA: RA putih, LA hitam, LL merah, RL hijau. Selalu baca label huruf di kabel.']],
+    'Warna standar IEC (Eropa): lengan kanan **merah**, lengan kiri **kuning**, tungkai kiri **hijau**, tungkai kanan **hitam** (SCST; warna bisa beda antar-pabrik).',
+    '⚠ Warna standar AHA (Amerika): RA putih, LA hitam, LL merah, RL hijau (tidak dicocokkan).',
+    'Selalu baca label huruf (RA/LA/LL/RL atau R/L/F/N) di kabel.']],
   ['Elektroda dada', [
     'Cari angulus sterni (Louis) = sambungan iga 2; sela di bawahnya = ICS 2; hitung turun.',
     '**V1**: ICS 4, tepi kanan sternum.',
@@ -197,17 +213,20 @@
     '**V3**: di tengah antara V2 dan V4.',
     '**V5**: sejajar V4, linea aksilaris anterior.',
     '**V6**: sejajar V4, linea aksilaris media.',
-    '⚠ Perempuan: V4–V6 di bawah payudara, bukan di atas jaringan payudara.']],
-  ['Sadapan tambahan (⚠ belum dicocokkan)', [
-    '⚠ V4R (ICS 5 midklavikula KANAN): infark inferior → cari keterlibatan ventrikel kanan.',
-    '⚠ V7–V9 sejajar V6 (aksilaris posterior, angulus skapula, paravertebral kiri): curiga infark posterior.']],
+    'Perempuan: V4–V6 di BAWAH payudara kiri bila payudara menutupi posisi (angkat dengan punggung tangan).']],
+  ['Sadapan tambahan', [
+    'ESC 2023 (kelas I): rekam V3R, V4R & V7–V9 pada STEMI inferior, atau curiga oklusi total dengan sadapan standar tidak jelas.',
+    'V3R–V6R: posisi cermin di dada KANAN (V4R = ICS 5 midklavikula kanan).',
+    'V7–V9 sebidang dengan V4: V7 aksilaris posterior kiri, V8 midskapula kiri, V9 tepi kiri tulang belakang.',
+    'Elevasi ST di V7–V9 sangat mendukung oklusi koroner posterior.',
+    'Tulis jelas di kertas (mis. "V4R", "V8").']],
   ['Rekam', [
-    '⚠ Kalibrasi standar 25 mm/detik, 10 mm/mV.',
+    'Kalibrasi standar **25 mm/detik**, **10 mm/mV** (bila kompleks bertumpuk boleh 5 mm/mV, wajib ditandai).',
     'Tulis jam rekam & ada/tidaknya nyeri dada.',
     'Cara membaca: tab Panduan baca EKG.']]]},
 
 {id: 'dcshock', g: 'jantung', n: 'DC shock: defibrilasi & kardioversi tersinkron', kw: 'dc shock defibrilasi kardioversi sinkron joule af flutter svt vt vf energi',
- src: 'AHA 2025 Adult ALS & Algoritma Electrical Cardioversion (2025); AHA 2025 PALS Cardiac Arrest; sedasi: MSD (tab Obat)',
+ src: 'AHA 2025 Adult ALS & Algoritma Electrical Cardioversion (2025); AHA 2025 PALS Cardiac Arrest & PALS 2025 Tachycardia code card; Resuscitation Council UK 2025 ALS (posisi pad, keamanan O2); OpenAnesthesia; sedasi: MSD (tab Obat)',
  s: [
   ['Catatan istilah', ['"Pasang DC" di IGD sering berarti kateter urin (Dower catheter): lihat "Pasang kateter urin".']],
   ['Defibrilasi (TIDAK tersinkron)', [
@@ -221,17 +240,22 @@
     'Laju **>150/menit** → siapkan kardioversi segera.',
     'Laju ≤150/menit → umumnya tidak perlu kardioversi segera.']],
   ['Energi kardioversi (dewasa, AHA 2025)', {h: ['Irama', 'Energi awal'], r: [['Fibrilasi atrium', '≥200 J, naikkan bila gagal'], ['Flutter atrium', '200 J, naikkan bila gagal'], ['QRS sempit teratur (SVT)', '100 J'], ['VT monomorfik dengan nadi', '100 J'], ['VT polimorfik', 'defibrilasi (tidak tersinkron)']]}],
-  ['Anak', ['⚠ Kardioversi anak 0,5–1 J/kg, lalu 2 J/kg (AHA PALS 2020; belum dicocokkan ke PALS 2025).']],
+  ['Anak', ['Kardioversi tersinkron anak: **0,5–1 J/kg**, bila gagal **2 J/kg** (PALS 2025).']],
+  ['Pembanding Resuscitation Council UK 2025', ['AF: kejut tersinkron awal langsung energi maksimal alat.', 'Flutter & SVT: 70–120 J, naik bertahap.', 'VT dengan nadi: 120–150 J, naik bertahap.', 'Gagal & tetap tidak stabil: amiodaron 300 mg IV dalam 10–20 menit, lalu kardioversi ulang.']],
   ['Langkah kardioversi', [
     'Siapkan di samping pasien: oksimetri, suction, jalur IV, alat intubasi.',
     'Sedasi bila memungkinkan (AHA: sedatif ± analgetik).',
     'Contoh: midazolam **1–2,5 mg IV tiap 2 menit**, biasanya total ≤5 mg (dosis MSD di tab Obat).',
     '± fentanil 0,5–2 mcg/kg IV (dewasa mulai 50–100 mcg).',
-    '⚠ Tempel pad: anterolateral (bawah klavikula kanan + apeks kiri di aksila) atau anteroposterior.',
+    'Tempel pad anterolateral (pilihan awal): pad apeks tepat di bawah ketiak, linea aksilaris media kiri; pad lain di bawah klavikula kanan.',
+    'Anteroposterior: kiri sternum (hindari payudara) + punggung sebidang, tepat medial skapula kiri (dipakai juga untuk ganti vektor).',
+    'Ada ICD/pacu jantung: pad >8 cm dari alat.',
     'Tekan tombol **SYNC**; pastikan penanda muncul di tiap QRS.',
     'Pilih energi → charge.',
-    '⚠ Pastikan semua menjauh & sumber O2 dijauhkan dari dada.',
-    '⚠ Tekan dan TAHAN tombol kejut sampai keluar (alat menunggu QRS berikutnya).',
+    'Lepas sungkup/nasal kanul/BVM, letakkan **≥1 m** dari dada (risiko api).',
+    'Pastikan tidak ada yang menyentuh pasien.',
+    'Kejut tersinkron keluar tepat pada gelombang R (bisa ada jeda sesaat).',
+    '⚠ Tahan tombol kejut sampai kejut keluar (petunjuk umum; cek manual alat Anda).',
     'Nilai irama; gagal → naikkan energi.',
     'Kejut ulang: tekan SYNC lagi (alat bisa kembali ke mode tidak tersinkron).',
     'Sinkronisasi tertunda & pasien kritis → pakai kejut tidak tersinkron.']],
@@ -239,15 +263,16 @@
 
 /* ================= SELANG, KATETER & AKSES ================= */
 {id: 'ngt', g: 'selang', n: 'Pasang NGT (selang nasogastrik)', kw: 'ngt nasogastrik selang lambung sonde ogt dekompresi',
- src: 'MSD Manual – How To Insert a Nasogastric Tube (2026)',
+ src: 'MSD Manual – How To Insert a Nasogastric Tube (2026); StatPearls Nasogastric Tube; NHS England Patient Safety Alert NG tube (NPSA 2011/2013)',
  s: [
   ['Indikasi', ['Dekompresi lambung/usus (ileus, obstruksi).', 'Mengosongkan lambung (pasien terintubasi, perdarahan SCBA).', 'Memberi arang aktif/antidot, kontras, atau makanan.']],
   ['Kontraindikasi', [
     'Absolut: trauma maksilofasial berat; sumbatan nasofaring/esofagus; kelainan esofagus (baru tertelan zat korosif, divertikel, striktur).',
     'Relatif: koagulopati belum terkoreksi; baru ligasi varises (diskusi dulu dengan Sp.PD-KGEH).',
-    '⚠ Curiga fraktur basis kranii: jangan lewat hidung, pakai OGT (ATLS).']],
+    'Curiga fraktur basis kranii & trauma kraniofasial berat: jangan NGT (risiko masuk intrakranial) (StatPearls).',
+    '⚠ Pada kondisi itu dekompresi lambung lewat mulut (OGT) (praktik ATLS; tidak tertulis di sumber).']],
   ['Langkah', [
-    '⚠ Ukuran dewasa lazim 14–18 Fr (MSD tidak menyebut ukuran).',
+    'Ukuran dewasa tersering (Salem sump): **14 Fr** atau **18 Fr** (StatPearls).',
     'Pakai gaun, sarung tangan, pelindung wajah.',
     'Cek lubang hidung yang lebih lapang.',
     'Semprot anestesi topikal (lidokain spray 10% ada di Fornas) ke hidung & faring **≥5 menit** sebelum pasang.',
@@ -259,14 +284,15 @@
     'Tidak bisa bicara, suara serak, tersedak hebat, atau sesak → **cabut segera** (kemungkinan masuk trakea).']],
   ['Cek posisi', [
     'Aspirasi isi lambung (kadang tidak keluar walau posisi benar).',
-    'Tiup 20–30 mL udara, dengar di subkostal kiri.',
-    '⚠ Pedoman Inggris (NPSA) menilai tes tiup udara tidak andal dan memakai pH aspirat ≤5,5; tidak dicocokkan di sini.',
+    'NHS/NPSA: cara yang diterima untuk posisi awal hanya **pH aspirat 1–5,5** atau **foto toraks**.',
+    'Tes tiup udara + dengar epigastrium (masih ditulis MSD) dinilai TIDAK andal oleh StatPearls: selang di bronkus kiri bisa terdengar sama.',
+    'Jangan masukkan apa pun lewat selang sebelum posisi terkonfirmasi.',
     'Foto toraks **sangat dianjurkan** sebelum memberi makan atau kontras.']],
   ['Fiksasi', ['Plester 10–12,5 cm dibelah setengah panjang.', 'Bagian lebar di hidung, dua ekor dililit berlawanan arah ke selang.', 'Dekompresi: sambung ke suction intermiten rendah.']],
   ['Komplikasi', ['Trauma & perdarahan nasofaring.', 'Sinusitis, nyeri tenggorok.', 'Aspirasi paru.', 'Perforasi esofagus/lambung.', 'Sangat jarang: masuk intrakranial / mediastinum.']]]},
 
 {id: 'kateter', g: 'selang', n: 'Pasang DC / kateter urin (Foley) & aff kateter', kw: 'dc dower kateter urin foley retensi urin balon kateterisasi aff kateter',
- src: 'MSD Manual – How To Do Urethral Catheterization in a Male (2026). Perempuan & aff kateter: ⚠ belum dicocokkan',
+ src: 'MSD Manual – How To Do Urethral Catheterization in a Male & in a Female (2026); Nursing Skills 2e (WTCS/Open RN) 21.6 Removing an Indwelling Urinary Catheter',
  s: [
   ['Indikasi', ['Retensi urin akut/kronik.', 'Memantau produksi urin (syok, sepsis, luka bakar).', 'Mengukur residu urin.', 'Urin steril untuk kultur.', 'Irigasi kandung kemih.']],
   ['Kontraindikasi absolut: curiga cedera uretra', [
@@ -292,29 +318,34 @@
     '**Kembalikan prepusium** (cegah parafimosis).',
     'Fiksasi kateter di paha (atau perut bawah).',
     'Kantong selalu di bawah kandung kemih.']],
-  ['Langkah perempuan (⚠ belum dicocokkan)', [
-    '⚠ Posisi telentang, lutut ditekuk, paha dibuka (frog-leg).',
-    '⚠ Buka labia dengan tangan tidak dominan; pertahankan terbuka sampai kateter masuk.',
-    '⚠ Bersihkan dari depan ke belakang.',
-    '⚠ Meatus di atas introitus vagina.',
-    '⚠ Ukuran lazim 14–16 Fr.',
-    '⚠ Dorong sampai urin keluar, lalu ±2–3 cm lagi sebelum mengisi balon.',
-    '⚠ Kateter masuk vagina → biarkan sebagai penanda, pakai kateter baru.']],
-  ['Aff kateter (⚠ belum dicocokkan)', [
-    '⚠ Kosongkan balon dengan spuit sampai habis (sesuai volume isi).',
-    '⚠ Jangan memotong selang balon.',
-    '⚠ Tarik pelan.',
-    '⚠ Pantau BAK spontan; tidak BAK dalam ±6–8 jam atau kandung kemih penuh → nilai ulang.']],
+  ['Langkah perempuan', [
+    'Telentang, posisi litotomi atau frog-leg (lutut ditekuk, tumit di kasur, paha dibuka).',
+    'Buka labia dengan tangan TIDAK dominan; tangan ini tetap di labia sampai selesai (sudah tidak steril).',
+    'Bersihkan melingkar mulai dari meatus ke arah luar; satu kapas/kasa sekali usap.',
+    'Meatus = celah depan-belakang di depan lubang vagina, ±2,5 cm di belakang klitoris.',
+    'Kateter Foley **16 Fr** untuk sebagian besar perempuan dewasa.',
+    'Dorong kateter berpelumas sampai urin mengalir lancar.',
+    'Kembangkan balon dengan aquades sesuai label, biasanya **10 mL**; nyeri/tahanan → kempiskan, dorong penuh, ulang.',
+    'Tarik pelan sampai tertahan di leher kandung kemih.',
+    'Kateter masuk vagina → buang, pakai kateter BARU.']],
+  ['Aff kateter', [
+    '⚠ Kosongkan balon dengan spuit sampai habis (sesuai volume isi) (praktik umum; tidak dicocokkan).',
+    '⚠ Jangan memotong selang balon (praktik umum; tidak dicocokkan).',
+    '⚠ Tarik pelan (praktik umum; tidak dicocokkan).',
+    'Target BAK spontan dalam **6 jam** setelah aff; catat jam & volume BAK pertama.',
+    'Tidak BAK dalam 4–6 jam atau terasa penuh → nilai pengosongan.',
+    'BAK <180 mL → bladder scan residu; tidak ada alat → kateter intermiten (straight cath).']],
   ['Komplikasi', ['Perdarahan uretra/prostat (sering).', 'ISK (sering).', 'Jalan palsu, striktur.', 'Parafimosis bila prepusium tidak dikembalikan.']]]},
 
 {id: 'infus', g: 'selang', n: 'Pasang infus perifer (IV line)', kw: 'infus iv line kanul abocath venflon vena perifer ukuran gauge',
- src: 'MSD Manual – How To Insert a Peripheral Intravenous Catheter (2026). Kode warna: ⚠ ISO 10555-5 (belum dicocokkan)',
+ src: 'MSD Manual – How To Insert a Peripheral Intravenous Catheter (2026); Salisbury NHS Peripheral IV cannulation policy (kode warna)',
  s: [
   ['Pilih ukuran', [
     'Dewasa rutin: **18G atau 20G**.',
     'Volume besar / resusitasi: **14G atau 16G**.',
     'Bayi & anak kecil: **22G atau 24G**.',
-    '⚠ Warna kanul: 14G oranye, 16G abu-abu, 18G hijau, 20G merah muda, 22G biru, 24G kuning.']],
+    'Warna kanul: 14G oranye, 16G abu-abu, 18G hijau, 20G merah muda, 22G biru, 24G kuning (kebijakan kanulasi NHS Salisbury).',
+    'Laju tetesan tiap ukuran beda antar-pabrik: lihat kemasan.']],
   ['Pilih vena', ['Vena lurus, tidak bergerak, kenyal; idealnya di atas pertemuan dua cabang.', 'Utamakan lengan; tungkai atau v. jugularis eksterna hanya bila lengan tidak bisa.', 'Hindari di atas sendi (fossa kubiti) bila bisa.', 'Mulai dari distal, pindah ke proksimal.', 'Bantu vena muncul: kepal tangan, lengan digantung, ketuk, kompres hangat.']],
   ['Langkah', [
     'Siapkan set infus/saline lock (sudah diisi cairan).',
@@ -388,7 +419,7 @@
 
 /* ================= LUKA & JAHIT ================= */
 {id: 'cuci', g: 'luka', n: 'Cara membersihkan luka sebelum hecting', kw: 'cuci luka irigasi debridemen eksplorasi benda asing sebelum jahit vulnus',
- src: 'AAFP – Laceration Repair: A Practical Approach (Am Fam Physician 2017;95(10):628)',
+ src: 'AAFP – Laceration Repair: A Practical Approach (Am Fam Physician 2017;95(10):628); MSD How To Do Local Wound Infiltration (2026)',
  s: [
   ['Langkah', [
     'Tanya: status tetanus, alergi, jam & mekanisme cedera.',
@@ -401,7 +432,7 @@
     'Volume **50–100 mL per 1 cm** panjang luka.',
     'Tekanan **5–8 psi**: spuit 35 mL + jarum 19G, atau langsung di bawah air keran mengalir.',
     'Buang jaringan mati (debridemen).',
-    '⚠ Antiseptik (povidon iodin/klorheksidin) untuk kulit SEKITAR luka, bukan disiram ke dalam luka.',
+    'Antiseptik untuk kulit SEKITAR luka, melingkar dari tepi luka ke luar; **jangan memasukkan cairan antiseptik ke dalam luka** (MSD).',
     'Rambut kulit kepala jarang perlu dicukur.',
     '**Alis jangan dicukur** (tepi alis = patokan menyejajarkan).']],
   ['Boleh dijahit primer?', [
@@ -418,11 +449,11 @@
     'Luka kelopak mata lebih dalam dari subkutan, atau medial dari punctum → Sp.M / Sp.BP.']]]},
 
 {id: 'anestesi', g: 'luka', n: 'Anestesi lokal & blok digital (lidokain)', kw: 'anestesi lokal lidokain pehacain infiltrasi blok digital jari epinefrin dosis maksimal',
- src: 'Dosis maksimal = tab Obat (AAGBI LAST 2010; BNF). Epinefrin di jari/hidung/telinga & buffer: AAFP 2017. Waktu tunggu blok digital: AAFP 2019',
+ src: 'Dosis maksimal = tab Obat (AAGBI LAST 2010; BNF); MSD How To Do Local Wound Infiltration & Digital Nerve Block (2026); AAFP 2017 (epinefrin, buffer); AAFP 2019 (blok digital kuku)',
  s: [
   ['Kalkulator dosis maksimal', 'CALC_LIDO'],
   ['Dosis maksimal (sekali tindakan)', [
-    'Lidokain **tanpa** epinefrin: **4,5 mg/kg**, maks **300 mg**.',
+    'Lidokain **tanpa** epinefrin: **4,5 mg/kg**, maks **300 mg** (tab Obat; MSD menulis 5 mg/kg).',
     'Lidokain **dengan** epinefrin: **7 mg/kg**, maks **500 mg**.',
     'Lidokain 1% = 10 mg/mL; lidokain 2% = 20 mg/mL.']],
   ['Epinefrin', [
@@ -431,35 +462,44 @@
     'JANGAN epinefrin bila curiga gangguan perfusi perifer.']],
   ['Teknik infiltrasi', [
     'Buffer agar tidak perih: **1 mL Na bikarbonat + 9 mL lidokain 1%**.',
-    '⚠ Jarum kecil (25–30G), suntik pelan dari dalam tepi luka (bukan dari kulit utuh).',
-    'Aspirasi dulu sebelum menyuntik.',
-    '⚠ Tunggu beberapa menit, tes rasa sebelum mulai.']],
+    'Jarum **25–27G**, spuit 1–10 mL.',
+    'Luka bersih: suntik langsung ke tepi luka (lebih tidak nyeri, tidak menaikkan infeksi).',
+    'Luka sangat kotor/terinfeksi: suntik lewat kulit utuh di sekeliling luka (blok lapangan).',
+    'Aspirasi dulu, lalu suntik pelan **30–60 detik** sambil menarik jarum.',
+    'Hangatkan cairan sesuai suhu tubuh & buffer → kurang nyeri.',
+    'Tunggu **beberapa menit**; pijat ringan kulit di atasnya membantu menyebar.',
+    'Catat pemeriksaan saraf distal SEBELUM anestesi.']],
   ['Blok digital (jari)', [
-    '⚠ Suntik di kedua sisi pangkal jari (cabang saraf dorsal & volar), ±1–2 mL tiap sisi.',
+    'Teknik dorsal (ring): tusuk di sela jari dorsal dekat kepala metakarpal; ±**1 mL** untuk saraf dorsal lalu ±**1,5 mL** untuk saraf palmar (±2,5 mL per sisi); ulangi sisi lain.',
+    'Teknik volar tunggal: tusuk tegak di tengah lipatan jari-telapak, ±**3 mL**; mula kerja ±5–10 menit.',
+    'Jarum 25–27G, spuit 3 mL; lidokain 2% + epinefrin 1:100.000.',
+    'Penyakit jantung: epinefrin 1:100.000 maks 3,5 mL, atau pakai tanpa epinefrin.',
     'Tunggu **5–10 menit**, tes sensasi.',
     'Tourniquet jari tidak dianjurkan (AAFP 2019, kuku).']],
   ['Toksisitas (LAST)', ['Tanda: kesemutan sekitar mulut, telinga berdenging, kejang, aritmia.', 'Hentikan suntikan, ABC.', 'Emulsi lipid 20% **1,5 mL/kg** bolus (tab Obat).']]]},
 
 {id: 'hecting', g: 'luka', n: 'Cara hecting luka yang benar', kw: 'cara hecting jahit luka teknik simpul eversi jarak jahitan',
- src: 'AAFP 2017 (ukuran benang, urutan patokan, lapisan dalam, lem & strip). Mekanik tusukan & simpul: ⚠ buku ajar, belum dicocokkan',
+ src: 'MSD How To Repair a Laceration With Simple Interrupted Sutures & With Buried Deep Dermal Sutures (2026); AAFP 2017 (ukuran benang, patokan, lem & strip)',
  s: [
   ['Sebelum menjahit', ['Luka sudah dibersihkan & dieksplorasi (lihat Cara membersihkan luka).', 'Anestesi cukup.', 'Pilih benang **terkecil yang masih cukup kuat** (lihat Benang & jarum).']],
   ['Langkah', [
-    'Jahitan pertama di patokan: tepi alis, ⚠ batas vermilion bibir.',
-    '⚠ Jarum masuk tegak lurus (90°) ke kulit; ikuti lengkung jarum dengan memutar pergelangan.',
-    '⚠ Jarak dari tepi luka = kedalaman gigitan, sama di kedua sisi (simetris).',
-    '⚠ Gigitan lebih lebar di dasar daripada di permukaan agar tepi luka sedikit terangkat (eversi).',
-    '⚠ Jarak dari tepi ±2–3 mm (wajah lebih dekat ±1–2 mm); jarak antar-jahitan kira-kira sama.',
-    '⚠ Simpul instrumen: lilitan ganda pertama, lalu 2–3 lilitan tunggal berlawanan arah (nilon licin: lebih banyak lilitan).',
-    '⚠ Letakkan simpul di satu sisi, bukan di atas garis luka.',
-    '⚠ Tarik cukup merapatkan, jangan mencekik (luka akan bengkak).',
-    '⚠ Sisakan ujung benang ±5 mm agar mudah diaff.']],
+    'Jahitan pertama di patokan: satu jahitan di tiap tepi alis (AAFP).',
+    '⚠ Batas vermilion bibir juga patokan (praktik umum; tidak dicocokkan).',
+    'Jarum masuk & keluar kulit tegak lurus (**90°**); ikuti lengkung jarum dengan memutar pergelangan.',
+    'Titik masuk & keluar berjarak SAMA dari tepi luka dan SAMA dalamnya.',
+    'Gigitan lebih lebar di dasar daripada di permukaan → tepi luka terangkat (eversi).',
+    'Jarak antar-jahitan ≈ jarak titik masuk ke tepi luka.',
+    'Simpul instrumen ±**4 lilitan**: lilitan pertama ganda (dasar surgeon\'s knot), berikutnya tunggal, arah bergantian agar simpul persegi.',
+    'Lilitan pertama mantap tapi tidak kencang; terlalu kencang → iskemia.',
+    '⚠ Letakkan simpul di satu sisi, bukan di atas garis luka (praktik umum; tidak dicocokkan).',
+    'Potong ujung benang ±**1 cm**.']],
   ['Luka dalam / tegang', [
     'Galea robek >0,5 cm: jahit absorbable **2-0 atau 3-0**.',
     'Otot bibir & mukosa mulut: absorbable **3-0 atau 4-0**.',
     'Telinga: kulit + perikondrium dijahit bersama, polipropilen 6-0.',
     'Luka wajah satu lapis: hasil kosmetik mirip dengan berlapis.',
-    '⚠ Luka tegang di badan/ekstremitas: jahitan dalam (dermal) absorbable dulu untuk mengurangi tegangan.']],
+    'Jahitan dalam (deep dermal) bila: luka dalam (ada ruang mati), tegangan tinggi, rawan keloid.',
+    'Benang jahitan dalam: absorbable monofilamen **4-0 atau 5-0** (3-0 untuk tegangan tinggi, mis. di atas sendi).']],
   ['Alternatif tanpa jahit', [
     'Lem jaringan: luka <12 jam, lurus, tidak berdarah, tidak menyeberangi sendi/batas mukokutan, tidak di area berambut, tegangan rendah, tidak kotor/terinfeksi, bukan gigitan mamalia.',
     'Lem lebih sering terbuka daripada jahitan (NNH 25).',
@@ -478,7 +518,7 @@
     ['Interrupted dermal (dalam)', 'Luka bersih, mengurangi tegangan', 'Pakai benang absorbable']]}]]},
 
 {id: 'benang', g: 'luka', n: 'Jenis benang & jarum: untuk jahit apa', kw: 'benang jarum nilon silk vicryl catgut chromic prolene monocryl pds ukuran 3-0 4-0 5-0 6-0 cutting taper',
- src: 'AAFP 2017 Tabel 2 & teks (ukuran per lokasi). Jenis jarum: ⚠ belum dicocokkan (kecuali telinga)',
+ src: 'AAFP 2017 Tabel 2 & teks (ukuran per lokasi); StatPearls Sutures and Needles (jenis jarum)',
  s: [
   ['Ukuran benang per lokasi', {h: ['Lokasi', 'Ukuran'], r: [
     ['Wajah', '5-0 atau 6-0'], ['Kulit bibir', '6-0 atau 7-0 nilon'], ['Telinga', '6-0 polipropilen'],
@@ -492,27 +532,34 @@
     ['Nilon (Ethilon)', 'Kulit'], ['Polipropilen (Prolene)', 'Terutama vaskular; kulit, tendon, ligamen (sesuai jarum)'],
     ['Silk', 'Hemostasis, ligasi, ikatan di atas bolster (bukan pilihan utama jahit kulit)']]}],
   ['Absorbable vs non-absorbable di kulit', ['Meta-analisis: tidak ada beda bermakna pada hasil kosmetik, infeksi, atau luka terbuka.']],
-  ['Jarum (⚠ belum dicocokkan)', [
-    '⚠ Cutting (penampang segitiga, tajam di sisi dalam lengkung): kulit.',
-    '⚠ Reverse cutting (tajam di sisi luar): kulit, paling sering dipakai karena tidak mudah merobek tepi luka.',
+  ['Jarum', [
+    'Conventional cutting: 3 sisi tajam, sisi tajam di bagian DALAM lengkung.',
+    'Reverse cutting: 3 sisi tajam, sisi tajam di bagian LUAR lengkung; **paling sering untuk menjahit kulit**.',
+    'Taper point / round body: bulat, menembus tanpa memotong; untuk jaringan lunak & halus serta tendon.',
     'Telinga: reverse cutting atau taper (AAFP).',
-    '⚠ Taper / round body (bulat, tidak bersisi tajam): jaringan lunak (otot, fasia, mukosa, usus, pembuluh).',
-    '⚠ Lengkung 3/8 lingkaran: paling umum untuk kulit; 1/2 lingkaran: ruang sempit/dalam.']]]},
+    'Lengkung: sebagian besar jahitan kulit memakai **3/8 lingkaran**.',
+    '⚠ 1/2 lingkaran untuk ruang sempit/dalam (praktik umum; StatPearls hanya menyebut sebagai lengkung umum).']]]},
 
 {id: 'aff', g: 'luka', n: 'Aff hecting: kapan & caranya', kw: 'aff hecting lepas jahitan buka jahitan angkat jahitan hari ke',
- src: 'AAFP 2017 (waktu aff). Teknik aff: ⚠ belum dicocokkan',
+ src: 'AAFP 2017 (waktu aff); MSD How To Repair a Laceration With Simple Interrupted Sutures (2026); BCcampus Clinical Procedures – Suture care and removal (Checklist 34–35)',
  s: [
   ['Kapan aff (hari)', {h: ['Lokasi', 'Hari'], r: [['Wajah', '3–5'], ['Kulit kepala', '7–10'], ['Lengan', '7–10'], ['Badan', '10–14'], ['Tungkai', '10–14'], ['Tangan atau kaki', '10–14'], ['Telapak tangan atau kaki', '14–21']]}],
-  ['Cara aff (⚠ belum dicocokkan)', [
-    '⚠ Bersihkan garis jahitan (NaCl/antiseptik), lunakkan krusta.',
-    '⚠ Angkat simpul dengan pinset.',
-    '⚠ Gunting benang di satu sisi, tepat di bawah simpul dekat kulit.',
-    '⚠ Tarik ke arah garis luka, agar benang yang tadinya di luar kulit tidak melewati jaringan.',
-    '⚠ Jahitan jelujur: gunting tiap segmen, cabut satu per satu.',
-    '⚠ Tepi luka merenggang: hentikan, aff selang-seling, pasang strip plester, nilai ulang.']]]},
+  ['Waktu menurut MSD (pembanding)', ['Wajah 3–5 hari; kulit kepala & badan 6–10; lengan & tungkai 10–14; di atas sendi 14.', 'Wajah: aff selang-seling hari ke-3, sisanya hari ke-5; atau semua hari ke-3 lalu pasang plester luka.']],
+  ['Cara aff (jahitan satu-satu)', [
+    'Periksa luka dulu: tepi menyatu rata? ada rembesan, merah, bengkak? Ragu → tunda & nilai ulang.',
+    'Bersihkan garis jahitan (NaCl).',
+    'Gunting di tangan dominan, pinset di tangan tidak dominan.',
+    'Angkat simpul dengan pinset, selipkan ujung gunting di bawah benang dekat kulit.',
+    'Gunting tepat di bawah simpul sedekat mungkin dengan kulit; jangan gunting kedua ujung.',
+    'Tarik dari sisi simpul dalam satu gerakan; bagian benang yang tadinya di luar kulit tidak boleh melewati jaringan.',
+    'Cabut selang-seling dulu, cek luka tiap selesai satu.',
+    'Tepi luka terbuka → STOP, rapatkan dengan strip plester, nilai ulang.',
+    'Sisa jahitan dicabut hanya bila luka menyatu baik; tempel strip plester di bekas jahitan.']],
+  ['Jahitan jelujur', ['Gunting jahitan pertama dekat kulit di sisi yang jauh dari simpul.', 'Gunting jahitan kedua di sisi yang sama, tarik segmen dari ujung bersimpul.', 'Lanjutkan per segmen; jangan menarik benang kotor masuk ke bawah kulit.']],
+  ['Edukasi', ['Mandi siram, keringkan dengan ditepuk.', 'Strip plester jangan ditarik; lepas sendiri dalam 1–3 minggu.', 'Hindari mengejan/tegangan di area luka.']]]},
 
 {id: 'post', g: 'luka', n: 'Rawat luka post hecting', kw: 'rawat luka post hecting setelah jahit salep antibiotik ganti perban mandi',
- src: 'AAFP 2017',
+ src: 'AAFP 2017; MSD How To Repair a Laceration With Simple Interrupted Sutures (2026)',
  s: [
   ['Langkah', [
     'Oles **salep antibiotik** di laserasi yang dijahit (kecuali alergi).',
@@ -523,7 +570,7 @@
     'Luka merembes: kasa + vaselin (dengan/tanpa antibiotik).',
     'Ganti balutan tiap **3–7 hari**, atau bila terangkat cairan.',
     'Aff sesuai lokasi (lihat Aff hecting).']],
-  ['Edukasi kembali segera (⚠ praktik umum)', ['⚠ Merah meluas, bengkak, nyeri bertambah.', '⚠ Keluar nanah, bau, demam.', '⚠ Jahitan lepas / luka terbuka.']]]},
+  ['Edukasi kembali segera (MSD)', ['Nyeri bertambah, bengkak, kemerahan.', 'Demam.', 'Garis merah menjalar ke atas (limfangitis).', 'Kontrol cek luka **hari ke-2**.']]]},
 
 {id: 'tetanus', g: 'luka', n: 'Profilaksis tetanus pada luka', kw: 'tetanus td tdap tt htig ats imunoglobulin vaksin luka',
  src: 'AAFP 2017 Tabel 4 (CDC). Dosis HTIG = tab Obat (WHO 2018; CDC)',
@@ -545,7 +592,7 @@
     'Infeksi tangan lebih dari ujung jari.',
     'Abses wajah, terutama di atas bibir atas & bawah alis (risiko trombosis sinus kavernosus).',
     'Abses besar atau dalam.',
-    '⚠ Abses payudara: lihat kartu Mastitis (aspirasi jarum/USG, konsul Sp.B).']],
+    'Abses payudara: tidak dibahas sumber ini; lihat kartu Mastitis laktasi & abses payudara.']],
   ['Alat', ['Povidon iodin/klorheksidin.', 'Jarum 21G & 25G, spuit 10 mL, lidokain 1%.', 'Skalpel no. 11, klem/pinset kecil.', 'Spuit irigasi, kasa penyerap.', 'Swab kultur (bila perlu).']],
   ['Langkah', [
     'Nyeri hebat/abses besar: pertimbangkan fentanil **1–2 mcg/kg IV, 1 kali**.',
@@ -613,7 +660,7 @@
     'Antibiotik oral/topikal **tidak** memperbaiki hasil; hanya bila selulitis jelas.']]]},
 
 {id: 'keloid', g: 'minor', n: 'Injeksi keloid (triamsinolon intralesi)', kw: 'injeksi keloid triamsinolon kenacort intralesi hipertrofik parut',
- src: 'DermNet (Intralesional injection); Fornas 2026 (triamsinolon asetonid inj 10 & 40 mg/mL, "hanya untuk keloid")',
+ src: 'DermNet (Intralesional injection); scoping review injeksi kortikosteroid intralesi keloid (Dermatology 2024, PMC10906477); Fornas 2026 (triamsinolon asetonid inj 10 & 40 mg/mL, "hanya untuk keloid")',
  s: [
   ['Sediaan', ['Fornas 2026: triamsinolon asetonid injeksi **10 mg/mL** dan **40 mg/mL**, restriksi hanya untuk keloid.']],
   ['Konsentrasi', {h: ['Lesi', 'Triamsinolon'], r: [['Keloid besar & tebal', '**40 mg/mL**'], ['Parut hipertrofik sedang', '5–10 mg/mL'], ['Lesi kecil / di wajah', '2,5–5 mg/mL']]}],
@@ -626,13 +673,14 @@
     '**Jangan ke subkutan** (atrofi).',
     'Ulang tiap **4–6 minggu**, 2–3 siklus atau lebih.']],
   ['Efek samping', ['Nyeri lokal, reaksi radang, jarang infeksi.', 'Hipopigmentasi/hiperpigmentasi.', 'Atrofi (lebih sering bila masuk subkutan), telangiektasia.']],
-  ['Ragu', ['⚠ Dosis total maksimal per sesi tidak dicantumkan sumber ini. Lesi besar/multipel atau anak → konsul Sp.DVE.']]]},
+  ['Dosis maksimal per sesi', ['**Belum ada konsensus.** Tinjauan 2024 (37 studi): batas per sesi yang dipakai studi **20–80 mg**; dosis per luas 1–20 mg/cm².', 'Lesi besar/multipel atau anak → konsul Sp.DVE.']]]},
 
 {id: 'lukabakar', g: 'minor', n: 'Rawat luka bakar: salep & balutan', kw: 'luka bakar salep silver sulfadiazin ssd burnazin mupirosin framisetin sofratulle bula debridemen',
- src: 'MSD Manual – How To Debride and Dress a Burn (2026); Fornas 2026. Luas luka & cairan: tab Hitung + tab Gambar',
+ src: 'MSD Manual – How To Debride and Dress a Burn (2026); RCH Melbourne Burns acute management (pendinginan); label FDA Silvadene (DailyMed); Fornas 2026. Luas luka & cairan: tab Hitung + tab Gambar',
  s: [
   ['Langkah', [
-    '⚠ Dinginkan dengan air mengalir suhu biasa ±20 menit bila datang segera (tidak dicocokkan di sumber ini).',
+    'Dinginkan dengan **air mengalir sejuk total 20 menit**, selama masih **≤3 jam** sejak terbakar (RCH).',
+    'Tidak ada air mengalir: kompres dingin yang sering diganti. **Jangan es.** Jeda bila pasien kedinginan (RCH).',
     'Analgesia sejak mulai irigasi:',
     'Nyeri berat: fentanil **1 mcg/kg IV** atau morfin **0,1 mg/kg IV**, titrasi.',
     'Nyeri ringan–sedang: NSAID + parasetamol (dosis di tab Obat).',
@@ -649,25 +697,32 @@
     ['Perak sulfadiazin krim 1%', 'Fornas 2026 ("hanya untuk luka bakar"). MSD: **tidak lagi dianjurkan** (tidak lebih efektif & bisa menghambat penyembuhan); kadang masih dipakai untuk derajat 2 (partial thickness).'],
     ['Framisetin tulle 1%', 'Fornas 2026. ⚠ Termasuk balutan berimpregnasi antimikroba (MSD menyebut jenisnya secara umum, tidak menyebut framisetin).'],
     ['Derajat 1 (superfisial)', 'Tidak perlu salep antibiotik (MSD).']]}],
-  ['Kontraindikasi perak sulfadiazin (⚠ dari label, belum dicocokkan di sini)', ['⚠ Alergi sulfa.', '⚠ Hamil mendekati aterm.', '⚠ Bayi <2 bulan.']],
+  ['Perak sulfadiazin: kontraindikasi & cara pakai (label FDA)', ['Hipersensitif terhadap perak sulfadiazin.', 'Hamil mendekati/saat aterm.', 'Bayi prematur & bayi baru lahir **2 bulan pertama** (risiko kernikterus).', 'Oles **1–2 kali/hari**, tebal ±1,5 mm (1/16 inci).']],
   ['Wajah', ['Bersihkan klorheksidin, buang bula & kulit lepas.', 'Oles basitrasin (atau salep antibiotik tersedia), **biarkan terbuka**.', 'Cuci & oles ulang **2–3 kali/hari**.', 'Tidur dengan kepala ditinggikan.']],
   ['Ganti balutan & kontrol', ['Sebagian besar balutan diganti **1 kali/hari**; luka kering lebih jarang.', 'Kontrol **±24 jam**: buka balutan, nilai ulang kedalaman, debridemen lagi, balut ulang.']],
   ['Konsul / rujuk ke unit luka bakar (Sp.BP)', ['Full thickness **>1%** LPT.', 'Partial thickness **>5%** LPT.', 'Partial thickness atau lebih dalam di tangan, wajah, kaki, atau perineum.', 'Luka bakar di genitalia atau sendi besar, melingkar, atau luas.']]]},
 
 {id: 'diabetik', g: 'minor', n: 'Rawat luka / ulkus kaki diabetik', kw: 'luka diabetik ulkus kaki diabetes diabetic foot debridemen offloading balutan',
- src: 'IWGDF 2023 – Guidelines on interventions to enhance healing (Chen dkk.). Penilaian vaskular/infeksi: ⚠ belum dicocokkan di sini',
+ src: 'IWGDF 2023 – Practical Guidelines & Guidelines on interventions to enhance healing (Chen dkk.)',
  s: [
   ['Dasar terapi (best standard of care, IWGDF)', ['Debridemen lokal.', 'Offloading (bebaskan tekanan dari luka).', 'Revaskularisasi bila iskemia.', 'Obati infeksi bila ada.']],
   ['Langkah di IGD', [
-    '⚠ Nilai tanda bahaya: sepsis, gas di jaringan, nekrosis/gangren, infeksi dalam, nyeri hebat → kondisi mengancam tungkai/nyawa → konsul Sp.B segera (IWGDF: rujukan bedah segera).',
-    '⚠ Raba pulsasi dorsalis pedis & tibialis posterior; tidak teraba → curiga PAD, konsul Sp.B(K)V / Sp.PD.',
-    '⚠ Cek GDS & kendalikan gula darah.',
+    'Infeksi sedang–berat (dalam/luas, mengancam tungkai): evaluasi bedah SEGERA (buang jaringan nekrotik, drainase abses, dekompresi) → konsul Sp.B.',
+    'Demam atau CRP/LED tinggi → curiga abses.',
+    'Foto polos bila curiga gas jaringan atau benda asing.',
+    'Raba nadi kaki & tanya klaudikasio; nadi tidak teraba → Doppler, ABI, tekanan jari kaki.',
+    'ABI **<0,9** atau **>1,3** = abnormal (curiga PAD).',
+    'Tekanan pergelangan kaki **<50 mmHg** atau ABI **<0,4** → pencitraan vaskular & revaskularisasi segera (konsul Sp.B(K)V).',
+    'Optimalkan gula darah (pakai insulin bila perlu).',
     'Debridemen **tajam** (skalpel/gunting) = pilihan utama; bisa dilakukan di luar kamar operasi.',
     'Frekuensi debridemen sesuai kebutuhan klinis (mingguan vs dua mingguan tidak berbeda).',
     'Jangan pakai debridemen bedah di OK bila debridemen tajam cukup.',
     'Balutan dasar: menyerap eksudat & menjaga lembap, pilih yang **termurah** tersedia.',
     'Offloading: kurangi tumpuan pada luka (alas kaki/alat offloading; detail di pedoman offloading IWGDF).',
-    '⚠ Tanda infeksi (merah >0,5 cm, bengkak, hangat, nyeri, nanah) → antibiotik sesuai kartu Selulitis/Osteomielitis; ⚠ tulang teraba dengan probe → curiga osteomielitis.']],
+    'Infeksi = minimal **2 tanda radang** (merah, hangat, indurasi, nyeri) ATAU nanah; neuropati/iskemia bisa menyamarkan tanda.',
+    'Derajat infeksi ringan/sedang/berat (IWGDF/IDSA); antibiotik sesuai kartu Selulitis/Osteomielitis.',
+    'Probe steril menyentuh tulang + foto polos abnormal → osteomielitis mungkin.',
+    'Cuci kaki, tapi jangan direndam (maserasi).']],
   ['JANGAN (IWGDF 2023)', [
     'Balutan/oles antiseptik atau antimikroba (perak, iodin) **untuk mempercepat penyembuhan**.',
     'Madu / produk lebah.',
@@ -703,7 +758,7 @@
 
 /* ================= LAIN-LAIN ================= */
 {id: 'gcs', g: 'lain', n: 'GCS & tingkat kesadaran (CM, apatis, somnolen, sopor, koma)', kw: 'gcs glasgow coma scale kesadaran compos mentis cm apatis somnolen delirium sopor stupor semikoma koma avpu',
- src: 'Komponen GCS: skala Glasgow standar (Teasdale & Jennett). Pita "CM–koma": sumber edukasi Indonesia (HonestDocs) — ⚠ BUKAN standar internasional, berbeda antar-buku',
+ src: 'Komponen GCS: skala Glasgow standar (Teasdale & Jennett); glasgowcomascale.org FAQ (NT); MSD TBI & CAM. Pita "CM–koma": sumber edukasi Indonesia (HonestDocs) — ⚠ BUKAN standar internasional, berbeda antar-buku',
  s: [
   ['GCS dewasa', {h: ['Komponen', 'Skor'], r: [
     ['**E** Mata', '4 spontan · 3 dengan suara · 2 dengan nyeri · 1 tidak ada'],
@@ -713,7 +768,7 @@
     ['**E**', 'sama dengan dewasa'],
     ['**V**', '5 mengoceh normal · 4 menangis lemah · 3 menangis hanya bila nyeri · 2 merintih bila nyeri · 1 tidak ada'],
     ['**M**', '6 gerak spontan · 5 menarik bila disentuh · 4 menarik bila nyeri · 3 fleksi abnormal · 2 ekstensi abnormal · 1 tidak ada']]}],
-  ['Cara menulis', ['Tulis per komponen, mis. **E3V4M6 = 13**, bukan angka total saja.', '⚠ Bila diintubasi tulis V = "T"; mata bengkak tertutup tulis E = "C" (kebiasaan klinis).', 'Nilai motorik terbaik dari sisi yang lebih baik.']],
+  ['Cara menulis', ['Tulis per komponen, mis. **E3V4M6 = 13**, bukan angka total saja.', 'Komponen yang tidak bisa dinilai (mis. V saat diintubasi) tulis **NT** (not testable), BUKAN angka 1; jangan laporkan total (glasgowcomascale.org).', 'Nilai motorik terbaik dari sisi yang lebih baik.']],
   ['Istilah tingkat kesadaran (⚠ pita berbeda antar-buku)', {h: ['GCS', 'Istilah', 'Gambaran'], r: [
     ['14–15', 'Compos mentis (CM)', 'Sadar penuh, menjawab baik'],
     ['12–13', 'Apatis', 'Acuh tak acuh terhadap sekitar'],
@@ -724,8 +779,8 @@
     ['3', 'Koma', 'Tidak ada respons sama sekali, termasuk terhadap nyeri']]}],
   ['Catatan penting', [
     '⚠ Pembagian di atas = kebiasaan pendidikan Indonesia; sebagian buku memakai pita lain (mis. somnolen 10–11). Untuk serah terima & konsul, sebut angka E-V-M.',
-    '⚠ Delirium sebenarnya gangguan isi kesadaran/atensi (bisa dengan GCS 15); pakai CAM/CAM-ICU untuk diagnosis.',
-    '⚠ Cedera kepala (ATLS): GCS 13–15 ringan, 9–12 sedang, 3–8 berat.',
+    'Delirium didiagnosis dengan CAM, bukan angka GCS: (1) onset akut & berfluktuasi + (2) gangguan atensi, ditambah (3) pikiran kacau ATAU (4) kesadaran berubah (MSD).',
+    'Cedera kepala: GCS 13–15 ringan, 9–12 sedang, 3–8 berat (MSD TBI).',
     'GCS <8 = indikasi intubasi untuk proteksi jalan napas (lihat Indikasi intubasi).']]]},
 
 {id: 'kb', g: 'lain', n: 'Suntik KB (3 bulan & 1 bulan)', kw: 'suntik kb dmpa depo provera depo progestin 3 bulan cyclofem 1 bulan kontrasepsi injeksi',
@@ -777,7 +832,7 @@
     'Darah mengalir di faring posterior tapi tidak dari depan → curiga epistaksis posterior → konsul Sp.THT-BKL.']]]},
 
 {id: 'bendaasing', g: 'lain', n: 'Ambil benda asing telinga (& hidung)', kw: 'benda asing telinga hidung serangga baterai kancing irigasi',
- src: 'MSD Manual – How To Remove a Foreign Body From the External Ear (2026). Hidung: ⚠ belum dicocokkan',
+ src: 'MSD Manual – How To Remove a Foreign Body From the External Ear & From the Nose (2026); Queensland Paediatric Guideline Foreign body in the nose',
  s: [
   ['JANGAN irigasi bila', ['Curiga perforasi membran timpani (vertigo, tinitus, tuli berat, darah di belakang benda).', 'Benda lunak, biji/sayuran (mengembang bila basah).', 'Baterai atau magnet.', 'Relatif: liang telinga infeksi/bengkak, benda terjepit.']],
   ['Cara', [
@@ -789,7 +844,7 @@
     'Benda keras: kait siku / loop.']],
   ['Konsul Sp.THT-BKL bila', ['Beberapa kali gagal.', 'Liang telinga luka/infeksi; membran timpani cedera.', 'Benda bulat halus tidak terjepit (mudah terdorong).', 'Benda di liang medial / menempel membran timpani.', 'Kaca, benda tajam, **baterai kancing** (segera), magnet.']],
   ['Setelah', ['Liang/membran timpani cedera: telinga kering sampai dinilai ulang.', 'Perforasi: jaga kering 1 minggu; pertimbangkan tetes siprofloksasin/kortikosteroid 3–5 hari.']],
-  ['Hidung (⚠ belum dicocokkan)', ['⚠ Baterai kancing di hidung = gawat (nekrosis cepat) → ambil segera / konsul THT.', '⚠ Teknik "parent\'s kiss": tutup lubang hidung yang bersih, orang tua meniup mulut anak.', 'Lihat juga kartu "Benda asing di hidung & telinga".']]]},
+  ['Hidung', ['Baterai kancing & magnet: ambil SEGERA (baterai bisa melubangi jaringan dalam ±7 jam) → konsul Sp.THT-BKL segera.', 'Baterai di hidung: JANGAN tetes hidung (anestesi/vasokonstriktor) (Queensland).', 'Parent\'s kiss (benda kecil, halus, bulat): orang tua menutup mulut anak dengan mulutnya, menutup lubang hidung yang bersih, lalu meniup singkat & kuat.', 'Coba dulu: minta pasien membuang ingus pelan.', 'Forsep aligator/bayonet (benda lunak/ada tepi), kait/loop di belakang benda keras, suction (benda bulat halus).', 'Jangan mencoba buta & jangan sedasi (risiko benda terdorong ke belakang & aspirasi).', 'Lihat juga kartu "Benda asing di hidung & telinga".']]]},
 
 {id: 'irigasimata', g: 'lain', n: 'Irigasi mata (trauma kimia)', kw: 'irigasi mata trauma kimia asam basa ph eversi kelopak',
  src: 'MSD Manual – How To Irrigate the Eye and Do Eyelid Eversion (2026)',
@@ -813,11 +868,12 @@
     'Kembali dalam 24 jam bila tidak membaik.']]]},
 
 {id: 'bidai', g: 'lain', n: 'Pasang bidai / spalk gips (prinsip)', kw: 'bidai spalk gips splint fraktur imobilisasi',
- src: 'MSD Manual – How To Apply a Long Arm Splint (contoh prinsip). Prinsip umum lain: ⚠ belum dicocokkan',
+ src: 'MSD Manual – How To Apply a Long Arm Splint & Overview of Fractures (2026)',
  s: [
   ['Prinsip', [
-    '⚠ Imobilisasi satu sendi di atas dan di bawah fraktur.',
-    '⚠ Cek & catat neurovaskular distal SEBELUM dipasang.',
+    'Imobilisasi sendi di proksimal DAN distal cedera (MSD Overview of Fractures).',
+    'Periksa & catat neurovaskular distal saat evaluasi awal: baal, paresis, perfusi buruk (MSD).',
+    'Fraktur tidak stabil: bidai segera; fraktur sedang–berat: reposisi lalu bidai.',
     'Lapisi stockinette, lalu kapas gulung (tumpang tindih setengah lebar).',
     'Tambah bantalan di tonjolan tulang; hindari tebal di lipatan sendi.',
     'Gips: 8–10 lapis; celup air suam-suam kuku, peras tanpa memeras-pilin.',
@@ -827,7 +883,7 @@
     'Contoh long arm splint: siku fleksi 90°, pergelangan ekstensi 10–20°, MCP & ibu jari bebas.',
     'Cek neurovaskular distal SETELAH keras: CRT, sensasi, gerak jari.',
     'Beri sling untuk lengan.']],
-  ['Edukasi', ['Jaga bidai kering.', 'Kembali bila nyeri bertambah tidak hilang dengan obat oral, kesemutan/baal, atau jari berubah warna (waspada sindrom kompartemen).', 'Kontrol ke Sp.OT sesuai jadwal.']]]}
+  ['Edukasi', ['Tinggikan anggota gerak di atas jantung 2 hari pertama.', 'Kompres es (dibungkus) 15–20 menit, sesering mungkin, 24–48 jam pertama.', 'Jaga bidai kering.', 'Kembali bila nyeri bertambah tidak hilang dengan obat oral, kesemutan/baal, atau jari berubah warna (waspada sindrom kompartemen).', 'Kontrol ke Sp.OT sesuai jadwal.']]]}
   ];
 
   /* ---------- tautan ke kartu penyakit ---------- */
